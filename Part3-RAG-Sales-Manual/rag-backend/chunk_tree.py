@@ -21,7 +21,7 @@ from typing import Dict, Any, List, Tuple
 
 from ibm_docs_tree import walk
 
-VERSION = "2.1.0"
+VERSION = "2.2.0"  # 2.2: feature descriptions given as plain "(#XXXX) - Name" paragraphs (Power11 pages, S1012) are split too
 MAX_CHARS = 1500
 
 SKIP_TOP = {"accessories", "supplies", "trademarks"}
@@ -180,6 +180,20 @@ def sub_blocks(text: str) -> list:
 
 
 # ---------------------------------------------------------------- chunking
+_FEATURE_HEAD = re.compile(r"\(#[A-Z0-9]{4}\)\s")
+
+
+def _inline_features(text: str) -> list:
+    """Some pages (Power11 servers, S1012) give each feature as a plain paragraph "(#0004) - Name" instead of a heading,
+    so "Feature descriptions" arrives as one big text. Split it into the same {'title', 'text'} shape the headings give."""
+    kids = []
+    for part in re.split(r"\n\n(?=\(#[A-Z0-9]{4}\)\s)", text.strip()):
+        head, _, body = part.partition("\n")
+        if _FEATURE_HEAD.match(head):
+            kids.append({"title": head.strip(), "text": body.strip(), "children": [], "level": 4})
+    return kids
+
+
 def chunk_page(page: dict) -> Tuple[List[Dict[str, Any]], List[Tuple[str, int, str]]]:
     """Returns (chunks, skipped) where skipped = [(path, chars, reason)]."""
     mtm = page.get("mtm") or "unknown"
@@ -223,7 +237,7 @@ def chunk_page(page: dict) -> Tuple[List[Dict[str, Any]], List[Tuple[str, int, s
             skipped.append((" > ".join(path), size(node), "not useful for Q&A (plan)"))
             return
         if t == "feature descriptions":
-            for f in node["children"]:
+            for f in (node["children"] or _inline_features(node["text"])):
                 m = re.match(r"\(#([A-Z0-9]{4})\)\s*-?\s*(.*)", f["title"])
                 if not m or m.group(2).strip().startswith("-") or not f["text"]:
                     continue

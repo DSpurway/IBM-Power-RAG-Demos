@@ -34,6 +34,8 @@ SERVERS = [
     {"name": "IBM Power S1124", "mtm": "9824-42A", "url": "https://www.ibm.com/docs/en/announcements/family-982402-power-s1124-9824-42a"},
     {"name": "IBM Power S1122", "mtm": "9824-22A", "url": "https://www.ibm.com/docs/en/announcements/family-982401-power-s1122-9824-22a"},
     {"name": "IBM Power S1112", "mtm": "9242-21B", "url": "https://www.ibm.com/docs/en/announcements/family-9242-01-power-s1112"},
+    {"name": "IBM Power L1122", "mtm": "9856-22H", "url": "https://www.ibm.com/docs/en/announcements/family-985601-power-l1122-9856-22h"},
+    {"name": "IBM Power L1124", "mtm": "9856-42H", "url": "https://www.ibm.com/docs/en/announcements/family-985602-power-l1124-9856-42h"},
     # POWER10
     {"name": "IBM Power E1080", "mtm": "9080-HEX", "url": "https://www.ibm.com/docs/en/announcements/power-e1080-enterprise-server"},
     {"name": "IBM Power E1050", "mtm": "9043-MRX", "url": "https://www.ibm.com/docs/en/announcements/power-e1050-enterprise-midrange-technology-based-server"},

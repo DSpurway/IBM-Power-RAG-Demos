@@ -53,7 +53,7 @@
           ],
           "url": "https://www.ibm.com/docs/en/announcements/power-system-s924-9009-42a",
           "published": "28 January 2020",
-          "scraped_at": "2026-11-25T16:44:27.607948"
+          "scraped_at": "2026-11-30T13:57:34.033375"
         },
         {
           "family": "9009-03",
@@ -103,7 +103,7 @@
           ],
           "url": "https://www.ibm.com/docs/en/announcements/family-9028-01-power-s1012",
           "published": "7 May 2024",
-          "scraped_at": "2026-11-25T16:43:09.945414"
+          "scraped_at": "2026-11-30T13:56:17.103574"
         },
         {
           "family": "9040-01",
@@ -113,7 +113,7 @@
           ],
           "url": "https://www.ibm.com/docs/en/announcements/power-system-e950-9040-mr9",
           "published": "11 July 2023",
-          "scraped_at": "2026-11-25T16:44:11.584109"
+          "scraped_at": "2026-11-30T13:57:17.900318"
         },
         {
           "family": "9043-01",
@@ -123,7 +123,7 @@
           ],
           "url": "https://www.ibm.com/docs/en/announcements/power-e1050-enterprise-midrange-technology-based-server",
           "published": "14 April 2026",
-          "scraped_at": "2026-11-25T16:42:06.491775"
+          "scraped_at": "2026-11-30T13:55:17.512214"
         },
         {
           "family": "9043-02",
@@ -133,7 +133,7 @@
           ],
           "url": "https://www.ibm.com/docs/en/announcements/family-904302-power-e1150-enterprise-midrange-technology-based-server-9043-mru",
           "published": "20 October 2026",
-          "scraped_at": "2026-11-25T16:40:46.818058"
+          "scraped_at": "2026-11-30T13:53:33.927866"
         },
         {
           "family": "9080-03",
@@ -143,7 +143,7 @@
           ],
           "url": "https://www.ibm.com/docs/en/announcements/power-system-e980-9080-m9s",
           "published": "14 July 2026",
-          "scraped_at": "2026-11-25T16:43:56.529987"
+          "scraped_at": "2026-11-30T13:57:02.549650"
         },
         {
           "family": "9080-04",
@@ -153,7 +153,7 @@
           ],
           "url": "https://www.ibm.com/docs/en/announcements/power-e1080-enterprise-server",
           "published": "14 April 2026",
-          "scraped_at": "2026-11-25T16:41:50.326773"
+          "scraped_at": "2026-11-30T13:55:02.419306"
         },
         {
           "family": "9080-05",
@@ -163,7 +163,7 @@
           ],
           "url": "https://www.ibm.com/docs/en/announcements/family-908005-power-e1180-enterprise-server-9080-heu",
           "published": "8 July 2025",
-          "scraped_at": "2026-11-25T16:40:30.845691"
+          "scraped_at": "2026-11-30T13:53:19.137620"
         },
         {
           "family": "9105-01",
@@ -173,7 +173,7 @@
           ],
           "url": "https://www.ibm.com/docs/en/announcements/power-s1022-9105-22a",
           "published": "9 July 2024",
-          "scraped_at": "2026-11-25T16:42:39.746362"
+          "scraped_at": "2026-11-30T13:55:47.537256"
         },
         {
           "family": "9105-02",
@@ -183,7 +183,7 @@
           ],
           "url": "https://www.ibm.com/docs/en/announcements/power-s1024-9105-42a",
           "published": "22 April 2025",
-          "scraped_at": "2026-11-25T16:42:23.027387"
+          "scraped_at": "2026-11-30T13:55:32.592671"
         },
         {
           "family": "9105-04",
@@ -193,7 +193,7 @@
           ],
           "url": "https://www.ibm.com/docs/en/announcements/power-s1014-9105-41b",
           "published": "26 November 2024",
-          "scraped_at": "2026-11-25T16:42:55.227271"
+          "scraped_at": "2026-11-30T13:56:02.737422"
         },
         {
           "family": "9183-01",
@@ -234,7 +234,7 @@
           ],
           "url": "https://www.ibm.com/docs/en/announcements/family-9242-01-power-s1112",
           "published": "14 July 2026",
-          "scraped_at": "2026-11-25T16:41:32.278990"
+          "scraped_at": "2026-11-30T13:54:17.777933"
         },
         {
           "family": "9786-01",
@@ -244,7 +244,7 @@
           ],
           "url": "https://www.ibm.com/docs/en/announcements/power-l1022-9786-22h",
           "published": "9 July 2024",
-          "scraped_at": "2026-11-25T16:43:40.434206"
+          "scraped_at": "2026-11-30T13:56:46.707279"
         },
         {
           "family": "9786-02",
@@ -254,7 +254,7 @@
           ],
           "url": "https://www.ibm.com/docs/en/announcements/power-l1024-9786-42h",
           "published": "9 July 2024",
-          "scraped_at": "2026-11-25T16:43:25.289182"
+          "scraped_at": "2026-11-30T13:56:31.877088"
         },
         {
           "family": "9824-01",
@@ -264,7 +264,7 @@
           ],
           "url": "https://www.ibm.com/docs/en/announcements/family-982401-power-s1122-9824-22a",
           "published": "12 May 2026",
-          "scraped_at": "2026-11-25T16:41:17.169800"
+          "scraped_at": "2026-11-30T13:54:03.259596"
         },
         {
           "family": "9824-02",
@@ -274,7 +274,27 @@
           ],
           "url": "https://www.ibm.com/docs/en/announcements/family-982402-power-s1124-9824-42a",
           "published": "12 May 2026",
-          "scraped_at": "2026-11-25T16:41:02.077935"
+          "scraped_at": "2026-11-30T13:53:48.570974"
+        },
+        {
+          "family": "9856-01",
+          "name": "IBM Power L1122",
+          "mtms": [
+            "9856-22H"
+          ],
+          "url": "https://www.ibm.com/docs/en/announcements/family-985601-power-l1122-9856-22h",
+          "published": "12 May 2026",
+          "scraped_at": "2026-11-30T13:54:32.437527"
+        },
+        {
+          "family": "9856-02",
+          "name": "IBM Power L1124",
+          "mtms": [
+            "9856-42H"
+          ],
+          "url": "https://www.ibm.com/docs/en/announcements/family-985602-power-l1124-9856-42h",
+          "published": "12 May 2026",
+          "scraped_at": "2026-11-30T13:54:47.036515"
         }
       ]
     }

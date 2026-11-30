@@ -1498,6 +1498,19 @@ def _index_chunks(collection_name, chunks, url, replace=False):
             client.indices.delete(index=write_index)
             logger.error(f"Replace of {index_name} abandoned ({indexed_count} indexed, {failed_count} failed); old index kept")
         else:
+            # Announcement-letter chunks (doc_type=announcement) live in the family index next to the Sales Manual
+            # but are not part of it: carry them into the new index, or every manual refresh would delete them.
+            try:
+                kept = client.reindex(
+                    body={"source": {"index": index_name,
+                                     "query": {"term": {"metadata.doc_type.keyword": "announcement"}}},
+                          "dest": {"index": write_index}},
+                    wait_for_completion=True, refresh=True, request_timeout=600)
+                logger.info(f"Carried {kept.get('created', 0)} announcement chunks into the new {index_name}")
+            except Exception as e:
+                client.indices.delete(index=write_index)
+                logger.error(f"Replace of {index_name} abandoned: could not carry announcement chunks over: {e}")
+                raise
             client.indices.delete(index=index_name)  # chunk ids are positional: nothing of the old version may stay
             _setup_index(index_name, dim)
             client.reindex(body={"source": {"index": write_index}, "dest": {"index": index_name}},

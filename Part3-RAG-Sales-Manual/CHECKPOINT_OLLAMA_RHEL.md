@@ -364,3 +364,13 @@ Scores (right chunk reached the LLM): current 2/6; pool of 30 3/6; union of pool
   3. `replace` used to delete the index first. Now `_index_chunks()` (extracted from `ingest_chunks`) writes `<index>_new` and only swaps (delete, recreate, reindex) when everything was indexed; otherwise the old index is kept.
 - **Not covered:** a NEW manual (not in `sources.json`) or a withdrawn page is not detected; `sources.json` is still generated from the laptop corpus (`make_sources.py`). A 404/403 page is reported `failed` per family, no alert is sent. The old `/api/start-bulk-ingestion` path (hard-coded list, wrong S1112) is still there, unused.
 - **Observed, not fixed:** "When was the S1112 announced?" answers for 9242-21B only; 9242-21T is not shown.
+
+
+## UPDATE 2026-11-30 - L1122/L1124 added; Power11 feature-code chunks fixed (DEPLOYED); announcement letters in progress
+
+- **Two Sales Manuals added** (families `9856-01` L1122/9856-22H, `9856-02` L1124/9856-42H): scraped to the corpus (`scrape_all.py` SERVERS list), `sources.json` regenerated (29 sources), ingested on the LPAR.
+- **Existing bug found and fixed:** on 7 families (E1150 `9043-02`, E1180 `9080-05`, S1122 `9824-01`, S1124 `9824-02`, L1122, L1124, S1012 `9028-01`) the "Feature descriptions" section arrives as one big text (each feature is a plain "(#XXXX) - Name" paragraph, not a heading), so NO `feature_code` chunks were ever created for them. `_inline_features()` in BOTH `laptop-scraper/chunk_tree.py` and `rag-backend/chunk_tree.py` now splits it; `VERSION` 2.2.0 (so the daily refresh re-indexes with it). Those 7 families were re-ingested (373-599 feature chunks each); "What is feature code #6669 on the E1180?" and similar now answer. NOT yet committed.
+- **Backend change deployed:** `_index_chunks(replace=True)` carries `metadata.doc_type=announcement` chunks into the new index (tested on the LPAR with a scratch collection, then deleted). Needed so the daily manual refresh does not wipe announcement letters.
+- LPAR redeploy loop used: `lpar.py put` (app.py, sources.json, chunk_tree.py) then `~/rebuild-up.sh`. A copy of `rebuild-up.sh` was also placed in `~` on the LPAR.
+- **Announcement letters:** see `ANNOUNCEMENTS_AND_LICENCES_PLAN.md` (decisions, status, next steps). Scrape of the 124 letters running on the laptop (`scrape_announcements.py --new`); nothing from letters is ingested yet.
+- Note: `laptop-scraper/chunk_tree.py` and `rag-backend/chunk_tree.py` are two different implementations of the same chunker; keep fixes in step.
