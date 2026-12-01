@@ -109,9 +109,17 @@ def detect_lifecycle_field(query: str) -> Optional[str]:
     return None
 
 
+# "What versions of PowerSC are there?" is answered by the lifecycle table, which lists every release.
+# Not "which versions need AIX 7.3" or "what versions work with ...": those are requirement questions.
+_VERSION_LIST_RE = re.compile(r'\b(?:what|which|list|show|all|how\s+many)\b[^?]*\b(?:versions|releases)\b', re.IGNORECASE)
+_REQUIREMENT_WORDS_RE = re.compile(r'\b(?:require[sd]?|requirements?|need(?:s|ed)?|compatible|compatibility|work(?:s)?\s+with|runs?\s+on|minimum|maximum)\b', re.IGNORECASE)
+
+
 def is_software_lifecycle_query(query: str) -> bool:
     """Return True if query is asking about software lifecycle dates, versions, or support status."""
     q_lower = query.lower()
+    if _VERSION_LIST_RE.search(query) and not _REQUIREMENT_WORDS_RE.search(query):
+        return True
     lifecycle_terms = [
         'lifecycle', 'life cycle', 'announced', 'announcement', 'available', 'availability',
         'withdrawn', 'withdrawal', 'withdraw', 'discontinue', 'discontinued', 'discontinuance',

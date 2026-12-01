@@ -53,6 +53,13 @@ class SoftwareLifecycleServiceTest(unittest.TestCase):
         self.assertTrue(is_software_lifecycle_query("Is IBM i 7.3 supported?"))
         self.assertFalse(is_software_lifecycle_query("How do I configure PowerHA clustering?"))
 
+    def test_version_list_question_uses_lifecycle_table(self):
+        self.assertTrue(is_software_lifecycle_query("What versions of PowerSC are there?"))
+        self.assertTrue(is_software_lifecycle_query("Which releases of PowerHA exist?"))
+        self.assertTrue(is_software_lifecycle_query("List all versions of IBM i"))
+        self.assertFalse(is_software_lifecycle_query("Which versions of PowerSC need AIX 7.3?"))
+        self.assertFalse(is_software_lifecycle_query("What versions work with Red Hat 9?"))
+
     def test_parse_lifecycle_table(self):
         service = SoftwareLifecycleService()
         rows, headers, raw_table = service.parse_lifecycle_table(SAMPLE_TABLE)
