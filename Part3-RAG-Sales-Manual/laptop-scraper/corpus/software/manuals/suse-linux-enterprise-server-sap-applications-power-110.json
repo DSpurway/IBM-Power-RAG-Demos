@@ -1,0 +1,123 @@
+{
+ "page_title": "5639-SAP SUSE Linux Enterprise Server for SAP Applications for Power 11.0",
+ "published": "19 October 2021",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5639-SAP | 11.00.00 | 2016-07-12 | 2016-07-15 | - | - |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- SUSE Linux Enterprise Server for SAP Applications for Power 11.0.0 (5639-SAP)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "IBM and SUSE are making available SUSE Linux Enterprise Server SAP Applications for Power. This offering expands the choices available for SAP clients, with subscriptions offered in 1-year, 3-year, or 5-year increments, consistent with SUSE's current offerings for the product. Both a 1-2 virtual guest option and an unlimited guest option are available. In addition to providing the support and virtualization choices, SLES for SAP on Power includes the High Availability Extension required by many SAP clients.\n\nSLES for SAP Applications for Power can be used with SLES version 11.0 or later. A subscription entitles clients to select which version they wish to run and version upgrades are included for the duration of the subscription.\n\n**Support requirement**\n\n- Clients who want SUSE support should select one of the SUSE combined Subscription and Support features that IBM offers.\n\n**Program delivery**\n\nWhen you order SUSE Linux Enterprise Server for SAP Applications from IBM, a subscription activation code is automatically published in Entitled Systems Support (ESS). After retrieving this code from ESS you will use it to establish proof of entitlement and download the software from SUSE.\n\nFor more information about the Entitled Systems Support website registration process for SUSE Linux Enterprise Server for SAP Applications for IBM Power Systems see the Entitled Systems Support website.\n\nIf you purchase a SUSE subscription, you will also be required to purchase support, either directly from IBM or from SUSE. Selecting IBM Support allows for a unified support strategy for all Power Systems products. Selecting SUSE support allows access to SAP optimized support channels. Linux operating system support can be purchased in the following ways:\n\n- Clients who want IBM Support should select the IBM Operational Support Services - SupportLine for Linux on Power Systems servers (5771-LNX or 5773-LNX). Clients who select IBM SupportLine should not select the SUSE combined \"Subscription and Support\" features that IBM offers.\n- Clients who want SUSE support should select one of the SUSE combined Subscription and Support features that IBM offers.\n\nEvery subscription-only offering includes IBM Support access to SUSE technical resources in the event that IBM needs SUSE's assistance in problem determination and resolution. In order to ensure that SUSE resources are available to assist IBM throughout the hours of support, IBM is providing clients with the appropriate subscription-only offering.\n\nIBM will not distribute physical media for SLES. The product can be downloaded electronically from SUSE's website, and instructions will be provided on the product registration card.\n\nSUSE will send software upgrades and maintenance directly to you and is responsible for the licensing terms and conditions of usage.\n\nFor more information, visit the SUSE Linux Enterprise website.\n\nFor details on this SAP Solution on Power, refer to the IBM Power Systems Solution Editions for SAP HANA website.\n\nIBM continues its long-standing partnership with SUSE and SAP by offering SAP features for SUSE Linux Enterprise Server (SLES) for Power. SUSE Linux Enterprise Server is a highly reliable, scalable, and secure server operating system available for IBM Power Systems. It is built to power mission-critical workloads in physical, virtual, and cloud environments.\n\nIBM continues its longstanding partnership with SUSE by offering Long Term Service Pack Support for SLES 11 SP4 for Power. Clients who purchase LTSS gain the benefit of an additional year to transition from SLES 11 to a newer version of SUSE Linux Enterprise Server.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "SUSE and IBM are collaborating to bring you SLES for SAP Applications on IBM POWER8 hardware. As a longstanding partner, SUSE worked with IBM to make available a subset of the SLES for SAP offerings in 2015. This announcement expands the choices available for duration of support and level of virtualization.\n\nGeneral support for SLES 11 SP4 is scheduled to end March 21, 2019. To provide SLES for SAP on Power clients with additional time to transition to a newer version of SLES, extended support is being offered.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "SUSE Linux Enterprise Server for SAP Applications for Power provides a bundle of software and services for clients running SAP on Power systems. In addition to providing several support and virtualization choices, SLES for SAP on Power includes the High Availability Extension required by many SAP clients.\n\nIBM, along with our longstanding Linux Partners, continue to expand the offerings available for Power Systems.\n\n- SUSE Live Patching for IBM Power Systems which lets customers apply Linux kernel fixes on the fly without interrupting service in IBM POWER environments. Live Patching keeps business-critical applications like in-memory database using SAP HANA running in the event of critical kernel updates. Driven by customer demand, SUSE recently extended Live Patching to IBM Power Systems and this Announcement makes the feature available from IBM.\n\nFor more details about SUSE Linux Enterprise Live Patching, see the SUSE website.\n\nFor more information about Linux and IBM, see the IBM Linux Servers website.\n\nClients may purchase LTSS for SLES 11 SP4 for POWER starting March 12, 2019. The LTSS channels for SLES 11 SP4 will start producing updates after April 1, 2019, when LTSS becomes active.\n\nLTSS subscription offerings are available to extend the support terms for selected releases of SUSE Linux Enterprise Server and SUSE Linux Enterprise Server for SAP Applications. The most current support dates for these products can be found at the SUSE website.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Accessibility by people with disabilities",
+     "text": "A US Section 508 Voluntary Product Accessibility Template (VPAT) containing details on accessibility compliance can be found on the IBM Accessibility website.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Section 508 of the US Rehabilitation Act",
+     "text": "SUSE Linux Enterprise Server 11 Long Term Service Pack Support is capable as of March 15, 2019, when used in accordance with associated IBM documentation, of satisfying the applicable requirements of Section 508 of the Rehabilitation Act, provided that any assistive technology used with the product properly interoperates with it.\n\nIBM makes no representation about the Section 508 status of these third-party products included in this offering. Contact the vendor for specific, current information on the Section 508 status of these products.\n\nSUSE Linux Enterprise Server for SAP Applications for Power is capable as of July 15, 2016, when used in accordance with IBM's associated documentation, of satisfying the applicable requirements of Section 508 of the Rehabilitation Act, provided that any assistive technology used with the product properly interoperates with it. A US Section 508 Voluntary Product Accessibility Template (VPAT) can be found on the IBM Accessibility website.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "SLES for SAP Applications supports Power servers that use Power8, Power9, or Power10 processors. It is not supported on the single-socket servers or the LC line of systems.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "A Power Systems server with a SUSE Linux Enterprise Server for SAP Applications for Power subscription.\n\nSUSE Linux Enterprise Server for SAP Applications is only available for clients running SAP applications. The program's specifications and specified operating environment information may be found in documentation accompanying the program, if available, such as a readme file, or other information published by IBM, such as an announcement letter. Documentation and other program content may be supplied only in the English language.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "Not applicable.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Limitations",
+     "text": "Not applicable.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "None.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Security, auditability, and control",
+   "text": "Not applicable.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "0116c92efd2a677ce898cb891acc608b675b53564d0e69cb450c0ab04739a61b",
+ "id": "suse-linux-enterprise-server-sap-applications-power-110",
+ "url": "https://www.ibm.com/docs/en/announcements/suse-linux-enterprise-server-sap-applications-power-110",
+ "scraped_at": "2026-11-30T17:48:25.159618",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5639-SAP"
+ ],
+ "product_key": "S5639SAP",
+ "last_updated": "2021-10-19",
+ "index_title": "5639-SAP SUSE Linux Enterprise Server for SAP Applications for Power 11.0"
+}

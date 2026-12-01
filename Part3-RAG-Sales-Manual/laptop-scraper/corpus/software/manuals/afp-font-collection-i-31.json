@@ -1,0 +1,124 @@
+{
+ "page_title": "5733-B45 IBM AFP Font Collection for i 3.1",
+ "published": "8 April 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5733-B45 | 03.01.00 | 2010-10-07 | 2010-12-10 | - | - |\n| 5733-QU2 | 01.01.02 | 2010-10-07 | 2010-12-10 | 2014-12-09 | 2015-09-30 |\n| 5733-QU3 | 01.01.02 | 2010-10-07 | 2010-12-10 | - | 2015-09-30 |\n| 5733-QU4 | 01.01.02 | 2010-10-07 | 2010-12-10 | - | 2015-09-30 |\n| 5733-QUB | 01.01.02 | 2010-10-07 | 2010-12-10 | - | 2015-09-30 |\n| 5770-SS1 | 07.01.00 | 2010-04-13 | 2010-04-23 | 2017-09-30 | 2018-04-30 |\n| 5761-SS1 | 06.01.00 | 2008-01-29 | 2008-03-21 | 2014-12-09 | 2015-09-30 |\n| 5761-PT1 | 06.01.00 | 2008-01-29 | 2008-03-21 | 2014-12-09 | 2015-09-30 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM AFP Font Collection for i 3.1.0 (5733-B45)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "The following enhancements are available for IBM i:\n\n- Skillful use of fonts in typography can dramatically improve the readability and effectiveness of your documents. The IBM AFP Font Collection 3.1 contains Advanced Function Presentation (AFP) fonts from several popular type families, including Times New Roman, Helvetica, and Courier. Additional core interchange typefaces, such as OCR A and B, Prestige, Letter Gothic, Gothic Text, Boldface, and Gothic Katakana, are also provided. Typeface styles include Roman Medium, Italic Medium, Roman Bold, and Italic Bold.\n- IBM i 6.1 with i 6.1.1 machine code is enhanced to provide workload capping. Workload capping provides the ability to restrict a workload to a specified maximum number of processor cores within the partition it is running in. A workload is defined as a job, subsystem, or product running on the IBM i system. The user or system administrator can define a workload capping group, assigning a specified number of processing cores to that group. The workload capping group is then assigned to a job or subsystem. Once the assignment has been done, the \"workload\" is limited to the defined number of processing cores. The system enforces this processing core assignment, ensuring that job or all the jobs running (and threads) under the subsystem are not allowed to run on more processing cores than have been designated.\n- IBM i 6.1 with i 6.1.1 machine code support is available for the PCIe cryptographic adapter (#4807, #4808, or #4809), providing additional performance and function with improved RAS features. The adapter provides a powerful, tamper-resistant solution for POWER7 and POWER6 clients who handle secure cryptographic and digital signature workload in their business in a highly efficient manner.\n- Lab Services offers an enhancement to provide virtual optical library support with the IBM i 7.1 image catalog, easing transitions from IBM 3995, IBM 3996, and selected non-IBM optical libraries.\n\nIBM Universal Manageability Enablement for i 1.3 available to IBM i 6.1 customers\n\nPrior to this announcement, IBM Universal Manageability Enablement 1.2 was delivered with IBM i 6.1. Starting with the following availability dates, IBM i 6.1 orders will include IBM Universal Manageability Enablement 1.3, which is the same version that is delivered with IBM i 7.1:\n\n- Electronic Software Delivery: Immediately\n- IBM i 6.1 media: October 29, 2010\n\nFor customers who acquired IBM i 6.1 prior to October 2010 and require IBM Universal Manageability Enablement 1.3, order the refresh feature 6283 for 5761-SS1 called \"UME Refresh\".\n\nIBM Universal Manageability Enablement 1.3 is required for customers who are using IBM Systems Director 6.2 and IBM Systems Director 6.2 Common Agent for i to manage their machine running IBM i 6.1 and 7.1.\n\nIBM DB2 Web Query\n\nDB2 Web Query is enhanced with a new feature to provide new levels of integration with Oracle's JD Edwards World and Oracle's JD Edwards EnterpriseOne applications. A new level of DB2 Web Query is also providing a number of enhancements, including a highly intuitive new user interface for building reports called InfoAssist. In addition, IBM Systems Lab Services and Training is announcing a new set of offerings to simplify the ability to integrate DB2 Web Query functions into existing or customized applications.\n\nThe following enhancements are available for DB2 Web Query:\n\n- The new DB2 Web Query Adapter for Oracle JD Edwards allows DB2 Web Query to report on data stored in World or EnterpriseOne databases within DB2 for i. The adapter provides a level of seamless integration that simplifies authoring of reports. The adapter also preserves data integrity and security during report execution by automatically interfacing to the application's metadata and security layers.\n- DB2 Web Query 1.1.2 includes a powerful new user interface for authoring reports that improves productivity, consolidates the functions of current tools into a single developer environment, and extends the authoring community to outside of IT personnel.\n- DB2 Web Query 1.1.2 also enhances the web-based query and reporting tools in several other areas, including performance, administration, usability, and security.\n- The DB2 Web Query Application Extensions are a set of IBM assets that can be obtained through IBM Systems Lab Services that simplifies the integration of DB2 Web Query functions into existing or customized applications without having to do any coding. Kick off a report from an existing application interface or embed report execution from a portal or other web or 5250 interface.\n\nClients that have an existing software maintenance agreement for DB2 Web Query can obtain Version 1.1.2 at no charge as part of that agreement. Version 1.1.2 will ship with all new orders of DB2 Web Query.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product positioning",
+   "text": "If you are using IBM i and are considering business intelligence solutions based on an industry-accepted practice of a metadata layer, DB2 Web Query can leverage that existing environment, keeping costs down and productivity up. DB2 Web Query is designed specifically for IBM i and provides a more modernized replacement for the popular Query/400 product, with extensions into business intelligence. The new features further enhance that Query/400 environment with key integration with Oracle's JD Edwards products and enhanced usability without forcing you to replicate data all around in a network or implement different components on multiple servers.\n\n- Provide end users with data in many different output forms -- from interactive dashboards to spreadsheets or static PDF formats.\n- Support analysts \"on the go\" through active reports that allow analysis of data in a disconnected mode from a laptop or mobile device.\n- Automate the delivery of reports through a scheduler and email integration capability.\n- Integrate the reporting environment into line-of-business applications or build customized interfaces to simplify execution or delivery of reports for end users.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "- The IBM AFP Font Collection for i provides fonts that enhance the readability of your documents and make them clear, organized, and accessible.\n- IBM i 6.1 with i 6.1.1 machine code supports capping a workload to a specified number of processors within the partition it is running in.\n- IBM i 6.1.1 support for the PCIe cryptographic adapter provides additional performance and function with improved reliability, availability, and serviceability (RAS) features.\n- IBM DB2 Web Query 1.1.2 provides an Oracle JD Edwards adapter that allows DB2 Web Query to report on data stored in World or EnterpriseOne databases within DB2 for i.\n- Lab Services offers an enhancement to provide virtual optical library support with the IBM i 7.1 image catalog, easing transitions from IBM 3995, IBM 3996, and selected non-IBM optical libraries.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "**IBM AFP Font Collection for i (5733-B45)**\n\nThe IBM AFP Font Collection for i supplies fonts in outline format for newer high-resolution AFP printers (600 dpi) and in raster format for older AFP printers, so you can utilize existing assets more effectively.\n\nThe single-byte character set (SBCS) fonts support presentation output in more than 50 languages. Double-byte character set (DBCS) fonts support Simplified and Traditional Chinese, Japanese, and Korean. AFP fonts are required to support Eastern European and Asia Pacific languages in many print environments.\n\nThe IBM AFP Font Collection for i fonts can be used by most AFP products as well as native IBM i print facilities such as Host Print Transform and Transform Services.\n\nThese fonts are supplied in outline format for newer high-resolution AFP printers (600 dpi) and in raster format for older AFP printers, so you can utilize existing assets more effectively.\n\n**AFP Outline Font Feature**\n\nResolution-independent outline fonts require no conversion as printer resolutions increase. Also, they require only a small amount of storage space compared to raster fonts.\n\nThe AFP Outline Font Feature includes larger character sets that allow you to extend your business reach:\n\n- Euro support for Eastern European and Asia Pacific languages\n- SAP support for Asia Pacific languages\n- GB 18030 support for China\n- JIS X0213 support for Japan\n\nMultiple options allow separate installation of each DBCS font set.\n\nThe Outline Font option effectively replaces the InfoPrint Fonts for Multiplatforms (5648-E77) product and provides an upgrade for users of Version 2.1 of the AFP Font Collection (5648-B45) product.\n\nNote: Note:\n\nThe AFP Outline Font feature is also shipped with Print Services Facility for IBM i (5761-SS1 and 5770-SS1 Options 36-38).\n\n**AFP Raster Font Feature**\n\nIBM continues to market raster fonts in 240 and 300 dpi resolutions through the AFP Raster Font Feature for those customers using older AFP printers and applications that are dependent upon them. These fonts come in specific sizes and resolutions, which require more storage space. Multiple options allow separate installation of the 240 dpi, 300 dpi, and each large DBCS font set.\n\n**Related font products**\n\nWorldType Fonts:\n\nIBM WorldType Fonts provide Unicode printing within AFP data. Based on the OpenType font technology, these fonts are also utilized by non-AFP applications. They are shipped in option 43 of the IBM i operating system.\n\n5769-FNT Advanced Function Printing Fonts: Legacy AFP 240 dpi raster fonts continue to be offered for backward compatibility. Typefaces included are Sonoran, Century Schoolbook, and ITC Avant Garde Gothic.\n\n5769-FN1 Advanced Function Printing DBCS Fonts: Legacy AFP DBCS 240 dpi raster fonts continue to be offered for backward compatibility. It provides limited character set support for Japanese, Korean, and Simplified and Traditional Chinese languages.\n\nFont Tools and Utilities: Tools available for download offer flexibility in viewing or manipulating fonts. You can create new fonts or make changes to existing fonts, and edit font code pages and coded fonts.\n\n**IBM i workload capping**\n\nIBM i 6.1 with i 6.1.1 machine code workload management supports the ability to limit the number of processor cores a selected workload will be able to run on concurrently. This allows the maximum number of cores used by a workload to be capped by a hard limit. The general concept is if a workload is designated to use a single core, the workload will behave as if it is truly running on a single processor core system.\n\n**Example of how workload capping works**\n\nA user has a batch job that is very CPU intensive. The user needs to run this job during the day but cannot afford to impact the performance of their production system. By assigning this batch job to a workload capping group, this job can be put into a \"processing container\" to ensure this job is kept to a limited amount of system capacity. If the capping group has a processor core limit of one, then the batch job and any threads running under that job will only be allowed to run on a single processor core. If this job is running on a multiple threaded core, multiple threads can be running for that designated batch job, but only a single core will be used at a time. This same concept also applies to jobs running under a subsystem that has been assigned to a workload capping group. All jobs and their associated threads will be limited to the number of processor cores specified in the capping group.\n\nThis new capability can help users get better control of the workloads on their systems along with ensuring products are only using a designated number of processor cores. Software vendors can take advantage of the workload capping support to support sub-LPAR licensing. This means that product entitlements can be specified based on usage of the product instead of the total processor cores of the LPAR. Customers that want to take advantage of the enhanced licensing controls must register the specified products with the native IBM i License Management tooling that allows you to both register and manage the enforcement of the workload capping. To help users manage and understand the performance of jobs running in a workload capping group, the performance metrics have been updated to include metrics on workload capping.\n\nTo learn more about the workload capping support, see the IBM i Information Center\n\n- http://www.ibm.com/systems/i/infocenter/\n\n**Image Catalog Virtual Media Library for Archive**\n\nPrior to this announcement, IBM i archive storage customers have had to use 130 mm Optical technology in the IBM 3995, IBM 3996, or selected non-IBM optical libraries.\n\nThe Image Catalog Optical Media Library (Virtual Optical Library) is an alternative to physical optical libraries that attach to the IBM i system for use as an archive storage repository with existing applications. Because this offering is based on virtual optical media stored in IFS directories, it has no dependencies on optical library hardware or host system adapters that can no longer be purchased. It is compatible with the latest Power Systems hardware and IBM i operating system versions. It maintains current application interfaces, so it offers a migration path from existing optical library media and preserves optical library-enabled application investments.\n\nImage Catalog support is extended in i 7.1 to support loading a catalog to a 632B-001 virtual optical device in library mode. This enhancement of Image Catalog function enables the virtual optical device to function as a virtual optical library, and all volumes in the library- mode catalog are visible and accessible through the /QOPT file-system with no application changes. New virtual optical media types WORM and ERASE are also supported to emulate the characteristics of corresponding physical optical library media and facilitate compliance with data retention requirements.\n\nHigh-speed migration of existing optical library media to the virtual device is supported with Image Catalog functions. New media images can also be created for ongoing archive production usage. Image Catalogs can be moved off-line or saved using backup/recovery strategies, or individual volume images can be duplicated to recordable DVD media.\n\nThis enhancement is available and enabled through an IBM Lab Services offering and will require a corresponding license and installation of i 7.1 PTFs. For additional information on this offering or to contact IBM Lab Services, see\n\n- http://www.ibm.com/systems/services/labservices/\n\n**New DB2 Web Query enhancements**\n\nThe new DB2 Web Query enhancements extend the reporting environment by providing stronger integration points with commonly used applications. Clients looking for a single query and report writing solution are now able to incorporate simpler access to data stored in DB2 for i databases by Oracle's JD Edwards applications seamlessly through the new adapter.\n\nThe Adapter for Oracle JD Edwards allows DB2 Web Query to access data in the application's databases with seamless recognition of user-defined codes and decimal data masked by the application data dictionary. Date fields are standardized, and security defined in the application is adhered to by DB2 Web Query processes.\n\nDB2 1.1.2 offers an upgrade to the existing level of DB2 Web Query that includes several new functions, including a component called InfoAssist. This highly intuitive environment shields users from the underlying technical complexities associated with ad hoc reporting features, while providing access to all the functionality needed to address mission-critical information requirements. This powerful ad hoc reporting tool enables rapid and efficient design and deployment of reports and charts. It uses an interactive and fully customizable WYSIWYG (What You See Is What You Get) development environment. Users receive instant feedback throughout the development process to ensure that reports and charts are properly built.\n\nThe new level of DB2 Web Query 1.1.2 also offers several enhancements around usability, performance, security, and administration. A sampling of new functions includes:\n\n- Ability to include interactive Flash reports, dashboards, and animations in PDF documents\n- Developer Workbench feature enhancements, including improved modeling views, creation of rich Internet applications with the HTML composer, and additional functions and data type support in synonyms\n- Query performance improvements such as optimizing requests against multiple fact tables with shared dimension tables\n\nThe IBM DB2 Web Query Application Extensions are a set of IBM Lab Services offerings that reduce the programming complexity and provide a higher abstraction layer to make it very easy to implement customized DB2 Web Query applications. Built on (and required on the development system) the DB2 Web Query Software Development Kit (5733-QU4), the Application Extensions allow you to quickly develop an application without complex coding.\n\nUnderlying the Application Extensions is a set of web services provided by the SDK that invoke DB2 Web Query functions. Any application that runs on either IBM i or can access the system, regardless of whether its written in C++, C#, VB.NET, Java, or even RPG and COBOL, can invoke these web services.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Accessibility by people with disabilities",
+     "text": "A US Section 508 Voluntary Product Accessibility Template (VPAT) containing details on accessibility compliance can be requested at\n\n- http://www.ibm.com/able/product_accessibility/index.html",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "None",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "None",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "The customer is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communication facilities.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "No publications are shipped with these programs.\n\nWith the IBM Systems Information Center, users can use a single information center to access product documentation for IBM Systems hardware, operating systems, and server software. Through a consistent framework, users can efficiently find information and personalize their access to that information. The IBM Systems Information Center is at\n\n- http://publib.boulder.ibm.com/infocenter/systems",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Security, auditability, and control",
+   "text": "IBM AFP Font Collection for i and IBM DB2 Web Query 1.1.2 use the security and auditability features of the IBM i operating system.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.\n\nInfoPrint is a trademark of InfoPrint Solutions Company LLC in the United States, other countries, or both.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "7de60997742d370361017f9dc2838adc312d610782394ed306d0070e80182a7f",
+ "id": "afp-font-collection-i-31",
+ "url": "https://www.ibm.com/docs/en/announcements/afp-font-collection-i-31",
+ "scraped_at": "2026-11-30T17:49:37.343872",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5733-B45",
+  "5733-QU2",
+  "5733-QU3",
+  "5733-QU4",
+  "5733-QUB",
+  "5761-SS1",
+  "5761-PT1",
+  "5770-SS1"
+ ],
+ "product_key": "S5733B45",
+ "last_updated": "2023-10-10",
+ "index_title": "5733-B45 IBM AFP Font Collection for i 3.1"
+}

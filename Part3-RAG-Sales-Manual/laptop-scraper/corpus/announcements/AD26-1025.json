@@ -1,0 +1,76 @@
+{
+ "page_title": "Services from Expert Labs - Additional Orderable Standard Offerings for IBM Power",
+ "published": "17 November 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "8 December 2026",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM Expert Labs is announcing additional 6999 Machine Type Models and Feature Codes as part of their previously announced simplified ordering process for Expert Labs Standard Offerings for IBM Infrastructure. Expert Labs Standard Offerings with Machine Type 6999 that are in a configuration, price, and quote are ordered seamlessly, including billing, as part of the hardware order process. Prior to the simplified ordering process, ordering Expert Labs Standard Offerings services was not fully integrated in the hardware order process and required steps outside of the e-config hardware order tool to separately quote, contract, and order.\n\nThe Expert Labs Standard Offerings under 6999 Machine Type have a standard services scope and price, and allow faster quoting, pricing, contracting, and ordering, making the end-to-end order process easier and simpler for IBM Sales, IBM Distributors, and IBM Business Partners.\n\nEach offering is associated with a fixed description of service as defined on the IBM Terms website.\n\nIBM Expert Labs is a professional services organization powered by an experienced team of product experts. This knowledgeable team brings deep technical expertise across software and infrastructure, including IBM Data and AI, Automation, Security, Software Defined Networking, IBM Power, IBM Storage, IBM Z and LinuxONE, IBM Z Software, IBM GDPS and IBM Cloud. We use proven methodologies, practices and patterns to help our clients and partners develop complex solutions, achieve better business outcomes and drive client adoption of IBM software, servers and storage.\n\nFor additional Expert Labs services information, see the Infrastructure Expert Labs website.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "IBM Expert Labs is announcing additional 6999 Machine Type Models and Feature Codes as part of their previously announced simplified ordering process for Expert Labs Standard Offerings for IBM Infrastructure. Expert Labs Standard Offerings with Machine Type 6999 that are in a configuration, price, and quote will seamlessly order the services, including billing, as part of the hardware order process.\n\nThe Expert Labs Standard Offerings (6999) have a standard services scope and price.\n\nThe Expert Labs Standard Offerings can be added to an e-config configuration as either standalone services or services designated with a hardware host.\n\n- For services with a designated hardware host: Add the hardware as normal in the e-config catalog, and then expand that hardware on the Configuration List and select ‘Edit’ on the ‘Software/Expert Labs Products’ configuration menu. Select ‘IBM Expert Labs - Services Offerings' and then select the desired services offering(s).\n- For standalone services: Select ‘Add Product’->’Software/Expert Labs’->’Software/Expert Labs Only’ in the e-config catalog, and then on the next panel for the Server Model field select ‘Software/Expert Labs Only’ (or any server) and Finish. Expand the ‘Software/Expert Labs Only’ item on the Configuration List and select ‘Edit’ on the ‘Software/Expert Labs Products’ configuration menu. Select ‘IBM Expert Labs - Services Offerings' and then select the desired services offering(s).\n\nOnce configured, the Expert Labs Standard Offerings Machine Type 6999 services will be priced and quoted and, upon client acceptance, will be ordered and billed via the hardware order process. This integration removes the need for separate authorization agreements that were previously required to place an order.\n\n**Program information**\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "| Program number | Description |\n|---|---|\n| 6999-30A | Expert Labs: Assess IBM Power System Health |\n| 6999-30C | Expert Labs: Assess IBM Power Performance |\n| 6999-30D | Expert Labs: Assess IBM Power Availability |\n| 6999-30F | Expert Labs: Assess IBM Power Security for AIX or Linux |\n| 6999-30G | Expert Labs: Assess IBM Power Security for IBM i |\n| 6999-30H | Expert Labs: Assess IBM Power Shared Util Capacity (PEP 2.0) |\n| 6999-30J | Expert Labs: Assess for Oracle Db Performance on IBM Power |\n| 6999-30K | Expert Labs: Assess Quantum Safe Posture for IBM Power |\n| 6999-35A | Expert Labs: Plan Hybrid Cloud for IBM Power |\n| 6999-35B | Expert Labs: Plan SAP HANA Data Migration on IBM Power |\n| 6999-35C | Expert Labs: Plan Migration to IBM Power |\n| 6999-35D | Expert Labs: Plan IBM Power Resiliency |\n| 6999-37A | Expert Labs: Build IBM PowerVC |\n| 6999-37B | Expert Labs: Build IBM Power Enterprise Pools 1.0 |\n| 6999-37C | Expert Labs: Build IBM Power Shared Util Capacity (PEP 2.0) |\n| 6999-37D | Expert Labs: Build SAP HANA on IBM Power |\n| 6999-37F | Expert Labs: Build IBM Power VM Recovery Manager |\n| 6999-37G | Expert Labs: Build IBM PowerSC |\n| 6999-37H | Expert Labs: Build Red Hat OpenShift on IBM Power |\n| 6999-37J | Expert Labs: Build Red Hat Ansible Automation for IBM Power |\n| 6999-37L | Expert Labs: Build IBM Concert for Power |\n| 6999-39A | Expert Labs: Perform Automated AIX Upgrades |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 6999-30A | Expert Labs - On-site Service | 0044 | 0044 | P0BDD2 |\n| 6999-30A | Expert Labs - Remote Service | 0045 | 0045 | P0BED2 |\n| 6999-30C | Expert Labs - On-site Service | 0046 | 0046 | P0BFD2 |\n| 6999-30C | Expert Labs - Remote Service | 0047 | 0047 | P0BGD2 |\n| 6999-30D | Expert Labs - On-site Service | 0048 | 0048 | P0BHD2 |\n| 6999-30D | Expert Labs - Remote Service | 0049 | 0049 | P0BJD2 |\n| 6999-30F | Expert Labs - On-site Service | 0050 | 0050 | P0BKD2 |\n| 6999-30F | Expert Labs - Remote Service | 0051 | 0051 | P0BLD2 |\n| 6999-30G | Expert Labs - On-site Service | 0052 | 0052 | P0BMD2 |\n| 6999-30G | Expert Labs - Remote Service | 0053 | 0053 | P0BND2 |\n| 6999-30H | Expert Labs - On-site Service | 0056 | 0056 | P0BPD2 |\n| 6999-30H | Expert Labs - Remote Service | 0057 | 0057 | P0BRD2 |\n| 6999-30J | Expert Labs - On-site Service | 0054 | 0054 | P0BSD2 |\n| 6999-30J | Expert Labs - Remote Service | 0055 | 0055 | P0BTD2 |\n| 6999-30K | Expert Labs - On-site Service | 0160 | 0160 | P0DUD2 |\n| 6999-30K | Expert Labs - Remote Service | 0161 | 0161 | P0DVD2 |\n| 6999-35A | Expert Labs - On-site Service | 0038 | 0038 | P0A7D2 |\n| 6999-35A | Expert Labs - Remote Service | 0039 | 0039 | P0A8D2 |\n| 6999-35B | Expert Labs - On-site Service | 0040 | 0040 | P0A9D2 |\n| 6999-35B | Expert Labs - Remote Service | 0041 | 0041 | P0BAD2 |\n| 6999-35C | Expert Labs - On-site Service | 0042 | 0042 | P0BBD2 |\n| 6999-35C | Expert Labs - Remote Service | 0043 | 0043 | P0BCD2 |\n| 6999-35D | Expert Labs - On-site Service | 0110 | 0110 | P0DMD2 |\n| 6999-35D | Expert Labs - Remote Service | 0111 | 0111 | P0DND2 |\n| 6999-37A | Expert Labs - On-site Service | 0058 | 0058 | P0BUD2 |\n| 6999-37A | Expert Labs - Remote Service | 0059 | 0059 | P0BVD2 |\n| 6999-37B | Expert Labs - On-site Service | 0068 | 0068 | P0BWD2 |\n| 6999-37B | Expert Labs - Remote Service | 0069 | 0069 | P0BXD2 |\n| 6999-37C | Expert Labs - On-site Service | 0070 | 0070 | P0CAD2 |\n| 6999-37C | Expert Labs - Remote Service | 0071 | 0071 | P0CBD2 |\n| 6999-37D | Expert Labs - On-site Service | 0072 | 0072 | P0C1D2 |\n| 6999-37D | Expert Labs - Remote Service | 0073 | 0073 | P0C2D2 |\n| 6999-37F | Expert Labs - On-site Service | 0034 | 0034 | P0C3D2 |\n| 6999-37F | Expert Labs - Remote Service | 0035 | 0035 | P0C4D2 |\n| 6999-37G | Expert Labs - On-site Service | 0074 | 0074 | P0C7D2 |\n| 6999-37G | Expert Labs - Remote Service | 0075 | 0075 | P0C8D2 |\n| 6999-37H | Expert Labs - On-site Service | 0076 | 0076 | P0DFD2 |\n| 6999-37H | Expert Labs - Remote Service | 0077 | 0077 | P0DGD2 |\n| 6999-37J | Expert Labs - On-site Service | 0078 | 0078 | P0DKD2 |\n| 6999-37J | Expert Labs - Remote Service | 0079 | 0079 | P0DLD2 |\n| 6999-37L | Expert Labs - On-site Service | 0156 | 0156 | P0DSD2 |\n| 6999-37L | Expert Labs - Remote Service | 0157 | 0157 | P0DTD2 |\n| 6999-39A | Expert Labs - On-site Service | 0170 | 0170 | P0DPD2 |\n| 6999-39A | Expert Labs - Remote Service | 0171 | 0171 | P0DRD2 |\n\nFor the complete list and availability for 6999 MT, go to the Expert Labs brand-specific offerings list in Infrastructure Expert Labs Offerings website.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "These Expert Labs Standard Offerings have fixed local list prices as detailed in the configuration.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Country availability",
+   "text": "The offerings in this announcement might not be available for purchase in all countries or regions. See here for availability for a specific country availability.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "For a list and service description links for the Expert Labs Standard Offerings, clients can go to the Expert Labs brand-specific offerings list in Infrastructure Expert Labs Offerings website",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. See here for availability for a specific country.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Accessibility by people with disabilities",
+   "text": "Accessibility Compliance Reports (previously known as a VPAT) containing details on accessibility compliance to standards, including the Worldwide Consortium Web Content Accessibility Guidelines, European Standard EN 301 349, and US Section 508, can be found on the Product Accessibility Reports website.",
+   "children": []
+  }
+ ],
+ "html_sha256": "01834a8a3589337dbb7a01085236ff0b24c593007accbbac60e538b43c326528",
+ "id": "AD26-1025",
+ "url": "https://www.ibm.com/docs/en/announcements/services-from-expert-labs-additional-orderable-standard-offerings-power",
+ "scraped_at": "2026-11-30T14:14:33.363783",
+ "index": {
+  "title": "Services from Expert Labs - Additional Orderable Standard Offerings for IBM Power",
+  "year": "2026",
+  "quarter": "2026-4Q",
+  "month": "November"
+ }
+}

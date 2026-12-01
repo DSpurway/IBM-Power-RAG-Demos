@@ -1,0 +1,22 @@
+{
+ "page_title": "Statement of Direction: AIX Live Library Update (LLU)",
+ "published": "7 October 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Statement of direction",
+   "text": "In the future IBM intends to improve the AIX live update technology by bringing in Live Library Update (LLU) technology and further enhancements in Live Kernel Update Technology (LKU). IBM intends to add AIX support for a SAS tape adapter. Also, IBM intends to improve AIX scalability support for up to 256 cores and 2048 hardware threads per LPAR.\n\nDisclaimer: Statements by IBM regarding its plans, directions, and intent are subject to change or withdrawal without notice at the sole discretion of IBM. Information regarding potential future products is intended to outline general product direction and should not be relied on in making a purchasing decision. The information mentioned regarding potential future products is not a commitment, promise, or legal obligation to deliver any material, code, or functionality. Information about potential future products may not be incorporated into any contract. The development, release, and timing of any future features or functionality described for IBM products remain at the sole discretion of IBM.",
+   "children": []
+  }
+ ],
+ "html_sha256": "a2d03388ab6af7e4e671827dd4b682db827eb59ab3a0f79deb620cf751465f2a",
+ "id": "AD25-1483",
+ "url": "https://www.ibm.com/docs/en/announcements/statement-direction-new-llu-function-in-aix",
+ "scraped_at": "2026-11-30T14:28:49.587081",
+ "index": {
+  "title": "Statement of Direction: AIX Live Library Update (LLU)",
+  "year": "2025",
+  "quarter": "2025-4Q",
+  "month": "October"
+ }
+}

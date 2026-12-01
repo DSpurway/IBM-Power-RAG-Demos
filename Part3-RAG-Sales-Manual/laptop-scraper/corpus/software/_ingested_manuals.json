@@ -1,0 +1,877 @@
+{
+ "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution::5771-AC1": {
+  "chunks": 11,
+  "collection": "rag_software_5771_ac1",
+  "indexed": 11,
+  "pid": "5771-AC1",
+  "url_key": "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution"
+ },
+ "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution::5771-AC3": {
+  "chunks": 11,
+  "collection": "rag_software_5771_ac3",
+  "indexed": 11,
+  "pid": "5771-AC3",
+  "url_key": "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution"
+ },
+ "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution::5771-AC5": {
+  "chunks": 11,
+  "collection": "rag_software_5771_ac5",
+  "indexed": 11,
+  "pid": "5771-AC5",
+  "url_key": "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution"
+ },
+ "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution::5771-PR1": {
+  "chunks": 11,
+  "collection": "rag_software_5771_pr1",
+  "indexed": 11,
+  "pid": "5771-PR1",
+  "url_key": "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution"
+ },
+ "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution::5771-PR3": {
+  "chunks": 11,
+  "collection": "rag_software_5771_pr3",
+  "indexed": 11,
+  "pid": "5771-PR3",
+  "url_key": "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution"
+ },
+ "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution::5771-PR5": {
+  "chunks": 11,
+  "collection": "rag_software_5771_pr5",
+  "indexed": 11,
+  "pid": "5771-PR5",
+  "url_key": "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution"
+ },
+ "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution::5771-PYG": {
+  "chunks": 11,
+  "collection": "rag_software_5771_pyg",
+  "indexed": 11,
+  "pid": "5771-PYG",
+  "url_key": "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution"
+ },
+ "afp-font-collection-i-31::5733-B45": {
+  "chunks": 24,
+  "collection": "rag_software_5733_b45",
+  "indexed": 24,
+  "pid": "5733-B45",
+  "url_key": "afp-font-collection-i-31"
+ },
+ "afp-font-collection-i-31::5733-QU2": {
+  "chunks": 24,
+  "collection": "rag_software_5733_qu2",
+  "indexed": 24,
+  "pid": "5733-QU2",
+  "url_key": "afp-font-collection-i-31"
+ },
+ "afp-font-collection-i-31::5733-QU3": {
+  "chunks": 24,
+  "collection": "rag_software_5733_qu3",
+  "indexed": 24,
+  "pid": "5733-QU3",
+  "url_key": "afp-font-collection-i-31"
+ },
+ "afp-font-collection-i-31::5733-QU4": {
+  "chunks": 24,
+  "collection": "rag_software_5733_qu4",
+  "indexed": 24,
+  "pid": "5733-QU4",
+  "url_key": "afp-font-collection-i-31"
+ },
+ "afp-font-collection-i-31::5733-QUB": {
+  "chunks": 24,
+  "collection": "rag_software_5733_qub",
+  "indexed": 24,
+  "pid": "5733-QUB",
+  "url_key": "afp-font-collection-i-31"
+ },
+ "afp-font-collection-i-31::5761-PT1": {
+  "chunks": 24,
+  "collection": "rag_software_5761_pt1",
+  "indexed": 24,
+  "pid": "5761-PT1",
+  "url_key": "afp-font-collection-i-31"
+ },
+ "afp-font-collection-i-31::5761-SS1": {
+  "chunks": 24,
+  "collection": "rag_software_5761_ss1",
+  "indexed": 24,
+  "pid": "5761-SS1",
+  "url_key": "afp-font-collection-i-31"
+ },
+ "afp-font-collection-i-31::5770-SS1": {
+  "chunks": 24,
+  "collection": "rag_software_5770_ss1",
+  "indexed": 24,
+  "pid": "5770-SS1",
+  "url_key": "afp-font-collection-i-31"
+ },
+ "aix-7-enterprise-edition-19::5765-CD1": {
+  "chunks": 127,
+  "collection": "rag_software_5765_cd1",
+  "indexed": 127,
+  "pid": "5765-CD1",
+  "url_key": "aix-7-enterprise-edition-19"
+ },
+ "aix-7-enterprise-edition-19::5765-CD3": {
+  "chunks": 127,
+  "collection": "rag_software_5765_cd3",
+  "indexed": 127,
+  "pid": "5765-CD3",
+  "url_key": "aix-7-enterprise-edition-19"
+ },
+ "aix-7-standard-edition-subscription-73::5765-2B1": {
+  "chunks": 33,
+  "collection": "rag_software_5765_2b1",
+  "indexed": 33,
+  "pid": "5765-2B1",
+  "url_key": "aix-7-standard-edition-subscription-73"
+ },
+ "aix-7-standard-edition-subscription-73::5765-2E1": {
+  "chunks": 33,
+  "collection": "rag_software_5765_2e1",
+  "indexed": 33,
+  "pid": "5765-2E1",
+  "url_key": "aix-7-standard-edition-subscription-73"
+ },
+ "aix-standard-edition-73::5765-G97": {
+  "chunks": 127,
+  "collection": "rag_software_5765_g97",
+  "indexed": 127,
+  "pid": "5765-G97",
+  "url_key": "aix-standard-edition-73"
+ },
+ "aix-standard-edition-73::5765-G98": {
+  "chunks": 127,
+  "collection": "rag_software_5765_g98",
+  "indexed": 127,
+  "pid": "5765-G98",
+  "url_key": "aix-standard-edition-73"
+ },
+ "aix-standard-edition-73::5765-G99": {
+  "chunks": 127,
+  "collection": "rag_software_5765_g99",
+  "indexed": 127,
+  "pid": "5765-G99",
+  "url_key": "aix-standard-edition-73"
+ },
+ "aix-standard-edition-monthly-term-offering-73::5765-AMT": {
+  "chunks": 28,
+  "collection": "rag_software_5765_amt",
+  "indexed": 28,
+  "pid": "5765-AMT",
+  "url_key": "aix-standard-edition-monthly-term-offering-73"
+ },
+ "arcad-rpg-converter-i-11::5733-AC1": {
+  "chunks": 13,
+  "collection": "rag_software_5733_ac1",
+  "indexed": 13,
+  "pid": "5733-AC1",
+  "url_key": "arcad-rpg-converter-i-11"
+ },
+ "arcad-rpg-converter-i-11::5733-AO1": {
+  "chunks": 13,
+  "collection": "rag_software_5733_ao1",
+  "indexed": 13,
+  "pid": "5733-AO1",
+  "url_key": "arcad-rpg-converter-i-11"
+ },
+ "backup-recovery-media-services-i-75::5770-BR1": {
+  "chunks": 65,
+  "collection": "rag_software_5770_br1",
+  "indexed": 65,
+  "pid": "5770-BR1",
+  "url_key": "backup-recovery-media-services-i-75"
+ },
+ "cloud-management-console-monthly-term-offering-119::5765-CMT": {
+  "chunks": 14,
+  "collection": "rag_software_5765_cmt",
+  "indexed": 14,
+  "pid": "5765-CMT",
+  "url_key": "cloud-management-console-monthly-term-offering-119"
+ },
+ "communications-utilities-system-i-61::5761-CM1": {
+  "chunks": 25,
+  "collection": "rag_software_5761_cm1",
+  "indexed": 25,
+  "pid": "5761-CM1",
+  "url_key": "communications-utilities-system-i-61"
+ },
+ "content-manager-ondemand-i-74::5770-RD1": {
+  "chunks": 32,
+  "collection": "rag_software_5770_rd1",
+  "indexed": 32,
+  "pid": "5770-RD1",
+  "url_key": "content-manager-ondemand-i-74"
+ },
+ "cryptographic-device-manager-i-75::5733-CY3": {
+  "chunks": 10,
+  "collection": "rag_software_5733_cy3",
+  "indexed": 10,
+  "pid": "5733-CY3",
+  "url_key": "cryptographic-device-manager-i-75"
+ },
+ "db2-mirror-i-75::5770-DBM": {
+  "chunks": 12,
+  "collection": "rag_software_5770_dbm",
+  "indexed": 12,
+  "pid": "5770-DBM",
+  "url_key": "db2-mirror-i-75"
+ },
+ "db2-query-manager-sql-development-kit-i-75::5770-ST1": {
+  "chunks": 20,
+  "collection": "rag_software_5770_st1",
+  "indexed": 20,
+  "pid": "5770-ST1",
+  "url_key": "db2-query-manager-sql-development-kit-i-75"
+ },
+ "db2-web-query-i-24::5733-WQB": {
+  "chunks": 13,
+  "collection": "rag_software_5733_wqb",
+  "indexed": 13,
+  "pid": "5733-WQB",
+  "url_key": "db2-web-query-i-24"
+ },
+ "db2-web-query-i-24::5733-WQR": {
+  "chunks": 13,
+  "collection": "rag_software_5733_wqr",
+  "indexed": 13,
+  "pid": "5733-WQR",
+  "url_key": "db2-web-query-i-24"
+ },
+ "db2-web-query-i-24::5733-WQS": {
+  "chunks": 13,
+  "collection": "rag_software_5733_wqs",
+  "indexed": 13,
+  "pid": "5733-WQS",
+  "url_key": "db2-web-query-i-24"
+ },
+ "db2-web-query-i-24::5733-WQX": {
+  "chunks": 13,
+  "collection": "rag_software_5733_wqx",
+  "indexed": 13,
+  "pid": "5733-WQX",
+  "url_key": "db2-web-query-i-24"
+ },
+ "db2-web-query-i-datamigrator-etl-extension-21::5733-WQM": {
+  "chunks": 15,
+  "collection": "rag_software_5733_wqm",
+  "indexed": 15,
+  "pid": "5733-WQM",
+  "url_key": "db2-web-query-i-datamigrator-etl-extension-21"
+ },
+ "expert-care-premium-adder::5771-PAD": {
+  "chunks": 13,
+  "collection": "rag_software_5771_pad",
+  "indexed": 13,
+  "pid": "5771-PAD",
+  "url_key": "expert-care-premium-adder"
+ },
+ "expert-care-premium-adder::5772-PAD": {
+  "chunks": 13,
+  "collection": "rag_software_5772_pad",
+  "indexed": 13,
+  "pid": "5772-PAD",
+  "url_key": "expert-care-premium-adder"
+ },
+ "expert-care-premium-adder::5773-PAD": {
+  "chunks": 13,
+  "collection": "rag_software_5773_pad",
+  "indexed": 13,
+  "pid": "5773-PAD",
+  "url_key": "expert-care-premium-adder"
+ },
+ "expert-care-premium-adder::5774-PAD": {
+  "chunks": 13,
+  "collection": "rag_software_5774_pad",
+  "indexed": 13,
+  "pid": "5774-PAD",
+  "url_key": "expert-care-premium-adder"
+ },
+ "expert-care-premium-adder::5775-PAD": {
+  "chunks": 13,
+  "collection": "rag_software_5775_pad",
+  "indexed": 13,
+  "pid": "5775-PAD",
+  "url_key": "expert-care-premium-adder"
+ },
+ "family-583801-power-virtual-server-private-cloud::5838-S51": {
+  "chunks": 101,
+  "collection": "rag_software_5838_s51",
+  "indexed": 101,
+  "pid": "5838-S51",
+  "url_key": "family-583801-power-virtual-server-private-cloud"
+ },
+ "family-583801-power-virtual-server-private-cloud::5838-S53": {
+  "chunks": 101,
+  "collection": "rag_software_5838_s53",
+  "indexed": 101,
+  "pid": "5838-S53",
+  "url_key": "family-583801-power-virtual-server-private-cloud"
+ },
+ "family-583801-power-virtual-server-private-cloud::5838-S55": {
+  "chunks": 101,
+  "collection": "rag_software_5838_s55",
+  "indexed": 101,
+  "pid": "5838-S55",
+  "url_key": "family-583801-power-virtual-server-private-cloud"
+ },
+ "family-583801-power-virtual-server-private-cloud::5838-S71": {
+  "chunks": 101,
+  "collection": "rag_software_5838_s71",
+  "indexed": 101,
+  "pid": "5838-S71",
+  "url_key": "family-583801-power-virtual-server-private-cloud"
+ },
+ "family-583801-power-virtual-server-private-cloud::5838-S73": {
+  "chunks": 101,
+  "collection": "rag_software_5838_s73",
+  "indexed": 101,
+  "pid": "5838-S73",
+  "url_key": "family-583801-power-virtual-server-private-cloud"
+ },
+ "family-583801-power-virtual-server-private-cloud::5838-S75": {
+  "chunks": 101,
+  "collection": "rag_software_5838_s75",
+  "indexed": 101,
+  "pid": "5838-S75",
+  "url_key": "family-583801-power-virtual-server-private-cloud"
+ },
+ "hmc-virtual-appliance-power-102::5765-VHP": {
+  "chunks": 13,
+  "collection": "rag_software_5765_vhp",
+  "indexed": 13,
+  "pid": "5765-VHP",
+  "url_key": "hmc-virtual-appliance-power-102"
+ },
+ "hmc-virtual-appliance-power-102::5765-VHX": {
+  "chunks": 13,
+  "collection": "rag_software_5765_vhx",
+  "indexed": 13,
+  "pid": "5765-VHX",
+  "url_key": "hmc-virtual-appliance-power-102"
+ },
+ "hmc-virtual-appliance-power-102::5765-Z11": {
+  "chunks": 13,
+  "collection": "rag_software_5765_z11",
+  "indexed": 13,
+  "pid": "5765-Z11",
+  "url_key": "hmc-virtual-appliance-power-102"
+ },
+ "hmc-virtual-appliance-power-102::5765-Z12": {
+  "chunks": 13,
+  "collection": "rag_software_5765_z12",
+  "indexed": 13,
+  "pid": "5765-Z12",
+  "url_key": "hmc-virtual-appliance-power-102"
+ },
+ "i-modernization-engine-lifecycle-integration-10::5900-AN9": {
+  "chunks": 10,
+  "collection": "rag_software_5900_an9",
+  "indexed": 10,
+  "pid": "5900-AN9",
+  "url_key": "i-modernization-engine-lifecycle-integration-10"
+ },
+ "i-operating-system-75::5770-SS1": {
+  "chunks": 15,
+  "collection": "rag_software_5770_ss1",
+  "indexed": 15,
+  "pid": "5770-SS1",
+  "url_key": "i-operating-system-75"
+ },
+ "omnifind-text-search-server-db2-i5os-11::5733-OMF": {
+  "chunks": 12,
+  "collection": "rag_software_5733_omf",
+  "indexed": 12,
+  "pid": "5733-OMF",
+  "url_key": "omnifind-text-search-server-db2-i5os-11"
+ },
+ "open-xl-cc-linux-power-171::5725-C73": {
+  "chunks": 27,
+  "collection": "rag_software_5725_c73",
+  "indexed": 27,
+  "pid": "5725-C73",
+  "url_key": "open-xl-cc-linux-power-171"
+ },
+ "open-xl-cc-linux-power-171::5765-J20": {
+  "chunks": 27,
+  "collection": "rag_software_5765_j20",
+  "indexed": 27,
+  "pid": "5765-J20",
+  "url_key": "open-xl-cc-linux-power-171"
+ },
+ "open-xl-cc-linux-power-171::5765-J22": {
+  "chunks": 27,
+  "collection": "rag_software_5765_j22",
+  "indexed": 27,
+  "pid": "5765-J22",
+  "url_key": "open-xl-cc-linux-power-171"
+ },
+ "open-xl-fortran-linux-power-171::5725-C75": {
+  "chunks": 26,
+  "collection": "rag_software_5725_c75",
+  "indexed": 26,
+  "pid": "5725-C75",
+  "url_key": "open-xl-fortran-linux-power-171"
+ },
+ "open-xl-fortran-linux-power-171::5765-J21": {
+  "chunks": 26,
+  "collection": "rag_software_5765_j21",
+  "indexed": 26,
+  "pid": "5765-J21",
+  "url_key": "open-xl-fortran-linux-power-171"
+ },
+ "open-xl-fortran-linux-power-171::5765-J23": {
+  "chunks": 26,
+  "collection": "rag_software_5765_j23",
+  "indexed": 26,
+  "pid": "5765-J23",
+  "url_key": "open-xl-fortran-linux-power-171"
+ },
+ "performance-tools-i-74::5770-PT1": {
+  "chunks": 17,
+  "collection": "rag_software_5770_pt1",
+  "indexed": 17,
+  "pid": "5770-PT1",
+  "url_key": "performance-tools-i-74"
+ },
+ "power-enterprise-pools-20::5819-CRD": {
+  "chunks": 51,
+  "collection": "rag_software_5819_crd",
+  "indexed": 51,
+  "pid": "5819-CRD",
+  "url_key": "power-enterprise-pools-20"
+ },
+ "powerha-systemmirror-enterprise-edition-subscription-72::5765-H37": {
+  "chunks": 72,
+  "collection": "rag_software_5765_h37",
+  "indexed": 72,
+  "pid": "5765-H37",
+  "url_key": "powerha-systemmirror-enterprise-edition-subscription-72"
+ },
+ "powerha-systemmirror-enterprise-edition-subscription-72::5765-H39": {
+  "chunks": 72,
+  "collection": "rag_software_5765_h39",
+  "indexed": 72,
+  "pid": "5765-H39",
+  "url_key": "powerha-systemmirror-enterprise-edition-subscription-72"
+ },
+ "powerha-systemmirror-enterprise-edition-subscription-72::5765-H43": {
+  "chunks": 72,
+  "collection": "rag_software_5765_h43",
+  "indexed": 72,
+  "pid": "5765-H43",
+  "url_key": "powerha-systemmirror-enterprise-edition-subscription-72"
+ },
+ "powerha-systemmirror-enterprise-edition-subscription-72::5765-H44": {
+  "chunks": 72,
+  "collection": "rag_software_5765_h44",
+  "indexed": 72,
+  "pid": "5765-H44",
+  "url_key": "powerha-systemmirror-enterprise-edition-subscription-72"
+ },
+ "powerha-systemmirror-i-75::5660-HAE": {
+  "chunks": 19,
+  "collection": "rag_software_5660_hae",
+  "indexed": 19,
+  "pid": "5660-HAE",
+  "url_key": "powerha-systemmirror-i-75"
+ },
+ "powerha-systemmirror-i-75::5660-HAM": {
+  "chunks": 19,
+  "collection": "rag_software_5660_ham",
+  "indexed": 19,
+  "pid": "5660-HAM",
+  "url_key": "powerha-systemmirror-i-75"
+ },
+ "powerha-systemmirror-i-75::5661-HAE": {
+  "chunks": 19,
+  "collection": "rag_software_5661_hae",
+  "indexed": 19,
+  "pid": "5661-HAE",
+  "url_key": "powerha-systemmirror-i-75"
+ },
+ "powerha-systemmirror-i-75::5661-HAM": {
+  "chunks": 19,
+  "collection": "rag_software_5661_ham",
+  "indexed": 19,
+  "pid": "5661-HAM",
+  "url_key": "powerha-systemmirror-i-75"
+ },
+ "powerha-systemmirror-i-75::5662-HAE": {
+  "chunks": 19,
+  "collection": "rag_software_5662_hae",
+  "indexed": 19,
+  "pid": "5662-HAE",
+  "url_key": "powerha-systemmirror-i-75"
+ },
+ "powerha-systemmirror-i-75::5662-HAM": {
+  "chunks": 19,
+  "collection": "rag_software_5662_ham",
+  "indexed": 19,
+  "pid": "5662-HAM",
+  "url_key": "powerha-systemmirror-i-75"
+ },
+ "powerha-systemmirror-i-75::5663-HAE": {
+  "chunks": 19,
+  "collection": "rag_software_5663_hae",
+  "indexed": 19,
+  "pid": "5663-HAE",
+  "url_key": "powerha-systemmirror-i-75"
+ },
+ "powerha-systemmirror-i-75::5663-HAM": {
+  "chunks": 19,
+  "collection": "rag_software_5663_ham",
+  "indexed": 19,
+  "pid": "5663-HAM",
+  "url_key": "powerha-systemmirror-i-75"
+ },
+ "powerha-systemmirror-i-75::5664-HAE": {
+  "chunks": 19,
+  "collection": "rag_software_5664_hae",
+  "indexed": 19,
+  "pid": "5664-HAE",
+  "url_key": "powerha-systemmirror-i-75"
+ },
+ "powerha-systemmirror-i-75::5664-HAM": {
+  "chunks": 19,
+  "collection": "rag_software_5664_ham",
+  "indexed": 19,
+  "pid": "5664-HAM",
+  "url_key": "powerha-systemmirror-i-75"
+ },
+ "powerha-systemmirror-i-75::5770-HAS": {
+  "chunks": 19,
+  "collection": "rag_software_5770_has",
+  "indexed": 19,
+  "pid": "5770-HAS",
+  "url_key": "powerha-systemmirror-i-75"
+ },
+ "powersc-21::5765-SC2": {
+  "chunks": 10,
+  "collection": "rag_software_5765_sc2",
+  "indexed": 10,
+  "pid": "5765-SC2",
+  "url_key": "powersc-21"
+ },
+ "powersc-subscription-21::5765-S2S": {
+  "chunks": 8,
+  "collection": "rag_software_5765_s2s",
+  "indexed": 8,
+  "pid": "5765-S2S",
+  "url_key": "powersc-subscription-21"
+ },
+ "powervc-21::5765-VC2": {
+  "chunks": 9,
+  "collection": "rag_software_5765_vc2",
+  "indexed": 9,
+  "pid": "5765-VC2",
+  "url_key": "powervc-21"
+ },
+ "powervc-21::5765-VS2": {
+  "chunks": 9,
+  "collection": "rag_software_5765_vs2",
+  "indexed": 9,
+  "pid": "5765-VS2",
+  "url_key": "powervc-21"
+ },
+ "powervc-21::5765-Z14": {
+  "chunks": 9,
+  "collection": "rag_software_5765_z14",
+  "indexed": 9,
+  "pid": "5765-Z14",
+  "url_key": "powervc-21"
+ },
+ "powervm-version-4::5765-VE4": {
+  "chunks": 6,
+  "collection": "rag_software_5765_ve4",
+  "indexed": 6,
+  "pid": "5765-VE4",
+  "url_key": "powervm-version-4"
+ },
+ "powervm-version-4::5765-VL4": {
+  "chunks": 6,
+  "collection": "rag_software_5765_vl4",
+  "indexed": 6,
+  "pid": "5765-VL4",
+  "url_key": "powervm-version-4"
+ },
+ "private-cloud-edition-19::5765-CBA": {
+  "chunks": 29,
+  "collection": "rag_software_5765_cba",
+  "indexed": 29,
+  "pid": "5765-CBA",
+  "url_key": "private-cloud-edition-19"
+ },
+ "private-cloud-edition-19::5765-ECB": {
+  "chunks": 29,
+  "collection": "rag_software_5765_ecb",
+  "indexed": 29,
+  "pid": "5765-ECB",
+  "url_key": "private-cloud-edition-19"
+ },
+ "private-cloud-edition-subscription-19::5765-2C1": {
+  "chunks": 17,
+  "collection": "rag_software_5765_2c1",
+  "indexed": 17,
+  "pid": "5765-2C1",
+  "url_key": "private-cloud-edition-subscription-19"
+ },
+ "private-cloud-edition-subscription-19::5765-6C1": {
+  "chunks": 17,
+  "collection": "rag_software_5765_6c1",
+  "indexed": 17,
+  "pid": "5765-6C1",
+  "url_key": "private-cloud-edition-subscription-19"
+ },
+ "rational-application-management-toolset-i-72::5770-AMT": {
+  "chunks": 14,
+  "collection": "rag_software_5770_amt",
+  "indexed": 14,
+  "pid": "5770-AMT",
+  "url_key": "rational-application-management-toolset-i-72"
+ },
+ "rational-developer-i-98::5724-Y99": {
+  "chunks": 48,
+  "collection": "rag_software_5724_y99",
+  "indexed": 48,
+  "pid": "5724-Y99",
+  "url_key": "rational-developer-i-98"
+ },
+ "rational-developer-i-98::5724-Z00": {
+  "chunks": 48,
+  "collection": "rag_software_5724_z00",
+  "indexed": 48,
+  "pid": "5724-Z00",
+  "url_key": "rational-developer-i-98"
+ },
+ "rational-developer-i-98::5724-Z01": {
+  "chunks": 48,
+  "collection": "rag_software_5724_z01",
+  "indexed": 48,
+  "pid": "5724-Z01",
+  "url_key": "rational-developer-i-98"
+ },
+ "rational-developer-i-98::5725-L11": {
+  "chunks": 48,
+  "collection": "rag_software_5725_l11",
+  "indexed": 48,
+  "pid": "5725-L11",
+  "url_key": "rational-developer-i-98"
+ },
+ "rational-developer-i-98::5733-RDA": {
+  "chunks": 48,
+  "collection": "rag_software_5733_rda",
+  "indexed": 48,
+  "pid": "5733-RDA",
+  "url_key": "rational-developer-i-98"
+ },
+ "rational-developer-i-98::5733-RDB": {
+  "chunks": 48,
+  "collection": "rag_software_5733_rdb",
+  "indexed": 48,
+  "pid": "5733-RDB",
+  "url_key": "rational-developer-i-98"
+ },
+ "rational-developer-i-98::5733-RDC": {
+  "chunks": 48,
+  "collection": "rag_software_5733_rdc",
+  "indexed": 48,
+  "pid": "5733-RDC",
+  "url_key": "rational-developer-i-98"
+ },
+ "rational-developer-i-98::5733-RDD": {
+  "chunks": 48,
+  "collection": "rag_software_5733_rdd",
+  "indexed": 48,
+  "pid": "5733-RDD",
+  "url_key": "rational-developer-i-98"
+ },
+ "rational-developer-i-98::5733-RDE": {
+  "chunks": 48,
+  "collection": "rag_software_5733_rde",
+  "indexed": 48,
+  "pid": "5733-RDE",
+  "url_key": "rational-developer-i-98"
+ },
+ "rational-developer-i-98::5733-RDG": {
+  "chunks": 48,
+  "collection": "rag_software_5733_rdg",
+  "indexed": 48,
+  "pid": "5733-RDG",
+  "url_key": "rational-developer-i-98"
+ },
+ "rational-developer-i-98::5733-RDH": {
+  "chunks": 48,
+  "collection": "rag_software_5733_rdh",
+  "indexed": 48,
+  "pid": "5733-RDH",
+  "url_key": "rational-developer-i-98"
+ },
+ "rational-developer-i-98::5733-RDJ": {
+  "chunks": 48,
+  "collection": "rag_software_5733_rdj",
+  "indexed": 48,
+  "pid": "5733-RDJ",
+  "url_key": "rational-developer-i-98"
+ },
+ "rational-developer-i-98::5733-RDP": {
+  "chunks": 48,
+  "collection": "rag_software_5733_rdp",
+  "indexed": 48,
+  "pid": "5733-RDP",
+  "url_key": "rational-developer-i-98"
+ },
+ "rational-developer-i-98::5733-RDW": {
+  "chunks": 48,
+  "collection": "rag_software_5733_rdw",
+  "indexed": 48,
+  "pid": "5733-RDW",
+  "url_key": "rational-developer-i-98"
+ },
+ "rational-developer-i-98::5733-RDX": {
+  "chunks": 48,
+  "collection": "rag_software_5733_rdx",
+  "indexed": 48,
+  "pid": "5733-RDX",
+  "url_key": "rational-developer-i-98"
+ },
+ "rational-development-studio-i-75::5770-WDS": {
+  "chunks": 10,
+  "collection": "rag_software_5770_wds",
+  "indexed": 10,
+  "pid": "5770-WDS",
+  "url_key": "rational-development-studio-i-75"
+ },
+ "red-hat-ansible-automation-1y-20::5639-AN1": {
+  "chunks": 11,
+  "collection": "rag_software_5639_an1",
+  "indexed": 11,
+  "pid": "5639-AN1",
+  "url_key": "red-hat-ansible-automation-1y-20"
+ },
+ "red-hat-ansible-automation-1y-20::5639-AN3": {
+  "chunks": 11,
+  "collection": "rag_software_5639_an3",
+  "indexed": 11,
+  "pid": "5639-AN3",
+  "url_key": "red-hat-ansible-automation-1y-20"
+ },
+ "red-hat-enterprise-linux-7-power-little-endian-70::5639-RLE": {
+  "chunks": 14,
+  "collection": "rag_software_5639_rle",
+  "indexed": 14,
+  "pid": "5639-RLE",
+  "url_key": "red-hat-enterprise-linux-7-power-little-endian-70"
+ },
+ "red-hat-enterprise-linux-8-power-80::5639-RH8": {
+  "chunks": 12,
+  "collection": "rag_software_5639_rh8",
+  "indexed": 12,
+  "pid": "5639-RH8",
+  "url_key": "red-hat-enterprise-linux-8-power-80"
+ },
+ "suse-linux-enterprise-server-12-power-120::5639-12S": {
+  "chunks": 15,
+  "collection": "rag_software_5639_12s",
+  "indexed": 15,
+  "pid": "5639-12S",
+  "url_key": "suse-linux-enterprise-server-12-power-120"
+ },
+ "suse-linux-enterprise-server-15-power-systems-150::5639-15S": {
+  "chunks": 12,
+  "collection": "rag_software_5639_15s",
+  "indexed": 12,
+  "pid": "5639-15S",
+  "url_key": "suse-linux-enterprise-server-15-power-systems-150"
+ },
+ "suse-linux-enterprise-server-sap-applications-power-110::5639-SAP": {
+  "chunks": 14,
+  "collection": "rag_software_5639_sap",
+  "indexed": 14,
+  "pid": "5639-SAP",
+  "url_key": "suse-linux-enterprise-server-sap-applications-power-110"
+ },
+ "system38-utilities-system-i-61::5761-DB1": {
+  "chunks": 13,
+  "collection": "rag_software_5761_db1",
+  "indexed": 13,
+  "pid": "5761-DB1",
+  "url_key": "system38-utilities-system-i-61"
+ },
+ "vm-recovery-manager-dr-power-systems-subscription-17::5765-DRG": {
+  "chunks": 23,
+  "collection": "rag_software_5765_drg",
+  "indexed": 23,
+  "pid": "5765-DRG",
+  "url_key": "vm-recovery-manager-dr-power-systems-subscription-17"
+ },
+ "vm-recovery-manager-dr-power-systems-subscription-17::5765-RD2": {
+  "chunks": 23,
+  "collection": "rag_software_5765_rd2",
+  "indexed": 23,
+  "pid": "5765-RD2",
+  "url_key": "vm-recovery-manager-dr-power-systems-subscription-17"
+ },
+ "vm-recovery-manager-ha-power-systems-subscription-17::5765-RH2": {
+  "chunks": 19,
+  "collection": "rag_software_5765_rh2",
+  "indexed": 19,
+  "pid": "5765-RH2",
+  "url_key": "vm-recovery-manager-ha-power-systems-subscription-17"
+ },
+ "vm-recovery-manager-ha-power-systems-subscription-17::5765-VRM": {
+  "chunks": 19,
+  "collection": "rag_software_5765_vrm",
+  "indexed": 19,
+  "pid": "5765-VRM",
+  "url_key": "vm-recovery-manager-ha-power-systems-subscription-17"
+ },
+ "xl-cc-linux-131::5725-C73": {
+  "chunks": 89,
+  "collection": "rag_software_5725_c73",
+  "indexed": 89,
+  "pid": "5725-C73",
+  "url_key": "xl-cc-linux-131"
+ },
+ "xl-cc-linux-131::5765-J03": {
+  "chunks": 89,
+  "collection": "rag_software_5765_j03",
+  "indexed": 89,
+  "pid": "5765-J03",
+  "url_key": "xl-cc-linux-131"
+ },
+ "xl-cc-linux-131::5765-J08": {
+  "chunks": 89,
+  "collection": "rag_software_5765_j08",
+  "indexed": 89,
+  "pid": "5765-J08",
+  "url_key": "xl-cc-linux-131"
+ },
+ "xl-fortran-linux-151::5725-C75": {
+  "chunks": 81,
+  "collection": "rag_software_5725_c75",
+  "indexed": 81,
+  "pid": "5725-C75",
+  "url_key": "xl-fortran-linux-151"
+ },
+ "xl-fortran-linux-151::5765-J05": {
+  "chunks": 81,
+  "collection": "rag_software_5765_j05",
+  "indexed": 81,
+  "pid": "5765-J05",
+  "url_key": "xl-fortran-linux-151"
+ },
+ "xl-fortran-linux-151::5765-J10": {
+  "chunks": 81,
+  "collection": "rag_software_5765_j10",
+  "indexed": 81,
+  "pid": "5765-J10",
+  "url_key": "xl-fortran-linux-151"
+ },
+ "xml-toolkit-i::5733-XT2": {
+  "chunks": 14,
+  "collection": "rag_software_5733_xt2",
+  "indexed": 14,
+  "pid": "5733-XT2",
+  "url_key": "xml-toolkit-i"
+ }
+}

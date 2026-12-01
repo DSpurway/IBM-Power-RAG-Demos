@@ -1,0 +1,48 @@
+{
+ "page_title": "IBM Power Hardware Enhancements",
+ "published": "24 November 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "December 4, 2026",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM announces the following hardware enhancement for IBM Power systems. Product information including system requirements, tech notes, training, and more will be available on or before general availability in IBM Documentation\n\n| Description | Machine Type | Model | Feature number |\n|---|---|---|---|\n| Power Cord 4.3m (14-ft), Drawer to Wall/OEM PDU (125V/15A) | 9824 | 22A | 6660* |\n\n*NOTE: Power Cord cable #6660 is orderable only with eSCM processors.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "**MES discount applicable**\n\nNo\n\n**Field-installable feature**\n\nYes\n\n**Warranty period**\n\nTo obtain copies of the IBM Statement of Limited Warranty, contact your reseller or IBM. An IBM part or feature installed during the initial installation of an IBM machine is subject to the full warranty period specified by IBM. An IBM part or feature that replaces a previously installed part or feature assumes the remainder of the warranty period for the replaced part or feature. An IBM part or feature added to a machine without replacing a previously installed part or feature is subject to a full warranty. Unless specified otherwise, the warranty period, type of warranty service, and service level of a part or feature are the same as those for the machine in which it is installed.\n\n**Client setup**\n\nYes\n\n**Machine code**\n\nSame license terms and conditions as base machine. Program Technical Support will be available on or before the general availability date on the IBM Support Product Lifecycle website. The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Prices",
+     "text": "The following are newly announced features on the specific machine types:\n\n| Description | Machine Type Model | Feature number | Order Type | Customer setup |\n|---|---|---|---|---|\n| Power Cord 4.3m (14-ft), Drawer to Wall/OEM PDU (125V/15A) | 9824-22A | 6660 | Both | Yes |",
+     "children": [
+      {
+       "level": 4,
+       "title": "Regional availability",
+       "text": "Worldwide\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "html_sha256": "179d45412eda88e6caeb78acd5fe489fc1e0f474ff8d020805fffe279448ecd2",
+ "id": "AD26-1209",
+ "url": "https://www.ibm.com/docs/en/announcements/power-hardware-enhancements",
+ "scraped_at": "2026-11-30T13:18:00.358697",
+ "index": {
+  "title": "IBM Power Hardware Enhancements",
+  "year": "2026",
+  "quarter": "2026-4Q",
+  "month": "November"
+ }
+}

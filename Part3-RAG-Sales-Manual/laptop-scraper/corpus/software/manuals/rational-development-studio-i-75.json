@@ -1,0 +1,105 @@
+{
+ "page_title": "5770-WDS IBM Rational Development Studio for i 7.5",
+ "published": "8 October 2024",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5770-WDS | 07.06.00 | 2025-04-08 | 2025-04-18 |  |  |\n| 5770-WDS | 07.05.00 | 2022-05-03 | 2022-05-10 | - | - |\n| 5770-WDS | 07.04.00 | 2019-04-23 | 2019-06-21 | 2026-04-30 | 2026-09-30 |\n| 5770-WDS | 07.03.00 | 2016-04-12 | 2016-04-15 | 2023-04-28 | 2023-09-30 |\n| 5770-WDS | 07.02.00 | 2014-04-28 | 2014-05-02 | 2020-04-30 | 2021-04-30 |\n| 5770-WDS | 07.01.00 | 2010-04-13 | 2010-04-23 | 2017-09-30 | 2018-04-30 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM Rational Development Studio for i 7.5.0 (5770-WDS)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "**What Rational Developer for i can do for your business?**\n\nIBM Rational Developer for i provides an integrated development environment (IDE) to create, maintain and modernize applications on the IBM i platform. It integrates developer tools such as search, edit, build and analysis, refactoring capabilities and debuggers with the widely used Eclipse framework for faster, easier application development and modernization. Rational Developer for i integrates with IBM Rational Team Concert for better application lifecycle planning and management.\n\nFor complete information, see the IBM Rational Developer Studio for i page.\n\n**Benefits**\n\nBoost developer productivity\n\nEnable developers to work in both host-connected and disconnected modes using tools that reside on the developer's desktop.\n\nModernize your applications\n\nSupport various approaches to RPG and COBOL application modernization. Use system i tools with the widely used Eclipse framework for faster application development.\n\nChoose your tool set\n\nChoose from three product editions: RPG and COBOL Tools; RPG and COBOL + Modernization Tools, Java Edition; RPG and COBOL + Modernization Tools, EGL Edition.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "None",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "None",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "The 7.1 product supports all the hardware models that support IBM i 6.1, and 7.1.\n\nMemory and disk space:\n\n|---------------------------------+-----------------------| |Option |Auxiliary storage | |---------------------------------+-----------------------| |Base | 35 MB | |---------------------------------+-----------------------| |Option 60 Workstation Tools | 3 MB | |---------------------------------+-----------------------| |ILE compilers | |---------------------------------+-----------------------| | ILE RPG | 14 MB | | ILE RPG *PRV Compiler | 25 MB | | ILE COBOL | 27 MB | | ILE COBOL *PRV Compiler | 47 MB | | ILE C | 96 MB | | ILE C++ | 64 MB | | IXLC for C/C++ | .5 MB | | | | | | The C++ compiler | | | requires a machine | | | capable of running | | | the Portable | | | Application Solutions | | | Environment or PASE | | | (option 33 of the IBM | | | i Operating System). | | | | |---------------------------------+-----------------------| |Heritage compilers | |---------------------------------+-----------------------| | S/36 Compatible RPG II | 7 MB | | S/38 Compatible RPG III | 4 MB | | RPG/400 | 5 MB | | S/36 Compatible COBOL | 6 MB | | S/38 Compatible COBOL | 5 MB | | OPM COBOL | 7 MB | |---------------------------------+-----------------------| |Application Development ToolSet | 22 MB | |---------------------------------+-----------------------|\n\nThe 7.2 product supports all the hardware models that support IBM i 6.1, 7.1, and 7.2.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "- IBM Rational Development Studio for i 7.1 requires IBM i 7.1 (5770-SS1).\n- IBM Rational Development Studio for i 7.2 requires IBM i 7.2 (5770-SS1).\n- The C and C++ compilers in the product require the \"System Openness Includes\" (option 13 of 5770-SS1). Installing the \"System Openness Includes\" is optional for RPG and COBOL. The C++ compiler requires the Portable Application Solutions Environment or PASE (option 33 of 5770-SS1). To use the ixlc shell command, the Qshell interpreter (option 30 of 5770-SS1) must be installed.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning Information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "The customer is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communication facilities.",
+     "children": [
+      {
+       "level": 4,
+       "title": "Publications",
+       "text": "No publications are shipped with this program.",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Security, Auditability, and Control",
+   "text": "IBM Rational Development Studio for i uses the security and auditability features of the IBM i.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation. ** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "45bb2a4cffce6ee3e79996e7928474b861d81854a40d7d99f079bf83e3d3d925",
+ "id": "rational-development-studio-i-75",
+ "url": "https://www.ibm.com/docs/en/announcements/rational-development-studio-i-75",
+ "scraped_at": "2026-11-30T17:57:17.973670",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5770-WDS"
+ ],
+ "product_key": "S5770WDS",
+ "last_updated": "2024-10-08",
+ "index_title": "5770-WDS IBM Rational Development Studio for i 7.5"
+}

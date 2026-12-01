@@ -1,0 +1,81 @@
+{
+ "page_title": "5765-VC2 IBM PowerVC for Private Cloud 2.2",
+ "published": "6 October 2020",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5765-VS2 | 02.01.01 | 2023-04-11 | 2023-04-28 | 2023-11-10 | 2026-04-30 |\n| 5765-VS2 | 02.01.00 | 2022-10-11 | 2022-12-02 | 2023-11-10 | 2026-04-30 |\n| 5765-VS2 | 02.00.03 | 2022-05-03 | 2022-05-27 | 2023-11-10 | 2024-09-30 |\n| 5765-VS2 | 02.00.00 | 2020-10-06 | 2020-12-11 | 2023-11-10 | 2024-09-30 |\n| 5765-VC2 | 02.03.01 | 2025-07-08 | 2025-07-23 | - | - |\n| 5765-VC2 | 02.03.00 | 2024-10-08 | 2024-12-12 | - | - |\n| 5765-VC2 | 02.02.00 | 2023-10-10 | 2023-11-10 | 2024-12-12 | 2027-04-30 |\n| 5765-VC2 | 02.01.01 | 2023-04-11 | 2023-04-28 | 2024-01-12 | 2026-04-30 |\n| 5765-VC2 | 02.01.00 | 2022-10-11 | 2022-12-02 | 2024-01-12 | 2026-04-30 |\n| 5765-VC2 | 02.00.03 | 2022-05-03 | 2022-05-27 | 2023-11-10 | 2024-09-30 |\n| 5765-VC2 | 02.00.00 | 2020-10-06 | 2020-12-11 | 2023-11-10 | 2024-09-30 |\n| 5767-Z14 | 02.03.01 | 2025-07-08 | 2025-07-23 | - | - |\n| 5765-Z14 | 02.03.00 | 2024-10-08 | 2024-12-12 | - | - |\n| 5765-Z14 | 02.02.00 | 2023-10-10 | 2023-11-10 | 2024-12-12 | 2027-04-30 |\n| 5765-Z14 | 02.01.01 | 2023-04-11 | 2023-04-28 | 2024-01-12 | 2026-04-30 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM PowerVC 2.1.1 (5765-VS2)\n- IBM PowerVC for Private Cloud 2.2.0 (5765-VC2)\n- IBM PowerVC for Private Cloud Subscription 2.2.0 (5765-Z14)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "IBM PowerVC V2, which is designed to simplify the management of virtual resources in IBM Power Systems environments, has several enhancements to its storage integration, usability, and performance capabilities.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "- New GUI with improved usability based on client feedback\n- SUSE Linux Enterprise Server (SLES) support for the PowerVC management server\n- Red Hat Enterprise Linux (RHEL) 8 support with Python 3 compatibility\n- Consistency group snapshot and restore:\n  - Virtual machine (VM) snapshot (selective volumes or all volumes)\n  - List snapshots and restore from snapshot\n  - If more than one volume is captured through a snapshot, an internal consistency group will be created before the snapshot is completed\n- Volume cloning for backup purposes\n- VM cloning to simplify the redundant deployment of workloads\n- Support for Global Mirror for IBM Spectrum Virtualize for enabling disaster recovery in support of the IBM FlashSystem family\n- New user interface features, such as a context sensitive log display and the eye icon to make the password visible\n- Improved scalability from 6,000 VMs to 10,000 VMs, and increased storage scalability from 10,000 volumes to 20,000 volumes\n- Migration of volumes with retype support for existing volumes\n- Multifactor authentication (MFA) support\n- Virtual Persistent Memory support\n- Two new Dynamic Resource Optimizer (DRO) policies:\n  - Combined CPU and memory utilization\n  - Shared processor pool utilization",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "**IBM PowerVC for Private Cloud 2.2.0**\n\nPowerVC for Private Cloud 2.2 is enhanced with:\n\n- Control plane scale and performance improvements including:\n  - Support for up to 100 compute nodes\n  - Optimizations for AIX Live Kernel Update (LKU)\n- Red Hat Enterprise Linux (RHEL) 8.8 and RHEL 9.2 support\n- Graphical user interface (GUI) enhancements\n- Capability to deploy Virtual machine (VM) without attached volume (empty image)\n- GUI selection for IPv6 support in guest VMs\n\n**IBM PowerVC for Private Cloud 2.1.1**\n\n- Usability enhancements, including help panel and error message improvements\n- Pure Storage Purity ActiveCluster support\n- Concurrent maintenance for simplified upgrades\n\n**PowerVC for Private Cloud 2.1 is enhanced with:**\n\n- IBM PowerVS support, including new and existing data centers\n- OpenStack upgrade to Y release\n- Upgrade to Python 3.9.7\n- Storage Topology View, providing multipath visualization\n- New metering service to replace Gnocchi and Panko telemetry APIs\n- Secure Shell (SSH) key-based support for storage area network (SAN) switches\n\n**IBM PowerVC for Private Cloud 2.0**\n\n- Self-service virtual machine (VM) deployment scheduling\n- User interface (UI) performance improvements",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "- A Power8, Power9, or Power10, technology-based server.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "- PowerVM Standard Edition (5765-VS3) for basic functions, and PowerVM Enterprise Edition (5765-VE3) or PowerVM PowerLinux Edition (5765-VL3) for full function.\n- Firmware 8.2, or higher, is required for the new Remote Restart function for PowerVM that is managed by PowerVC.\n\nThe program's specifications and specified operating environment information may be found in documentation accompanying the program, if available, such as a readme file, or other information published by IBM, such as an announcement letter. Documentation and other program content may be supplied only in the English language.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "d66ad4abcf5947ed32e8558d93ba68af47622038bb96816b6656ab0c70013c78",
+ "id": "powervc-21",
+ "url": "https://www.ibm.com/docs/en/announcements/powervc-21",
+ "scraped_at": "2026-11-30T17:54:47.169227",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5765-VS2",
+  "5765-VC2",
+  "5765-Z14"
+ ],
+ "product_key": "S5765VS2",
+ "last_updated": "2023-12-12",
+ "index_title": "5765-VS2 IBM PowerVC 2.1"
+}

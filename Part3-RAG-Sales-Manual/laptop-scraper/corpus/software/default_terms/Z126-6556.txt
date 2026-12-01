@@ -1,0 +1,166 @@
+Product Attachment for Programs
+
+The following terms form part of the Client Relationship Agreement (CRA) found at https://ibm.com/terms/?id=z126-6548 or any
+existing agreement with equivalent terms mutually agreed to by the parties when Client acquires Programs as defined below. If these
+terms are referenced into a transaction document (TD), such as statement of work (SOW), service description (SD), order document
+(OD) or quote, they apply as supplemental terms to that acquisition.
+1. Program Licenses
+All Programs are governed by IBM's International Program License Agreement (IPLA) found at
+https://ibm.com/terms/?id=i125-3301, except where IBM indicates the applicable IPLA family license agreements for early
+release, evaluation or non-warranted Programs apply.
+a. A Program is an executable IBM-branded computer program and related material and includes whole and partial
+copies. Programs include Program components of an Appliance but does not include Machine Code or Built in Capacity
+of a Machine or service deliverables. Machine Code is provided and licensed per the terms of the Product Attachment
+for Machines and Appliances.
+b. Programs are for use within Client's Enterprise only. Client may not sublicense, assign, or transfer the license for any
+Program (except to the extent assignment or transfer may not be legally restricted or as is expressly permitted in a TD
+or as otherwise agreed by IBM in writing). Additional rights may be available for additional fees or under different terms.
+2. Warranties
+a. IBM warrants that a Program used in its specified operating environment conforms to its specifications. The warranty
+period for a Program is 12 months from acquisition (sometimes referred to as the first 12 months of Software
+Subscription & Support (S&S)), or the initial license term if less than 12 months, unless another warranty period is
+specified in an Attachment or TD.
+b. During the warranty period, Client will have access to IBM tools containing information on known Program defects,
+defect corrections, restrictions, and bypasses as described in the IBM Support Guide at
+http://www.ibm.com/support/guide.
+c. If a Program does not function as warranted during its warranty period and IBM is unable to repair or replace it with a
+functional equivalent, Client may return it to IBM or the IBM Business Partner and upon such return receive a refund of
+the amount Client paid (for recurring charges, up to twelve months' charges) and Client's license or right to use
+terminates.
+3. Charges, Taxes, Payment, and Verification
+a. Client's right to use an IBM Program or Non-IBM Program is contingent on Client paying applicable charges as
+specified in a TD or applicable agreement under which Client acquired the entitlements. S&S charges identified as
+contractually committed in an applicable TD are non-cancelable and Client remains responsible for the entire charge in
+the event of termination. Client is responsible for acquiring additional entitlements in advance of any increase in its use.
+The parties agree no tangible personal property (e.g., media or publications) shall transfer to Client if: i) IBM delivers
+Programs electronically to Client, or ii) Client claims a sale or use tax exemption for Programs IBM delivers
+electronically to Client.
+b. IBM may pro-rate charges to align with a common date such as Anniversary date.
+c. Client's obligation to pay charges due under this Attachment is absolute and unconditional and not subject to setoff or
+delay. Neither IBM nor IBM’s affiliates and subsidiaries make any representation regarding Client’s accounting
+treatment of such payments; IBM may account for receivables as financing receivables for United States reporting
+purposes.
+3.1 License Verification
+a. For Programs and Program components of an Appliance, at all Sites and for all environments, Client annually will: i)
+provide a report of deployed Programs, in a format, equivalent to the reporting template under License Verification
+annual reporting at http://www.ibm.com/about/software-licensing/us-en/sam/client_responsibilities, or as otherwise
+requested by IBM, using records, system tools output, and other system information; ii) provide supporting
+documentation (collectively, Deployment Data); and iii) retain this information for a minimum of 2 years. Upon request
+from IBM, Client will provide this information within 30 days of the request.
+b. Upon reasonable notice, IBM and its independent auditors may verify Client's compliance with this Agreement, at all
+sites and for all environments, in which Client uses (for any purposes) Programs. Verification will be conducted in a
+manner that minimizes disruption to Client's business and may be conducted on Client's premises, during normal
+business hours. IBM will have a written confidentiality agreement with the independent auditor. In addition to providing
+Deployment Data described above, Client agrees to provide IBM and its auditors with additional accurate information
+and Deployment Data upon request.
+c. Client will promptly order and pay charges at IBM's then current rates associated with: i) any deployments in excess of
+authorizations indicated on or by any annual report or verification; ii) applicable software maintenance or S&S for such
+excess deployments for the lesser of the duration of such excess use or two years; and iii) any additional charges and
+other liabilities determined as a result of such verification, including but not limited to taxes, duties, and regulatory fees.
+
+4. Termination
+a. Upon any termination of Client's license to use a Program, Client will promptly uninstall and destroy all copies of the
+Program after either party has terminated the license.
+b. IBM may withdraw on 12 months' notice Term Licenses, or Program Support. IBM will continue to provide the withdrawn
+offering for the remainder of Client's unexpired term or work with Client to migrate to another generally available IBM
+offering. Non-IBM Products may be discontinued at any time if the third party discontinues, or IBM no longer makes
+available such Non-IBM Products.
+5. Program Offerings and Metrics
+Selected licensing type and metrics applicable to a Program license are specified in an Attachment or TD. All Programs
+licensed on a server or capacity-based metric must be licensed to the full capacity of i) the server being managed; ii)
+where the Program is installed; or iii) as otherwise stated in an applicable TD, unless sub-capacity or similar usage is
+available from IBM and Client complies with the applicable requirements and terms as set forth in i) the Amendment for
+IBM System z Programs Sub-Capacity at http://www.ibm.com/terms/?id=z125-6929; ii) the Attachment for Virtualization
+Environment Licensing at http://www.ibm.com/terms/?id=z125-7174; or iii) other applicable Attachments or TDs.
+5.1 Non-Expiring Programs
+a. Non-Expiring Programs give Client a license to use the Program as long as Client complies with the terms of the
+license.
+b. Trade-up licenses for IBM Programs that replace IBM Programs with active support or Non-IBM Programs grants a non-
+expiring license that may be acquired for a reduced charge. When Client installs a replacement IBM Program, the
+replaced IBM Program license terminates. Client agrees to uninstall and destroy all copies of the replaced IBM or Non-
+IBM Program, unless the trade-up license covers continued use of such replaced Program, pursuant to IBM’s
+Temporary Additional Use Policy for IBM Programs.
+c. A Complete Enterprise Option (CEO) Product Category is a collection of non-expiring Programs offered by IBM on a per
+CEO User basis subject to specific acquisition rules including a minimum initial user quantity (a CEO Product Category)
+described at http://www.ibm.com/software/passportadvantage/ceoproductcategories.html.
+5.2 Term-Based Programs and Renewals
+a. Term-based Programs, such as Subscription License, Flexible Subscription License, Monthly License, or Fixed Term
+License give Client a license to use the Program and access to the applicable support for a term specified in applicable
+TDs. Upon expiration of the term, Client’s license to use the Program and access to the applicable support terminates.
+b. If the Program is still available and Client renews for another term, IBM will renew the expiring entitlements for the term
+duration and at the renewal charges specified in the TD. If Client wants to change the renewal option selected, Client
+can do so with 30 days' notice before the end of the current term. If Client requests to renew expiring licenses at a
+lesser quantity of the Program uses and installations than the expiring quantity, Client must provide system generated
+documentation that verifies the current Program uses and installations to IBM, as specified in the Agreement. If the
+documentation is not received by IBM at least 30 days prior to the renewal date, Client must renew all expiring
+quantities. Client may not terminate entitlements for Subscription License before the end of the current term. Client may
+terminate Monthly Licenses or Fixed Term License early by giving IBM at least 30 days' written notice, and Client will
+receive a prorated refund for all whole months remaining in a prepaid term.
+c. Subscription License Upgrade: For select non-expiring Programs that Client has previously licensed and has active
+support (Qualifying Program), Client may purchase a Subscription License Upgrade, as detailed in a TD. When a
+Subscription License Upgrade is acquired, Client may use the Qualifying Program and the corresponding Subscription
+License Program in any deployment combination up to the total number of entitlements purchased for the Subscription
+License Upgrade Program. If Client does not renew a Subscription License Upgrade Program, the license and support
+term for the Upgrade Program expires. Clients may continue to use the Qualifying Program at the Program version
+level in use at the end of the Subscription License Upgrade term or, if applicable, the designated Qualifying Program
+replacement. If Client elects to resume an available Support Offering for the Qualifying Program, Client must acquire the
+Support Offering at then current prices for all uses and installations of the Qualifying Program.
+d. Flexible Subscription License: When Client orders eligible Programs as a Flexible Subscription License, Client may
+terminate a Flexible Subscription License term early by giving IBM at lease 30 days’ written notice. Client will receive a
+prorated credit for any whole months remaining in a prepaid term. The credit can only be applied against future
+purchases of IBM Programs or IBM Cloud Services, and expires 12 months after the issuance of the credit.
+
+6. Program Support
+a. Support Offerings will consist of one or a combination of the following and a TD will identify the acquired support
+offerings, coverage start and end dates, and other transactional information.
+● Software Subscription which provides Client access to generally available defect corrections, restrictions,
+bypasses, and any new versions, releases, or updates; or
+
+● Software Support which provides Client assistance with Client’s: i) routine, short duration installation and usage
+(how-to) questions; and ii) code-related questions.
+b. The IBM Support Guide at https://www.ibm.com/support/pages/ibm-support-offerings provides additional details and
+information for IBM support offerings. The IBM Software Support Lifecycle policy is available at
+http://www.ibm.com/support/lifecycle.
+c. Software Subscription and Support (S&S), or Software Maintenance (SWMA), is the Base Support for IBM Programs
+and provides both Software Subscription and Software Support. When Base Support for a specified version or release
+of a Program is no longer available, Client must: i) upgrade to a supported version or release of the Program; or ii)
+acquire an available optional support offering to continue to receive Software Support. Optional support offerings for
+programs that qualify as part of IBM’s Passport Advantage Program are detailed in the Optional Support Offering
+Service Description at https://www.ibm.com/terms/?id=i126-9789. For other Programs, refer to the applicable TD.
+d. If Client’s S&S coverage lapses, the benefits of the S&S will no longer be available to the Client including, if applicable,
+but not limited to, the ability to access and use downloads and media. For non-expiring Programs, Client may still use
+the Program at the level in use when coverage lapsed unless Client violates the terms of the license. To reinstate
+coverage, Client must pay any applicable reactivation fee and acquire S&S for the Program.
+e. Client agrees that IBM, its affiliates, and contractors of either, may use data which Client provides, authorizes, makes
+access available or inputs into an IBM tool or computing environment for support purposes to: perform the Agreement;
+support, maintaining, and improve the performance or function of Products offered by IBM; assisting Client with
+planning; and developing new features, functions, products or services offered by IBM.
+f. For Programs that qualify as part of IBM’s Passport Advantage Program:
+● If Client elects to continue to receive the benefits of a support offering for a Program at a designated Site, Client
+must maintain applicable support offering entitlements for all uses and installations of the Program at that Site.
+● If Client requests to renew expiring S&S, or as specified for optional support offerings, at a lesser quantity of the
+uses and installations of the Program at the designated Site than the expiring quantity (Partial Renewal), Client
+must provide system generated documentation that verifies current uses and installations of the Program at that
+site to IBM. If the documentation is not received by IBM at least 30 days prior to the renewal date, Client must
+renew all expiring quantities. For Programs under Virtualization Environment Licensing, Clients are required to
+submit ILMT or IBM License Service tool reports to IBM at least 30 days before the renewal date and continue to
+comply with the Virtualization Environment Licensing requirements. These reports must include usage and
+installation data for the Program covering the 90 days prior to submission to IBM.
+g. For one-time charge Programs that run on IBM mainframe servers (zOTC Programs).
+● In addition to entitlements identified in the Agreement, S&S includes a reasonable amount of telephone or
+electronic remote assistance to address Client-identified zOTC Program defects. To qualify for S&S entitlement
+for a zOTC Program, Client must acquire S&S for the same level of use at which the zOTC Program is
+authorized.
+● If S&S is cancelled, resumption of S&S requires payment of all S&S charges Client would have. Paid during the
+period of lapse. IBM will terminate S&S and refund amounts paid for the unused portion of S&S if Client returns a
+zOTC Program for refund as permitted under its license terms. If IBM terminates Client’s license to a ZOTC
+Program due to Client’s breach, then IBM may also terminate S&S for the zOTC Program without refund or credit.
+● If, by the last day of the current S&S Period, IBM has received no written notification from Client or Client’s
+Business Partner, as applicable, that Client does not want to renew S&S for a Program, IBM will automatically
+renew that expiring S&S Period under the Agreement terms and charges in effect on that date, subject to
+applicable law. Subsequent S&S Periods begin on the day following the end of the preceding S&S Period.
+● Client may transfer S&S only; i) within Client’s Enterprise, ii) within the same country, and iii) with transfer of the
+associated zOTC Program.
+7. Country Required Terms
+Depending where Programs are acquired, additional country required terms may apply. Such terms are found at
+https://ibm.com/terms/?id=z126-6551&cc=zz.

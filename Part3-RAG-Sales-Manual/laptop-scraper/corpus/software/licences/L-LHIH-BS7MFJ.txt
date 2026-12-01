@@ -1,0 +1,105 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following License Information terms and conditions in addition to the Program license terms previously agreed to by Client and IBM. If Client does not have previously agreed to license terms in effect for the Program, the International Program License Agreement (Z125-3301-14) applies.
+
+Program Name (Program Number):
+IBM Db2 Web Query for i Express Edition V2.3.0 (5733-WQE)
+IBM Db2 Web Query for i, Express Edition, Option 4, Users V2.3.0 (5733-WQE)
+IBM Db2 Web Query for i, Express Edition, Option 5, Developer Workbench Users V2.3.0 (5733-WQE)
+IBM Db2 Web Query for i Standard Edition V2.3.0 (5733-WQS)
+IBM Db2 Web Query for i Standard Edition, Option 4, Users V2.3.0 (5733-WQS)
+IBM Db2 Web Query for i Standard Edition, Option 5, Developer Workbench Users V2.3.0 (5733-WQS)
+IBM Db2 Web Query for i Standard Edition, Option 6, Runtime Enablement Groups V2.3.0 (5733-WQS)
+IBM Db2 Web Query for i Standard Edition, Option 7, JDE Adapter V2.3.0 (5733-WQS)
+IBM Db2 Web Query for i DataMigrator ETL Extension V2.3.0 (5733-WQM)
+IBM Db2 Web Query for i Runtime User Edition V2.3.0 (5733-WQR)
+IBM Db2 Web Query for i Scheduler Edition V2.3.0 (5733-WQB)
+
+The following standard terms apply to Licensee's use of the Program.
+
+Limited use right
+
+Licensee is not authorized to use the Program to provide commercial IT services to any third party, to provide commercial hosting or timesharing, or to sublicense, rent, or lease the Program unless expressly provided for in the applicable agreements under which Licensee obtains authorizations to use the Program.
+
+Prohibited Uses
+
+Licensee may not use or authorize others to use the Program if failure of the Program could lead to death, bodily injury, or property or environmental damage.
+
+Separately Licensed Code
+
+Each of the components listed in the NON_IBM_LICENSE file is considered "Separately Licensed Code" licensed to Licensee under the terms of the applicable third party license agreement(s) set forth in the NON_IBM_LICENSE file(s) that accompanies the Program, and not this Agreement. Future Program updates or fixes may contain additional Separately Licensed Code. Such additional Separately Licensed Code and related licenses are listed in the applicable NON_IBM_LICENSE file that accompanies the Program update or fix. 
+
+Note: Notwithstanding any of the terms in the third party license agreement, the Agreement, or any other agreement Licensee may have with IBM, with respect to the Separately Licensed Code: 
+(a) IBM provides it to Licensee WITHOUT WARRANTIES OF ANY KIND AND DISCLAIMS ANY AND ALL EXPRESS AND IMPLIED WARRANTIES AND CONDITIONS INCLUDING, BUT NOT LIMITED TO, THE WARRANTY OF TITLE, NON-INFRINGEMENT OR NON-INTERFERENCE, AND THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE;
+(b) IBM is not liable for any direct, indirect, incidental, special, exemplary, punitive or consequential damages including, but not limited to, lost data, lost savings, and lost profits.
+
+In addition to the above, the following terms apply to Licensee's use of the Program.
+
+Authorization
+
+1. Per Processor Authorization 
+
+In Section 1, "Program" refers to 
+- IBM DB2 Web Query for i Express Edition (base), 
+- IBM DB2 Web Query for i Standard Edition (base), 
+- IBM Db2 Web Query for i Runtime User Edition,
+- IBM Db2 Web Query for i Scheduler Edition, 
+- IBM DB2 Web Query for i, Option 7, JDE Adapter, and/or
+- IBM DB2 Web Query for i DataMigrator ETL Extension.
+
+Processor is a unit of measure by which the Program can be licensed. Processor (commonly called a processor core or CPU) is a functional unit within a computing device that interprets and executes instructions. A processor consists of at least an instruction control unit and one or more arithmetic or logic unit. With multi-core technology, each core is considered a processor.
+
+Charges for the Program are based on the number of processors (including any temporary processors) in a single machine used to run the Program. The number of processors used by the Program in a machine is the smaller value of either of the following methods:
+
+- The total number of activated processors in the machine, or
+- The sum of (a) and (b) as follows (any remaining fraction of a processor must be rounded up to a full processor in the final aggregation): 
+
+(a) When the Program is run in partitions with dedicated processors, the sum of the processors assigned to those partitions, and 
+(b) When the Program is run in partitions that are members of a shared processing pool the sum of the smaller of (i) or (ii) for each shared processor pool: 
+(i) the maximum capacity of the share processor pool, or
+(ii) the sum of the virtual processors of each uncapped partition plus the processors assigned in each capped partition running the Program.
+
+2. User Authorization
+
+In Section 2, "Program" refers to
+- IBM DB2 Web Query for i, Option 4, Users, and/or 
+- IBM DB2 Web Query for i, Option 5, Developer Workbench Users including Data Management Console.
+
+Authorized User is a unit of measure by which the Program can be licensed. An Authorized User is a unique person who is given access to the Program on the same machine on which entitlement for IBM DB2 Web Query for i Express Edition, IBM Db2 Web Query for i Runtime User Edition, IBM Db2 Web Query for i Scheduler Edition, or IBM DB2 Web Query for i Standard Edition has been obtained. Licensee must obtain separate, dedicated entitlements for each Authorized User given access to the Program in any manner directly or indirectly (for example: via a multiplexing program, device, or application server) through any means. An entitlement for an Authorized User is unique to that Authorized User and may not be shared, nor may it be reassigned other than for the permanent transfer of the Authorized User entitlement to another person.
+
+3 Runtime Enablement Group Authorization
+
+In Section 3, "Program" refers to IBM DB2 Web Query for i Express Edition, IBM Db2 Web Query for i Runtime User Edition, or IBM DB2 Web Query for i Standard Edition. 
+
+A Runtime Enablement Group entitlement authorizes multiple users (each a "Group User") associated with a specific IBM i group profile to utilize the Program on the machine on which entitlement for the Program has been obtained, but only to run a common set of functions that may be run by any Group User utilizing the same Runtime Enablement Group entitlement. Licensee must obtain separate, dedicated entitlements for each Runtime Enablement Group given access to the Program in any manner directly or indirectly (for example: via a multiplexing program, device, or application server) through any means. Each entitlement for a Runtime Enablement Group is unique to an IBM i group profile and may not be shared, nor may it be reassigned to another IBM i group profile other than for the permanent transfer of the Runtime Enablement Group entitlement to another IBM i group profile.
+
+
+Transfer of Program Rights and Obligations 
+
+The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following: 
+
+Licensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.
+
+If the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred. 
+
+Trade-up
+
+If the Program is a trade-up Program (per Section 3.1.1 of this Agreement), Licensee is authorized to continue to use the previous version or release of the Program ("Previous Program") only if Licensee is an authorized user of that Previous Program, and provided Licensee (i) installs the trade-up Program on the same machine as the Previous Program, and (ii) has acquired sufficient entitlements to cover both the Previous Program and the trade-up Program.
+
+Commercial Hosting Services
+
+Notwithstanding anything to the contrary in this Agreement, IBM grants Licensee the limited right to use the Programs to provide Commercial Hosting Services for its clients ("End Users"). "Commercial Hosting Services", for purposes of this Agreement, are defined as processing, storage, networks, and other fundamental computing resources, provided to single or multiple End Users, up to Licensee's Authorized Use. 
+
+Licensee may allow its End Users to interact with the Programs and use their functions. Licensee may not allow the End User to read, display, copy, transfer, or transmit the actual code or documentation of any Program. Licensee is responsible for the End User's compliance with the terms of the Agreement. Licensee shall implement adequate controls on physical access, communications, and software access to prevent the End User from reading, displaying, copying or transmitting the actual code or documentation of the Programs. Licensee shall notify the End User that at no time is the license to the Program transferred to the End User. Licensee shall also notify End User that:
+
+a. "SUBJECT TO ANY STATUTORY WARRANTIES WHICH CAN NOT BE EXCLUDED, IBM MAKES NO WARRANTIES OR CONDITIONS, EITHER EXPRESS OR IMPLIED, WITH RESPECT TO THE USE OF THE PROGRAM, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES OR CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT"; and 
+
+b. IBM is not liable for any lost profits, lost savings, or any incidental or other economic consequential damages resulting from the End User's use of the Program, even if Licensee or IBM have been advised of the possibility of such damages.
+
+Except as expressly stated herein, Licensee is not otherwise authorized to use the Program to provide commercial IT services to any third party. Licensee is not authorized to timeshare, rent, lease or sublicense the Program. Additional rights may be available to Licensee subject to the payment of additional fees or under different or supplementary terms. IBM reserves the right to determine whether to make such additional rights available to Licensee.
+
+L/N:  L-LHIH-BS7MFJ
+D/N:  GC52-1390-06
+P/N:  L-LHIH-BS7MFJ
+
+

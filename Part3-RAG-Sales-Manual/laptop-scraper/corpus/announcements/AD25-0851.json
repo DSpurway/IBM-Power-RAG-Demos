@@ -1,0 +1,52 @@
+{
+ "page_title": "Revised country availability for ordering IBM i Virtual Serial Numbers",
+ "published": "18 March 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "21 March 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "As announced in Hardware Announcement AD22-0301, IBM offers the ability to acquire a virtual serial number and assign it to a logical partition, also known as a virtual machine (VM). IBM i software can then be ordered on or transferred to the virtual serial number instead of being tied to a physical IBM Power serial number. Having the IBM i entitlement, keys, and support entitlement on the virtual serial number provides the flexibility to move a VM to a different Power machine.\n\nVirtual serial numbers are acquired by placing an order for feature EVSN on eligible Power9 and Power10 machines, which are specified in the Product number section below and in the Virtual serial number document at the IBM i License Topics website. Feature EVSN is available on new machine orders or as an upgrade on existing machines.\n\nThe countries in which EVSN and 4850-VSN and its associated feature codes are available is expanded. See the Regional availability section.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Key requirements",
+   "text": "- Power9 or Power10 servers which support IBM i. See the System to IBM i mapping .\n  - Power9 servers require FW950 or later",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "The EVSN feature is enabled in the countries specified in the Regional availability section on the following Power9 and Power10 models.\n\n**Power9**\n\n| Description | Machine type | Model | Feature |\n|---|---|---|---|\n| Enable Virtual Serial Number | 9009 | 22A | EVSN |\n| Enable Virtual Serial Number | 9009 | 22G | EVSN |\n| Enable Virtual Serial Number | 9009 | 41A | EVSN |\n| Enable Virtual Serial Number | 9009 | 41G | EVSN |\n| Enable Virtual Serial Number | 9009 | 42A | EVSN |\n| Enable Virtual Serial Number | 9009 | 42G | EVSN |\n| Enable Virtual Serial Number | 9080 | M9S | EVSN |\n\n**Power10**\n\n| Description | Machine type | Model | Feature |\n|---|---|---|---|\n| Enable Virtual Serial Number | 9028 | 21B | EVSN |\n| Enable Virtual Serial Number | 9080 | HEX | EVSN |\n| Enable Virtual Serial Number | 9105 | 22A | EVSN |\n| Enable Virtual Serial Number | 9105 | 22B | EVSN |\n| Enable Virtual Serial Number | 9105 | 41B | EVSN |\n| Enable Virtual Serial Number | 9105 | 42A | EVSN |\n\nThe following features are enabled in the countries specified in the Regional availability section.\n\n4850-VSN and its associated features are not orderable in the e-configurator:\n\n| Description | Machine type | Model | Feature |\n|---|---|---|---|\n| IBM Virtual Server Serial | 4850 | VSN |  |\n| P05 for IBM i SW Tier | 4850 | VSN | EVS1 |\n| P10 for IBM i SW Tier | 4850 | VSN | EVS2 |\n| P20 for IBM i SW Tier | 4850 | VSN | EVS3 |\n| P30 for IBM i SW Tier | 4850 | VSN | EVS4 |\n| Processor Core Value | 4850 | VSN | EVS5 |\n| Processor Activation Value | 4850 | VSN | EVS6 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "For Power9 machines and 4850-VSN associated with Power9 machines\n\n**Europe**\n\nBritish Indian Ocean Territory, Iceland.\n\n**Asia Pacific**\n\nAustralia, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, Christmas Island, Cocos (Keeling) Islands, Cook Islands, Fiji, Heard Island and McDonald Islands, India, Indonesia, Kiribati, Lao People's Democratic Republic, Malaysia, Maldives, Myanmar, Nauru, Nepal, New Zealand, Niue, Norfolk Island, Papua New Guinea, Philippines, Samoa, Singapore, Solomon Islands, Sri Lanka, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, and Socialist Republic of Viet Nam.\n\n**Latin America**\n\nBelize, Costa Rica, Dominican Republic, El Salvador, Guatemala, Haiti, Honduras, Mexico, Nicaragua, Panama.\n\n**United States**\n\nUnited States Minor Outlying Islands.\n\n**Japan**\n\nJapan.\n\nFor Power10 machines and 4850-VSN associated with Power10 machines\n\n**Europe**\n\nAland Islands, Albania, Andorra, Armenia, Austria, Azerbaijan, Belarus, Belgium, Bosnia and Herzegovina, British Indian Ocean Territory, Bulgaria, Union of the Comoros, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Falkland Islands (Malvinas), Faroe Islands, Finland, France, French Guiana, French Polynesia, Georgia, Germany, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Hungary, Iceland, Ireland, Israel, Italy, Kazakhstan, Kyrgyzstan, Latvia, Liechtenstein, Lithuania, Luxembourg, Macedonia, Malta, Martinique, Mayotte, Republic of Moldova, Monaco, Montenegro (Serbia), Netherlands, New Caledonia, Norway, Pitcairn, Poland, Portugal, Reunion, Romania, San Marino, Serbia, Slovakia, Slovenia, South Georgia and the South Sandwich Islands, Spain, St. Helena, Svalbard (Spitsbergen), Sweden, Switzerland, Tajikistan, Turkmenistan, Ukraine, United Kingdom, Uzbekistan, Vanuatu, Vatican, and Wallis and Futuna.\n\n**Middle East and Africa**\n\nAfghanistan, Algeria, Angola, Bahrain, Benin, Botswana, Burkina Faso, Burundi, Republic of Cabo Verde, Cameroon, Central African Republic, Chad, Democratic Republic of the Congo, Republic of the Congo, Djibouti, Egypt, Equatorial Guinea, Eritrea, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Iraq, Ivory Coast, Jordan, Kenya, Kuwait, Lebanon, Lesotho, Liberia, Libya, Madagascar, Malawi, Mali, Mauritania, Mauritius, Morocco, Mozambique, Namibia, Niger, Nigeria, Oman, Pakistan, State of Palestine, Qatar, Rwanda, Sao Tome and Principe, Saudi Arabia, Senegal, Seychelles, Sierra Leone, Somalia, South Africa, South Sudan, Swaziland, Syria, United Republic of Tanzania, Togo, Tunisia, Turkey, Uganda, United Arab Emirates, Yemen, Zambia, and Zimbabwe.\n\n**Asia Pacific**\n\nAustralia, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, People's Republic of China, Christmas Island, Cocos (Keeling) Islands, Cook Islands, Fiji, Heard Island and McDonald Islands, Hong Kong, India, Indonesia, Kiribati, Republic of Korea, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Myanmar, Nauru, Nepal, New Zealand, Niue, Norfolk Island, Papua New Guinea, Philippines, Samoa, Singapore, Solomon Islands, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, and Socialist Republic of Viet Nam.\n\n**Latin America**\n\nBelize, Costa Rica, Dominican Republic, El Salvador, Guatemala, Haiti, Honduras, Mexico, Nicaragua, Panama.\n\n**Canada**\n\nAnguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Bermuda, Sint Eustatius and Saba Bonaire, Canada, Cayman Islands, Curacao, Dominica, Grenada, Guyana, Jamaica, Montserrat, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Sint Maarten, Suriname, Trinidad and Tobago, Turks and Caicos Islands, and British Virgin Islands.\n\n**United States**\n\nAmerican Samoa, Guam, Marshall Islands, Federated States of Micronesia, Northern Mariana Islands, Palau, Puerto Rico, United States, United States Minor Outlying Islands, US Virgin Islands.\n\n**Japan**\n\nJapan.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "**Warranty period**\n\nTo obtain copies of the IBM Statement of Limited Warranty, contact your reseller or IBM. An IBM part or feature installed during the initial installation of an IBM machine is subject to the full warranty period specified by IBM. An IBM part or feature that replaces a previously installed part or feature assumes the remainder of the warranty period for the replaced part or feature. An IBM part or feature added to a machine without replacing a previously installed part or feature is subject to a full warranty. Unless specified otherwise, the warranty period, type of warranty service, and service level of a part or feature are the same as those for the machine in which it is installed.\n\n**Usage plan machine**\n\nNo\n\n**IBM hourly service rate classification**\n\nNot applicable when a type of service involves the exchange of a machine part, the replacement may not be new, but will be in good working order.\n\nGeneral terms and conditions\n\n**Field-installable features**\n\nYes\n\n**Model conversions**\n\nNo\n\n**Machine installation**\n\nClient setup. Clients are responsible for installation according to the instructions IBM provides with the machine.\n\n**Graduated program license charges apply**\n\nNo\n\n**Licensed Internal Code and Licensed Machine Code**\n\nThis product does not contain Licensed Internal Code or Licensed Machine Code.\n\nProgram Technical Support will be available on or before the general availability date on the IBM Support Product Lifecycle website.\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "f486b29bbd4b87150fe3fd50b683407e10dfc755779990fb574a8a954eebebaf",
+ "id": "AD25-0851",
+ "url": "https://www.ibm.com/docs/en/announcements/revised-country-availability-selected-countries-that-now-have-ierp-support-added-enable-i-mtm-4850-vsn-virtual-serial-number",
+ "scraped_at": "2026-11-30T14:50:01.003242",
+ "index": {
+  "title": "Revised country availability for ordering IBM i Virtual Serial Numbers",
+  "year": "2025",
+  "quarter": "2025-1Q",
+  "month": "March"
+ }
+}

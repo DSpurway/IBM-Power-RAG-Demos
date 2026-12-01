@@ -1,0 +1,64 @@
+{
+ "page_title": "IBM i now offers Subscription Term Licensing for the IBM Power S922 (9009-22A)",
+ "published": "27 May 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "27 May 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM i Subscription Term licensing can be ordered on the IBM Power S922 (9009-22A).\n\nFor additional information about IBM i Subscription Term, see the IBM i Subscription Transformation FAQ.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Key requirements",
+   "text": "IBM Power S922 (9009-22A).",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "Consult your IBM representative or IBM Business Partner.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "Worldwide.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical support",
+   "text": "Program technical support will be available based on the policy as detailed on the IBM Support lifecycle page. Additional details may be available on the Product lifecycle page.\n\nIBM Support offerings can provide additional services and help extend the life of your software investment. For additional information, see IBM Advanced Support.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Reference information",
+   "text": "For more information about Subscription Term licensing, see Software Announcement AD23-0064, dated 14 February 2023.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "49b449f56f799caf41b8cc77c2c52cce159d166cb87045e83d58256d8a97acd0",
+ "id": "AD25-0890",
+ "url": "https://www.ibm.com/docs/en/announcements/addition-i-subscription-licensing-support-power9-9009-22a",
+ "scraped_at": "2026-11-30T14:46:20.748351",
+ "index": {
+  "title": "IBM i now offers Subscription Term Licensing for the IBM Power S922 (9009-22A",
+  "year": "2025",
+  "quarter": "2025-2Q",
+  "month": "May"
+ }
+}

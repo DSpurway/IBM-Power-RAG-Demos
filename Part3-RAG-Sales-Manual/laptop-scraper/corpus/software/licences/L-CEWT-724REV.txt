@@ -1,0 +1,88 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following terms and conditions in addition to those of the International Program License Agreement.
+
+Program Name: V6R1M0 IBM Advanced Function Printing Utilities
+Program Number: 5761-AF1
+Authorization for Use on Home/Portable Computer:  You may not copy and use this Program on another computer without paying additional license fees.
+
+Program Name: V6R1M0 IBM Advanced DBCS Printer Support for iSeries
+Program Number: 5761-AP1
+Authorization for Use on Home/Portable Computer:  You may not copy and use this Program on another computer without paying additional license fees.
+
+Program Name: V6R1M0 IBM Backup Recovery and Media Services for i5/OS
+Program Number: 5761-BR1
+Authorization for Use on Home/Portable Computer:  You may not copy and use this Program on another computer without paying additional license fees.
+
+Program Name: V6R1M0 IBM Communications Utilities for System i
+Program Number: 5761-CM1
+Authorization for Use on Home/Portable Computer:  You may not copy and use this Program on another computer without paying additional license fees.
+
+Program Name: V6R1M0 IBM DB2 Extenders Version 9.1 for i5/OS
+Program Number: 5761-DE1
+Authorization for Use on Home/Portable Computer:  You may not copy and use this Program on another computer without paying additional license fees.
+
+Program Name: V6R1M0 IBM DB2 DataPropagator for iSeries, V8.1
+Program Number: 5761-DP4
+Authorization for Use on Home/Portable Computer:  You may not copy and use this Program on another computer without paying additional license fees.
+
+Program Name: V6R1M0 IBM Advanced Job Scheduler for i5/OS
+Program Number: 5761-JS1
+Authorization for Use on Home/Portable Computer:  You may not copy and use this Program on another computer without paying additional license fees.
+
+Program Name: V6R1M0 IBM Performance Tools for i5/OS
+Program Number: 5761-PT1
+Authorization for Use on Home/Portable Computer:  You may not copy and use this Program on another computer without paying additional license fees.
+
+Program Name: V6R1M0 IBM i5/OS,Option 41, HA Switchable Resources
+Program Number: 5761-SS1
+Authorization for Use on Home/Portable Computer:  You may not copy and use this Program on another computer without paying additional license fees.
+
+Program Name: V6R1M0 IBM i5/OS,Option 42, HA Journal Performance
+Program Number: 5761-SS1
+Authorization for Use on Home/Portable Computer:  You may not copy and use this Program on another computer without paying additional license fees.
+
+Program Name: V6R1M0 IBM DB2 Query Manager and SQL Development Kit for i5/OS
+Program Number: 5761-ST1
+Authorization for Use on Home/Portable Computer:  You may not copy and use this Program on another computer without paying additional license fees.
+
+Limited Use Rights for Other IBM Programs
+
+If You acquired this Program as part of another IBM Program ("Principal Program") that lists this Program under "Other IBM Programs", You received this Program only in support of the Principal Program, and Your rights to use this Program will be limited by the license of the Principal Program. Please contact Your IBM Sales Representative if You wish to acquire a separate license to this Program not limited by the Principal Program's license terms.
+
+Specified Operating Environment
+
+The Program's specifications and specified operating environment information may be found in documentation accompanying the Program, if available, such as a read-me file, or other information published by IBM, such as an announcement letter. You agree that such documentation and other Program content may be supplied only in the English language.
+
+Program-unique Terms
+
+These terms apply to the Program(s) and optionally installable part(s) ("Option(s)") of the Program(s) identified above.
+
+IBM will make PoE(s) available to You electronically at https://www.ibm.com/eserver/ess. You may print a copy of your PoE(s) for your records from that Web site. You can also obtain a copy of your PoE(s) by contacting the Software Key Center at kmsweb@dk.ibm.com or by calling IBM using the numbers provided for your country on https://www.ibm.com/eserver/ess.
+
+IBM may audit Your compliance with these terms upon reasonable advance notice to You.
+
+This Agreement may be modified by future amendment(s).
+
+The terms of this Agreement apply to any future Program PTFs or fixpacks.
+
+SOFTWARE KEYS
+
+The Program may be used for internal evaluation, testing, or demonstration purposes for 70 days without a valid License Key. The terms of the "IBM International License Agreement for Evaluation of Programs" including this LI, apply during this time. After 70 days the Program will not operate without a valid License Key. If You want to continue to use the Program after 70 days, You must then obtain a valid License Key. The terms of the "IBM International Program License Agreement" including this LI, will then apply to Your use of the Program.
+
+TRANSFER OF PROGRAM RIGHTS AND OBLIGATIONS
+
+You may not transfer the Program to another party. You may move the Program, subject to Your PoE, to another machine within Your Enterprise. An Enterprise is any legal entity (such as a corporation) and the subsidiaries it owns by more than 50 percent.
+
+UPGRADE
+
+If the Program is an upgrade, You are authorized to use the Program only if You are an authorized user of a previous version or release of the Program that qualifies You for the upgrade (the "Qualifying Product"), and provided You (i) either destroy the Qualifying Product or install the new Program on the same machine as the Qualifying Product and (ii) do not transfer the Qualifying Product to any other person or use it on any other machine.
+
+CHARGES
+
+Charges for the Program are based on the processor group of the machine on which the Program is used. The processor group is specified in the PoE. If You move the Program to a machine which has a higher processor group or upgrade the machine on which the Program is used to a higher processor group, You agree to notify IBM or its reseller and agree to pay a software upgrade charge. You also agree to destroy the PoE when You receive the new PoE, if applicable.
+
+
+
+D/N:  GC52-0998-02
+P/N:  L-CEWT-724REV 

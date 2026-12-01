@@ -1,0 +1,33 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following terms and conditions in addition to those of the IBM International Program License Agreement (IBM form number Z125-3301-14).
+
+Program Name: IBM Application Management Toolset for i V7.2
+Program Number: 5770-AMT
+
+As described in the International Program License Agreement ("IPLA") and this License Information, IBM grants Licensee a limited right to use the Program. This right is limited to the level of Authorized Use, such as a Processor Value Unit ("PVU"), a Value Unit ("VU"), or other specified level of use, paid for by Licensee as evidenced in the Proof of Entitlement. Licensee's use may also be limited to a specified machine, or only as a Supporting Program, or subject to other restrictions. As Licensee has not paid for all of the economic value of the Program, no other use is permitted without the payment of additional fees. In addition, as stated in the IPLA, Licensee is not authorized to use the Program to provide commercial IT services to any third party, to provide commercial hosting or timesharing, or to sublicense, rent, or lease the Program unless expressly provided for in the applicable agreements under which Licensee obtains authorizations to use the Program. Additional rights may be available to Licensee subject to the payment of additional fees or under different or supplementary terms. IBM reserves the right to determine whether to make such additional rights available to Licensee.
+
+Program's specifications can be found in the collective Description and Technical Information sections of the Program's Announcement Letters.
+
+Program-unique Terms
+
+Transfer of Program Rights and Obligations
+
+The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following: 
+
+Licensee may not transfer the Program to another party. Licensee may move the Program, subject to Licensee's entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.
+
+If the Program is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program on a different machine within Licensee's Enterprise with a greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program has been transferred.
+
+Trade-up
+
+If the Program is a trade-up Program (per Section 3.1.1 of the IPLA), Licensee is authorized to continue to use the previous version or release of the Program ("Previous Program") only if Licensee is an authorized user of that Previous Program , and provided Licensee (i) installs the trade-up Program on the same machine as the Previous Program and (ii) has acquired sufficient entitlements to cover both the Previous Program and the trade-up Program. 
+
+Charges
+
+Charges for the Program are based on the processor group of the machine on which the Program is used. The processor group is specified in the PoE. If Licensee moves the Program to a machine which has a higher processor group or upgrade the machine on which the Program is used to a higher processor group, Licensee agrees to notify IBM or its reseller and agrees to pay a software upgrade charge. Licensee also agrees to destroy the PoE when Licensee receives the new PoE, if applicable.
+
+
+L/N:  L-JWOG-97PQA2
+D/N:  GC52-1391-01
+P/N:  L-JWOG-97PQA2 

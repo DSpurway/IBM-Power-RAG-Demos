@@ -1,0 +1,72 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following terms and conditions in addition to those of the International Program License Agreement.
+
+Program Name: V6R1M0 IBM System/38 Utilities for System i
+Program Number: 5761-DB1
+Authorization for Use on Home/Portable Computer:  You may not copy and use this Program on another computer without paying additional license fees.
+
+Program Name: V6R1M0 IBM CICS Transaction Server for i5/OS
+Program Number: 5761-DFH
+Authorization for Use on Home/Portable Computer:  You may not copy and use this Program on another computer without paying additional license fees.
+
+Program Name: V6R1M0 IBM System Manager for i5/OS
+Program Number: 5761-SM1
+Authorization for Use on Home/Portable Computer:  You may not copy and use this Program on another computer without paying additional license fees.
+
+Program Name: V6R1M0 IBM i5/OS, Option 27, DB2 Multisystem
+Program Number: 5761-SS1
+Authorization for Use on Home/Portable Computer:  You may not copy and use this Program on another computer without paying additional license fees.
+
+Program Name: V6R1M0 IBM Managed System Services for i5/OS
+Program Number: 5761-MG1
+Authorization for Use on Home/Portable Computer:  You may not copy and use this Program on another computer without paying additional license fees.
+
+Limited Use Rights for Other IBM Programs
+
+If You acquired this Program as part of another IBM Program ("Principal Program") that lists this Program under "Other IBM Programs", You received this Program only in support of the Principal Program, and Your rights to use this Program will be limited by the license of the Principal Program. Please contact Your IBM Sales Representative if You wish to acquire a separate license to this Program not limited by the Principal Program's license terms.
+
+Specified Operating Environment
+
+The Program's specifications and specified operating environment information may be found in documentation accompanying the Program, if available, such as a read-me file, or other information published by IBM, such as an announcement letter. You agree that such documentation and other Program content may be supplied only in the English language.
+
+Program-unique Terms
+
+These terms apply to the Program(s) and optionally installable part(s) ("Option(s)") of the Program(s) identified above.
+
+IBM will make PoE(s) available to You electronically at https://www.ibm.com/eserver/ess. You may print a copy of your PoE(s) for your records from that Web site. You can also obtain a copy of your PoE(s) by contacting the Software Key Center at kmsweb@dk.ibm.com or by calling IBM using the numbers provided for your country on https://www.ibm.com/eserver/ess.
+
+IBM may audit Your compliance with these terms upon reasonable advance notice to You.
+
+This Agreement may be modified by future amendment(s).
+
+The terms of this Agreement apply to any future Program PTFs or fixpacks.
+
+TRANSFER OF PROGRAM RIGHTS AND OBLIGATIONS
+
+You may not transfer the Program to another party. You may move the Program, subject to Your PoE, to another machine within Your Enterprise. An Enterprise is any legal entity (such as a corporation) and the subsidiaries it owns by more than 50 percent.
+
+UPGRADE
+
+If the Program is an upgrade, You are authorized to use the Program only if You are an authorized user of a previous version or release of the Program that qualifies You for the upgrade (the "Qualifying Product"), and provided You (i) either destroy the Qualifying Product or install the new Program on the same machine as the Qualifying Product and (ii) do not transfer the Qualifying Product to any other person or use it on any other machine.
+
+CHARGES
+
+Charges for the Program are per machine regardless of the size of the machine or the number of processors used to run the Program unless unique terms are provided below.
+
+SPECIAL TERMS FOR 5761-DFH (IBM CICS Transaction Server for i5/OS)
+
+Charges for the Program are based upon a flat charge plus a charge for each user. A user is defined as a person using the Start CICS User command. This includes interactive users, users of acquired terminals, intersystem communications (ISC) users, and instances of the dynamic routing program. You must acquire one authorization for each user. The total number of users using the Program concurrently may not exceed the number authorized by the applicable PoE. If the total number of users exceeds the number authorized by the PoE, You agree to notify IBM or its reseller.
+
+SPECIAL TERMS FOR 5761-MG1 (IBM Managed System Services for i5/OS)
+
+The Program contains cryptography for data which is subject to special export licensing requirements of the US Department of Commerce or other countries. Refer to the Program documentation or consult Your IBM representative for details on the available level of encryption.
+
+You are hereby notified that use by, or transfer to, users in the same or different countries of the same Program may be prohibited or subject to special import laws, regulations, or policies from the user's national government or special export laws, regulations, or policies from Your national government.
+
+You assume all responsibilities for ensuring that the Program is used or transferred in accordance with all applicable import and export laws, regulations, and policies from now and beyond the expiration of the License.
+
+
+
+D/N:  GC52-0889-04
+P/N:  L-CEWT-724RHH 

@@ -1,0 +1,28 @@
+{
+ "page_title": "Software Ordering Completion and Support Ordering Completion: GPU Operator for Power9",
+ "published": "24 November 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Support lifecycle completion for all versions and releases",
+   "text": "Effective on the dates shown, the support lifecycle will complete for the following programs.\n\n| Program name and identifier | Version | Effective date |\n|---|---|---|\n| IBM Technical Support for GPU Operator on IBM Power9 1Y (5639-GPU) | 1.01.00 | 30 April 2028 |\n| IBM Technical Support for GPU Operator on IBM Power9 2Y (5639-GP2) | 1.01.00 | 30 April 2028 |\n| IBM Technical Support for GPU Operator on IBM Power9 3Y(5639-GP3) | 1.01.00 | 30 April 2028 |\n\nSee the IBM Software product versioning explained web page for descriptions.\n\nNote: Note:\n\nThese programs are no longer available for ordering. See the\n\nSoftware ordering completion for programs\n\ntopic.\n\nAccess to media will remain available for the duration of your Base Support entitlement.\n\nTechnical support\n\nTechnical support continues to be available based on the announced lifecycle policy, as detailed on the IBM Software Support Lifecycle Policies web page, until the effective date, above.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Software ordering completion for programs",
+   "text": "Effective on the dates shown, the following programs will no longer be available for ordering.\n\n| Program name | Program number | Effective date |\n|---|---|---|\n| IBM Technical Support for GPU Operator on IBM Power9 1Y | 5639-GPU | 22 February 2027 |\n| IBM Technical Support for GPU Operator on IBM Power9 2Y | 5639-GP2 | 22 February 2027 |\n| IBM Technical Support for GPU Operator on IBM Power9 3Y | 5639-GP3 | 22 February 2027 |\n\nPart numbers are listed in the program part number tables that follow.\n\nIBM Technical Support for GPU Operator on IBM Power9 1Y (5639-GPU)\n\n| Feature number | Feature description | Effective date | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 0001 | F5GR | MELXQE | 1 Year SW S&S Per Server (4) Qty 1 | 22 February 2027 |\n\n| Feature number | Feature description | Effective date |\n|---|---|---|\n| 5809 | Tech support for GPU on P9 | 22 February 2027 |\n\nIBM Technical Support for GPU Operator on IBM Power9 2Y (5639-GP2)\n\n| Feature number | Feature description | Effective date | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 0001 | F5QA | MELYSB | 2 Year SW S&S Per Server Qty 1 | 22 February 2027 |\n\n| Feature number | Feature description | Effective date |\n|---|---|---|\n| 5809 | Tech support for GPU onP9 2Y | 22 February 2027 |\n\nIBM Technical Support for GPU Operator on IBM Power9 3Y (5639-GP3)\n\n| Feature number | Feature description | Effective date | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 0001 | F5QB | MELZSG | 3 Year SW S&S Per Server (5) Qty 1 | 22 February 2027 |\n\n| Feature number | Feature description | Effective date |\n|---|---|---|\n| 5809 | Tech support for GPU onP9 3Y | 22 February 2027 |",
+   "children": []
+  }
+ ],
+ "html_sha256": "22baf3227a9a64f700468fceb77c3558ef5eead3b2ec40504cdc55ddf9fb1f4a",
+ "id": "AD26-1158",
+ "url": "https://www.ibm.com/docs/en/announcements/end-marketing-gpu-operator-power9",
+ "scraped_at": "2026-11-30T14:14:04.938209",
+ "index": {
+  "title": "Software Ordering Completion and Support Ordering Completion: GPU Operator for Power9",
+  "year": "2026",
+  "quarter": "2026-4Q",
+  "month": "November"
+ }
+}

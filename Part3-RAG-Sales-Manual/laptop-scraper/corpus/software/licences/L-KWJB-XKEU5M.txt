@@ -1,0 +1,88 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following License Information terms and conditions in addition to the Program license terms previously agreed to by Client and IBM. If Client does not have previously agreed to license terms in effect for the Program, the International Program License Agreement (i125-3301-15) applies.
+
+Program Name (Program Number):
+IBM PowerHA SystemMirror for AIX Enterprise Edition 7.2.10 (5765-H37)
+IBM PowerHA SystemMirror V7.2 Enterprise Edition Monthly Term Licensed Program (5765-H7E)
+IBM PowerHA SystemMirror for AIX Enterprise Edition - Subscription (5765-H44)
+
+The following standard terms apply to Licensee's use of the Program.
+
+Modifiable Third Party Code
+
+To the extent, if any, in the NOTICES file IBM identifies third party code as "Modifiable Third Party Code," IBM authorizes Licensee to 1) modify the Modifiable Third Party Code and 2) reverse engineer the Program modules that directly interface with the Modifiable Third Party Code provided that it is only for the purpose of debugging Licensee's modifications to such third party code. IBM's service and support obligations, if any, apply only to the unmodified Program.
+
+Separately Licensed Code
+
+Each of the components listed in the NON_IBM_LICENSE file is considered "Separately Licensed Code" licensed to Licensee under the terms of the applicable third party license agreement(s) set forth in the NON_IBM_LICENSE file(s) that accompanies the Program, and not this Agreement. Future Program updates or fixes may contain additional Separately Licensed Code. Such additional Separately Licensed Code and related licenses are listed in the applicable NON_IBM_LICENSE file that accompanies the Program update or fix. 
+
+Note: Notwithstanding any of the terms in the third party license agreement, the Agreement, or any other agreement Licensee may have with IBM, with respect to the Separately Licensed Code: 
+(a) IBM provides it to Licensee WITHOUT WARRANTIES OF ANY KIND AND DISCLAIMS ANY AND ALL EXPRESS AND IMPLIED WARRANTIES AND CONDITIONS INCLUDING, BUT NOT LIMITED TO, THE WARRANTY OF TITLE, NON-INFRINGEMENT OR NON-INTERFERENCE, AND THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE;
+(b) IBM is not liable for any direct, indirect, incidental, special, exemplary, punitive or consequential damages including, but not limited to, lost data, lost savings, and lost profits.
+
+Benchmarking
+
+Licensee may disclose the results of any benchmark test of the Program or its subcomponents to any third party provided that Licensee (A) publicly discloses the complete methodology used in the benchmark test (for example, hardware and software setup, installation procedure and configuration files), and (B) performs testing running the Program in its Specified Operating Environment using the latest applicable updates, patches, fixes, performance tuning, and best practices guidance available for the Program,. If Licensee publishes the results of any benchmark tests for the Program, then IBM (including third parties providing IBM products "Third Parties") will have the right to publish the results of benchmark tests with respect to Licensee's products provided IBM or Third Parties complies with the requirements of (A), and (B) above in its testing of Licensee's products.
+
+Notwithstanding the foregoing, under no circumstances may Licensee publish the results of benchmark tests run on Oracle Outside In Technology without prior written permission.
+
+Source Components and Sample Materials
+
+The Program includes components in source code form ("Source Components"), or other materials identified as Sample Materials or both. Licensee may copy and modify Source Components and Sample Materials for internal use only within the limits of the license rights under this Agreement; provided, however, that Licensee may not alter or delete any copyright information or notices contained in the Source Components or Sample Materials. IBM provides the Source Components and Sample Materials without obligation of support and "AS IS", WITH NO WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING THE WARRANTY OF TITLE, NON-INFRINGEMENT OR NON-INTERFERENCE AND THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
+
+The following units of measure may apply to Licensee's use of the Program.
+
+Processor Core
+
+Processor Core (or Processor) is a unit of measure by which the Program can be licensed. Processor Core (or Processor) is a functional unit within a computing device that interprets and executes instructions. A Processor Core consists of at least an instruction control unit and one or more arithmetic or logic units. With multi-core technology, each core is considered a Processor Core. Entitlements must be acquired for all activated Processor Cores available for use on the server.
+
+In addition to the entitlements required for the Program directly, Licensee must obtain entitlements for this Program sufficient to cover the Processor Cores managed by the Program.
+
+In addition to the above, the following terms apply to Licensee's use of the Program.
+
+1.0 Transfer of Program Rights and Obligations
+
+The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following: 
+
+Licensee may not transfer the Program to another party. Licensee may move the Program, subject to Licensee's Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.
+
+If the Programs are moved to another machine within Licensee's Enterprise, use of the Programs shall remain governed by this Agreement. In the event Licensee wishes to use the Programs on a different machine within Licensee's Enterprise with either i) a greater number of processors or ii) any number of processors within a different processor group than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Programs. The transfer of the Programs to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Programs have been transferred.
+
+2.0 Sub-Capacity Pricing 
+
+The Program is eligible for sub-capacity pricing, usage and billing. Sub-capacity refers to the use of virtualization to create logical partitions (LPAR) within a physical server that are configured to provide a fraction of the full capacity of processing capacity available in the physical server. License entitlement for this Program is counted by processors available for use in each LPAR where the Program runs and not by the capacity actually used. 
+
+The following information describes how to calculate the effective processor capacity available to AIX in each LPAR to determine the necessary entitlement for the AIX operating system. 
+
+Calculating the processing capacity of an LPAR depends on the configuration of the LPAR and whether the LPAR uses a Dedicated Processor Partition or Shared Processor Partition. 
+
+A Dedicated Processor Partition is an LPAR that dedicates an entire processor or processors to an LPAR. Dedicated Processor Partitions are always allocated in whole processor increments. When the Program is running in an LPAR that is a Dedicated Processor Partition, the effective processor capacity available to the Program is the number of processors assigned to the LPAR.
+
+Shared Processor Partitions allow for processing capacity to be shared among multiple LPARS in a Shared Processing Pool and may be Capped or Uncapped. 
+
+Shared Processing Pools are shared pools of processors that can be available to all LPARs that are defined within the shared pool. The processor resources are automatically distributed between all the LPAR running in the Shared Processor Pool. The system can be configured so that the physical Shared Processor Pool is sub-divided into Multiple Shared Pools. If LPARs are running in a Shared Processor Pool, then the number of necessary entitlements for all the LPARs running in that Shared Processor Pool cannot exceed the amount of capacity in the Shared Processor Pool. If the sum of the LPARs running in the shared pool is greater than the size of the shared pool, then the necessary entitlement for all the LPARs in that Shared Processor Pool is equal to the size of the Shared Processor Pool. 
+
+In a Capped LPAR, the amount of processing capacity is limited to a specific LPAR configuration value known as Entitled Capacity. Entitled Capacity is the amount of processing capacity entitled to a Shared Processor Partition. The word "Entitled" is used because the amount of capacity defined by the Entitled Capacity is always available to the workload running in that partition. For Capped LPARs, the effective processor capacity is equal to the Entitled Capacity defined for the LPAR divided by 100. For example, a Capped Shared Processor Partition with Entitled Capacity of 300 would equal 3 processors of capacity. 
+ 
+In an Uncapped Shared Processor Partition, the capacity is limited by the number of Virtual Processors configured for that LPAR. Virtual Processors are defined as the maximum number of processors that the system can access simultaneously to provide the processing capacity of a shared processor LPAR. For Uncapped Shared Processor Partitions, the effective processor capacity is equal to the number of Virtual Processors defined for the LPAR. 
+
+Therefore, to calculate the total number of necessary entitlements needed for an entire physical server, Licensee should calculate the necessary entitlement for each LPAR in the server, including all Dedicated Processor Partitions and Shared Processor Partitions (Capped and Uncapped). 
+
+If the total number of necessary entitlements for a physical server is a fractional value, round up to the next nearest integer value. 
+
+In no case should the number of necessary entitlements exceed the number of activated processors available on the physical system. 
+
+Some physical servers can be purchased with more Built In Capacity than the number of activated processors. Some of these inactive processors can be turned on (activated) so that these processors can be used for running client workloads such as the Program, IBM AIX, and/or applications. When these inactive processors are activated, the additional capacity may require additional necessary entitlements for the Program. 
+
+Power Systems physical servers have the capability to move processor capacity, memory, and I/O between LPARs dynamically without requiring the workload running in those partitions to be interrupted. Adding or removing processor capacity to a partition could increase or decrease the amount of necessary entitlement required for the Program on that server. For example, if Licensee had the Program running in Dedicated Processor LPAR with 4 processors allocated to it, and Licensee dynamically added an additional processor to the LPAR, the necessary entitlement would increase to 5.
+
+3.0 Commercial Hosting Services
+
+Notwithstanding anything to the contrary in this Agreement, Licensee may use the Program to provide Commercial Hosting Services to its end-user customers ("End Users"), up to Licensee's Authorized Use. Commercial Hosting Services, for purposes of this Agreement, are defined as processing, storage, networks, and other fundamental computing resources, provided to single or multiple End Users. Licensee may sublicense the Program to End Users solely for the purpose of utilizing Licensee's Commercial Hosting Services. The terms of any such sublicense shall be substantially similar to those of the IBM International Program License Agreement (IPLA), including third party notices; provided that, Licensee may not grant its End Users the right to transfer, sublicense, rent or lease the Program. Furthermore, (i) each End User's license must terminate upon any termination of IBM's license to Licensee, (ii) Licensee must include IBM as a third party beneficiary of Licensee's agreement with End User, and (iii) Licensee must indemnify and hold IBM, its suppliers and distributors harmless from and against any claim arising out of End User's use of Licensee's Commercial Hosting Services.
+
+
+L/N: L-KWJB-XKEU5M
+D/N: LC27-8312-11
+P/N: L-KWJB-XKEU5M
+

@@ -1,0 +1,98 @@
+{
+ "page_title": "5765-CMT IBM Cloud Management Console Monthly Term offering 1.20",
+ "published": "12 December 2023",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5765-CMT | 1.23.00 | 2025-07-08 | 2025-07-25 |  |  |\n| 5765-CMT | 1.22.00 | 2024-10-08 | 2024-12-12 | 2025-07-25 |  |\n| 5765-CMT | 1.21.00 | 2024-05-07 | 2024-06-14 | 2024-12-12 |  |\n| 5765-CMT | 01.20.00 | 2023-10-10 | 2023-11-17 | 2024-08-24 | - |\n| 5765-CMT | 01.19.00 | 2023-04-11 | 2023-04-28 | 2024-01-12 | - |\n| 5765-CMT | 01.18.00 | 2022-10-11 | 2022-11-18 | 2024-03-15 | - |\n| 5765-CMT | 01.01.07 | 2022-05-03 | 2022-05-20 | 2024-03-15 | - |\n| 5765-CMT | 01.00.00 | 2018-08-07 | 2018-09-14 | 2024-03-15 | - |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM Cloud Management Console Monthly Term offering 1.20.00 (5765-CMT)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "Cloud Management Console for IBM Power Systems gives you a consolidated view of the capacity, inventory, patch level, and logging information of the Power Systems servers in your enterprise so you can simplify and improve their management. This offering is delivered with term licenses, which provide greater flexibility for deployment and cost control. After signing up for Cloud Management Console, clients can securely access the offering in the IBM Cloud.\n\nThe data used to provide this insight is securely transmitted and stored in the IBM Cloud using a cloud connector that is included in the Cloud Management Console Updates web page. These cloud connectors are disabled by default and must be configured with special keys to allow any data to be available for analytics in Cloud Management Console for Power Systems.\n\nCloud Management Console for Power Systems has been built with modern user interfaces that work especially well with mobile devices, tablets, and browsers. Because it is hosted in the IBM Cloud, the applications are accessible anywhere there is an internet connection. Cloud Management Console also includes convenient icons to launch popular Power software such as IBM PowerVC, IBM PowerSC, and IBM PowerHA.\n\nIBM Cloud Management Console (CMC) 1.1.7 is enhanced with:\n\n- Enablement for all Power10 systems",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "Not applicable",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "**IBM Cloud Management Console (CMC) 1.20.0**\n\nCMC 1.20 is enhanced with:\n\n- Support for Virtual Serial Number (VSN) in Enterprise Pools 2.0\n- API support to access performance monitoring data\n- Support Microsoft Edge browser\n- Scale and performance optimizations\n\n**IBM Cloud Management Console (CMC) 1.19.0**\n\n- Enhanced with additional options for core and memory usage visualization for IBM Power Private Cloud Solution with Dynamic Capacity, which was previously known as IBM Power Enterprise Pools 2.0\n- Additional data filters for the CMC to address customer requirements\n- Performance and scale optimizations\n\n**IBM Cloud Management Console (CMC) 1.18.0**\n\n- Scalability improvements\n- Infrastructure and cloud connector updates\n- Conversion from prepay to postpay for IBM Power Enterprise Pools 2.0\n- Partition-level tagging support for Red Hat OpenShift Container Platform control plane nodes for Red Hat Enterprise Linux (RHEL) CoreOS metering in Power Enterprise Pools 2.0\n\n**IBM Cloud Management Console (CMC) 1.1.7**\n\n- IBM Cloud Management Console (CMC) support for dedicated processor VMs in IBM Power Enterprise Pools 2.0.\n- IBM Power Private Cloud Solution and Enterprise Pools 2.0 supports up to 1,500 virtual machines and up to 48 systems in a pool managed by a single CMC, with up to 500 virtual machines supported per HMC.\n\nIBM Cloud Management Console (CMC) Monthly Term offering is a cloud-delivered monitoring service that connects to multiple HMCs and gives administrators an aggregate view of their entire Power infrastructure. CMC has been updated with the following enhancements:\n\n- Support for Enterprise Pools 2.0\n- Cloud host options that include North America (Dallas) and Europe (Frankfurt)\n\nCloud Management Console for Power Systems includes the following capabilities:\n\n- Inventory aggregation:\n  - Enterprise-wide views of Power servers, including OpenPOWER, HMCs, VMs, and resources associated with these components\n  - Health status and state of your Power Systems servers\n  - Hardware inventory\n  - Grouping of resources using customer-supplied tags, which simplifies various views\n- Capacity monitoring:\n  - Aggregated performance views, providing resource consumption and performance data for Power servers, VMs, and I/O components\n  - Energy monitoring\n  - User-defined thresholds and alert notifications\n- Patch level:\n  - View current code levels and available updates.\n  - Create update plans for collaboration.\n- Logging and auditing:\n  - System log aggregation across the Power Systems enterprise\n  - Log telemetry\n- Software launch capability:\n  - Convenient icons to launch popular Power System software such as PowerVC, PowerSC, and PowerHA\n  - Single consistent launch point for Power Systems management\n- Advanced customizable security features in the app portal, such as managed server blacklists and restricted resource lists for users. These features can be used to restrict what data is sent to the cloud and what data users can see.\n- This offering is sold through a monthly subscription packages on a per-socket basis:\n  - As a cloud-based offering, the Cloud Management Console for Power Systems will continually evolve to meet user requirements. App versions and functions will be released to users as part of their subscription.\n\nThese entitlements are not transferable to other servers or outside the enterprise. To activate entitlements, contact watsonpo@br.ibm.com with your server serial number, primary administrator, IBMid, email address, and preferred subdomain name.\n\nIBM Cloud Management Console (CMC) for IBM Power Systems gives clients a consolidated view of the capacity, inventory, patch level, and logging information of the Power Systems servers in their enterprise to simplify management. This offering is delivered with term licenses for greater deployment flexibility and cost control. After signing up for CMC, clients can securely access the offering in IBM Cloud. CMC has been updated with the following enhancements:\n\n- Alternative method to SOCKS proxy for connecting to CMC\n- Enterprise Pools 2.0 support for virtual persistent memory\n\nIBM Cloud Management Console (CMC) 1.17 is enhanced with:\n\n- Hybrid cloud inventory and monitoring of PowerVS VMs\n- Alerts and notifications for inventory and patch planning apps\n- Addition of an include list option for monitoring systems\n- Infrastructure and cloud connector updates\n- Support for handling different application programming interface (API) keys for IBM Cloudant\n- Chargeback (one-minute interval) and post-pay for IBM Power Private Cloud Metered Capacity\n- Accessibility compliance\n- Angular update to latest supported level for currency\n- Filebeat and logstash update for currency\n- Purge option for logging data\n- Red Hat CoreOS (OpenShift) metering",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "Any POWER8, or later, technology-based server.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "- For additional information, see the Cloud Management Console Updates web page.\n- An internet browser is required.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "The client is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communication facilities.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Security, auditability, and control",
+   "text": "Cloud Management Console for Power Systems uses the security and auditability features of the system on which the program is installed.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "71f6ef01fbef404592877a8ac98f033020ceaec97a7de1d38b2ca0eed31f8995",
+ "id": "cloud-management-console-monthly-term-offering-119",
+ "url": "https://www.ibm.com/docs/en/announcements/cloud-management-console-monthly-term-offering-119",
+ "scraped_at": "2026-11-30T17:52:39.258651",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5765-CMT"
+ ],
+ "product_key": "S5765CMT",
+ "last_updated": "2023-12-12",
+ "index_title": "5765-CMT IBM Cloud Management Console Monthly Term offering 1.19"
+}

@@ -1,0 +1,70 @@
+{
+ "page_title": "IBM Power Enterprise Pools 2.0 Metered Capacity Consumption can be included and invoiced as an element of an IBM Power Virtual Server Cloud Enterprise Savings Plan",
+ "published": "14 October 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "As enterprises move applications to the cloud they need flexibility to execute their projects at their own pace and to align their costs to the rate their migration requires, as well.\n\nIBM Power Enterprise Pools 2.0 offers Shared Utility Capacity to provide pay-per-use compute resources by the minute in an on-premises Power infrastructure. Power Virtual Server (PowerVS) provides pay-per-use capacity on Power servers in the IBM Cloud®.\n\nIBM is introducing a new hybrid billing option for clients in select countries to include any Metered Capacity consumption on-premises in a Power Enterprise Pools 2.0 as an integrated element of an IBM Power Virtual Server Cloud Enterprise Savings Plan. Charges for hours of Metered Capacity consumed can be billed monthly alongside Power Virtual Server and other IBM Cloud consumption in a single, consolidated monthly invoice from IBM Cloud and credited toward any committed spend of an associated PowerVS Cloud Enterprise Savings Plan.\n\nThis enhancement is designed to assist IT teams to more affordably and flexibly deploy AIX, IBM i and Linux applications in a hybrid Power infrastructure utilizing pay-per-use compute resources as required, on systems both on-premises and in the public cloud.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "14 November 2025.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional Availability",
+   "text": "US, Canada, and EMEA.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "IBM Power offers flexible, pay-per-use capacity that may be to deploy compute resources either on or off premises, as required, over the life of a project. IBM Power Enterprise Pools 2.0 offers Shared Utility Capacity to provide pay-per-use compute resources by the minute in an on-premises Power infrastructure consisting of Power11 and/or Power10 systems. Power Virtual Server (PowerVS) provides pay-per-use capacity on Power servers co-located with the IBM Cloud®.\n\nPower Enterprise Pools 2.0 was initially launched with support to share hardware and software resources across a collection of on-premises IBM Power systems, with prepaid access to additional, fully active compute resources by the minute that were debited as used from Capacity Credits for Power on account.\n\nIn 2022, IBM offered increased flexibility to clients to have any Metered Capacity consumption in Power Enterprise Pools 2.0 billed to a client in arrears each month, similar to Power Virtual Server (PowerVS) and other public cloud offerings.\n\nIBM is introducing a new option for clients in select countries to include any Metered Capacity consumption on-premises in Power Enterprise Pools 2.0 as a new, integrated element of a client’s IBM Power Virtual Server Cloud Enterprise Savings Plan (ESP).\n\nThis enhancement is designed to simplify and streamline the deployment pay-per-use compute resources on IBM Power technology-based systems more flexibly across an on-premises Power Enterprise Pools 2.0 infrastructure and Power Virtual Server and other IBM Cloud infrastructure.\n\nClients will be able to assign a Pool ID, accept terms and conditions for billing through IBM or an authorized IBM Business Partner, align their Pool ID to an IBM Cloud Account with an associated PowerVS Cloud ESP, then proceed to start the Power Enterprise Pool and deploy applications leveraging the pool’s Base and Metered Capacity resources.\n\nThe IBM Cloud Management Console (CMC) will continue to monitor and show the number of minutes consumed in Power Enterprise Pools 2.0 each month while having it displayed in addition to PowerVS and other IBM Cloud consumption and credited toward any committed spend in the associated Enterprise Savings Plan.\n\nMetered Capacity consumed on Power systems will be itemized and billed by the hour, tracked and aggregated alongside PowerVS and other IBM Cloud consumption, in a single, consolidated invoice.\n\nCharges for hours of Pools 2.0 Metered Capacity consumption will be credited in addition to PowerVS and other Cloud consumption toward committed spend of an associated PowerVS Cloud ESP.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "To access the IBM Publications Center Portal, go to the IBM Publications Center website.\n\nThe Publications Center is a worldwide central repository for IBM product publications and marketing material with a catalog of 70,000 items. Extensive search facilities are provided. A large number of publications are available online in various file formats, which can currently be downloaded.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical information",
+   "text": "Power Enterprise Pools 2.0 is available on the following Power11 and Power10 systems:\n\n- Power E1180 and E1080 systems in a single, high-end Power Enterprise Pool\n- Power E1150 and E1050 systems in a single, midrange Power Enterprise Pool\n- Power S1124, S1122, S1024 and S1022 systems in a single, scale-out Power Enterprise Pool\n\nPlanning information\n\nCable orders\n\nNo additional cables are required.\n\nSecurity, auditability, and control\n\nThis product uses the security and auditability features of host hardware, host software, and application software. The client is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communications facilities.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "Products - terms and conditions Warranty period\n\nNot applicable.\n\n**Terms and conditions**\n\nEach machine in the Enterprise Pool 2.0 must be covered via IBM Warranty or Maintenance support (hardware and software). Each Power11 system to be deployed in a Power Enterprise Pool must have an active Power Enterprise Pool Subscription (5765-P2E) associated with it and client has accepted terms provided by the IBM License Supplement for Power Systems – Shared Utility Capacity for Power Enterprise Pools 2.0 (Z126-8404).\n\n**Usage plan machine**\n\nNo\n\n**IBM hourly service rate classification**\n\nNot applicable.\n\nWhen a type of service involves the exchange of a machine part, the replacement may not be new, but will be in good working order.\n\nGeneral terms and conditions Field-installable features\n\nNo\n\n**Model conversions**\n\nNo\n\n**Machine installation**\n\nClient setup. Clients are responsible for installation according to the instructions IBM provides with the machine.\n\n**Graduated program license charges apply**\n\nNo\n\n**Licensed Machine Code**\n\nIBM Machine Code is licensed for use by a client on the IBM machine for which it was provided by IBM under the terms and conditions of the IBM License Agreement for Machine Code, to enable the machine to function in accordance with its specifications, and only for the capacity authorized by IBM and acquired by the client. You can obtain the agreement by contacting your IBM representative. It can also be found on the License Agreement for Machine Code and Licensed Internal Code website.\n\nAccess to Machine Code updates is conditioned on entitlement and license validation in accordance with IBM policy and practice. IBM may verify entitlement through client number, serial number, electronic restrictions, or any other means or methods employed by IBM in its discretion.\n\nIf the machine does not function as warranted and your problem can be resolved through your application of downloadable Machine Code, you are responsible for downloading and installing these designated Machine Code changes as IBM specifies. If you would prefer, you may request IBM to install downloadable Machine Code changes; however, you may be charged for that service.\n\n**Educational allowance**\n\nNot applicable.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "For additional information and current prices, contact your local IBM representative or IBM Business Partner.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms of use",
+   "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this announcement at any time without notice.\n\nThis announcement is provided for your information only. Reference to other products in this announcement does not necessarily imply those products are announced, or intend to be announced, in your country. Additional terms of use are located at\n\n- Terms of use\n\nFor the most current information regarding IBM products, consult your IBM representative or reseller, or go to the IBM worldwide contacts page.",
+   "children": []
+  }
+ ],
+ "html_sha256": "eda8db256ed2ca45a5a0cf5c21c6e7977820ee16089795f4ea0ce6d2b61b61e7",
+ "id": "AD25-0006",
+ "url": "https://www.ibm.com/docs/en/announcements/power-enterprise-pools-is-enhanced-integrate-any-metered-capacity-consumption-in-power-enterprise-pools-20-as-new-element-cloud-enterprise-savings-plan-offering-increased-flexibi",
+ "scraped_at": "2026-11-30T14:25:50.887576",
+ "index": {
+  "title": "IBM Power Enterprise Pools 2.0 Metered Capacity Consumption can be included and invoiced as an element of an IBM Power Virtual Server Cloud Enterprise Savings Plan",
+  "year": "2025",
+  "quarter": "2025-4Q",
+  "month": "October"
+ }
+}

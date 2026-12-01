@@ -1,0 +1,54 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following License Information terms and conditions in addition to the Program license terms previously agreed to by Client and IBM. If Client does not have previously agreed to license terms in effect for the Program, the International Program License Agreement (i125-3301-15) applies.
+
+Program Name (Program Number):
+IBM Db2 Mirror for i 7.4 (5770-DBM)
+IBM i Migrate While Active 7.4 (5770-DBM)
+
+In addition to the above, the following terms apply to Licensee's use of the Program.
+
+Charges 
+
+Processor Core
+Processor Core (or Processor) is a unit of measure by which the Program can be licensed. Processor Core (or Processor) is a functional unit within a computing device that interprets and executes instructions. A Processor Core consists of at least an instruction control unit and one or more arithmetic or logic units. With multi-core technology, each core is considered a Processor Core.
+
+Entitlements for the Program must be acquired for the number of processors (including any temporary processors) in a single machine used to run the Program. The number of processors used by the Program in a machine is the smaller value of either of the following methods:
+
+- The total number of activated processors in the machine, or
+- The sum of (a) and (b) as follows (any remaining fraction of a processor must be rounded up to a full processor in the final aggregation): 
+
+(a) When the Program is run in partitions with dedicated processors, the sum of the processors assigned to those partitions, and 
+(b) When the Program is run in partitions that are members of a shared processing pool the sum of the smaller of (i) or (ii) for each shared processor pool: 
+(i) the maximum capacity of the share processor pool, or
+(ii) the sum of the virtual processors of each uncapped partition plus the processors assigned in each capped partition running the Program
+
+
+Time-Limited Evaluation Use
+If Licensee has not acquired an entitlement to use the Program for productive use under the IBM International Program License Agreement (the "IPLA"), Licensee may use
+the IBM Db2 Mirror for i Program for an evaluation period of no more than 70 days, and 
+the IBM i Migrate While Active Program for an evaluation period of no more than 7 days
+for internal evaluation, testing, or demonstration purposes on a trial basis ("Evaluation"). During the term of Licensee's Evaluation, the terms of the IBM International License Agreement for Evaluation of Programs (the "Evaluation License"), a copy of which accompanies the Program, apply to Licensee's use of the Program. By using the Program for Evaluation, Licensee agrees to the terms of the Evaluation License and its associated License Information document.
+
+If Licensee elects to retain the Program after the Evaluation by obtaining valid entitlements to use the Program, Licensee must then obtain a valid License Key, and the IBM International Program License Agreement (the "IPLA") will automatically apply to Licensee's use of the Program and the Evaluation License will cease to apply. 
+
+The Evaluation License and the IPLA are not in effect concurrently; neither modifies the other, and each is independent of the other.
+
+Transfer of Program Rights and Obligations
+The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following: 
+Licensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.
+
+If the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred. 
+
+Trade-up
+If the Program is a trade-up Program (per Section 3.1.1 of the Agreement), Licensee is authorized to continue to use the previous version or release of the Program ("Previous Program") only if Licensee is an authorized user of that Previous Program, and provided Licensee (i) installs the trade-up Program on the same machine as the Previous Program, and (ii) has acquired sufficient entitlements to cover both the Previous Program and the trade-up Program.
+
+Commercial Hosting Services 
+Notwithstanding anything to the contrary in this Agreement, IBM grants Licensee the limited right to use the Programs to provide Commercial Hosting Services for its clients ("End Users"). "Commercial Hosting Services", for purposes of this Agreement, are defined as processing, storage, networks, and other fundamental computing resources, provided to single or multiple End Users, up to Licensee's Authorized Use. Licensee may allow its End Users to interact with the Programs and use their functions. Licensee may not allow the End User to read, display, copy, transfer, or transmit the actual code or documentation of any Program. Licensee is responsible for the End User's compliance with the terms of the Agreement. Licensee shall implement adequate controls on physical access, communications, and software access to prevent the End User from reading, displaying, copying or transmitting the actual code or documentation of the Programs. Licensee shall notify the End User that at no time is any right to the Program under the license agreement between IBM and Licensee transferred to the End User. Licensee shall also notify End User that: a. "SUBJECT TO ANY STATUTORY WARRANTIES WHICH CAN NOT BE EXCLUDED, IBM MAKES NO WARRANTIES OR CONDITIONS, EITHER EXPRESS OR IMPLIED, WITH RESPECT TO THE USE OF THE PROGRAM, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES OR CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT"; and b. IBM is not liable for any lost profits, lost savings, or any incidental or other economic consequential damages resulting from the End User's use of the Program, even if Licensee or IBM have been advised of the possibility of such damages. Except as expressly stated herein, Licensee is not otherwise authorized to use the Program to provide commercial IT services to any third party. Licensee is not authorized to timeshare, rent, lease or sublicense the Program. Additional rights may be available to Licensee subject to the payment of additional fees and/or under different or supplementary terms. IBM reserves the right to determine whether to make such additional rights available to Licensee.
+
+
+
+L/N: L-CFER-ZJJ642
+D/N: L-CFER-ZJJ642
+P/N: L-CFER-ZJJ642
+

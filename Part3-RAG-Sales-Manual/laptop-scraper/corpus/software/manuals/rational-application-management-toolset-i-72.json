@@ -1,0 +1,123 @@
+{
+ "page_title": "5770-AMT IBM Rational Application Management Toolset for i 7.2",
+ "published": "27 September 2022",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5770-AMT | 07.02.00 | 2014-04-28 | 2014-05-02 | 2022-12-23 | 2023-09-30 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM Rational Application Management Toolset for i 7.2 (5770-AMT)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "Rational Application Management Toolset for i provides IBM i system administrators and other advanced users with a light-weight set of tools for the common tasks of working with library file system objects and scripting with Command Language (CL). To meet a common need of IBM i system administrators and advanced users, this offering features simple, per-processor licensing at an affordable price.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "See the Description section.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "Functionally, Application Management Toolset for i is a subset of the venerable Application Development Toolset (ADTS) which is sold as part of WebSphere Development Studio for i 6.1 or as part of Rational Development Studio for i 7.1 and 7.2. Two of the key components of ADTS are Programming Development Manager (commonly known as PDM) and Source Entry Utility (commonly known as SEU). Application Management Toolset for i includes these two components, in modified form. Specifically:\n\nThe version of SEU, that is included in Application Management Toolset for i, only supports editing of CL source. It does not support editing of source members written in other languages such as RPG, COBOL, C, C++ or DDS. Like SEU, this editor provides language- sensitive features such as syntax checking and prompting for CL source members.\n\n- Application Management Toolset for i supports the operating system member types: CL, CLLE, CLP, TXT, and CMD in the EDTCLU (same as STRSEU) command.\n- Application Management Toolset for i does not support the following member types in the EDTCLU command:\n  - Operating system types: BAS, BASP, BND, C, CBLLE, CBL, CICSCBLLE, CICSCBL, CICSSQLCBL, CICSC, CICSMAP, CLD, CPP, DFU, DSPF, FTN, ICFF, LF, MENU, MNU, MNUCMD, MNUDDS, PAS, PF, PL1, PNLGRP, PRTF, QRY, REXX, RMC, RPG, RPGLE, RPT, SPADCT, SQLC, SQLCLE, SQLCBL, SQLCBLLE, SQLFTN, SQLPLI, SQLRPG, SQLRPGLE, SRT, TBL\n  - System/38 types: BAS38, BASP38, BSCF38, CBL38, CL38, CLP38, CMD38, CMNF38, DFU38, DSPF38, LF38, MXDF38, PF38, PLI38, PRTF38, QRY38, RPG38, RPT38, SRT38, TXT38\n  - System/36 types: ARS36, ASM36, BAS36, BASP36, BGC36, BGD36, BGF36, CBL36, DFU36, DSPF36, DTA36, FOR36, MNU36, MSGF36, PHL36, OCL36, RPG36, RPT36, SRT36, TXT36, UNS36, WSU36\n\nThe version of PDM that is included in Application Management Toolset for i can be used to browse, move, filter and otherwise manipulate objects of any type, but it only enables software development options (such as Edit and Compile) for CL objects.\n\n- Application Management Toolset for i supports the following functions from PDM:\n  - All the menu functions of STRPDM (new command STRAMT)\n  - All the functions of WRKLIBPDM (new command WRKLIBAMT)\n  - All the functions of WRKOBJPDM (new command WRKOBJAMT) including FNDSTRPDM (new command FNDSTRAMT) with the exception of:\n    - No option 18 to call DFU\n    - No option 34 to call ISDB\n    - No option 54 to call CMPPFM\n  - All the functions of WRKMBRPDM (new command WRKMBRAMT) including FNDSTRPDM (new command FNDSTRAMT) with the following exceptions:\n    - Option 2 (Edit) uses new command EDTCLU which will only support the member types that are listed above\n    - No option 17 to call SDA\n    - No option 19 to call RLU\n    - No option 54 to call CMPPFM\n    - No option 55 to call MRGSRC\n\nNone of the other components from ADTS are included with Rational Application Management Toolset for i. The excluded components are:\n\n- Screen Design Aid (SDA)\n- Report Layout Utility (RLU)\n- Date File Utility (DFU)\n- File Compare and Merge Utility (FCMU)\n- Interactive Source Debugger (ISDB)\n- Advance Printer Function (APF)\n- Character Generator Utility (CGU)\n- Application Development ToolSet Client Server (ADTS CS)\n\nThe other key difference between Rational Application Management Toolset for i and ADTS is the way they are licensed and priced.\n\n- ADTS, as a part of WebSphere Development Studio for i or Rational Development Studio for i, is licensed per user (a license must be purchased for every individual who might browse the file system with PDM, edit a program with SEU, or compile a program with one of the heritage or ILE compilers). The price per user license remains the same regardless of the type or software tier of the machine on which it is used.\n- Application Management Toolset for i is licensed per processor, for unlimited use on that processor by any number of persons. The license is priced according to the software tier of the machine on which Application Management Toolset for i is used.\n\nLike WebSphere Development Studio for i and Rational Development Studio for i, ongoing maintenance and support costs for Application Management Toolset for i are included in the IBM i system Software Maintenance agreement (SWMA).\n\nApplication Management Toolset for i 7.2 is delivered as continuance of support, as the capabilities of ADTS. ADTS is stabilized as of Version 6.1. Therefore the capabilities of AMTS are stabilized as of Version 6.1.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Accessibility by people with disabilities",
+     "text": "A US Section 508 Voluntary Product Accessibility Template (VPAT) containing details on accessibility compliance can be requested at\n\n- http://www.ibm.com/able/product_accessibility/index.html",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Section 508 of the US Rehabilitation Act",
+     "text": "Rational Application Management Toolset for i 7.2 is capable as of May 2, 2014, when used in accordance with associated IBM documentation, of satisfying the applicable requirements of Section 508 of the Rehabilitation Act, provided that any assistive technology used with the product properly interoperates with it. A US Section 508 Voluntary Product Accessibility Template (VPAT) can be requested on the following website\n\n- http://w3-03.ibm.com/able/index.html",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "IBM Rational Application Management Toolset for i 7.2 supports all the hardware models that support IBM i 6.1, 7.1, and 7.2.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "IBM Rational Application Management Toolset for i 7.2 supports IBM i 7.2 operating systems.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "The customer is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communication facilities.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Limitations",
+     "text": "For additional information, see the license information document that is available on the IBM Software License Agreement website at\n\n- http://www.ibm.com/software/sla/sladb.nsf",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "No publications are shipped with this program.\n\nThe IBM Publications Center portal is located at\n\n- http://www.ibm.com/shop/publications/order\n\nThe Publications Center is a worldwide central repository for IBM product publications and marketing material with a catalog of 70,000 items. Extensive search facilities are provided. Payment options for orders are via credit card (in the US) or customer number for 20 countries. A large number of publications are available online in various file formats, and they can all be downloaded by all countries, free of charge.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Security, auditability, and control",
+   "text": "IBM Rational Application Management Toolset for i uses the security and auditability features of the IBM i operating system.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "a999a8ab794898240073d9b37c39b7864740c2efeb3b439904e477eca1ff08a2",
+ "id": "rational-application-management-toolset-i-72",
+ "url": "https://www.ibm.com/docs/en/announcements/rational-application-management-toolset-i-72",
+ "scraped_at": "2026-11-30T17:55:29.164806",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5770-AMT"
+ ],
+ "product_key": "S5770AMT",
+ "last_updated": "2022-09-27",
+ "index_title": "5770-AMT IBM Rational Application Management Toolset for i 7.2"
+}

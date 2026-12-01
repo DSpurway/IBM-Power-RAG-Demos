@@ -1,0 +1,65 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following terms and conditions in addition to those of the IBM International Program License Agreement (IBM form number Z125-3301-14).
+
+Program Name: IBM i5/OS (CBU Amendment)
+Program Number: 5722-SS1
+
+Program Name: IBM i (CBU Amendment)
+Program Number: 5761-SS1
+
+Program Name: IBM i (CBU Amendment)
+Program Number: 5770-SS1
+
+As described in the International Program License Agreement ("IPLA") and this License Information, IBM grants Licensee a limited right to use the Program. This right is limited to the level of Authorized Use, such as a Processor Value Unit ("PVU"), a Value Unit ("VU"), or other specified level of use, paid for by Licensee as evidenced in the Proof of Entitlement. Licensee's use may also be limited to a specified machine, or only as a Supporting Program, or subject to other restrictions. As Licensee has not paid for all of the economic value of the Program, no other use is permitted without the payment of additional fees. In addition, as stated in the IPLA, Licensee is not authorized to use the Program to provide commercial IT services to any third party, to provide commercial hosting or timesharing, or to sublicense, rent, or lease the Program unless expressly provided for in the applicable agreements under which Licensee obtains authorizations to use the Program. Additional rights may be available to Licensee subject to the payment of additional fees or under different or supplementary terms. IBM reserves the right to determine whether to make such additional rights available to Licensee.
+
+Program's specifications can be found in the collective Description and Technical Information sections of the Program's Announcement Letters.
+
+Program-unique Terms
+
+Amendment to the V5R3 and Later License Information Document for 5770-SS1, 5761-SS1, and 5722-SS1.
+
+"IBM i" refers to the IBM i, i5/OS, and OS/400 operating systems.
+ 
+The following terms apply to Licensee's purchase of a Power Systems Capacity Back-up ("CBU") for IBM i Machine running V5R3 or later IBM i (5770-SS1, 5761-SS1, and 5722-SS1). The following terms amend the "Transfer of Program Rights and Obligations" terms section in the corresponding IBM i (5770-SS1, 5761-SS1, and 5722-SS1) License Information document.
+
+1. Registration Requirements
+
+Licensee's purchase of a CBU Machine requires Licensee to identify the Primary Machine that will be paired with the corresponding CBU Machine. A "Primary Machine" is defined as the Power Systems Machine on which the production applications normally run. The corresponding CBU Machine is the backup machine that is paired with the Primary Machine. Both the Primary Machine and corresponding CBU Machine must be in a configuration within Licensee's Enterprise where the CBU Machine can assume some or all production from the Primary Machine. Licensee specifies the paired machines by entering serial number information regarding both the Primary Machine and the corresponding CBU Machine into the IBM CBU web site (www.ibm.com/systems/power/hardware/cbu). CBU designation may only be attained at the time of purchase from IBM or from an IBM reseller and must be either a new machine or a machine-type-model upgrade. Temporary keys will be issued for the CBU Machine for keyed IBM i Licensed Program Products (but not for IBM i). 
+
+The Primary Machine must be equal to or larger in processor group size than the corresponding CBU Machine. The Primary Machine and CBU Machine must also be eligible to be registered as defined on the IBM i CBU registration web site (refer to http://www.ibm.com/systems/power/hardware/cbu/register.html). A CBU Machine must continuously be paired with a Primary Machine. Base IBM i User entitlements, base IBM i processor entitlements or base enterprise enablement, included at no additional charge with Licensee's purchase of a Machine, may not be moved to another Machine. Optional IBM i User entitlement, optional IBM i processor entitlements or optional enterprise enablement, purchased for an additional charge, may be temporarily moved from a Primary Machine to its corresponding CBU Machine (at which time the "Out of Compliance" IBM i error message may be ignored) and may subsequently be moved back to the Primary Machine. 
+
+2. IBM i and 5250 Enterprise Enablement Requirements
+
+Licensee is required to obtain IBM i entitlements for all processors and users running production workload on the Primary Machine and CBU Machine. For example, a High Availability/Disaster Recovery ("HA/DR") solution, which is running replication services on the CBU Machine, is considered production workload, and therefore, IBM i entitlements must be acquired sufficient to license all processors utilized by this production workload. For IBM i processor entitlements, a minimum of one entitlement (base or optional) is required on each of the Primary Machine and CBU Machine at all times, including during the temporary move period. For Machines on which Licensee has acquired IBM i User entitlements, the minimum quantity of IBM i User entitlements for each Machine is required on each of the Primary Machine and CBU Machine at all times, including during the temporary move period. Optional IBM i User entitlements, optional IBM i processor entitlements or optional enterprise enablement initially acquired on the corresponding CBU Machine are not eligible to be temporarily moved to another Machine under this CBU offering. 
+
+In addition, if Licensee will use 5250 enterprise enablement (also called "5250 OLTP") on the CBU Machine, a minimum of one 5250 enterprise enablement entitlement is required on each CBU Machine.
+
+Any move of an optional IBM i User entitlement, optional IBM i processor entitlement, optional enterprise enablement, or 5250 enterprise enablement from a Primary Machine to a corresponding CBU Machine terminates Licensee's authorization to use that entitlement on the Primary Machine while it is being used on the CBU machine.
+
+Entitlements acquired for IBM i for the CBU Machine may not be temporarily moved to a Primary Machine. 
+
+For options regarding permanent IBM i entitlement transfer from or to Licensee's Machines, contact IBM or an authorized IBM reseller. 
+
+3. Additional Configurations
+
+In addition to the configuration where one Primary Machine is paired with one CBU Machine, the following are valid configurations:
+
+a) Licensee may have more than one CBU Machine registered to a Primary Machine. Each Primary Machine and CBU Machine pairing must meet the IBM i entitlement and 5250 enterprise enablement requirements as specified above. In addition, for configurations with more than one CBU, access to Primary Machine and CBU Machine partitions must be physically restricted to the licensed partitions by one of two methods: a) IBM PowerHA for i clustering implementation, or b) the Primary Machine and CBU Machine partitions must be capped to contain only the number of licensed processors before and after the role swap operation. 
+b) Licensee may have more than one Primary Machine registered to a CBU Machine provided that each Primary Machine has a dedicated corresponding virtual CBU logical partition ("Virtual CBU Partition"). Each Primary Machine and Virtual CBU Partition pairing must meet the IBM i entitlement and 5250 enterprise enablement requirements as specified above. 
+c) If Licensee provides computing environments (such as hosting workloads) on an ongoing basis for Licensee's end users in a partition ("End User Partition") on the Primary Machine, Licensee's End User Partition on the Primary Machine must have a dedicated corresponding Virtual CBU Partition. Each End User Partition on the Primary Machine and the Virtual CBU Partition pairing must meet the IBM i entitlement and 5250 enterprise enablement requirements as specified above. An End User Partition on the Primary Machine may only host a single end user of Licensee in order to have a corresponding Virtual CBU Partition. The End User Partition and the Virtual CBU Partition must be a minimum size of one processor. 
+
+For all configurations, the Primary Machines and CBU Machines must be within Licensee's Enterprise. 
+
+4. Primary and/or CBU Machine Sale, Discontinuation, Transfer
+
+If the Primary Machine or the corresponding CBU Machine is sold or discontinued from use, then any IBM i entitlements and 5250 enterprise enablements that were temporarily moved from the Primary Machine must be removed from the CBU Machine. If the corresponding CBU Machine is sold or transferred to another party, the machine is no longer registered and cannot be designated as a CBU Machine. Licensee must send an email to the IBM Key Center (wwswkeys@dk.ibm.com) to deactivate the temporary keys that were obtained for the CBU Machine before transferring the machine. If the Primary Machine is sold or discontinued from use, the remaining CBU Machine may be paired with a new Primary Machine using the CBU registration process at the IBM CBU web site (www.ibm.com/systems/power/hardware/cbu). 
+
+5. Compliance Verification
+
+In addition the terms of the International Program License Agreement Part 1- General Terms; Section 11. Compliance Verification of this Agreement, the following terms apply. Licensee agrees to activate the Electronic Service Agent function of IBM i on each CBU Machine and on each logical partition ("LPAR") of the CBU Machine. Electronic Service Agent reports are sent to IBM with data specified at http://www.ibm.com/systems/power/hardware/cbu/. If Licensee's corporate policy does not allow transmission of data to IBM, Licensee agrees to provide usage data to IBM upon IBM's request in a manner specified at http://www.ibm.com/systems/power/hardware/cbu/. 
+
+
+L/N:  L-LHIH-9AUQ23
+D/N:  L-LHIH-9AUQ23
+P/N:  L-LHIH-9AUQ23 

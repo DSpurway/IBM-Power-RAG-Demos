@@ -1,0 +1,52 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following License Information terms and conditions in addition to the Program license terms previously agreed to by Client and IBM. If Client does not have previously agreed to license terms in effect for the Program, the International Program License Agreement (i125-3301-15) applies.
+
+Program Name (Program Number):
+IBM VM Recovery Manager HA for Power Systems 1.10.0 (5765-VRM)
+IBM VM Recovery Manager HA for Power Systems - Subscription (5765-RH2)
+
+The following standard terms apply to Licensee's use of the Program.
+
+Modifiable Third Party Code
+
+To the extent, if any, in the NOTICES file IBM identifies third party code as "Modifiable Third Party Code," IBM authorizes Licensee to 1) modify the Modifiable Third Party Code and 2) reverse engineer the Program modules that directly interface with the Modifiable Third Party Code provided that it is only for the purpose of debugging Licensee's modifications to such third party code. IBM's service and support obligations, if any, apply only to the unmodified Program.
+
+Source Components and Sample Materials
+
+The Program includes components in source code form ("Source Components"), or other materials identified as Sample Materials or both. Licensee may copy and modify Source Components and Sample Materials for internal use only within the limits of the license rights under this Agreement; provided, however, that Licensee may not alter or delete any copyright information or notices contained in the Source Components or Sample Materials. IBM provides the Source Components and Sample Materials without obligation of support and "AS IS", WITH NO WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING THE WARRANTY OF TITLE, NON-INFRINGEMENT OR NON-INTERFERENCE AND THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
+
+The following units of measure may apply to Licensee's use of the Program.
+
+Processor Core
+
+Processor Core (or Processor) is a unit of measure by which the Program can be licensed. Processor Core (or Processor) is a functional unit within a computing device that interprets and executes instructions. A Processor Core consists of at least an instruction control unit and one or more arithmetic or logic units. With multi-core technology, each core is considered a Processor Core. Entitlements must be acquired for all activated Processor Cores available for use on the server.
+
+Instead of the entitlements required for the Program directly, Licensee must obtain entitlements for this Program sufficient to cover the Processor Cores managed by Program.
+
+In addition to the above, the following terms apply to Licensee's use of the Program.
+
+1. Transfer of Program Rights and Obligations
+
+The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following: 
+Licensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.
+
+If the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred.
+
+2. Commercial Hosting Services 
+
+Notwithstanding anything to the contrary in this Agreement, IBM grants Licensee the limited right to use the Programs to provide Commercial Hosting Services for its clients ("End Users"). "Commercial Hosting Services", for purposes of this Agreement, are defined as processing, storage, networks, and other fundamental computing resources, provided to single or multiple End Users, up to Licensee's Authorized Use. 
+
+Licensee may allow its End Users to interact with the Programs and use their functions. Licensee may not allow the End User to read, display, copy, transfer, or transmit the actual code or documentation of any Program. Licensee is responsible for the End User's compliance with the terms of the Agreement. Licensee shall implement adequate controls on physical access, communications, and software access to prevent the End User from reading, displaying, copying or transmitting the actual code or documentation of the Programs. Licensee shall notify the End User that at no time is the license to the Program transferred to the End User. Licensee shall also notify End User that:
+
+a. "SUBJECT TO ANY STATUTORY WARRANTIES WHICH CAN NOT BE EXCLUDED, IBM MAKES NO WARRANTIES OR CONDITIONS, EITHER EXPRESS OR IMPLIED, WITH RESPECT TO THE USE OF THE PROGRAM, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES OR CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT"; and 
+
+b. IBM is not liable for any lost profits, lost savings, or any incidental or other economic consequential damages resulting from the End User's use of the Program, even if Licensee or IBM have been advised of the possibility of such damages.
+
+Except as expressly stated herein, Licensee is not otherwise authorized to use the Program to provide commercial IT services to any third party. Licensee is not authorized to timeshare, rent, lease or sublicense the Program. Additional rights may be available to Licensee subject to the payment of additional fees or under different or supplementary terms. IBM reserves the right to determine whether to make such additional rights available to Licensee.
+
+
+L/N: L-UCCT-C8577N
+D/N: LC27-8330-07
+P/N: L-UCCT-C8577N
+

@@ -1,0 +1,22 @@
+{
+ "page_title": "Statement of Direction: IBM Offers Serial Number-Preserving Upgrade from E1050 to E1150",
+ "published": "7 October 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Statement of direction",
+   "text": "IBM intends to offer model upgrades from Power E1050 to E1150 systems, allowing customers to migrate to the latest Power11 technology while retaining their existing serial numbers (serial number preserving upgrades). The key objectives of this intended model upgrade path are to provide a seamless upgrade experience, enable customers to retain their existing serial number, and offer flexible options to move to Power11 technology at reduced cost.\n\nIBM intends to offer two upgrade options for this upgrade path: an in-place upgrade, which would offer the most savings but requires downtime, and a side-by-side upgrade, which would eliminate downtime but would require investment in a fully functioning system to migrate without downtime. Additionally, it is intended that customers would be able to: retain select memory (including support of DDR4 DIMMs) and IO features from their existing E1050 system, receive conversion credits for activations, and maintain some existing software and services entitlements.\n\nThe intended Power E1050 to E1150 system model upgrade path is expected to be available in the near future, with specific timing and details to be announced separately.\n\nDisclaimer: Statements by IBM regarding its plans, directions, and intent are subject to change or withdrawal without notice at the sole discretion of IBM. Information regarding potential future products is intended to outline general product direction and should not be relied on in making a purchasing decision. The information mentioned regarding potential future products is not a commitment, promise, or legal obligation to deliver any material, code, or functionality. Information about potential future products may not be incorporated into any contract. The development, release, and timing of any future features or functionality described for IBM products remain at the sole discretion of IBM.\n\nHealthcare Solution Edition for E1180\n\nThe following is a newly announced conversion for 9080-HEX to 9080-HEU Healthcare Solution Edition:\n\n| From machine type | From model | From feature | Description | To machine type | To model | To feature | Description |\n|---|---|---|---|---|---|---|---|\n| 9080 | HEX | EPDZ | 1 core Base Processor Activation (PEP 2.0 Healthcare) for #EDP4 - any O/S | 9080 | HEU | ELCS | 1 core Processor activation for HEU (Healthcare) |",
+   "children": []
+  }
+ ],
+ "html_sha256": "f9b52a2f3505d06f893729d0416aa790a1b679c2e985637509fa0db7ca6f84a7",
+ "id": "AD25-1583",
+ "url": "https://www.ibm.com/docs/en/announcements/sod-offers-serial-number-preserving-upgrade-from-e1050-e1150",
+ "scraped_at": "2026-11-30T14:29:36.490267",
+ "index": {
+  "title": "Statement of Direction: IBM Offers Serial Number-Preserving Upgrade from E1050 to E1150",
+  "year": "2025",
+  "quarter": "2025-4Q",
+  "month": "October"
+ }
+}

@@ -374,3 +374,108 @@ Scores (right chunk reached the LLM): current 2/6; pool of 30 3/6; union of pool
 - LPAR redeploy loop used: `lpar.py put` (app.py, sources.json, chunk_tree.py) then `~/rebuild-up.sh`. A copy of `rebuild-up.sh` was also placed in `~` on the LPAR.
 - **Announcement letters:** see `ANNOUNCEMENTS_AND_LICENCES_PLAN.md` (decisions, status, next steps). Scrape of the 124 letters running on the laptop (`scrape_announcements.py --new`); nothing from letters is ingested yet.
 - Note: `laptop-scraper/chunk_tree.py` and `rag-backend/chunk_tree.py` are two different implementations of the same chunker; keep fixes in step.
+
+## UPDATE 2026-11-30 (afternoon) - hardware letters INGESTED; feature-code lookup uses letters (DEPLOYED); software catalogue + default terms built
+
+Detail and decisions are in `ANNOUNCEMENTS_AND_LICENCES_PLAN.md` ("Progress 2026-11-30 (afternoon)", "Licence decisions 2026-11-30"). Summary:
+
+- **Letters:** all 124 scraped. `laptop-scraper/ingest_announcements.py` pushed the 54 hardware letters (4,920 chunks) to the LPAR family indexes (ledger `corpus/announcements/_ingested.json`); 70 software/services letters are skipped until the per-Product-ID slicer exists. `announcement_letter.py` 1.1.0 adds "Applies to: S1124 (9824-42A)" to each chunk.
+- **Backend (`app.py`, DEPLOYED via `lpar.py put` + `rebuild-up.sh`):** the feature-code direct lookup also pulls up to 3 `doc_type=announcement` chunks naming the code. Tested: ECT9 on the E1180 -> withdrawn effective 27 Nov 2026 per AD26-1150. Known gap: "which feature codes are being withdrawn from the S1124 ..." is classified as a lifecycle `table_lookup` and never reaches the letters.
+- **Software catalogue** (`laptop-scraper/build_software_catalogue.py` -> `corpus/software/software_programs.json`): 86 Program Numbers with a licence file (61 licences), names from the IBM Terms site; duration SKUs 5771-5777 attached to base 5765/5639 programs as `variants` (59 on 11 programs); 272 numbers without a licence (support/billing, out of scope). Users type a product name; if several Program Numbers match, ask them to pick from the full names (like the MTM clarification).
+- **Default terms** (`laptop-scraper/fetch_default_terms.py`, `corpus/software/default_terms/` + `default_terms.json`): Z126-6556 Product Attachment for Programs and the IPLA i125-3301 stored as PDF + text. Fallback chain for a licence clause: the Program's own licence file -> Z126-6556 -> IPLA; the answer names the document.
+- NOT committed to git: everything above (and the earlier `chunk_tree.py` fixes). The LPAR password is NOT stored anywhere (env var `SPW`, ask the user).
+
+### Starting a new task
+> Pick up `Part3-RAG-Sales-Manual/CHECKPOINT_OLLAMA_RHEL.md` (last UPDATE 2026-11-30 afternoon) and `ANNOUNCEMENTS_AND_LICENCES_PLAN.md`. Next, in order: (1) per-Product-ID slicer in `announcement_letter.py` for the 70 software letters, using `corpus/software/software_programs.json`, then ingest them; or fetch the 86 licence texts (`getLicenseDocument`) for the licence index; ask which first. (2) classifier tweak so withdrawal / "what changed" questions reach the letters. (3) backend lookup that maps a typed product name to Program Numbers and asks the user to pick. (4) daily scan for new letters. (5) commit and sync to GitHub. Use Python 3.10 (`py -3.10`), PowerShell (no heredocs, no `&&`), and write multi-line Python to a temp .py file.
+
+## UPDATE 2026-11-30 (evening) - software letters INGESTED per Product ID (361 collections)
+
+Detail in `ANNOUNCEMENTS_AND_LICENCES_PLAN.md` ("Progress 2026-11-30 (evening)"). Summary:
+
+- `announcement_letter.py` 1.2.0 slices a letter with no Sales Manual family per Product ID (`chunk_letter(letter, pid=...)`) into collection `rag_software_<pid>` (for example `rag_software_5765_j20`); `ingest_announcements.py` posts them with `collection_name`. Preview: `py -3.10 announcement_letter.py AD26-0420 --software 5765-J20`.
+- INGESTED on the LPAR: 52 software letters, 6,937 chunks, 361 collections (ledger: 106 letters = 54 hardware + 52 software). 18 letters have neither a family nor a Product ID (services, Power Virtual Server/Subscription, price action, console kits, SoDs) and are not ingested.
+- Nothing queries `rag_software_*` yet: the next backend step is product name -> Program Numbers -> user picks -> search that collection.
+- NOT committed to git: everything above.
+
+### Starting a new task
+> Pick up `Part3-RAG-Sales-Manual/CHECKPOINT_OLLAMA_RHEL.md` (last UPDATE 2026-11-30 evening) and `ANNOUNCEMENTS_AND_LICENCES_PLAN.md` ("Next steps (updated 2026-11-30 evening)"). Next, in order: (1) backend lookup that maps a typed product name to Program Numbers, asks the user to pick, then searches that PID's `rag_software_*` collection; (2) classifier tweak so withdrawal / "what changed" questions reach the letters; (3) decide on the 18 letters without a Product ID; (4) daily scan for new letters; (5) licences (Workstream B); (6) commit and sync to GitHub. Use Python 3.10 (`py -3.10`), PowerShell (no heredocs, no `&&`), and write multi-line Python to a temp .py file. The LPAR password is not stored (ask the user).
+
+## UPDATE 2026-11-30 (late) - software Sales Manuals scraped (49), version-aware licence design agreed
+
+Detail in `ANNOUNCEMENTS_AND_LICENCES_PLAN.md` ("Progress 2026-11-30 (late)"). Summary:
+
+- `laptop-scraper/scrape_software_manuals.py` looks up each Program Number with the IBM Docs search API (called via `fetch()` inside a Selenium page; plain HTTP gets 403) and scrapes the manual. 87 of 417 Program Numbers have a manual, 49 distinct manuals in `corpus/software/manuals/`; 29 of 30 licensed programs without one genuinely have none. Each has a life cycle table (Announced / Available / Marketing Withdrawn / Service Discontinued per VRM).
+- Terms lists every IBM i release licence as "active" (71 for 5770-SS1), so "active" is not "supported"; the life cycle table and later letters decide what is current. Decisions: keep active licences only; IBM i options stay separate entries.
+- NOT built yet: software manual chunker + ingest into `rag_software_<pid>`, version-aware licence catalogue, backend product-name lookup. NOT committed to git.
+
+### Starting a new task
+> Pick up `Part3-RAG-Sales-Manual/CHECKPOINT_OLLAMA_RHEL.md` (last UPDATE 2026-11-30 late) and `ANNOUNCEMENTS_AND_LICENCES_PLAN.md` ("Progress 2026-11-30 (late)"). Next, in order: (1) chunker for the 49 software Sales Manuals into `rag_software_<pid>` and ingest; (2) version-aware licence catalogue (all active licences per Program Number, release + option parsed from the short name, status per release from the life cycle table and letters); (3) backend product-name -> Program Number lookup with a pick list; (4) classifier tweak for withdrawal questions; (5) decide on the 18 letters without a Product ID; (6) commit and sync to GitHub. Use Python 3.10 (`py -3.10`), PowerShell (no heredocs, no `&&`), and write multi-line Python to a .py file in the workspace. The LPAR password is not stored (ask the user).
+
+## UPDATE 2026-12-01 - Software Sales Manual chunker and ingest (DONE, NOT yet committed)
+
+- **`laptop-scraper/chunk_software_manual.py`** (new, v1.0.0): section-aware chunker for the 49 scraped software Sales Manuals. Produces `lifecycle_table` and `content_section` chunks (no feature codes). Per-PID display name from `software_programs.json` catalogue (`name` field first, then `shortname`, then "Program number" section bullet, then bare PID). Every chunk has `doc_type=software_sales_manual`, `product_id`, `product_name`, `applies_to` prefix. Invalid PIDs (e.g. `N/A-` scraped by mistake) are filtered out.
+- **`laptop-scraper/ingest_software_manuals.py`** (new): one POST per (manual urlKey, PID) to `/api/ingest-chunks` with `collection_name=rag_software_<pid>`. Ledger `corpus/software/_ingested_manuals.json`; `--force` re-ingests; `--pids` filters. `--dry-run` verified first (129 manual/PID pairs, 0 `N/A-`), then live run: **129 pairs ingested, 0 failed**. PID collections now on the LPAR: 129 `rag_software_*` indexes (in addition to the 361 from announcement letters and 29 hardware family indexes).
+- **Note:** `5770-SS1` (IBM i OS) now has chunks from both the i-operating-system-75 manual AND the afp-font-collection-i-31 manual (both cover it). That is correct — both are real content.
+- Temp test scripts written inside the workspace (`laptop-scraper/`) and deleted after use (not in `%TEMP%`).
+- NOT committed to git yet.
+
+### Next steps (in order)
+1. Backend: product-name → Program Number lookup with pick list (map typed "PowerHA", "BRMS", etc. to Programme Numbers, ask user to pick if multiple match, then search `rag_software_<pid>`).
+2. Classifier: route "withdrawn / announced / what changed" and software version questions to RAG (not `table_lookup`).
+3. Decide on 18 letters with neither a family nor a Product ID.
+4. Version-aware licence catalogue and transfer-clause lookup (Workstream B).
+5. Daily scan for new announcement letters on the LPAR timer.
+6. Commit and sync to GitHub.
+7. Feedback channel (Slack webhook + `/api/feedback`) and usage metrics (`GET /api/metrics`).
+
+### Starting a new task
+> Continue the IBM Power Sales Manual Assistant. Read `Part3-RAG-Sales-Manual/CHECKPOINT_OLLAMA_RHEL.md` (last UPDATE 2026-12-01) and `ANNOUNCEMENTS_AND_LICENCES_PLAN.md`. Software Sales Manual chunks are ingested (129 PID collections). Next: (1) backend product-name → Program Number lookup with pick list so users can ask about IBM i, AIX, PowerHA etc. from the UI; (2) classifier tweak for withdrawal questions; (3) licence workstream B. Write multi-line Python to .py files in the workspace (not %TEMP%). LPAR password not stored; ask the user (env var `SPW`, helper `.lpar/lpar.py`).
+
+## UPDATE 2026-12-01 (later) - software product-name lookup + pick list (DEPLOYED, NOT committed)
+
+- **Backend:** `rag-backend/software_product_lookup.py` (+ wiring in `app.py` `/api/generate`, software path before the hardware path). A typed Program Number goes straight to `rag_software_<pid>`; a software question with a product name (`is_software_query`, needs a software signal and no hardware token) is matched against `software_programs.json` + `software_manuals_index.json`; one match answers, several return `pid_clarification_needed` (max 10 options) and the UI re-sends the question with `product_id`.
+- **Matching fixes made this session:** question/lifecycle words are ignored; version numbers (7.3) add to the score; only the best-scoring names are kept; nameless Program Numbers are dropped from the pick list; `BRMS` expands to its full name; a bare "IBM i" means 5770-SS1.
+- **UI:** `responseMapper.js` maps `pid_clarification_needed` -> `product_id` (test added; 9 UI tests, lint clean, build done). Not checked in a browser; the clarification block is generic and was already used for the other three clarification types.
+- **REMOVED (important):** the uncommitted `announcement_rag` query type in `query_classifier.py` and its block in `app.py`. It searched `rag_power_announcements` (dropped from the design, does not exist on the LPAR) and its patterns ("is ... withdrawn", "what is announced for") would have taken hardware questions such as "Is feature code ECT9 withdrawn on the E1180?" away from the working path. `query_classifier.py` is back to HEAD. Letters are reached through the family indexes (hardware) and `rag_software_<pid>` (software).
+- **Tests:** backend 42 unit tests + `test_software_product_lookup.py` pass; UI 9 pass.
+- **Deployed on the LPAR** with the git-ignored helpers `.lpar/deploy_sw.py` (uploads backend files + `build/`) and `.lpar/rebuild-all.sh` (build be + ui, `up`). Live check `.lpar/ask_sw.py`: PowerHA -> 7-option pick list -> answer from `rag_software_5765_h37` (46 s); "life cycle of 5770-SS1" 61 s; "IBM i 7.4 withdrawn" -> 5770-SS1, "30 April 2026" (15 s); ECT9 on E1180 still answers from AD26-1150; E980 withdrawal still the 0.2 s table lookup; E980 AIX levels unchanged.
+- **Observed, not fixed:** software answers are slow (LLM decode of 5 chunks, up to 60 s; a lifecycle table could be answered without the LLM like the hardware ones). The model sometimes mangles names ("IBM i1"). The pick list for PowerHA mixes AIX and IBM i editions (that is what the catalogue has). The software path ignores the question's `search_query` rewrite and scope logic that the hardware path uses.
+
+## UPDATE 2026-12-01 (software lifecycle table lookup DEPLOYED)
+
+- **`rag-backend/software_lifecycle_service.py`** (new): deterministic software lifecycle table lookup service.
+  - Resolves queries asking about software lifecycle, announcement dates, availability dates, marketing withdrawal, service discontinuation (end of support), or support status.
+  - Matches requested version/VRM (e.g. `7.4`, `7.6`, `v7r4`, `07.04.00`) and field (`withdrawn`, `announced`, `available`, `discontinued`).
+  - Supports status calculation (`supported`, `marketing withdrawn`, `service discontinued`).
+  - Cross-references announcement letter chunks (`doc_type=announcement`) for newer marketing withdrawal or support discontinuance dates (e.g. 5765-J20 from AD26-0420).
+  - Returns clean Markdown `table_data` so the UI renders the Carbon `@carbon/react` Table card.
+  - Response time is fast (~5 ms internal processing vs ~60 s LLM decode), and eliminates LLM hallucination / name mangling.
+- **`rag-backend/app.py`**: wired `SoftwareLifecycleService` into `/api/generate` for software queries before the software RAG path.
+- **`rag-backend/software_product_lookup.py`**: expanded `STOPWORDS` with `service`, `services`, `discontinue`, `discontinued`, `discontinuation`, `stop`, `end`, `still`, `status` so queries like "When does service discontinue for IBM i 7.4?" cleanly resolve to `5770-SS1`.
+- **Live verification on Spyre LPAR**:
+  - `What is the life cycle of 5770-SS1?` -> 5770-SS1 table with all versions from 7.1 to 7.6 + Carbon table card.
+  - `When is IBM i 7.4 withdrawn from marketing?` -> `IBM i 7.6 (5770-SS1) version 07.04.00 was withdrawn from marketing on 2026-04-30.` + Carbon table card.
+  - `When does service discontinue for IBM i 7.4?` -> `Service discontinuation (end of support) for IBM i 7.6 (5770-SS1) version 07.04.00 is 2026-09-30 (marketing withdrawal was 2026-04-30).` + Carbon table card.
+  - `Is IBM i 7.3 supported?` -> `Service for IBM i 7.6 (5770-SS1) version 07.03.00 discontinued on 2023-09-30 (marketing withdrawal was 2023-04-28).`
+  - `When is 5765-J20 withdrawn from marketing?` -> Sales Manual versions + Announcement update (`Marketing withdrawal effective 15 January 2027 (Announcement AD26-0420, published 14 July 2026)`).
+  - PowerHA clarification -> selection -> 5765-H37 filtered table rows.
+  - Zero regression on hardware queries (E980 withdrawal, ECT9 on E1180).
+
+**Next steps (in order)**
+1. Commit (user decides on GitHub sync).
+2. Software "what changed / was announced" questions: reach the letters in `rag_software_<pid>` (they already share the collection with the manuals).
+3. Decide on the 18 letters with no family and no Product ID.
+4. Licence workstream B (transfer clause lookup, default terms fallback).
+5. Daily scan for new letters on the LPAR timer.
+6. Feedback channel and usage metrics.
+
+### Starting a new task
+> Continue the IBM Power Sales Manual Assistant. Read `Part3-RAG-Sales-Manual/CHECKPOINT_OLLAMA_RHEL.md` (last UPDATE 2026-12-01 software lifecycle table lookup) and `ANNOUNCEMENTS_AND_LICENCES_PLAN.md`. Software lifecycle queries are now answered deterministically from the Sales Manual lifecycle tables with Carbon UI table rendering. Next: Licence workstream B (transfer clause lookup) or software announcement letters. Python 3.10 (`py -3.10`), PowerShell (no `&&`), write multi-line Python to a .py file in the workspace. LPAR password is not stored; ask the user (env var `SPW`, helper `.lpar/lpar.py`).
+
+## UPDATE 2026-12-01 (evening) - licence "move" lookup + LLM garbage guard (DEPLOYED, NOT committed)
+
+- **Problem seen in the UI:** "Can you move PowerHA between servers in an enterprise?" was answered by the LLM from a PowerHA *migration* paragraph, cited an announcement-letter URL, and the quoted text turned into multilingual garbage ("Netflix Gladiator ..."). The source text is clean (checked in the scraped manual JSON), so this is the Spyre Granite model derailing mid-answer while copying a passage; it is intermittent (two reruns were fine).
+- **Licence lookup (Workstream B, first cut, no LLM):** `laptop-scraper/fetch_licences.py` downloads the licence text of the 63 catalogued licences (`corpus/software/licences/<L-id>.txt`, cached), extracts each transfer section and classifies it: `movable_within_enterprise` 34, `other_party_only` 8 (only restricts transfer to another party, e.g. IBM i "with the machine"), `needs_review` 1, `no_clause` 20. Writes `rag-backend/software_licences.json` (also holds Z126-6556 1.b and IPLA 7.h). `rag-backend/software_licence_service.py` (`is_licence_move_query`, `lookup_move`) is wired into `/api/generate` first in the software path (`query_type=licence_lookup`): answer quotes the licence clause, names licence id/date/link, falls back to Z126-6556 when the licence has no clause. Tests: `test_software_licence_service.py`.
+- **Garbage guard:** `rag-backend/answer_guard.py` (`degenerate_reason`) rejects LLM answers with replacement characters, non-Latin letters not in the context, or quoted passages not found in the context. Software RAG path retries once at temperature 0, then shows the top passage with a note. Prompt now asks for 5 sentences max and no verbatim quotes. Tests: `test_answer_guard.py`.
+- **Deployed** with `.lpar/deploy_be.py` + `.lpar/rebuild-be.sh` (git-ignored). Live: PowerHA 5765-H37 -> "Yes, within your Enterprise" quoting L-KWJB-XKEU5M; IBM i 5770-SS1 and BRMS -> licence + Z126-6556; 5639-SPY -> standard terms; lifecycle and hardware questions unchanged.
+- **Not done:** `needs_review` (1) and the 20 `no_clause` licences were only spot-checked; non-move licence questions (sub-capacity etc.) still go to RAG; the PowerHA pick list still shows 3 Program Numbers that share one licence; the model-serving fault itself (Spyre/vLLM fp8) is not fixed, only guarded for the software path (the hardware RAG path has no guard yet).

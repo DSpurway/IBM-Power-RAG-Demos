@@ -1,0 +1,73 @@
+
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following terms and conditions in addition to those of the International Program License Agreement.
+
+Program Name:  V5R3M0 IBM Infoprint Server for iSeries
+Program Number:  5722-IP1
+Authorization for Use on Home/Portable Computer:  2
+
+Program Name:  V5R3M0 IBM Infoprint Server for iSeries, Option 5101 - PostScript to AFP and PDF to AFP Transforms
+Program Number:  5722-IP1
+Authorization for Use on Home/Portable Computer:  2
+
+EXPLANATIONS OF TERMS:
+
+Authorization for Use on Home/Portable Computer:
+"1" means that the Program may be stored on the primary machine and another machine, provided that the Program is not in active use on both machines at the same time.
+"2" means that You may not copy and use this Program on another computer without paying additional license fees.
+
+Specified Operating Environment
+
+The Program's specifications and specified operating environment information may be found in documentation accompanying the Program, if available, such as a read-me file, or other information published by IBM, such as an announcement letter.
+
+Excluded Components
+
+Notwithstanding the terms and conditions of any other agreement You may have with IBM or any of its related or affiliated companies (collectively "IBM") or with any of the third parties that provide IBM products ("Third Parties"), the following terms and conditions apply to all "Excluded Components" identified below: (a) all Excluded Components are provided on an "AS IS" basis; (b) IBM AND THIRD PARTIES DISCLAIM ANY AND ALL EXPRESS AND IMPLIED WARRANTIES AND CONDITIONS INCLUDING, BUT NOT LIMITED TO, THE WARRANTY OF NON-INFRINGEMENT OR INTERFERENCE AND THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE; (c) IBM and Third Parties will not be liable to You or indemnify You for any claims related to the Excluded Components; and (d) IBM and Third Parties will not be liable for any direct, indirect, incidental, special, exemplary, punitive or consequential damages with respect to the Excluded Components.
+
+The following are Excluded Components:
+This software is based in part on the work of the Independent JPEG Group.
+
+Program-unique Terms
+
+These terms apply to the Program(s) and optionally installable part(s) (Options) of the Program(s) identified above.
+ 
+The following two paragraphs apply to the Program: 
+ 
+1. The Program requires the entry of a unique License Key, supplied by IBM, in order to operate properly. The Program will not operate properly after 70 days without a valid License Key. 
+ 
+2. The terms of this document and the IPLA apply unless the Program is used for internal evaluation, testing, or demonstration purposes, on a trial, or "try and buy" basis, in which case the "International License Agreement for Evaluation of Programs" provided with Your software applies.
+ 
+TRANSFER OF PROGRAM RIGHTS AND OBLIGATIONS
+
+You may not transfer the Program to another party. You may move the Program, subject to Your Entitlement, to another machine within Your Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise. 
+ 
+UPGRADE
+ 
+If the Program is an upgrade, You are authorized to use the Program only if You are an authorized user of a previous version or release of the Program that qualifies You for the upgrade (the "Qualifying Product"), and provided You (i) either destroy the Qualifying Product or install the new Program on the same machine as the Qualifying Product and (ii) do not transfer the Qualifying Product to any other person or use it on any other machine.
+ 
+CHARGES
+ 
+Charges for the Program are based on the software machine group of the hardware on which it is used. The software machine group is specified in the Proof of Entitlement. If You move the Program to a higher software machine group system or upgrade the system on which the Program is used to a higher software machine group, You agree to notify IBM or its reseller. You also agree to destroy the Proof of Entitlement for the original machine group when You receive the Proof of Entitlement for the higher software machine group. 
+ 
+EXCLUDED COMPONENTS
+
+Notwithstanding the terms and conditions of any other agreement you may have with IBM or any of its related or affiliated companies (collectively "IBM"), the following terms and conditions apply to all "Excluded Components" identified below: (a) all Excluded Components are provided on an "AS IS" basis; (b) IBM DISCLAIMS ANY AND ALL EXPRESS AND IMPLIED WARRANTIES AND CONDITIONS INCLUDING, BUT NOT LIMITED TO, THE WARRANTY OF NON-INFRINGEMENT OR INTERFERENCE AND THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE; (c) IBM will not be liable to you or indemnify you for any claims related to the Excluded Components; and (d) IBM will not be liable for any direct, indirect, incidental, special, exemplary, punitive or consequential damages with respect to the Excluded Components.
+
+The following are Excluded Components:
+
+1.	Independent JPEG Group (IJG) code. 
+
+ADOBE CONSIDERATIONS
+
+The Program licensed hereunder contains PostScript software, digitally-encoded machine readable outline data ("Font Programs) encoded in the special format and in the encrypted form ("Coded Font Programs") provided by Adobe Systems , Inc., a California corporation ("Adobe") and may contain other software provided by Adobe. PostScript software, Font Programs, Coded Font Programs, as well as any other software provided by Adobe (hereinafter collectively referred to as "Adobe Provided Materials") that may be in the Program, are licensed to You under the IPLA. Font Programs and Coded Font Programs may only be used by You,or Your authorized employees and contractors acting on Your behalf and may only be used with the IBM Infoprint Server for iSeries product .
+
+You are hereby notified that Adobe is a third-party beneficiary to the IPLA for this Program and that Adobe may enforce the IPLA in relation to Adobe Provided Materials. You are licensed to use the Program to reproduce weights, styles, and versions of letters, numerals, characters and symbols only with output devices that are certified by Adobe as working with the Program. All output devices that IBM announces in its worldwide product announcements as output devices that may work with the Program are certified by Adobe as working with the Program.
+
+You are licensed to use trademarks used in the Program to identify the Coded Font Programs provided by Adobe and Typefaces produced therefrom ("Trademarks"). Trademarks, if used by You, shall be used in accordance with accepted trademark practice including identification of the trademark owner's name. The Trademarks can only be used to identify printed output produced by the Coded Font Programs. The Trademarks are the property of the Trademark owners identified within the Program.
+
+
+
+
+D/N:  G544-5836-01
+P/N:  L-RKDK-5UXTH5 

@@ -1,0 +1,52 @@
+{
+ "page_title": "IBM Power hardware enhancements expand capabilities for select Power servers",
+ "published": "11 August 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "- 11 August 2026 for all features, except for EN1L and EPTH\n- 21 August 2026 for feature EN1L for all regions, except for India and China\n- 26 August 2026 for feature EPTH for all regions, except for India and China\n- 11 December 2026 for features EN1L and EPTH in India, and China\n\nNote: Note:\n\ne-config support start date for feature EPTH is 26 August 2026",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM delivers hardware enhancements for IBM Power systems that expand capabilities including:\n\n- AC Power Supply - 900W (#EB2L) is now available for ordering for the Hardware Management Console (7063-CR2)\n- PCIe4 32Gb 4-port Optical Fibre Channel Adapter (#EN1L)\n- Horizontal PDU Mounting Hardware (#EPTH)\n- IBM Power Virtual Server Private Cloud enhancements that expand flexibility, scalability, and performance\n\nProduct information including system requirements, technical notes, training, and more will be available on or before general availability in IBM Documentation",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "Effective 11 August 2026, the following features will be available:\n\n| Description | Machine type | Model | Feature |\n|---|---|---|---|\n| AC Power Supply - 900W | 7063 | CR2 | EB2L |\n| Support services on-premises – Advanced 5 Years | 5838 | S55 | PCAM1 |\n| Support services on-premises – Premium 5 Years | 5838 | S55 | PCAN1 |\n| Support services on-premises – Advanced 5 Years | 5838 | S75 | PCAM1 |\n| Support services on-premises – Premium 5 Years | 5838 | S75 | PCAN1 |\n| Support services for on-premises – Advanced 1 Year Ren | 5838 | S51 | PWCY1 |\n| Support services for on-premises – Premium 1 Year Ren | 5838 | S51 | PWCZ1 |\n| Support services for on-premises – Advanced 1 Year Ren | 5838 | S71 | PWCY1 |\n| Support services for on-premises – Premium 1 Year Ren | 5838 | S71 | PWCZ1 |\n| Support services on-premises – Advanced 3 Years | 5838 | S53 | PC361 |\n| Support services on-premises – Premium 3 Years | 5838 | S53 | PC351 |\n| Support services on-premises – Advanced 3 Years | 5838 | S73 | PC361 |\n| Support services on-premises – Premium 3 Years | 5838 | S73 | PC351 |\n\nNote: Note:\n\n1 For New Zealand and Sweden only\n\nEffective 21 August 2026, the following feature will be available\n\n| Description | Machine type | Model | Feature |\n|---|---|---|---|\n| PCIe4 32Gb 4-port Optical Fibre Channel Adapter | 9242 | 21B | EN1L |\n\nEffective 26 August 2026, the following feature will be available\n\n| Description | Machine type | Model | Feature |\n|---|---|---|---|\n| Horizontal PDU Mounting Hardware | 9242 | 21B | EPTH |\n\nNote: Note:\n\ne-config support start date for feature EPTH is 26 August 2026",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "Program Technical Support will be available on or before the general availability date on the IBM Support Product Lifecycle website.\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "| Description | Machine type model | Feature | Order code | Customer setup |\n|---|---|---|---|---|\n| AC Power Supply - 900W | 7063-CR2 | EB2L | Initial | Not applicable |\n| PCIe4 32Gb 4-port Optical Fibre Channel Adapter | 9242-21B | EN1L | Both | Yes |\n| Horizontal PDU Mounting Hardware | 9242-21B | EPTH | Both | Yes |\n| Support services on-premises – Advanced 5 Years | 5838-S55 | PCAM | Initial | No |\n| Support services on-premises – Premium 5 Years | 5838-S55 | PCAN | Initial | No |\n| Support services on-premises – Advanced 5 Years | 5838-S75 | PCAM | Initial | No |\n| Support services on-premises – Premium 5 Years | 5838-S75 | PCAN | Initial | No |\n| Support services for on-premises – Advanced 1 Year Ren | 5838-S51 | PWCY | Initial | No |\n| Support services for on-premises – Premium 1 Year Ren | 5838-S51 | PWCZ | Initial | No |\n| Support services for on-premises – Advanced 1 Year Ren | 5838-S71 | PWCY | Initial | No |\n| Support services for on-premises – Premium 1 Year Ren | 5838-S71 | PWCZ | Initial | No |\n| Support services on-premises – Advanced 3 Years | 5838-S53 | PC36 | Initial | No |\n| Support services on-premises – Premium 3 Years | 5838-S53 | PC35 | Initial | No |\n| Support services on-premises – Advanced 3 Years | 5838-S73 | PC36 | Initial | No |\n| Support services on-premises – Premium 3 Years | 5838-S73 | PC35 | Initial | No |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "Worldwide, except for features PC35, PC36, PCAM, PCAN, PWCY, and PWCZ.\n\nNew Zealand and Sweden only for features PC35, PC36, PCAM, PCAN, PWCY, and PWCZ.",
+   "children": []
+  }
+ ],
+ "html_sha256": "06a6b3ab9801db81bc94ed3189b845542ffd5e1de324c4835401da4c3f745cc2",
+ "id": "AD26-0840",
+ "url": "https://www.ibm.com/docs/en/announcements/power-hardware-enhancements-expand-capabilities-select-power-servers",
+ "scraped_at": "2026-11-30T14:18:51.713014",
+ "index": {
+  "title": "IBM Power hardware enhancements expand capabilities for select Power servers",
+  "year": "2026",
+  "quarter": "2026 3Q",
+  "month": "August"
+ }
+}

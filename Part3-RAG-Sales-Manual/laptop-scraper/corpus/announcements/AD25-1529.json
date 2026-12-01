@@ -1,0 +1,64 @@
+{
+ "page_title": "IBM Power Virtual Server Private Cloud and IBM Power Subscription have enhancements",
+ "published": "11 November 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "8 December 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM Power Virtual Server Private Cloud with GRS + DRA upgrade deliver enhancements for the Small, and Medium Point of deliveries (Pods). With the upgrade option, a client can safeguard their data by ordering GRS + DRA for their Pod at a later stage. This allows a client to start using the Pod, and as their business needs evolve, add GRS + DRA later.\n\nThe offering provides:\n\n- Flexible Integration – Evolve as your business evolves by adding GRS + DRA as per business priorities\n- Predictable Investment Model – Align DR with IT budgets by consuming against committed use\n- Automated and Measurable Recovery – Shorten time to value through measurable DR outcomes\n- Transparent Pricing – Upfront clarity on pricing\n\nProduct information including system requirements, tech notes, training, and more will be available on or before general availability in IBM Documentation",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "**Power Virtual Server DR Automation (DRA)**\n\nIBM Power Virtual Server DR Automation is a cloud-based solution that automates disaster recovery (DR) processes. It is designed to minimize downtime, reduce manual intervention, and ensure business continuity by orchestrating failover and failback between primary and DR sites or Pods.\n\nThe offering overview:\n\n- Is a SaaS offering and can be ordered through IBM Cloud Catalogue as a Tile\n- Supports AIX, IBM i, and Linux\n- The automation setup a DR environment by using GRS technology and automating 15 complex steps\n- Single click simplified experience reduces the need for specialized skills\n\n**IBM Power Virtual Server Global Replication Service (GRS):**\n\nIBM Power Virtual Server GRS is a disaster recovery (DR) feature that provides asynchronous storage replication between two IBM Cloud data centers to ensure data resilience and business continuity.\n\nThe offering overview:\n\n- Volume-Level Replication : Replicates data at the storage volume level between two fixed IBM Power Virtual Server region pairs.\n- Consistency Groups : Allows grouping of multiple volumes into a volume group for consistent recovery during failover.\n- Failover & Failback Support : Enables switching workloads to the secondary site during outages and returning to the primary site after recovery.\n- Minimal Impact on Applications : Replication occurs asynchronously, reducing performance impact on production workloads.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "The following are newly announced features on the specified machine-type 5838\n\n| Description | Machine type | Model | Feature |\n|---|---|---|---|\n| Small POD GRS+DRA upgrade | 5838 | S55 | EGR5 |\n| Medium POD GRS+DRA upgrade | 5838 | S75 | EGR7 |\n| Power Subscription Medium POD GRS+DRA upgrade | 5838 | PS5 | EGRS |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Reference information",
+   "text": "- For more information about IBM Power Virtual Server DRA, see IBM Cloud Docs website\n- For more information about IBM Power Virtual Server GRS, see IBM Cloud Docs website",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "Program Technical Support will be available on or before the general availability date on the IBM Support Product Lifecycle website.\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "| Description | Model | Feature | Priced feature | Maintenance price | Order code | CSU | Return parts |\n|---|---|---|---|---|---|---|---|\n| Small POD GRS+DRA upgrade | 5838-S55 | EGR5 | Yes | No | MES | No | No |\n| Medium POD GRS+DRA upgrade | 5838-S75 | EGR7 | Yes | No | MES | No | No |\n| Power Subscription Medium POD GRS+DRA upgrade | 5838-PS5 | EGRS | Yes | No | MES | No | No |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "Europe:\n\nAustria, Belgium, Denmark, France, Germany, Luxembourg, Netherlands, Spain, Switzerland, United Kingdom\n\nUnited States:\n\nUnited States only\n\nCanada:\n\nCanada only\n\nJapan:\n\nJapan",
+   "children": []
+  }
+ ],
+ "html_sha256": "9085f2b3250627d8267c082adc4e1c3773cc1613f1405d3e4ddeb1535787ac32",
+ "id": "AD25-1529",
+ "url": "https://www.ibm.com/docs/en/announcements/power-virtual-server-private-cloud-grsdra-upgrade",
+ "scraped_at": "2026-11-30T14:24:24.472144",
+ "index": {
+  "title": "IBM Power Virtual Server Private Cloud and IBM Power Subscription have enhancements",
+  "year": "2025",
+  "quarter": "2025-4Q",
+  "month": "November"
+ }
+}

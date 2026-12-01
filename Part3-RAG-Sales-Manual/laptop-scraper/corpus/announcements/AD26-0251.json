@@ -1,0 +1,58 @@
+{
+ "page_title": "IBM Power Private Cloud Rack for Db2 Warehouse Now Available on IBM Power11: Same Engineered Experience, More Headroom",
+ "published": "25 August 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "- 10 September 2026",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM Power Private Cloud Rack for Db2 Warehouse is now available with IBM Power11 servers and IBM FlashSystem 7600 storage, delivering the next generation of IBM's engineered platform for mission-critical analytics on premises.\n\nThe solution preserves the proven, pre-validated Cloud Rack experience while offering two deployment options: Red Hat OpenShift (strategic, container-based) and Red Hat Enterprise Linux (direct Linux), allowing organizations to modernize at their own pace without compromising operational consistency.\n\nProduct information including system requirements, tech notes, training, and more will be available on or before general availability in IBM Documentation",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "IBM Power Private Cloud Rack for Db2 Warehouse is now available with a next-generation infrastructure stack based on IBM Power11 and IBM FlashSystem 7600. The updated solution delivers improved performance, resiliency, and scalability for mission-critical analytics while preserving the pre-validated architecture, integrated deployment model, and simplified lifecycle management that customers rely on.\n\n**Key Updates**\n\n- Compute : IBM Power11-based servers deliver the latest IBM Power technology for demanding Db2 Warehouse workloads\n- Storage : IBM FlashSystem 7600 provides high-performance NVMe storage with enterprise-class resiliency and data services\n- Storage Area Network (SAN) : 64 Gbps Fibre Channel connectivity, doubling available bandwidth from 32 Gbps\n- Integrated Solution : Continues to provide a pre-validated reference architecture with integrated deployment, automation, and IBM support\n\n**Deployment Options**\n\n- Red Hat OpenShift (Strategic): Container-based deployment for organizations standardizing on hybrid cloud and cloud-native operations\n- Red Hat Enterprise Linux : Direct Linux deployment for customers who prefer a traditional operating model or are modernizing incrementally\n\n**Customer Benefits**\n\n- Modern infrastructure based on the latest IBM Power and FlashSystem technologies\n- Pre-validated architecture that reduces deployment risk and simplifies lifecycle management\n- Flexible deployment model supporting both OpenShift and traditional Linux environments\n- A clear migration path for customers modernizing existing Db2 Warehouse and IIAS environments",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "| Description | Machine type | Model | Feature |\n|---|---|---|---|\n| OM3 Cable LC/LC 5m | 9856 | 22H | 5835 |\n| 5M 100GbE Optical Cable QSFP28 (AOC) | 9856 | 22H | EB4H |\n| 3.0M 100GbE Copper Cable QSFP28 | 9856 | 22H | EB53 |\n| Variable Length, Blue Cat5e Cable | 9856 | 22H | ECCG |\n| IBM Power Private Cloud Rack for DB2 | 9856 | 22H | ELG0 |\n| Cloud Rack Master Node Indicator | 9856 | 22H | ELG7 |\n| Rack Content Specify: 5075-A30 - 2EIA | 7965 | S42 | ER3L |\n| Rack Content Specify: 5127-A20 - 1EIA | 7965 | S42 | ER3M |\n| NSD Worker Node Specify | 9856 | 22H | ER7A |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "Program Technical Support will be available on or before the general availability date on the IBM Support Product Lifecycle website.\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "The following are newly announced feature on the specified model of the 9856 Machine type\n\n| Description | Model | Feature | Priced feature | Maintenance price | Oder code | CSU | Return parts |\n|---|---|---|---|---|---|---|---|\n| OM3 Cable LC/LC 5m | 22H | 5835 | Yes | No | Both | Yes | No |\n| 5M 100GbE Optical Cable QSFP28 (AOC) | 22H | EB4H | Yes | No | Both | Yes | No |\n| 3.0M 100GbE Copper Cable QSFP28 | 22H | EB53 | Yes | No | Both | Yes | No |\n| Variable Length, Blue Cat5e Cable | 22H | ECCG | Yes | No | Both | Yes | No |\n| IBM Power Private Cloud Rack for DB2 | 22H | ELG0 | No | No | Initial | Not applicable | No |\n| Cloud Rack Master Node Indicator | 22H | ELG7 | No | No | Initial | Not applicable | No |\n| NSD Worker Node Specify | 22H | ER7A | No | No | Initial | Not applicable | No |\n\nThe following are newly announced feature on the specified model of the 7965Machine type\n\n| Description | Model | Feature | Priced feature | Maintenance price | Oder code | CSU | Return parts |\n|---|---|---|---|---|---|---|---|\n| Rack Content Specify: 5075- A30 - 2EIA | S42 | ER3L | Yes | No | Both | No | No |\n| Rack Content Specify: 5127- A20 - 1EIA | S42 | ER3M | Yes | No | Both | No | No |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "- Worldwide",
+   "children": []
+  }
+ ],
+ "html_sha256": "96cd764ff0fd36210bea5b19c8e78ea63161b2ad6930357dd492c55eb197b45e",
+ "id": "AD26-0251",
+ "url": "https://www.ibm.com/docs/en/announcements/power-private-cloud-rack-db2-warehouse-offers-new-enhancements",
+ "scraped_at": "2026-11-30T14:19:34.258459",
+ "index": {
+  "title": "IBM Power Private Cloud Rack for Db2 Warehouse Now Available on IBM Power11: Same Engineered Experience, More Headroom",
+  "year": "2026",
+  "quarter": "2026 3Q",
+  "month": "August"
+ }
+}

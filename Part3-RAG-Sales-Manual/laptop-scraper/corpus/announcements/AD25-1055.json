@@ -1,0 +1,46 @@
+{
+ "page_title": "3Q 2025 Software withdrawals",
+ "published": "8 July 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "End of marketing and end of support for:\n\n- IBM AIX 7 Enterprise Edition V1.12.0\n- IBM Private Cloud Edition with AIX 7 V1.12.0\n- IBM Private Cloud Edition V1.12.0\n- IBM PowerSC V2.2.0\n- IBM VM Recovery Manager HA V1.8.0\n- IBM VM Recovery Manager DR V1.8.0\n- IBM Virtual HMC x86 Based V10.3.x\n- IBM Virtual HMC Power Based V10.3.x\n\nEnd of marketing for:\n\n- IBM Cloud Management Console Monthly Term offering V1.22",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Discontinuance of support of selected releases",
+   "text": "Effective on the date shown, IBM will discontinue support of selected releases of the following license programs as subscribed to under the applicable IBM agreement. Replacement releases are available as indicated.\n\n| Program number | Program name | VRM | Discontinuance of support date | Replacement product information |\n|---|---|---|---|---|\n| 5765-CD3 | IBM AIX 7 Enterprise Edition | 1.12.0 | 30 September 2026 | 1.13.0 |\n| 5765-2E1 | IBM AIX 7 Enterprise Edition Subscription | 1.12.0 | 30 September 2026 | 1.13.0 |\n| 5765-CBA | IBM Private Cloud Edition with AIX 7 | 1.12.0 | 30 September 2026 | 1.13.0 |\n| 5765-2C1 | IBM Private Cloud Edition with AIX 7 Subscription | 1.12.0 | 30 September 2026 | 1.13.0 |\n| 5765-ECB | IBM Private Cloud Edition | 1.12.0 | 30 September 2026 | 1.13.0 |\n| 5765-6C1 | IBM Private Cloud Edition Subscription | 1.12.0 | 30 September 2026 | 1.13.0 |\n| 5765-SC2 | IBM PowerSC | 2.2.0 | 30 September 2026 | 2.3.0 |\n| 5765-S2S | IBM PowerSC Subscription | 2.2.0 | 30 September 2026 | 2.3.0 |\n| 5765-VRM | IBM VM Recovery Manager HA | 1.8.0 | 30 September 2026 | 1.9.0 |\n| 5765-RH2 | IBM VM Recovery Manager HA Subscription | 1.8.0 | 30 September 2026 | 1.9.0 |\n| 5765-DRG | IBM VM Recovery Manager DR | 1.8.0 | 30 September 2026 | 1.9.0 |\n| 5765-RD2 | IBM VM Recovery Manager DR Subscription | 1.8.0 | 30 September 2026 | 1.9.0 |\n| 5765-VHX | IBM Virtual HMC x86 Based | 10.3.x | 30 September 2026 | 11.01.10 |\n| 5765-Z11 | IBM Virtual HMC x86 Subscription | 10.3.x | 30 September 2026 | 11.01.10 |\n| 5765-VHP | IBM Virtual HMC Power Based | 10.3.x | 30 September 2026 | 11.01.10 |\n| 5765-Z12 | IBM Virtual HMC Power Based Subscription | 10.3.x | 30 September 2026 | 11.01.10 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Withdrawal from marketing of selected versions",
+   "text": "Effective on the dates shown, IBM will withdraw from marketing selected releases from the following products as licensed under the IBM International Program License Agreement for licensed products. Replacement releases are available as indicated. See your IBM representative or IBM Business Partner for replacement product details. These programs remain active and supported.\n\n| Program number | Program name | VRM | Effective date | Replacement VRM |\n|---|---|---|---|---|\n| 5765-CD3 | IBM AIX 7 Enterprise Edition | 1.12.0 | 25 July 2025 | 1.13.0 |\n| 5765-2E1 | IBM AIX 7 Enterprise Edition Subscription | 1.12.0 | 25 July 2025 | 1.13.0 |\n| 5765-CBA | IBM Private Cloud Edition with AIX 7 | 1.12.0 | 25 July 2025 | 1.13.0 |\n| 5765-2C1 | IBM Private Cloud Edition with AIX 7 Subscription | 1.12.0 | 25 July 2025 | 1.13.0 |\n| 5765-ECB | IBM Private Cloud Edition | 1.12.0 | 25 July 2025 | 1.13.0 |\n| 5765-6C1 | IBM Private Cloud Edition Subscription | 1.12.0 | 25 July 2025 | 1.13.0 |\n| 5765-SC2 | IBM PowerSC | 2.2.0 | 25 July 2025 | 2.3.0 |\n| 5765-S2S | IBM PowerSC Subscription | 2.2.0 | 25 July 2025 | 2.3.0 |\n| 5765-VRM | IBM VM Recovery Manager HA | 1.8.0 | 25 July 2025 | 1.9.0 |\n| 5765-RH2 | IBM VM Recovery Manager HA Subscription | 1.8.0 | 25 July 2025 | 1.9.0 |\n| 5765-DRG | IBM VM Recovery Manager DR | 1.8.0 | 25 July 2025 | 1.9.0 |\n| 5765-RD2 | IBM VM Recovery Manager DR Subscription | 1.8.0 | 25 July 2025 | 1.9.0 |\n| 5765-CMT | IBM Cloud Management Console Monthly Term offering | 1.22 | 25 July 2025 | 1.23 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Withdrawal from marketing of all feature numbers",
+   "text": "Effective on the dates shown, IBM will end marketing of the following programs as licensed under the applicable license agreement.\n\nFor the programs in the following table, all feature codes are withdrawn on the effective end of marketing dates.\n\n| Program number | Program name and identifier | Effective end of marketing date | Replacement program name and identifier |\n|---|---|---|---|\n| 5765-VHX | IBM Virtual HMC x86 Based 10.3.x | 08 October 2025 | IBM Virtual HMC x86 Based V11.01.x (5765-HMU) |\n| 5765-Z11 | IBM Virtual HMC x86 Subscription 10.3.x | 08 October 2025 | IBM Virtual HMC x86 Based Subscription V11.01.x (5765-HXU) |\n| 5765-VHP | IBM Virtual HMC Power Based 10.3.x | 08 October 2025 | IBM Virtual HMC Power Based V11.01.x (5765-HMD) |\n| 5765-Z12 | IBM Virtual HMC Power Based Subscription 10.3.x | 08 October 2025 | IBM Virtual HMC Power Based Subscription V11.01.x (5765-HPD) |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical support",
+   "text": "Technical support continues to be available based on the announced lifecycle policy, as detailed on the IBM Support Product lifecycle page, until end of support date.",
+   "children": []
+  }
+ ],
+ "html_sha256": "516fab4a85f995f2dacfae04d4e0696d814851ec834e07a9363daf93b63b5bbb",
+ "id": "AD25-1055",
+ "url": "https://www.ibm.com/docs/en/announcements/3q2025-software-withdrawals",
+ "scraped_at": "2026-11-30T14:40:08.294512",
+ "index": {
+  "title": "3Q 2025 Software withdrawals",
+  "year": "2025",
+  "quarter": "2025-3Q",
+  "month": "July"
+ }
+}

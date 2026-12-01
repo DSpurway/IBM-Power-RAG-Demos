@@ -1,0 +1,34 @@
+{
+ "page_title": "IBM continues to transform the IBM i business by withdrawing IBM i non-expiring licenses for P30 and P20 software tiers",
+ "published": "8 July 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "The IT industry continues to shift toward subscription term-based software licensing. In alignment with this trend, IBM introduced subscription licenses for IBM i: first, for the P05 software tier in 2022, and then for the P10, P20, and P30 software tiers in 2023. As part of our continued commitment to client investment protection, on 8 July 2025, IBM is launching value-added software subscription bundles. See announcement AD25-1098 and AD25-1230.\n\nAlso on 8 July 2025, IBM lowers the pricing of IBM i subscription term for P20 and P30 software tiers. These offerings and updates are designed to make it easier for clients to transition from non-expiring licenses to subscription licenses.\n\nTo support this strategic direction, effective 01 January 2026, IBM will withdraw non-expiring IBM i entitlements for the P20, P30 and higher software tiers.\n\nPurchase of Power11 technology-based servers at all IBM i software tiers requires IBM i subscription starting 08 July 2025. One exception is the purchase of the Power E1180 with a serial-preserving upgrade from the Power E1080: in this case, IBM i non-expiring entitlements can stay on the same server serial number.\n\nStarting 01 January 2026, the purchase of a new Power10 technology-based server at the P20 and P30 software tiers will require one of the following:\n\n- IBM i subscription standalone. See All IBM i software tiers (P05/P10/P20/P30) available as subscription term\n- IBM i P30 Enterprise Edition for P30 software tier servers. See announcement AD25-1098\n- IBM i P20 Standard edition for P20 software tier servers. See announcement AD25-1230\n\nIBM i non-expiring entitlements are still available for the following, in addition to the Power E1180 which has a serial-preserving upgrade from the Power E1080:\n\n- Existing Power10 and Power9 technology-based servers at the P30 and P20 software tiers which were purchased and had IBM i non-expiring entitlements prior to 01 January 2026.\n- Existing Power servers which do not support IBM i subscription.\n  - The P40, P50, and P60 tiers, which are also withdrawing as part of this announcement, have not been available since Power7/7+ technology based and earlier servers.\n\nFor these environments where IBM i non-expiring entitlement is available, you can add additional IBM i non-expiring entitlement to an existing server, or transfer IBM i non-expiring entitlement to the existing server. Note that for these environments, if the IBM i non-expiring license choice is not present in e-config, in Global Settings 'Main Selection' view, check the 'Include Withdrawn Products' selection.\n\nFor details regarding the transformation of IBM i to subscription term licenses, see IBM i Subscription Transformation FAQ.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Withdrawal from marketing of feature codes",
+   "text": "Effective on 01 January 2026, IBM will withdraw from marketing all of the feature numbers associated with IBM i non-expiring licenses for the P20, P30, or higher software tiers of the following programs licensed under the IBM International Program License Agreement.\n\nSee your IBM representative or IBM Business Partner for the options summarized in the Overview section.\n\nBuild-to-order feature number withdrawal\n\n| Program number | Program name | Feature number |\n|---|---|---|\n| 5770-SSA | IBM i Per Processor Billing | All |\n| 5770-SSB | IBM i Application Server Billing | All |\n| 5770-SSC | IBM i Licensing by User | All |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Replacement information",
+   "text": "- IBM i subscription standalone. See All IBM i software tiers (P05/P10/P20/P30) available as subscription term\n- IBM i P30 Enterprise Edition for P30 software tier servers. See announcement AD25-1098\n- IBM i P20 Standard edition for P20 software tier servers. See announcement AD25-1230\n\nRefer to the Overview section regarding the environments where IBM i non-expiring licenses can still be acquired and transferred.",
+   "children": []
+  }
+ ],
+ "html_sha256": "490cbd76f5424cbc6de4a328fb52ec7882b4a4e0632e9707f9d17e025ffb71b0",
+ "id": "AD25-1152",
+ "url": "https://www.ibm.com/docs/en/announcements/continues-transform-i-business-by-withdrawing-i-non-expiring-licenses-p30-p20-software-tiers",
+ "scraped_at": "2026-11-30T14:40:31.805984",
+ "index": {
+  "title": "IBM continues to transform the IBM i business by withdrawing IBM i non-expiring licenses for P30 and P20 software tiers for specific Power server models",
+  "year": "2025",
+  "quarter": "2025-3Q",
+  "month": "July"
+ }
+}

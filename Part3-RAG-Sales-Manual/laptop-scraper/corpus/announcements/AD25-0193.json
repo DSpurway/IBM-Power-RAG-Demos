@@ -1,0 +1,95 @@
+{
+ "page_title": "IBM Rational Developer for i RPG and COBOL Tools Edition, V9.9",
+ "published": "7 October 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "05 December 2025\n\nFor configurator (e-config) support dates, see Ordering Information.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM Rational Developer for i (RDi) is one of the strategic development tools for IBM i developers who want to use tools that maximize productivity and ease-of-coding. IBM is pleased to announce a new version of RDi RPG and COBOL Tools Edition, V9.9.\n\nRDi provides a single development environment for modern IBM i application development and modernization to help developers to create and maintain traditional RPG and COBOL applications. It also allows an extension to those with services and application clients that are implemented by using a variety of other technologies. It provides a secure integrated development environment (IDE) to create, maintain, and modernize applications for IBM i. It integrates developer tools such as search, edit, build, and analysis, refactoring capabilities, and debuggers with the widely used Eclipse framework for faster, easier application development and modernization. It also integrates with many open source or independent software vendor (ISV) solutions for better application lifecycle planning and management.\n\n**IBM Rational Developer for i RPG and COBOL Tools Edition, V9.9 (5733-RDW or Passport Advantage part number D0C5FLL)**\n\nThe major feature of this release is support for the new Eclipse 4.31 version, providing new base functionality and better integration with other modern application development tools. This version offers the following:\n\n- Improved support for IFS-enabled projects with RPG actions, furthering support for Git-workflows.\n- Integration with Access Client Solutions’ Host Emulator Files by allowing settings to be defined in connection properties.\n- Improved support for reconnecting when timeouts occur.\n- The most current version of the Java Toolbox is included.\n- Updated RPG and COBOL language support.\n\nThis is a new release, not a fix pack. A new install of RDi is required. Additionally, there is a new license activation kit.\n\nFor more information about this new release, go to IBM Rational Developer for i Hub.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Key requirements",
+   "text": "Rational Developer for i, V9.9 is supported on Microsoft Windows and Apple macOS at this time. It will interact with all supported versions of IBM i.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "| Program Number | VRM | Program name | Fulfillment System |\n|---|---|---|---|\n| 5724-Y99 | 9.9.0 | IBM Rational Developer for i | Passport Advantage |\n| 5733-RDW | 9.9.0 | IBM Rational Developer for i | AAS/iERP |\n\nNote: Note:\n\nRPG and COBOL Tools are refreshed in version 9.9.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Offering Information",
+   "text": "More information is also available on the Passport Advantage / Passport Advantage Express Overview website.\n\n| Program number | Maintenance 1-year program number | Maintenance 2-year program number | Maintenance 3-year program number | Maintenance 4-year program number | Maintenance 5-year program number |\n|---|---|---|---|---|---|\n| 5733-RDW | 5660-RDW | 5666-RDW | 5662-RDW | 5667-RDW | 5665-RDW |\n|  | 5661-RDW |  | 5663-RDW |  |  |\n|  |  |  | 5664-RDW |  |  |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Specified operating environment",
+     "text": "Hardware requirements\n\nFor hardware requirements, see the IBM Rational Developer for i Hub.\n\nSoftware requirements\n\nFor software requirements, see the IBM Rational Developer for i Hub.\n\nLimitations\n\nAdditional information can be found in the Usage restrictions section of the Terms and conditions of this announcement. See also the License Information documents found on the IBM Software License Agreement website.\n\nIBM Support\n\nIBM Support is your gateway to technical support tools and resources that are designed to help you save time and simplify support. IBM Support can help you find answers to questions, download fixes, troubleshoot, submit and track problem cases, and build skills.\n\nAdditional IBM support\n\n**IBM Client Engineering for Systems**\n\nClient Engineering for Systems is a framework for accelerating digital transformation. It helps you generate innovative ideas and equips you with the practices, technologies, and expertise to turn those ideas into business value in weeks. When you work with Client Engineering for Systems, you bring pain points into focus. You empower your team to take manageable risks, adopt leading technologies, speed up solution development, and measure the value of everything you do. Client Engineering for Systems has experts and services to address a broad array of use cases, including capabilities for business transformation, hybrid cloud, analytics and AI, infrastructure systems, security, and more. Contact Client Engineering for Systems at sysgarage@ibm.com.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Planning information",
+     "text": "Packaging\n\nThis offering is delivered through the internet as an electronic download. There is no physical media.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Security, auditability, and control",
+     "text": "IBM Rational Developer for i uses the security and auditability features of the respective operating systems. The client is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communication facilities. The client is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communication facilities.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "E-config support date: 09 December 2025\n\nFor more information, contact your IBM representative or IBM Business Partner.\n\nPassport Advantage\n\n**New part numbers**\n\n- IBM Rational Developer for i (5724-Y99)\n\nIBM Rational Developer for i RPG & COBOL Tools V9.9 Core eAssembly introduces the following part numbers:\n\n| Part number description | Part number |\n|---|---|\n| IBM Rational Developer for i RPG & COBOL Tools V9.9 Core eAssembly | G0DS2ML |\n| IBM Rational Developer for i QUICK START GUIDE READ ME FIRST eimage | M0PY9ML |\n| IBM Rational Developer for i V9.9 Core product install e-image | M0PYBML |\n| IBM Rational Developer for i RPG & COBOL Tools V9.9 Activation Kit e-image | M0PYCML |\n\nRational License Key Server 9.0 introduces the following part number:\n\n| Part number description | Part number |\n|---|---|\n| Rational License Key Server 9.0 | M0PYDML |\n\nIBM Configurator for e-business (e-config)\n\n**New feature numbers**\n\n- IBM Rational Developer for i (5733-RDW)\n\n| Program number | Feature description | Supply feature code |\n|---|---|---|\n| 5733-RDW | RPG and COBOL Tools V9.9 | 5869 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Charge metric",
+   "text": "The charge metrics for these licensed products can be found in the following License Information documents:\n\n**Fulfillment system: AAS**\n\n| Program Number | License Information document title | License Information document number |\n|---|---|---|\n| 5733-RDW | IBM Rational Developer for i RPG and COBOL Tools, 9.9 | L-EUVD-QF9V8D |\n\n**Fulfillment system: PPA**\n\n| Program Number | License Information document title | License Information document number |\n|---|---|---|\n| 5724-Y99 | IBM Rational Developer for i RPG and COBOL Tools, 9.9 | L-EUVD-QF9V8D |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "The information provided in this announcement letter is for reference and convenience purposes only. The terms and conditions that govern any transaction with IBM are contained in the applicable contract documents such as the IBM International Program License Agreement, IBM International Passport Advantage Agreement, and the IBM Agreement for Acquisition of Software Maintenance.\n\nThis product is available only through Passport Advantage.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "8e289b22d1c1569022717f8c60ff95451af707998cc11a64b659ae27ca0ddb9e",
+ "id": "AD25-0193",
+ "url": "https://www.ibm.com/docs/en/announcements/rational-developer-i-rpg-cobol-tools-edition-v99",
+ "scraped_at": "2026-11-30T14:26:34.421299",
+ "index": {
+  "title": "IBM Rational Developer for i RPG and COBOL Tools Edition, V9.9",
+  "year": "2025",
+  "quarter": "2025-4Q",
+  "month": "October"
+ }
+}

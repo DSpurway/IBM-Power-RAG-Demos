@@ -55,12 +55,20 @@ export async function customSendMessage(request, options, instance) {
       body: JSON.stringify(body),
       signal: options?.signal,
     });
+    let data;
     if (!res.ok) {
-      const err = new Error(`HTTP ${res.status}`);
-      err.status = res.status;
-      throw err;
+      // The backend answers a question it cannot resolve (for example no server named) with a 400 and a
+      // readable message; show that rather than a generic connection error.
+      const errBody = res.status === 400 ? await res.json().catch(() => null) : null;
+      if (!errBody?.content) {
+        const err = new Error(`HTTP ${res.status}`);
+        err.status = res.status;
+        throw err;
+      }
+      data = errBody;
+    } else {
+      data = await res.json();
     }
-    const data = await res.json();
     stopLoading();
     await instance.messaging.addMessage(
       botMessage(mapResponse(data, body.prompt)),

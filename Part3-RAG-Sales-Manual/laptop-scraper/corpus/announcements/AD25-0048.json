@@ -1,0 +1,40 @@
+{
+ "page_title": "IBM Software Support Services - Service Extension for IBM PowerVM VIOS 3.1.4",
+ "published": "11 February 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "10 March 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "**IBM PowerVM 3.1.4 VIOS**\n\nIBM Software Support Services - Service Extension for IBM PowerVM Standard Edition VIOS, PowerVM Enterprise Edition VIOS, and Linux Edition VIOS 3.1.4 provides support for usage questions, problem determination assistance, and support for new fixes. With this service, IBM product specialists can help simplify the management of your PowerVM 3.1.4 VIOS as well as resolve issues more quickly and efficiently when they do happen, thereby minimizing the risk of business disruption.\n\nThe IBM PowerVM 3.1.4 VIOS full support period, including coverage for new defect fixes, will start on 1 May 2026, and will be available for 2 years, until 30 April 2028.\n\nThe Service Extension covers only the Virtual IO Server (VIOS) component of the PowerVM editions listed above. Quotation and contracting will be generally available in Conga 10 March 2025 for the following contract periods:\n\n- Year 1 (1 May 2026 - 30 April 2027)\n- Year 2 (1 May 2026 - 30 April 2028)\n\nIBM Software Support Services - Service Extension for PowerVM 3.1.4 VIOS will be available on IBM POWER8 systems, or higher.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "Worldwide",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative representative or an authorized IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Consult with your IBM representative for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "ff133e804cd5f0eef0d0fe10bc311c35e25c1705daa614f8ac6bcdb02dc99a93",
+ "id": "AD25-0048",
+ "url": "https://www.ibm.com/docs/en/announcements/powervm-314-service-extension",
+ "scraped_at": "2026-11-30T14:51:12.706442",
+ "index": {
+  "title": "IBM Software Support Services - Service Extension for IBM PowerVM VIOS 3.1.4",
+  "year": "2025",
+  "quarter": "2025-1Q",
+  "month": "February"
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "page_title": "5733-WQX IBM Db2 Web Query for i 2.4",
+ "published": "10 October 2023",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5733-WQX | 02.04.00 | 2022-10-11 | 2022-12-16 | 2023-10-10 | - |\n| 5733-WQX | 02.03.00 | 2020-10-06 | 2020-12-18 | 2023-04-28 | 2023-10-31 |\n| 5733-WQX | 02.02.01 | 2020-06-23 | 2020-06-26 | 2022-04-21 | 2023-01-21 |\n| 5733-WQX | 02.02.00 | 2016-04-12 | 2016-04-15 | 2021-07-12 | 2022-04-30 |\n| 5733-WQX | 02.01.01 | 2015-06-09 | 2015-06-09 | 2023-10-10 | 2019-09-30 |\n| 5733-WQX | 02.01.00 | 2015-02-24 | 2015-03-27 | 2015-12-28 | 2019-09-30 |\n| 5733-WQR | 02.02.01 | 2020-06-23 | 2020-06-26 | 2023-10-10 | - |\n| 5733-WQB | 02.02.01 | 2020-06-23 | 2020-06-26 | 2023-10-10 | - |\n| 5733-WQS | 02.01.00 | 2020-06-23 | 2020-06-26 | 2023-10-10 | - |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM Db2 Web Query for i 2.4.0 (5733-WQX)\n- IBM Db2 Web Query for i Runtime User Edition 2.2.1 (5733-WQR)\n- IBM Db2 Web Query for i Scheduler Edition 2.2.1 (5733-WQB)\n- IBM Db2 Web Query for i Standard Edition 2.1.0 (5733-WQS)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "IBM Db2 Web Query for i, the business intelligence and analytics platform for companies using IBM i systems that helps turn data into insight and insight into business outcomes, offers the following new products to provide greater flexibility for clients:\n\n- IBM Db2 Web Query for i Scheduler Edition (5733-WQB) includes the functionality of IBM Db2 Web Query for i Express Edition and adds job scheduling and report or dashboard distribution capabilities.\n- IBM Db2 Web Query for i Runtime User Edition (5733-WQR) includes the functionality of Db2 Web Query for i Express Edition and adds the ability to support groups of users (runtime groups) who can directly run reports and dashboards through any of the supported user interfaces.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "**IBM Db2 Web Query for i**\n\nFor complete information, see the IBM Db2 Web Query for i page.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "**IBM Db2 Web Query for i 2.4.0**\n\nThe IBM Db2 Web Query for i family of products provides business intelligence and an analytics platform for companies using IBM i systems. Db2 Web Query for i 2.4.0 further extends this powerful reporting and dashboarding solution with even more data analysis capabilities, including customized portal interfaces, enhancements to the new Designer dashboard and visualization builder, and more.\n\nDb2 Web Query for i 2.4.0 continues the evolution of the Web Query family of IBM i analytics products. From green screen query modernization, business intelligence reporting to powerful dashboard visualizations, Db2 Web Query for i is the foundation for analytics for companies using IBM i systems and databases.\n\nDb2 Web Query also offers infrastructure components to simplify data consolidation, transformation, replication, and integration with cloud services.\n\nThe Db2 Web Query for i 2.4.0 Standard Edition offers the ability to create customized portals, or home pages, for different departments or user communities within your enterprise or for your customers. Simplify navigation to reports and dashboards that any one group uses most often.\n\nDb2 Web Query's DataMigrator ETL component in version 2.4.0 can be used to create an analytics infrastructure to isolate query workloads from production, create a data warehouse, or manage streaming Db2 data into cloud services.\n\nOther 2.4.0 enhancements available across the product line include a new hub-like home page and improvements to the new dashboard/visualization builder called Designer, which was introduced in version 2.3.0. EZ-Report is enhanced to enable report and metadata developers to automate creation of metadata synonyms and reports over tables and files or an SQL statement.\n\nCurrent Db2 Web Query for i clients with active Software Maintenance can upgrade to version 2.4.0.\n\nDb2 Web Query for i 2.4.0 supports IBM i 7.4, and later, and is available for all Db2 Web Query for i products, including:\n\n- Express, Scheduler, RunTime User, and Standard Editions\n- DataMigrator ETL Extension\n\nIBM Db2 Web Query for i 2.3.0 continues the evolution of this family of products that provide the business intelligence and analytics platform for companies using IBM Power Systems with IBM i. From green screen query modernization to end-to-end data warehouse infrastructure, Db2 Web Query for i is the foundation for analytics for companies using IBM i systems and databases.\n\nDb2 Web Query for i 2.3.0 offers an enhanced user interface and additional analytical and data preparation capabilities. Clients can:\n\n- Gain more valuable insights into data with the Automatic Insights function made simple for the business analyst\n- Simplify building of charts and dashboards through the new page designer\n- Utilize EZ-Report to quickly build a report, and synonym over a file or an SQL statement\n- Simplify the data gathering and transformation process for one- time data extracts through new data preparation facilities\n\nCurrent Db2 Web Query for i clients with active Software Maintenance can upgrade to version 2.3.0.\n\nDb2 Web Query for i 2.3.0 supports IBM i 7.3, and later, and is available for all Db2 Web Query for i products, including:\n\n- Express Edition\n- Scheduler Edition\n- RunTime User Edition\n- Standard Edition\n- DataMigrator ETL Extension\n\n**Db2 Web Query for i Scheduler Edition (5733-WQB)**\n\nThe Db2 Web Query for i Scheduler Edition (5733-WQB) is designed for IBM i clients with a small number of interactive users who need to create and run reports for a potentially large number of information consumers who need to have reports or dashboards distributed to them, including mobile device users.\n\nThis new licensed program product provides all the functionality of the Db2 Web Query for i Express Edition, and it now includes job scheduling and report or dashboard distribution capabilities that were previously only available as part of the IBM Db2 Web Query for i Standard Edition. It provides the ability to schedule reports to run, which can then be distributed by email to consumers, transferred through FTP to other servers or clients, sent to a printer, or even sent to a network drive location.\n\nThe reports and dashboards can be created in many different formats, including active reports and dashboards, which enables consumers to alter the views of the data included in the report. Available formats include Excel, HTML, PDF, Microsoft PowerPoint, XML, JPEG, and more. Distribution lists can be leveraged to run the report or dashboard once and distribute to many. You can schedule reports using your own job scheduler to drive the timing of the report and distribution.\n\nThe Db2 Web Query for i Scheduler Edition is available for IBM i 7.3 and later releases. Clients can order either the new Db2 Web Query for i Scheduler Edition or the new Db2 Web Query for i Runtime User Edition, but not both. Clients who need the functionality provided by both new editions should acquire Db2 Web Query for i Standard Edition, which includes the function of both products and more.\n\nCurrent DB2 Web Query for i Express Edition (5733-WQE) clients can upgrade to the Db2 Web Query for i Scheduler Edition.\n\nThe Db2 Web Query for i Scheduler Edition code can only be obtained through PTF installation. The product is not available on the IBM i media set or as a download on the IBM Entitled Systems Support (ESS) website.\n\nThe Db2 Web Query for i Scheduler Edition capability can be enabled by first loading and installing the appropriate PTFs for DB2 Web Query for i (5733-WQX) and then installing 5733-WQX option 10 (feature 5110). Note that after this option is installed, the name does not change. After the PTFs are applied and option 10 (feature 5110) is installed, restart DB2 Web Query for i by using the ENDWEBQRY/STRWEBQRY or WRKWEBQRY CL commands.\n\nFor more information, including the PTFs required to enable the Db2 Web Query for i Scheduler Edition, see the Db2 Web Query website.\n\n**Db2 Web Query for i Runtime User Edition (5733-WQR)**\n\nThe Db2 Web Query for i Runtime User Edition is designed for IBM i clients with a small number of users who create reports but a potentially large number of users who need to run reports or dashboards interactively, on demand. The full suite of report or dashboard outputs are supported with Db2 Web Query for i Runtime User Edition, including HTML, PDF, Microsoft PowerPoint, active reports, and visualizations.\n\nThis new licensed program product provides all the functionality of Db2 Web Query for i Express Edition, and it adds the ability to support groups of users (runtime groups) that can directly run reports and dashboards through the browser-based BI portal user interface. Db2 Web Query for i Runtime User Edition enables you to scale up the number of users who can take advantage of the robust reporting, charting, dashboard, and visualization capabilities within Db2 Web Query for i.\n\nThe Db2 Web Query for i Runtime User Edition is available for IBM i 7.3 and later releases. Clients can order either the new Db2 Web Query for i Runtime User Edition or the new Db2 Web Query for i Scheduler Edition, but not both. Clients who need the functionality provided by both new editions should acquire Db2 Web Query for i Standard Edition, which includes the function of both products and more.\n\nCurrent Db2 Web Query for i Express Edition (5733-WQE) clients can upgrade to the Db2 Web Query for i Runtime User Edition.\n\nThe Db2 Web Query for i Runtime User Edition code can only be obtained through PTF installation. The product is not available on the IBM i media set or as a download on the ESS website.\n\nThe Db2 Web Query for i Runtime User Edition capability can be enabled by first loading and installing the appropriate PTFs for DB2 Web Query for i (5733-WQX) and then installing 5733-WQX option 9 (feature 5109). Note that after this option is installed, the name does not change. After the PTFs are applied and option 9 (feature 5109) is installed, restart Db2 Web Query for i by using the ENDWEBQRY/STRWEBQRY or WRKWEBQRY CL commands.\n\nFor more information, including the PTFs required to enable the Db2 Web Query for i Runtime User Edition, see the Db2 Web Query website.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "IBM i 7.3, or later",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "Not applicable",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "No publications are shipped with these programs.\n\nWith the IBM Systems Information Center, users can use a single information center to access product documentation for IBM Systems hardware, operating systems, and server software. Through a consistent framework, users can efficiently find information and personalize their access to that information. For more information, review the IBM Publications Center portal.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "8f1ce16deb2da3992b2e5225a7ec6e447eb8382921caf1be17e55c7dcf25b45b",
+ "id": "db2-web-query-i-24",
+ "url": "https://www.ibm.com/docs/en/announcements/db2-web-query-i-24",
+ "scraped_at": "2026-11-30T17:50:33.331466",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5733-WQX",
+  "5733-WQR",
+  "5733-WQB",
+  "5733-WQS"
+ ],
+ "product_key": "S5733WQX",
+ "last_updated": "2023-10-10",
+ "index_title": "5733-WQX IBM Db2 Web Query for i 2.4"
+}

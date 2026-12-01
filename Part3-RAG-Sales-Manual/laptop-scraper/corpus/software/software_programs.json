@@ -1,0 +1,1309 @@
+{
+ "5639-SPY": {
+  "also_covers": [],
+  "doctype": "LIC_ILAN",
+  "effective_date": "2025-12-11",
+  "htmlfile": "L-ZKFR-VKLQUC/Softcopy/LI_en",
+  "licence_doc_id": "2b6210ddd59bec70db51dffe5bfae668",
+  "licence_id": "L-ZKFR-VKLQUC",
+  "licences_found": 1,
+  "name": "IBM Spyre Enablement Stack for Power 1.0 ",
+  "pid": "5639-SPY",
+  "shortname": "IBM Spyre Enablement Stack for Power",
+  "variants": [
+   "5771-SPY",
+   "5772-SPY",
+   "5773-SPY",
+   "5774-SPY",
+   "5775-SPY"
+  ]
+ },
+ "5722-IP1": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2004-06-11",
+  "htmlfile": "L-RKDK-5UXTH5/Softcopy/LI_en",
+  "licence_doc_id": "a332940be5aee2001e28d9290b5d5ea7",
+  "licence_id": "L-RKDK-5UXTH5",
+  "licences_found": 1,
+  "name": "V5R3M0 IBM Infoprint Server for iSeries",
+  "pid": "5722-IP1",
+  "shortname": "Infoprint Server for iSeries: License Information"
+ },
+ "5722-WE2": {
+  "also_covers": [
+   "5733-WE3"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2016-06-07",
+  "htmlfile": "L-LHIH-A8Z27B/Softcopy/LI_en",
+  "licence_doc_id": "293303a66c4074df3250c81e13cad2e4",
+  "licence_id": "L-LHIH-A8Z27B",
+  "licences_found": 7,
+  "name": "IBM Web Enablement for i, V5",
+  "pid": "5722-WE2",
+  "shortname": "IBM Web Enablement for i (updates for WAS V9)"
+ },
+ "5724-Y99": {
+  "also_covers": [
+   "5733-RDW"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-04-08",
+  "htmlfile": "L-EUVD-QF9V8D/Softcopy/LI_en",
+  "licence_doc_id": "4c5cf557b2364887495eb388e7cfda0e",
+  "licence_id": "L-EUVD-QF9V8D",
+  "licences_found": 13,
+  "name": "IBM Rational Developer for i RPG & COBOL Tools 9.9",
+  "pid": "5724-Y99",
+  "shortname": "Rational Developer for i 9.9"
+ },
+ "5725-C73": {
+  "also_covers": [
+   "5765-J20",
+   "5765-J22"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2022-07-12",
+  "htmlfile": "L-JYIP-CCSNNZ/Softcopy/LI_en",
+  "licence_doc_id": "a23d9d164891871c8a54d12844109d6c",
+  "licence_id": "L-JYIP-CCSNNZ",
+  "licences_found": 21,
+  "name": "IBM Open XL C/C++ for Linux on Power 17.1.1",
+  "pid": "5725-C73",
+  "shortname": "IBM Open XL C/C++ for Linux on Power 17.1.1 GA"
+ },
+ "5725-C75": {
+  "also_covers": [
+   "5765-J21",
+   "5765-J23"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2022-07-12",
+  "htmlfile": "L-JYIP-CCSNSF/Softcopy/LI_en",
+  "licence_doc_id": "9799d0a4d7e2aba33d63c073fe24ae82",
+  "licence_id": "L-JYIP-CCSNSF",
+  "licences_found": 21,
+  "name": "IBM Open XL Fortran for Linux on Power 17.1.1",
+  "pid": "5725-C75",
+  "shortname": "IBM Open XL Fortran for Linux on Power 17.1.1 GA"
+ },
+ "5733-AC1": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2020-08-04",
+  "htmlfile": "L-LHIH-BS8JQU/Softcopy/LI_en",
+  "licence_doc_id": "cb7083c72c9f35ad99f1fcfc43671bfb",
+  "licence_id": "L-LHIH-BS8JQU",
+  "licences_found": 1,
+  "name": "ARCAD RPG Converter for IBM i, V1.1",
+  "pid": "5733-AC1",
+  "shortname": "ARCAD RPG Converter for IBM i, V1.1"
+ },
+ "5733-AO1": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2017-04-11",
+  "htmlfile": "L-LHIH-AGERBL/Softcopy/LI_en",
+  "licence_doc_id": "fdd275915ffb424c6bb495040269e43e",
+  "licence_id": "L-LHIH-AGERBL",
+  "licences_found": 1,
+  "name": "ARCAD Observer for IBM i, V1.1",
+  "pid": "5733-AO1",
+  "shortname": "ARCAD Observer for IBM i, V1.1"
+ },
+ "5733-ARE": {
+  "also_covers": [
+   "5770-DFH",
+   "5770-MG1",
+   "5798-FAX"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2019-04-23",
+  "htmlfile": "L-LHIH-AXSDAJ/Softcopy/LI_en",
+  "licence_doc_id": "8226100d22f61ee9d714723be34c97d9",
+  "licence_id": "L-LHIH-AXSDAJ",
+  "licences_found": 101,
+  "name": "IBM Application Runtime Expert for i V1.1",
+  "pid": "5733-ARE",
+  "shortname": "V7R4 IBM i - MG1, FAX, DFH, ARE"
+ },
+ "5733-ICC": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2017-10-03",
+  "htmlfile": "L-LHIH-APEPH9/Softcopy/LI_en",
+  "licence_doc_id": "ed36d7720587baabe89010ca709cbb62",
+  "licence_id": "L-LHIH-APEPH9",
+  "licences_found": 2,
+  "name": "IBM Cloud Storage Solutions for i V1.2",
+  "pid": "5733-ICC",
+  "shortname": "IBM Cloud Storage Solutions for i V1.2"
+ },
+ "5733-ITL": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2009-04-28",
+  "htmlfile": "L-LHIH-7QPHZ6/Softcopy/LI_en",
+  "licence_doc_id": "1e9394f5c52b63b0705f3f4be3754e57",
+  "licence_id": "L-LHIH-7QPHZ6",
+  "licences_found": 1,
+  "name": "Amendment for Temporary License of Qualified Programs for IBM i",
+  "pid": "5733-ITL",
+  "shortname": "Temp Use - Created stand-alone agreement #2"
+ },
+ "5733-OMF": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-04-08",
+  "htmlfile": "L-EJUL-DRVV5V/Softcopy/LI_en",
+  "licence_doc_id": "bb053067f9fc42c146ee33d54eb18d29",
+  "licence_id": "L-EJUL-DRVV5V",
+  "licences_found": 7,
+  "name": "IBM OmniFind Text Search Server for Db2 for i 1.7",
+  "pid": "5733-OMF",
+  "shortname": "IBM OmniFind Text Search Server for Db2 for i (5733-OMF) 1.7"
+ },
+ "5733-RDW": {
+  "also_covers": [
+   "5724-Y99"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-04-08",
+  "htmlfile": "L-EUVD-QF9V8D/Softcopy/LI_en",
+  "licence_doc_id": "4c5cf557b2364887495eb388e7cfda0e",
+  "licence_id": "L-EUVD-QF9V8D",
+  "licences_found": 9,
+  "name": "IBM Rational Developer for i RPG & COBOL Tools 9.9",
+  "pid": "5733-RDW",
+  "shortname": "Rational Developer for i 9.9"
+ },
+ "5733-WE3": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2022-09-20",
+  "htmlfile": "L-CTUR-CERK7P/Softcopy/LI_en",
+  "licence_doc_id": "93a9fc619b3f12a3cc6df7175af6e6cc",
+  "licence_id": "L-CTUR-CERK7P",
+  "licences_found": 2,
+  "name": "IBM Web Enablement for i V1.1",
+  "pid": "5733-WE3",
+  "shortname": "IBM Web Enablement for i (updates for WAS V9)"
+ },
+ "5733-WQB": {
+  "also_covers": [
+   "5733-WQE",
+   "5733-WQM",
+   "5733-WQR",
+   "5733-WQS"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2020-10-06",
+  "htmlfile": "L-LHIH-BS7MFJ/Softcopy/LI_en",
+  "licence_doc_id": "2996cbbff07b11abe2bb18db8b78769c",
+  "licence_id": "L-LHIH-BS7MFJ",
+  "licences_found": 1,
+  "name": "IBM Db2 Web Query for i Scheduler Edition V2.3.0",
+  "pid": "5733-WQB",
+  "shortname": "IBM Db2 Web Query for i, V2.3.0"
+ },
+ "5733-WQE": {
+  "also_covers": [
+   "5733-WQB",
+   "5733-WQM",
+   "5733-WQR",
+   "5733-WQS"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2020-10-06",
+  "htmlfile": "L-LHIH-BS7MFJ/Softcopy/LI_en",
+  "licence_doc_id": "2996cbbff07b11abe2bb18db8b78769c",
+  "licence_id": "L-LHIH-BS7MFJ",
+  "licences_found": 5,
+  "name": "IBM Db2 Web Query for i Express Edition V2.3.0",
+  "pid": "5733-WQE",
+  "shortname": "IBM Db2 Web Query for i, V2.3.0"
+ },
+ "5733-WQM": {
+  "also_covers": [
+   "5733-WQB",
+   "5733-WQE",
+   "5733-WQR",
+   "5733-WQS"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2020-10-06",
+  "htmlfile": "L-LHIH-BS7MFJ/Softcopy/LI_en",
+  "licence_doc_id": "2996cbbff07b11abe2bb18db8b78769c",
+  "licence_id": "L-LHIH-BS7MFJ",
+  "licences_found": 4,
+  "name": "IBM Db2 Web Query for i DataMigrator ETL Extension V2.3.0",
+  "pid": "5733-WQM",
+  "shortname": "IBM Db2 Web Query for i, V2.3.0"
+ },
+ "5733-WQR": {
+  "also_covers": [
+   "5733-WQB",
+   "5733-WQE",
+   "5733-WQM",
+   "5733-WQS"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2020-10-06",
+  "htmlfile": "L-LHIH-BS7MFJ/Softcopy/LI_en",
+  "licence_doc_id": "2996cbbff07b11abe2bb18db8b78769c",
+  "licence_id": "L-LHIH-BS7MFJ",
+  "licences_found": 1,
+  "name": "IBM Db2 Web Query for i Runtime User Edition V2.3.0",
+  "pid": "5733-WQR",
+  "shortname": "IBM Db2 Web Query for i, V2.3.0"
+ },
+ "5733-WQS": {
+  "also_covers": [
+   "5733-WQB",
+   "5733-WQE",
+   "5733-WQM",
+   "5733-WQR"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2020-10-06",
+  "htmlfile": "L-LHIH-BS7MFJ/Softcopy/LI_en",
+  "licence_doc_id": "2996cbbff07b11abe2bb18db8b78769c",
+  "licence_id": "L-LHIH-BS7MFJ",
+  "licences_found": 5,
+  "name": "IBM Db2 Web Query for i Standard Edition V2.3.0",
+  "pid": "5733-WQS",
+  "shortname": "IBM Db2 Web Query for i, V2.3.0"
+ },
+ "5733-XT2": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2008-02-29",
+  "htmlfile": "L-CEWT-724RSQ/Softcopy/LI_en",
+  "licence_doc_id": "a8ffeaf456cff712fa6df3435933e33b",
+  "licence_id": "L-CEWT-724RSQ",
+  "licences_found": 2,
+  "name": "V1R2M0 IBM XML Toolkit for System i",
+  "pid": "5733-XT2",
+  "shortname": "V6R1 XT2"
+ },
+ "5761-AP1": {
+  "also_covers": [
+   "5761-BR1",
+   "5761-SS1"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2008-02-29",
+  "htmlfile": "L-CEWT-724RGW/Softcopy/LI_en",
+  "licence_doc_id": "bc8c2fd8b92fddf811885843e7b3b874",
+  "licence_id": "L-CEWT-724RGW",
+  "licences_found": 2,
+  "name": "V6R1M0 IBM Advanced DBCS Printer Support for iSeries, Option 1, Adv DBCS Printer Support - IPDS",
+  "pid": "5761-AP1",
+  "shortname": "V6R1 Flat/Eval"
+ },
+ "5761-CM1": {
+  "also_covers": [
+   "5761-AF1",
+   "5761-AP1",
+   "5761-BR1",
+   "5761-DE1",
+   "5761-DP4",
+   "5761-JS1",
+   "5761-PT1",
+   "5761-SS1",
+   "5761-ST1"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2008-02-29",
+  "htmlfile": "L-CEWT-724REV/Softcopy/LI_en",
+  "licence_doc_id": "0351524f2331ea7eb829438ce269198b",
+  "licence_id": "L-CEWT-724REV",
+  "licences_found": 1,
+  "name": "V6R1M0 IBM Communications Utilities for System i",
+  "pid": "5761-CM1",
+  "shortname": "V6R1 Tiered/Eval"
+ },
+ "5761-DB1": {
+  "also_covers": [
+   "5761-DFH",
+   "5761-MG1",
+   "5761-SM1",
+   "5761-SS1"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2008-02-29",
+  "htmlfile": "L-CEWT-724RHH/Softcopy/LI_en",
+  "licence_doc_id": "bc8c2fd8b92fddf811885843e7b3c410",
+  "licence_id": "L-CEWT-724RHH",
+  "licences_found": 1,
+  "name": "V6R1M0 IBM System/38 Utilities for System i",
+  "pid": "5761-DB1",
+  "shortname": "V6R1 Flat"
+ },
+ "5761-DS2": {
+  "also_covers": [
+   "5761-SS1"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2008-02-29",
+  "htmlfile": "L-CEWT-724RFV/Softcopy/LI_en",
+  "licence_doc_id": "c593023695a3e07dc2f98bc1cd549542",
+  "licence_id": "L-CEWT-724RFV",
+  "licences_found": 1,
+  "name": "V6R1M0 IBM Business Graphics Utility for System i",
+  "pid": "5761-DS2",
+  "shortname": "V6R1 Tiered"
+ },
+ "5761-SS1": {
+  "also_covers": [
+   "5722-SS1",
+   "5770-SS1"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2013-09-20",
+  "htmlfile": "L-LHIH-9AUQ23/Softcopy/LI_en",
+  "licence_doc_id": "be340a0969d3659b44d2dd31941ca384",
+  "licence_id": "L-LHIH-9AUQ23",
+  "licences_found": 21,
+  "name": "IBM i (CBU Amendment)",
+  "pid": "5761-SS1",
+  "shortname": "CBU SS1 Amendment #6"
+ },
+ "5765-2B1": {
+  "also_covers": [
+   "5737-D09",
+   "5765-AMT",
+   "5765-G98"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-07-17",
+  "htmlfile": "L-EWKY-C6BWH8/Softcopy/LI_en",
+  "licence_doc_id": "e8ca9aae3cc53b01a9dbe1b2cedd2e80",
+  "licence_id": "L-EWKY-C6BWH8",
+  "licences_found": 19,
+  "name": "AIX 7.3 Standard Edition - Subscription",
+  "pid": "5765-2B1",
+  "shortname": "IBM AIX 7.3 TL4 SP1  (73H) Standard Edition - GA License July 2026"
+ },
+ "5765-2C1": {
+  "also_covers": [
+   "5765-CBA"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-07-25",
+  "htmlfile": "L-ESPT-URCYQW/Softcopy/LI_en",
+  "licence_doc_id": "60ca37b3c20d7833904e5a2c819192d0",
+  "licence_id": "L-ESPT-URCYQW",
+  "licences_found": 15,
+  "name": "IBM Private Cloud Edition with AIX 7.3 V1.12 - Subscription",
+  "pid": "5765-2C1",
+  "shortname": "IBM Private Cloud Edition with AIX 7.3 v 1.13 ( 73F)  - July 2025",
+  "variants": [
+   "5771-2C1",
+   "5772-2C1",
+   "5773-2C1",
+   "5774-2C1",
+   "5775-2C1"
+  ]
+ },
+ "5765-2E1": {
+  "also_covers": [
+   "5765-CD3"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-07-17",
+  "htmlfile": "L-TXJH-Z8AEEK/Softcopy/LI_en",
+  "licence_doc_id": "23155cec93db18d16d04d990bf13cab4",
+  "licence_id": "L-TXJH-Z8AEEK",
+  "licences_found": 19,
+  "name": "AIX 7.3 Enterprise Edition V1.15 - Subscription",
+  "pid": "5765-2E1",
+  "shortname": "IBM AIX 7.3 TL4 SP1  (73H) Enterprise Edition V1.15 - GA License July 2026"
+ },
+ "5765-6C1": {
+  "also_covers": [
+   "5765-ECB"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-07-25",
+  "htmlfile": "L-CPLC-7VUAT8/Softcopy/LI_en",
+  "licence_doc_id": "b6a352c47dd828bc747aa1d6cd02e195",
+  "licence_id": "L-CPLC-7VUAT8",
+  "licences_found": 8,
+  "name": "IBM Private Cloud Edition V1.13 - Subscription",
+  "pid": "5765-6C1",
+  "shortname": "IBM Private Cloud Edition v1.13 - July 2025",
+  "variants": [
+   "5771-6C1",
+   "5772-6C1",
+   "5773-6C1",
+   "5774-6C1",
+   "5775-6C1"
+  ]
+ },
+ "5765-AMT": {
+  "also_covers": [
+   "5737-D09",
+   "5765-2B1",
+   "5765-G98"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-07-17",
+  "htmlfile": "L-EWKY-C6BWH8/Softcopy/LI_en",
+  "licence_doc_id": "e8ca9aae3cc53b01a9dbe1b2cedd2e80",
+  "licence_id": "L-EWKY-C6BWH8",
+  "licences_found": 22,
+  "name": "AIX 7.3 Standard Edition Monthly Term",
+  "pid": "5765-AMT",
+  "shortname": "IBM AIX 7.3 TL4 SP1  (73H) Standard Edition - GA License July 2026"
+ },
+ "5765-AOP": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-09-23",
+  "htmlfile": "L-KKDB-BTY56F/Softcopy/LI_en",
+  "licence_doc_id": "41b9477b47e36ed4edf2bac319e774ed",
+  "licence_id": "L-KKDB-BTY56F",
+  "licences_found": 1,
+  "name": "IBM Power Autonomous Operations",
+  "pid": "5765-AOP",
+  "shortname": "IBM Power Autonomous Operations v1.0.0",
+  "variants": [
+   "5771-AOP",
+   "5772-AOP",
+   "5773-AOP",
+   "5774-AOP",
+   "5775-AOP"
+  ]
+ },
+ "5765-CBA": {
+  "also_covers": [
+   "5765-2C1"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-07-25",
+  "htmlfile": "L-ESPT-URCYQW/Softcopy/LI_en",
+  "licence_doc_id": "60ca37b3c20d7833904e5a2c819192d0",
+  "licence_id": "L-ESPT-URCYQW",
+  "licences_found": 21,
+  "name": "IBM Private Cloud Edition with AIX 7.3 V1.12",
+  "pid": "5765-CBA",
+  "shortname": "IBM Private Cloud Edition with AIX 7.3 v 1.13 ( 73F)  - July 2025",
+  "variants": [
+   "5771-CBA",
+   "5772-CBA",
+   "5773-CBA",
+   "5774-CBA",
+   "5775-CBA"
+  ]
+ },
+ "5765-CD3": {
+  "also_covers": [
+   "5765-2E1"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-07-17",
+  "htmlfile": "L-TXJH-Z8AEEK/Softcopy/LI_en",
+  "licence_doc_id": "23155cec93db18d16d04d990bf13cab4",
+  "licence_id": "L-TXJH-Z8AEEK",
+  "licences_found": 29,
+  "name": "AIX 7.3 Enterprise Edition V1.15",
+  "pid": "5765-CD3",
+  "shortname": "IBM AIX 7.3 TL4 SP1  (73H) Enterprise Edition V1.15 - GA License July 2026"
+ },
+ "5765-CMT": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-07-24",
+  "htmlfile": "L-JZQA-F5DJUS/Softcopy/LI_en",
+  "licence_doc_id": "528f515bd4aaf5beae7d7b37e827e3d9",
+  "licence_id": "L-JZQA-F5DJUS",
+  "licences_found": 3,
+  "name": "IBM CMC VM Data Collector - v1.0.2",
+  "pid": "5765-CMT",
+  "shortname": "IBM CMC VM Data Collector v1.0.2",
+  "variants": [
+   "5771-CMT",
+   "5772-CMT",
+   "5773-CMT",
+   "5774-CMT",
+   "5775-CMT",
+   "5776-CMT",
+   "5777-CMT"
+  ]
+ },
+ "5765-DRG": {
+  "also_covers": [
+   "5765-RD2"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-07-17",
+  "htmlfile": "L-DKMR-FSXQV2/Softcopy/LI_en",
+  "licence_doc_id": "f64de6eb6f8af1682b49ba0d3654455b",
+  "licence_id": "L-DKMR-FSXQV2",
+  "licences_found": 10,
+  "name": "IBM VM Recovery Manager DR for Power Systems 1.10.0",
+  "pid": "5765-DRG",
+  "shortname": "IBM VM Recovery Manager DR for Power Systems  1.10.0"
+ },
+ "5765-ECB": {
+  "also_covers": [
+   "5765-6C1"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-07-25",
+  "htmlfile": "L-CPLC-7VUAT8/Softcopy/LI_en",
+  "licence_doc_id": "b6a352c47dd828bc747aa1d6cd02e195",
+  "licence_id": "L-CPLC-7VUAT8",
+  "licences_found": 14,
+  "name": "IBM Private Cloud Edition V1.13",
+  "pid": "5765-ECB",
+  "shortname": "IBM Private Cloud Edition v1.13 - July 2025",
+  "variants": [
+   "5771-ECB",
+   "5772-ECB",
+   "5773-ECB",
+   "5774-ECB",
+   "5775-ECB"
+  ]
+ },
+ "5765-G98": {
+  "also_covers": [
+   "5737-D09",
+   "5765-2B1",
+   "5765-AMT"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-07-17",
+  "htmlfile": "L-KJCR-NGUUB8/Softcopy/LI_en",
+  "licence_doc_id": "abb1ee4bdd23711ae17c40ef2d002135",
+  "licence_id": "L-KJCR-NGUUB8",
+  "licences_found": 40,
+  "name": "AIX 7.2 Standard Edition 7.2.5.12",
+  "pid": "5765-G98",
+  "shortname": "IBM AIX 7.2 TL5 SP12 (72Z) Standard Edition - GA License July 2026"
+ },
+ "5765-H37": {
+  "also_covers": [
+   "5765-H44",
+   "5765-H7E"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-12-05",
+  "htmlfile": "L-KWJB-XKEU5M/Softcopy/LI_en",
+  "licence_doc_id": "f07b30c2d7b58efed171beab4f7a891b",
+  "licence_id": "L-KWJB-XKEU5M",
+  "licences_found": 14,
+  "name": "IBM PowerHA SystemMirror for AIX Enterprise Edition 7.2.10",
+  "pid": "5765-H37",
+  "shortname": "IBM PowerHA SystemMirror for AIX Enterprise Edition, V7.2.10 - GA License - Dec 2025"
+ },
+ "5765-H39": {
+  "also_covers": [
+   "5765-H43",
+   "5765-H7S"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-12-05",
+  "htmlfile": "L-TNWH-QRBXGM/Softcopy/LI_en",
+  "licence_doc_id": "f69511c0dc4506956434315f9a1040a3",
+  "licence_id": "L-TNWH-QRBXGM",
+  "licences_found": 15,
+  "name": "IBM PowerHA SystemMirror for AIX Standard Edition 7.2.10",
+  "pid": "5765-H39",
+  "shortname": "IBM PowerHA SystemMirror for AIX Standard Edition, V7.2.10 - GA License - Dec 2025"
+ },
+ "5765-H43": {
+  "also_covers": [
+   "5765-H39",
+   "5765-H7S"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-12-05",
+  "htmlfile": "L-TNWH-QRBXGM/Softcopy/LI_en",
+  "licence_doc_id": "f69511c0dc4506956434315f9a1040a3",
+  "licence_id": "L-TNWH-QRBXGM",
+  "licences_found": 2,
+  "name": "IBM PowerHA SystemMirror for AIX Standard Edition - Subscription",
+  "pid": "5765-H43",
+  "shortname": "IBM PowerHA SystemMirror for AIX Standard Edition, V7.2.10 - GA License - Dec 2025"
+ },
+ "5765-H44": {
+  "also_covers": [
+   "5765-H37",
+   "5765-H7E"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-12-05",
+  "htmlfile": "L-KWJB-XKEU5M/Softcopy/LI_en",
+  "licence_doc_id": "f07b30c2d7b58efed171beab4f7a891b",
+  "licence_id": "L-KWJB-XKEU5M",
+  "licences_found": 2,
+  "name": "IBM PowerHA SystemMirror for AIX Enterprise Edition - Subscription",
+  "pid": "5765-H44",
+  "shortname": "IBM PowerHA SystemMirror for AIX Enterprise Edition, V7.2.10 - GA License - Dec 2025"
+ },
+ "5765-H7E": {
+  "also_covers": [
+   "5765-H37",
+   "5765-H44"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-12-05",
+  "htmlfile": "L-KWJB-XKEU5M/Softcopy/LI_en",
+  "licence_doc_id": "f07b30c2d7b58efed171beab4f7a891b",
+  "licence_id": "L-KWJB-XKEU5M",
+  "licences_found": 8,
+  "name": "IBM PowerHA SystemMirror V7.2 Enterprise Edition Monthly Term Licensed Program",
+  "pid": "5765-H7E",
+  "shortname": "IBM PowerHA SystemMirror for AIX Enterprise Edition, V7.2.10 - GA License - Dec 2025"
+ },
+ "5765-H7S": {
+  "also_covers": [
+   "5765-H39",
+   "5765-H43"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-12-05",
+  "htmlfile": "L-TNWH-QRBXGM/Softcopy/LI_en",
+  "licence_doc_id": "f69511c0dc4506956434315f9a1040a3",
+  "licence_id": "L-TNWH-QRBXGM",
+  "licences_found": 8,
+  "name": "IBM PowerHA SystemMirror V7.2 Standard Edition Monthly Term Licensed Program",
+  "pid": "5765-H7S",
+  "shortname": "IBM PowerHA SystemMirror for AIX Standard Edition, V7.2.10 - GA License - Dec 2025"
+ },
+ "5765-HMD": {
+  "also_covers": [
+   "5765-HMU"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-07-24",
+  "htmlfile": "L-ESLP-SBWTB9/Softcopy/LI_en",
+  "licence_doc_id": "3b4de8c84364b62e49edeac1687b005e",
+  "licence_id": "L-ESLP-SBWTB9",
+  "licences_found": 3,
+  "name": "IBM Power HMC Virtual Appliance for Power V11",
+  "pid": "5765-HMD",
+  "shortname": "Power Hardware Management Console V11-1120"
+ },
+ "5765-HMU": {
+  "also_covers": [
+   "5765-HMD"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-07-24",
+  "htmlfile": "L-ESLP-SBWTB9/Softcopy/LI_en",
+  "licence_doc_id": "3b4de8c84364b62e49edeac1687b005e",
+  "licence_id": "L-ESLP-SBWTB9",
+  "licences_found": 3,
+  "name": "IBM Power HMC Virtual Appliance for x86",
+  "pid": "5765-HMU",
+  "shortname": "Power Hardware Management Console V11-1120"
+ },
+ "5765-J20": {
+  "also_covers": [
+   "5725-C73",
+   "5765-J22"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2022-07-12",
+  "htmlfile": "L-JYIP-CCSNNZ/Softcopy/LI_en",
+  "licence_doc_id": "a23d9d164891871c8a54d12844109d6c",
+  "licence_id": "L-JYIP-CCSNNZ",
+  "licences_found": 2,
+  "name": "IBM Open XL C/C++ for Linux on Power 17.1.1",
+  "pid": "5765-J20",
+  "shortname": "IBM Open XL C/C++ for Linux on Power 17.1.1 GA"
+ },
+ "5765-J21": {
+  "also_covers": [
+   "5725-C75",
+   "5765-J23"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2022-07-12",
+  "htmlfile": "L-JYIP-CCSNSF/Softcopy/LI_en",
+  "licence_doc_id": "9799d0a4d7e2aba33d63c073fe24ae82",
+  "licence_id": "L-JYIP-CCSNSF",
+  "licences_found": 2,
+  "name": "IBM Open XL Fortran for Linux on Power 17.1.1",
+  "pid": "5765-J21",
+  "shortname": "IBM Open XL Fortran for Linux on Power 17.1.1 GA"
+ },
+ "5765-J22": {
+  "also_covers": [
+   "5725-C73",
+   "5765-J20"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2022-07-12",
+  "htmlfile": "L-JYIP-CCSNNZ/Softcopy/LI_en",
+  "licence_doc_id": "a23d9d164891871c8a54d12844109d6c",
+  "licence_id": "L-JYIP-CCSNNZ",
+  "licences_found": 2,
+  "name": "IBM Open XL C/C++ for Linux on Power 17.1.1",
+  "pid": "5765-J22",
+  "shortname": "IBM Open XL C/C++ for Linux on Power 17.1.1 GA",
+  "variants": [
+   "5771-J22",
+   "5772-J22",
+   "5773-J22",
+   "5774-J22",
+   "5775-J22",
+   "5776-J22"
+  ]
+ },
+ "5765-J23": {
+  "also_covers": [
+   "5725-C75",
+   "5765-J21"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2022-07-12",
+  "htmlfile": "L-JYIP-CCSNSF/Softcopy/LI_en",
+  "licence_doc_id": "9799d0a4d7e2aba33d63c073fe24ae82",
+  "licence_id": "L-JYIP-CCSNSF",
+  "licences_found": 2,
+  "name": "IBM Open XL Fortran for Linux on Power 17.1.1",
+  "pid": "5765-J23",
+  "shortname": "IBM Open XL Fortran for Linux on Power 17.1.1 GA",
+  "variants": [
+   "5771-J23",
+   "5772-J23",
+   "5773-J23",
+   "5774-J23",
+   "5775-J23",
+   "5776-J23"
+  ]
+ },
+ "5765-RD2": {
+  "also_covers": [
+   "5765-DRG"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-07-17",
+  "htmlfile": "L-DKMR-FSXQV2/Softcopy/LI_en",
+  "licence_doc_id": "f64de6eb6f8af1682b49ba0d3654455b",
+  "licence_id": "L-DKMR-FSXQV2",
+  "licences_found": 4,
+  "name": "IBM VM Recovery Manager DR for Power Systems - Subscription",
+  "pid": "5765-RD2",
+  "shortname": "IBM VM Recovery Manager DR for Power Systems  1.10.0"
+ },
+ "5765-RH2": {
+  "also_covers": [
+   "5765-VRM"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-07-17",
+  "htmlfile": "L-UCCT-C8577N/Softcopy/LI_en",
+  "licence_doc_id": "f2632605b0387d7fe07c53b9ff83332a",
+  "licence_id": "L-UCCT-C8577N",
+  "licences_found": 4,
+  "name": "IBM VM Recovery Manager HA for Power Systems - Subscription",
+  "pid": "5765-RH2",
+  "shortname": "IBM VM Recovery Manager HA for Power Systems 1.10.0"
+ },
+ "5765-S2S": {
+  "also_covers": [
+   "5765-SC2"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-07-25",
+  "htmlfile": "L-ZNFS-GGQ4Z5/Softcopy/LI_en",
+  "licence_doc_id": "10ef5bf63abf7c14386ccecc1d1d3c94",
+  "licence_id": "L-ZNFS-GGQ4Z5",
+  "licences_found": 3,
+  "name": "IBM PowerSC 2.3 Subscription",
+  "pid": "5765-S2S",
+  "shortname": "PowerSC 2.3 - Spring 2025",
+  "variants": [
+   "5771-S2S",
+   "5772-S2S",
+   "5773-S2S",
+   "5774-S2S",
+   "5775-S2S"
+  ]
+ },
+ "5765-SC2": {
+  "also_covers": [
+   "5765-S2S"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-07-25",
+  "htmlfile": "L-ZNFS-GGQ4Z5/Softcopy/LI_en",
+  "licence_doc_id": "10ef5bf63abf7c14386ccecc1d1d3c94",
+  "licence_id": "L-ZNFS-GGQ4Z5",
+  "licences_found": 7,
+  "name": "IBM PowerSC 2.3",
+  "pid": "5765-SC2",
+  "shortname": "PowerSC 2.3 - Spring 2025"
+ },
+ "5765-VC2": {
+  "also_covers": [
+   "5765-Z14"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-06-12",
+  "htmlfile": "L-HLDJ-FBTJYZ/Softcopy/LI_en",
+  "licence_doc_id": "36f2e693789d56d8d2ac2f59acb7dcde",
+  "licence_id": "L-HLDJ-FBTJYZ",
+  "licences_found": 15,
+  "name": "IBM PowerVC for Private Cloud 2.3.3",
+  "pid": "5765-VC2",
+  "shortname": "IBM PowerVC for Private Cloud 2.3.3"
+ },
+ "5765-VE4": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-07-17",
+  "htmlfile": "L-QTCF-VT8QBT/Softcopy/LI_en",
+  "licence_doc_id": "ed93593acafd6095baeac9e43e057400",
+  "licence_id": "L-QTCF-VT8QBT",
+  "licences_found": 5,
+  "name": "IBM PowerVM Virtual I/O Server Enterprise Version 4.1.2.10",
+  "pid": "5765-VE4",
+  "shortname": "IBM PowerVM Virtual I/O Server (Enterprise) Version 4.1.2.10 for AIX - GA License July 2026"
+ },
+ "5765-VHP": {
+  "also_covers": [
+   "5765-VHX"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2024-06-14",
+  "htmlfile": "L-BDJP-PPAACW/Softcopy/LI_en",
+  "licence_doc_id": "bcae3e0a9747824fa2ffbda891f139a8",
+  "licence_id": "L-BDJP-PPAACW",
+  "licences_found": 7,
+  "name": "IBM Power Systems Hardware Management Console (HMC) virtual appliance for POWER-based systems V10",
+  "pid": "5765-VHP",
+  "shortname": "Power Hardware Management Console Virtual Appliance V10-1060"
+ },
+ "5765-VHX": {
+  "also_covers": [
+   "5765-VHP"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2024-06-14",
+  "htmlfile": "L-BDJP-PPAACW/Softcopy/LI_en",
+  "licence_doc_id": "bcae3e0a9747824fa2ffbda891f139a8",
+  "licence_id": "L-BDJP-PPAACW",
+  "licences_found": 7,
+  "name": "IBM Power Systems HMC Virtual Appliance V10",
+  "pid": "5765-VHX",
+  "shortname": "Power Hardware Management Console Virtual Appliance V10-1060"
+ },
+ "5765-VL4": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-07-17",
+  "htmlfile": "L-GGZJ-6LQL9A/Softcopy/LI_en",
+  "licence_doc_id": "b33da464412ce4052672a095f78395a7",
+  "licence_id": "L-GGZJ-6LQL9A",
+  "licences_found": 5,
+  "name": "IBM PowerVM Virtual I/O Server Linux Version 4.1.2.10",
+  "pid": "5765-VL4",
+  "shortname": "IBM PowerVM Virtual I/O Server (Linux) Version 4.1.2.10 - GA License July 2026"
+ },
+ "5765-VRM": {
+  "also_covers": [
+   "5765-RH2"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-07-17",
+  "htmlfile": "L-UCCT-C8577N/Softcopy/LI_en",
+  "licence_doc_id": "f2632605b0387d7fe07c53b9ff83332a",
+  "licence_id": "L-UCCT-C8577N",
+  "licences_found": 8,
+  "name": "IBM VM Recovery Manager HA for Power Systems 1.10.0",
+  "pid": "5765-VRM",
+  "shortname": "IBM VM Recovery Manager HA for Power Systems 1.10.0"
+ },
+ "5765-VS2": {
+  "also_covers": [
+   "5765-VC2"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2023-04-28",
+  "htmlfile": "L-HQYH-5WYQAH/Softcopy/LI_en",
+  "licence_doc_id": "e719d3055006617a5573c198cc70f281",
+  "licence_id": "L-HQYH-5WYQAH",
+  "licences_found": 8,
+  "name": "IBM PowerVC 2.1.1",
+  "pid": "5765-VS2",
+  "shortname": "IBM PowerVC and IBM PowerVC for Private Cloud 2.1.1"
+ },
+ "5765-Z14": {
+  "also_covers": [
+   "5765-VC2"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-06-12",
+  "htmlfile": "L-HLDJ-FBTJYZ/Softcopy/LI_en",
+  "licence_doc_id": "36f2e693789d56d8d2ac2f59acb7dcde",
+  "licence_id": "L-HLDJ-FBTJYZ",
+  "licences_found": 1,
+  "name": "IBM PowerVC for Private Cloud Subscription 2.3.3",
+  "pid": "5765-Z14",
+  "shortname": "IBM PowerVC for Private Cloud 2.3.3",
+  "variants": [
+   "5771-Z14",
+   "5772-Z14",
+   "5773-Z14",
+   "5774-Z14",
+   "5775-Z14"
+  ]
+ },
+ "5769-FNT": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2004-06-11",
+  "htmlfile": "L-FMOT-5ZJQ3M/Softcopy/LI_en",
+  "licence_doc_id": "5bb3e0c5f28be4402ad60053f652cad7",
+  "licence_id": "L-FMOT-5ZJQ3M",
+  "licences_found": 1,
+  "name": "V4R2M0 IBM Advanced Function Printing Fonts for AS/400",
+  "pid": "5769-FNT",
+  "shortname": "LID for 5769-FNT"
+ },
+ "5770-20S": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-07-08",
+  "htmlfile": "L-NYGU-V6JZ63/Softcopy/LI_en",
+  "licence_doc_id": "cc1b71255c2a26ce49a2549d6ada1165",
+  "licence_id": "L-NYGU-V6JZ63",
+  "licences_found": 1,
+  "name": "IBM i P20 Standard Edition",
+  "pid": "5770-20S",
+  "shortname": "IBM i P20 Standard"
+ },
+ "5770-AF1": {
+  "also_covers": [
+   "5770-BR1",
+   "5770-JS1",
+   "5770-PT1",
+   "5770-SS1",
+   "5770-ST1"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2014-04-28",
+  "htmlfile": "L-LHIH-9ECSMD/Softcopy/LI_en",
+  "licence_doc_id": "1552b373342db9ada8019ffe9f709152",
+  "licence_id": "L-LHIH-9ECSMD",
+  "licences_found": 2,
+  "name": "IBM Advanced Function Printing Utilities, V7.2",
+  "pid": "5770-AF1",
+  "shortname": "V7R2 IBM i - Tiered/Eval"
+ },
+ "5770-AMT": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2014-04-15",
+  "htmlfile": "L-JWOG-97PQA2/Softcopy/LI_en",
+  "licence_doc_id": "6a4e263607ba54bcf727d616f5c8fd8f",
+  "licence_id": "L-JWOG-97PQA2",
+  "licences_found": 1,
+  "name": "IBM Application Management Toolset for i V7.2",
+  "pid": "5770-AMT",
+  "shortname": "AMTS 7.2"
+ },
+ "5770-BR1": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2022-05-03",
+  "htmlfile": "L-LHIH-BWXN4U/Softcopy/LI_en",
+  "licence_doc_id": "a79c024dcefec961320c88c0479c1789",
+  "licence_id": "L-LHIH-BWXN4U",
+  "licences_found": 8,
+  "name": "IBM Backup, Recovery and Media Services for i 7.5",
+  "pid": "5770-BR1",
+  "shortname": "V7R5 IBM i - BR1"
+ },
+ "5770-BR2": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-04-08",
+  "htmlfile": "L-TMUF-MWPSFW/Softcopy/LI_en",
+  "licence_doc_id": "c22341c94c32fb67a8cbd78dc2e69523",
+  "licence_id": "L-TMUF-MWPSFW",
+  "licences_found": 3,
+  "name": "IBM Backup, Recovery and Media Services for i 7.6",
+  "pid": "5770-BR2",
+  "shortname": "IBM Backup, Recovery and Media Services for i 7.6 (5770-BR2)"
+ },
+ "5770-DBM": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2026-10-30",
+  "htmlfile": "L-CFER-ZJJ642/Softcopy/LI_en",
+  "licence_doc_id": "d469ea7df187b023623b90010a45e67f",
+  "licence_id": "L-CFER-ZJJ642",
+  "licences_found": 4,
+  "name": "IBM Db2 Mirror for i 7.4",
+  "pid": "5770-DBM",
+  "shortname": "IBM Db2 Mirror for i and IBM i Migrate While Active 7.4 (5770-DBM)"
+ },
+ "5770-DE1": {
+  "also_covers": [
+   "5770-AF1",
+   "5770-BR1",
+   "5770-JS1",
+   "5770-PT1",
+   "5770-SS1",
+   "5770-ST1"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2010-04-13",
+  "htmlfile": "L-LHIH-7WFQUN/Softcopy/LI_en",
+  "licence_doc_id": "6251f20ceda99c6dcbec734cba8f7e09",
+  "licence_id": "L-LHIH-7WFQUN",
+  "licences_found": 1,
+  "name": "V7R1M0 IBM DB2 Extenders Version 9.5 for i",
+  "pid": "5770-DE1",
+  "shortname": "V7R1 IBM i - Tiered/Eval"
+ },
+ "5770-DFH": {
+  "also_covers": [
+   "5733-ARE",
+   "5770-MG1",
+   "5798-FAX"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2019-04-23",
+  "htmlfile": "L-LHIH-AXSDAJ/Softcopy/LI_en",
+  "licence_doc_id": "8226100d22f61ee9d714723be34c97d9",
+  "licence_id": "L-LHIH-AXSDAJ",
+  "licences_found": 3,
+  "name": "IBM CICS Transaction Server for i V7.2",
+  "pid": "5770-DFH",
+  "shortname": "V7R4 IBM i - MG1, FAX, DFH, ARE"
+ },
+ "5770-DG1": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-04-08",
+  "htmlfile": "L-SCTL-KXYPCB/Softcopy/LI_en",
+  "licence_doc_id": "87988586c89d09e8a532e0aa14b3eea2",
+  "licence_id": "L-SCTL-KXYPCB",
+  "licences_found": 6,
+  "name": "IBM HTTP Server for i 7.6",
+  "pid": "5770-DG1",
+  "shortname": "IBM HTTP Server for i V7.6"
+ },
+ "5770-HAS": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-04-08",
+  "htmlfile": "L-XYXB-9C723U/Softcopy/LI_en",
+  "licence_doc_id": "86b645e56444a034d21cb545256eb5d4",
+  "licence_id": "L-XYXB-9C723U",
+  "licences_found": 5,
+  "name": "IBM PowerHA SystemMirror for i 7.6",
+  "pid": "5770-HAS",
+  "shortname": "IBM i PowerHA SystemMirror for i (5770-HAS) 7.6"
+ },
+ "5770-JS1": {
+  "also_covers": [
+   "5770-BR1",
+   "5770-PT1",
+   "5770-SS1",
+   "5770-ST1"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2016-04-05",
+  "htmlfile": "L-LHIH-9YET2D/Softcopy/LI_en",
+  "licence_doc_id": "293303a66c4074df3250c81e13be5b93",
+  "licence_id": "L-LHIH-9YET2D",
+  "licences_found": 3,
+  "name": "IBM Advanced Job Scheduler for i V7.2",
+  "pid": "5770-JS1",
+  "shortname": "V7R3 IBM i - Tiered/Eval"
+ },
+ "5770-JV1": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-04-08",
+  "htmlfile": "L-VQJC-3LY6AW/Softcopy/LI_en",
+  "licence_doc_id": "7ac63aed1d808d83805c5090727bc89a",
+  "licence_id": "L-VQJC-3LY6AW",
+  "licences_found": 6,
+  "name": "IBM Developer Kit for Java 7.6",
+  "pid": "5770-JV1",
+  "shortname": "IBM Developer Kit for Java V7.6"
+ },
+ "5770-NAE": {
+  "also_covers": [],
+  "doctype": "LIC_ILAN",
+  "effective_date": "2025-04-08",
+  "htmlfile": "L-MCVP-F84JRV/Softcopy/LI_en",
+  "licence_doc_id": "c1b3e3a4d3578d37f880c61d30b8c512",
+  "licence_id": "L-MCVP-F84JRV",
+  "licences_found": 5,
+  "name": "IBM Network Authentication Enablement for i 7.6",
+  "pid": "5770-NAE",
+  "shortname": "IBM Network Authentication Enablement for i 7.6"
+ },
+ "5770-PT1": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2019-04-23",
+  "htmlfile": "L-LHIH-AXSESL/Softcopy/LI_en",
+  "licence_doc_id": "01285e7c951012e86a1d91899549c001",
+  "licence_id": "L-LHIH-AXSESL",
+  "licences_found": 4,
+  "name": "IBM Performance Tools for i V7.4",
+  "pid": "5770-PT1",
+  "shortname": "V7R4 IBM i - PT1"
+ },
+ "5770-QU1": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-04-08",
+  "htmlfile": "L-JJAT-CQRB68/Softcopy/LI_en",
+  "licence_doc_id": "ba88b249cecc464dc389dff22f1ef61b",
+  "licence_id": "L-JJAT-CQRB68",
+  "licences_found": 6,
+  "name": "IBM Query for i 7.6",
+  "pid": "5770-QU1",
+  "shortname": "IBM Query for i  (5770-QU1) V7.6"
+ },
+ "5770-RD1": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-04-15",
+  "htmlfile": "L-PPQD-EBHDPZ/Softcopy/LI_en",
+  "licence_doc_id": "4eef5b02f1b2a1610e7f71101550d001",
+  "licence_id": "L-PPQD-EBHDPZ",
+  "licences_found": 28,
+  "name": "IBM Content Manager OnDemand for i Enhanced Retention Management 7.6",
+  "pid": "5770-RD1",
+  "shortname": "IBM Content Manager OnDemand for i Enhanced Retention Management V7.6"
+ },
+ "5770-SS1": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-04-08",
+  "htmlfile": "L-BPEX-52VCDB/Softcopy/LI_en",
+  "licence_doc_id": "5d977033e67f1e1563ea075809f66710",
+  "licence_id": "L-BPEX-52VCDB",
+  "licences_found": 71,
+  "name": "IBM i 7.6",
+  "pid": "5770-SS1",
+  "shortname": "IBM i (5770-SS1) V7.6"
+ },
+ "5770-ST1": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-04-08",
+  "htmlfile": "L-WFMR-BK7LHT/Softcopy/LI_en",
+  "licence_doc_id": "dcb1e532e569d2fa65631b1c78f0c448",
+  "licence_id": "L-WFMR-BK7LHT",
+  "licences_found": 6,
+  "name": "IBM DB2 Query Manager and SQL Development Kit for i 7.6",
+  "pid": "5770-ST1",
+  "shortname": "IBM DB2 Query Manager and SQL Development Kit for i (5770-ST1) V7.6"
+ },
+ "5770-TC1": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-04-08",
+  "htmlfile": "L-TTFA-6TJTAS/Softcopy/LI_en",
+  "licence_doc_id": "c1b3e3a4d3578d37f880c61d30baa326",
+  "licence_id": "L-TTFA-6TJTAS",
+  "licences_found": 7,
+  "name": "IBM TCP/IP Connectivity Utilities for i 7.6",
+  "pid": "5770-TC1",
+  "shortname": "IBM TCP/IP Connectivity Utilities for i V7.6"
+ },
+ "5770-TS1": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-04-08",
+  "htmlfile": "L-KGBJ-5PPFXR/Softcopy/LI_en",
+  "licence_doc_id": "3806d3544ff752b3fde8c289c4f82c8c",
+  "licence_id": "L-KGBJ-5PPFXR",
+  "licences_found": 6,
+  "name": "IBM Transform Services for i 7.6",
+  "pid": "5770-TS1",
+  "shortname": "IBM Transform Services for i V7.6"
+ },
+ "5770-UME": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2014-04-28",
+  "htmlfile": "L-LHIH-9FFS8D/Softcopy/LI_en",
+  "licence_doc_id": "1552b373342db9ada8019ffe9f74e537",
+  "licence_id": "L-LHIH-9FFS8D",
+  "licences_found": 2,
+  "name": "IBM Universal Manageability Enablement for i, V1.4",
+  "pid": "5770-UME",
+  "shortname": "V7R2 IBM i - UME"
+ },
+ "5770-WDS": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-04-08",
+  "htmlfile": "L-EPVS-JHDEWE/Softcopy/LI_en",
+  "licence_doc_id": "dcb1e532e569d2fa65631b1c78e7e3a8",
+  "licence_id": "L-EPVS-JHDEWE",
+  "licences_found": 6,
+  "name": "IBM Rational Development Studio for i ILE Compilers feature 7.6",
+  "pid": "5770-WDS",
+  "shortname": "IBM Rational Development Studio for i 7.6"
+ },
+ "5770-XH2": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2014-04-28",
+  "htmlfile": "L-LHIH-9ECTGW/Softcopy/LI_en",
+  "licence_doc_id": "3a57b20424597d3702440d619e0bb625",
+  "licence_id": "L-LHIH-9ECTGW",
+  "licences_found": 2,
+  "name": "IBM i Access for Web, V7.2",
+  "pid": "5770-XH2",
+  "shortname": "V7R2 IBM i - XH2"
+ },
+ "5770-XW1": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2025-04-08",
+  "htmlfile": "L-BFCZ-S4UPSQ/Softcopy/LI_en",
+  "licence_doc_id": "cb9f591e0bf16dc1acb3a3b2c07656c0",
+  "licence_id": "L-BFCZ-S4UPSQ",
+  "licences_found": 6,
+  "name": "IBM i Access Family V7.6",
+  "pid": "5770-XW1",
+  "shortname": "IBM i Access Family V7.6"
+ },
+ "5798-FAX": {
+  "also_covers": [
+   "5733-ARE",
+   "5770-DFH",
+   "5770-MG1"
+  ],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2019-04-23",
+  "htmlfile": "L-LHIH-AXSDAJ/Softcopy/LI_en",
+  "licence_doc_id": "8226100d22f61ee9d714723be34c97d9",
+  "licence_id": "L-LHIH-AXSDAJ",
+  "licences_found": 4,
+  "name": "IBM Facsimile Support for i V5.8",
+  "pid": "5798-FAX",
+  "shortname": "V7R4 IBM i - MG1, FAX, DFH, ARE"
+ },
+ "5900-AN9": {
+  "also_covers": [],
+  "doctype": "LIC_IPLA",
+  "effective_date": "2024-05-07",
+  "htmlfile": "L-YSWP-QQ8D6T/Softcopy/LI_en",
+  "licence_doc_id": "d6dfe83b3360d37f4fe5385c2aa94233",
+  "licence_id": "L-YSWP-QQ8D6T",
+  "licences_found": 2,
+  "name": "IBM i Modernization Engine for Lifecycle Integration V2.0",
+  "pid": "5900-AN9",
+  "shortname": "IBM i Modernization Engine for Lifecycle Integration (MERLIN) V2"
+ }
+}

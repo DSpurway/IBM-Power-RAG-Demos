@@ -1,0 +1,34 @@
+{
+ "page_title": "End of Marketing: IBM Cloud Enterprise 4-year PIDs for IBM Storage Ceph as a Service - Replacements are available",
+ "published": "22 April 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Withdrawal from marketing of all part numbers",
+   "text": "Effective on the date shown, IBM will end marketing of the following programs as licensed under the applicable IBM agreement.\n\nFor the programs in the following table, all part numbers are withdrawn on the effective end of marketing date.\n\n| Program name and identifier | Effective date | Replacement program name and identifier |\n|---|---|---|\n| IBM Cloud Enterprise Savings Plan Advanced Support 4-year (5771-AC4) | 22 April 2025 | IBM Cloud Enterprise Savings Plan Advanced Support 4-year (5771-AD4) |\n| IBM Cloud Enterprise Savings Plan Premium Support 4-year(5771-PR4) | 22 April 2025 | IBM Cloud Enterprise Savings Plan Premium Support 4-year (5771-PD4) |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Reference information",
+   "text": "For more information about IBM Cloud Enterprise Savings Plan Advanced Support 4-year replacements, and IBM Cloud Enterprise Savings Plan Premium Support 4-year replacement, see Software Announcement AD25-0893, dated 22 April 2025.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical support",
+   "text": "Technical support continues to be available for the duration of your subscription in accordance with the applicable IBM agreement.",
+   "children": []
+  }
+ ],
+ "html_sha256": "570afd8fca945573c933bea7df33e7f8a19f5e38a20cfa0cf7e8a7e7c9babe9a",
+ "id": "AD25-0901",
+ "url": "https://www.ibm.com/docs/en/announcements/end-marketing-cloud-enterprise-4-year-pids-storage-ceph-as-service",
+ "scraped_at": "2026-11-30T14:47:22.042685",
+ "index": {
+  "title": "End of Marketing: IBM Cloud Enterprise 4-year PIDs for IBM Storage Ceph as a Service - Replacements are available",
+  "year": "2025",
+  "quarter": "2025-2Q",
+  "month": "April"
+ }
+}

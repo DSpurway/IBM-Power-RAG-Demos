@@ -1,0 +1,64 @@
+{
+ "page_title": "IBM introduces IBM i P20 Standard Edition, a subscription bundle for resilience, security and efficiency",
+ "published": "8 July 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "15 July 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM introduces IBM i P20 Standard Edition, a subscription bundle that helps clients accelerate IBM i infrastructure optimization with automation, HA/DR and cyber resilience capabilities.\n\nIBM i P20 Standard Edition is available for Power11 and Power10 technology-based servers at the P20 software tier, and is available for IBM i 7.4, and later. One-year, two-year, three-year, four-year, and five-year subscription terms are available.\n\nCustomers who have eligible IBM i non-expiring licenses at the P20 software tier with active Software Maintenance on existing Power machines may choose to convert their IBM i non-expiring licenses to the IBM i P20 Standard Edition at a lower price. Conversion pricing is available for subscription terms of three-year, four-year, or five-year terms.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "IBM i P20 Standard Edition offering includes the following products and services:\n\n**IBM i**\n\nIBM i is a fully integrated operating system, meaning the database, middleware, security, runtime, and hypervisor are all integrated into the stack. This integration helps clients lower TCO, simplify systems management, and do more with fewer resources.\n\n**IBM Backup, Recovery and Media Services for i (BRMS)**\n\nIBM Backup, Recovery, and Media Services (BRMS) helps you implement a disciplined approach to managing your backups and provides you with an orderly way to retrieve lost or damaged data. BRMS is the IBM strategic solution for planning and managing save and restore operations on IBM i. The Subscription version of BRMS (5770-BR2) is included with the IBM i P20 Standard Edition.\n\nFor more information, see IBM Backup, Recovery and Media Services for i (BRMS).\n\n**IBM PowerHA SystemMirror for i**\n\nIBM PowerHA technology positions you to deploy an HA solution that addresses storage and high availability requirements with one integrated configuration, with a simplified user interface. IBM Power is committed to investing in—and bringing to market—solutions designed to keep your IT environments resilient.\n\nFor more information, see IBM PowerHA SystemMirror for i.\n\n**IBM i Migrate While Active**\n\nIBM i Migrate While Active orchestrates the migration of an IBM i logical partition (LPAR) to a different location. That location can be within the same server, same data center, or to a remote location such as IBM Power Virtual Server (IBM Power VS) in IBM Cloud. The process starts with taking a source LPAR at IBM i 7.4, or later, making a copy of that LPAR, and migrating data from the source to the copy. While the source node is still active, changed data will be continuously migrated to the copy node. When the two nodes are \"in sync\", a cutover to the new node can be performed, which completes the migration. Migrate While Active is optimized for migration where a physical tape cannot be used for a traditional D-Mode IPL and restore. It handles the save to optical media so a network install may be performed.\n\nFor more information, see IBM i Migrate While Active.\n\n**IBM PowerSC**\n\nIBM PowerSC provides end-point protection for IBM i, enabling real-time security monitoring for continuous visibility and compliance automation. It integrates IBM i security with enterprise SIEMs for your broader enterprise security strategy. It sits on top of the IBM Power server stack, integrating security features built at different layers.\n\nFor more information, see IBM PowerSC.\n\n**PowerHA Tools for IBM i**\n\nPowerHA Tools for IBM i provide customizable templates for high availability solutions designed to ensure business continuity by minimizing downtime and simplifying HA/DR processes. The tools include:\n\n- IASP Manager\n- Full System FlashCopy (FSFC) Manager\n- Full System Replication (FSR) Manager\n- Smart Assist for PowerHA on IBM i\n- Safeguarded Copy Toolkit\n\nPowerHA Tools for IBM i are IBM Technology Expert Labs tools and can be implemented with additional chargeable services available from IBM Technology Expert Labs.\n\nFor more information, see PowerHA Tools for IBM i.\n\n**iDoctor toolkit**\n\niDoctor is a suite of dynamic tools that identify performance issues quickly on IBM i systems. Monitor your overall system health at a high level and take advantage of advanced drill-down capabilities for specific issues.\n\niDoctor is an IBM tool that can be leveraged with additional chargeable performance services available from IBM Technology Expert Labs.\n\nFor more information, see iDoctor toolkit.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "Refer to Ordering Information.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Key requirements",
+   "text": "IBM i P20 Standard Edition is available on the following IBM Power11 and Power10 technology-based servers at the P20 software tier:\n\n- IBM Power S1124\n- IBM Power L1124\n- IBM Power S1024",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "15 July 2025: the following Program Request for Price Quotation (PRPQs) will be available for ordering IBM i P20 Standard Edition:\n\n- 5799-20S: IBM i P20 Standard Edition regular pricing\n- 5799-20C: IBM i P20 Standard Edition conversion pricing\n\nFor more information, contact your IBM representative or IBM Business Partner.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "| License Information document title | License Information document number |\n|---|---|\n| IBM i P20 Standard Edition | L-NYGU-V6JZ63 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "3c5d248957ec5b8aa8e1ffcbebbc39bdbbb1e698474bc302f5c5b4cd32efb729",
+ "id": "AD25-1230",
+ "url": "https://www.ibm.com/docs/en/announcements/introduces-i-p20-standard-edition-subscription-bundle-resilience-security-efficiency",
+ "scraped_at": "2026-11-30T14:43:51.170177",
+ "index": {
+  "title": "IBM introduces IBM i P20 Standard Edition, a subscription bundle for resilience, security and efficiency",
+  "year": "2025",
+  "quarter": "2025-3Q",
+  "month": "July"
+ }
+}

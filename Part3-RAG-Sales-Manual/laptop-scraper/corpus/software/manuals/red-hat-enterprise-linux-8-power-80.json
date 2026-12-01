@@ -1,0 +1,111 @@
+{
+ "page_title": "5639-RH8 Red Hat Enterprise Linux 8 for Power 8.0",
+ "published": "17 August 2021",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5639-RH8 | 08.00.00 | 2019-05-28 | 2019-05-31 | - | - |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- Red Hat Enterprise Linux 8 for Power 8.0.0 (5639-RH8)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "IBM and Red Hat collaborate to enable you to order Red Hat Enterprise Linux (RHEL) 8 for Power from IBM. RHEL 8 delivers a shared foundation for both the emerging and current worlds of enterprise IT. The next generation of the Red Hat's leading enterprise Linux platform helps fuel digital transformation strategies across the hybrid cloud, where organization use innovations like Linux containers and Kubernetes to deliver differentiated products and services. At the same time, Red Hat Enterprise Linux 8 enables IT teams to optimize and extract added value from existing technology investments, helping to bridge demands for innovation with stability and productivity.\n\nRed Hat Enterprise Linux 8 introduces the concept of Application Streams to deliver userspace packages more simply and with greater flexibility. Userspace components can now be updated more quickly than core operating system packages and without having to wait for the next major version of the operating system. The availability of RHEL 8 also completes the transition to little endian Linux for IBM POWER systems\n\nFor the latest details about the RHEL8 server, see the Red Hat website.\n\nFor more information about Linux and IBM, see the IBM website.\n\n**Program delivery**\n\nWhen you order RHEL from IBM, a subscription activation code is automatically published in Entitled Systems Support (ESS). After retrieving this code from ESS you will use it to establish proof of entitlement and download the software from Red Hat.\n\nFor more information about the Entitled Systems Support website registration process for Red Hat activation keys for IBM Power Systems see the Entitled Systems Support website.\n\n**Support requirement**\n\nIf you purchase a RHEL subscription, you will also be required to purchase support directly from IBM or from Red Hat. Selecting IBM Support allows for a unified support strategy for all Power Systems products. Red Hat partners are required by Red Hat to sell a Linux operating system support agreement with any RHEL offering or ensure that an in-place agreement covers any server that will run RHEL.\n\nThe requirement that a Linux operating system support agreement be in place with the purchase or renewal of a RHEL license can be met in the following ways:\n\n- Clients who want IBM Support should select the IBM Operational Support Services - SupportLine for Linux on Power Systems servers (5771-LNX, 5773-LNX, or 5775-LNX). Clients who select IBM SupportLine should not select the RHEL combined Subscription and Support features that IBM offers.\n- Clients who want Red Hat support should select one of the RHEL combined Subscription and Support features that IBM offers.\n\nEvery RHEL subscription-only offering includes IBM Support access to Red Hat technical resources in the event that IBM needs Red Hat's assistance in problem determination and resolution. In order to help assure that Red Hat resources are available to assist IBM throughout the hours of support, IBM is providing clients with the appropriate subscription-only offering. If clients are purchasing IBM Support with IBM support coverage 24 hours a day, 7 days a week, they must purchase a RHEL Premium Subscription offering. Clients who are purchasing IBM Support without 24-hour access to IBM may purchase a RHEL Standard Subscription offering.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "Red Hat Enterprise Linux 8 for Power is available for IBM POWER8 and IBM POWER9 technology-based systems. It offers:\n\n- Support for Red Hat High Availability and Resilient Storage Add-Ons\n- Key capability designed to drive digital transformation and fuel hybrid cloud adoption without disrupting existing production systems\n- Exploitation of the latest POWER hardware innovation: bare metal, virtualized, private cloud and public cloud\n- A flexible model that updates to Userspace components more quickly than core operating systems.\n- A highly secure platform for cloud infrastructure and for emerging workloads like AI and machine learning\n- A cost-effective platform with mission-critical qualities of service that facilitate the transition to containerized workloads",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "RHEL 8 exploits the IBM POWER8 and POWER9 scale-out family of servers and provides a proven foundation for cloud and enterprise workloads. RHEL 8 is enabled to exploit the recently released POWER9 technology-based systems, including the following functions:\n\n- Updated compiler, toolchain, and system libraries with improved support for POWER9 systems\n- Performance Monitor Unit (PMU) enhancements for additional events\n- Incremental improvements in KVM\n- Optimization for 8-way SMT POWER9 processors\n- Technical preview of Nested Virtualization\n\nFor latest details about Red Hat Enterprise Linux see the Red Hat website",
+   "children": [
+    {
+     "level": 3,
+     "title": "Section 508 of the US Rehabilitation Act",
+     "text": "Red Hat Enterprise Linux 8 for Power is capable as of May 31, 2019, when used in accordance with associated IBM documentation, of satisfying the applicable requirements of Section 508 of the Rehabilitation Act, provided that any assistive technology used with the product properly interoperates with it. A US Section 508 Accessibility Conformance Statement can be requested on the Product accessibility information website.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "RHEL 8 for Power supports POWER8 and POWER9 technology-based servers.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "No support programs are required.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "The client is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communication facilities.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "None.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Security, auditability, and control",
+   "text": "RHEL 8 uses the security and auditability features of the operating system.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "c1a8e9a121adc57922c2bd6dd9db6bbdfb6aa903d3d795152c7bc9a89b3462e4",
+ "id": "red-hat-enterprise-linux-8-power-80",
+ "url": "https://www.ibm.com/docs/en/announcements/red-hat-enterprise-linux-8-power-80",
+ "scraped_at": "2026-11-30T17:47:57.040229",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5639-RH8"
+ ],
+ "product_key": "S5639RH8",
+ "last_updated": "2021-08-17",
+ "index_title": "5639-RH8 Red Hat Enterprise Linux 8 for Power 8.0"
+}

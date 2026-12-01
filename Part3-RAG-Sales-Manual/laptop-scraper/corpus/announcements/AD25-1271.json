@@ -1,0 +1,58 @@
+{
+ "page_title": "IBM i Extensions for VS Code Enterprise Support",
+ "published": "7 October 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "31 October 2025, in Passport Advantage\n\n31 October 2025, in AAS/iERP",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "- This Enterprise Support offering is for the IBM i Development Extension Pack available in Visual Studio Marketplace. This new support offering provides access to IBM support for IBM i open-source development extensions, giving developers the confidence to build and maintain IBM i applications using RPG, COBOL, CL, and SQL.\n- Support coverage is for the specific IBM-provided extensions in the \"IBM i development pack: Base extensions used for IBM i development in VS Code\" listed here: You can access the list of these IBM-provided extensions here .\n  - IBMi Languages (highlighting)\n  - RPGLE\n  - CL\n  - Code for IBM i Walkthroughs\n  - Db2 for IBM i\n  - IBM i Renderer\n  - IBM i Project Explorer\n  - Source Orbit\n- Fixes and upgraded delivered will be done through the Visual Studio Code Marketplace only and will not be available /delivered through fix central on IBM Support.\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "| Program number | VRM | Program name | Fulfillment system |\n|---|---|---|---|\n| 5900-BVJ | 01.01.00 | IBM i Extensions for Visual Studio Code Enterprise Support | Passport Advantage |\n| 5661-VSE | 01.01.00 | IBM i Extensions for Visual Studio Code Enterprise Support - 1 Year | AAS/iERP |\n| 5662-VSE | 01.01.00 | IBM i Extensions for Visual Studio Code Enterprise Support - 2 Year | AAS/iERP |\n| 5663-VSE | 01.01.00 | IBM i Extensions for Visual Studio Code Enterprise Support - 3 Year | AAS/iERP |\n| 5664-VSE | 01.01.00 | IBM i Extensions for Visual Studio Code Enterprise Support - 4 Year | AAS/iERP |\n| 5665-VSE | 01.01.00 | IBM i Extensions for Visual Studio Code Enterprise Support - 5 Year | AAS/iERP |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Key requirements",
+   "text": "IBM i extension for VS Code Enterprise Support is supported for IBM i 7.4 and later.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "Passport Advantage (PPA)\n\n**New part numbers**\n\n- IBM i Extensions for Visual Studio Code Enterprise Support (5900-BVJ)\n  - IBM i Extension for Visual Studio Code Enterprise Support introduces the following part numbers:\n\n| Part number description | Part number |\n|---|---|\n| IBM i Extensions for Visual Studio Code Enterprise Support Authorized User 12 Months | D12XWZX |\n\nMore information is also available on the Passport Advantage / Passport Advantage Express Overview website.\n\nAAS/iERP\n\nNote: Note:\n\nFor order placers: Products 5661-5665 VSE are orderable in 'Software Only Server' ordering path in e-config.\n\n**IBM i Extensions for Visual Studio Code Enterprise Support - 1 Year (5661-VSE)**\n\n| Program number | Feature description | Billing (OTC) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5661-VSE | IBM i Extensions for Visual Studio Code Support 1 year | 0001 | A0TJ | P0TKDA |\n\n| Program number | Feature description | Process option (No-charge) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5661-VSE | Electronic SW Delivery Only | 3453 | - | - |\n\n| Program number | Feature description | Supply feature code (No-charge) |\n|---|---|---|\n| 5661-VSE | IBM i Extensions for Visual Studio Code Enterprise Support | 5809 |\n\n**IBM i Extensions for Visual Studio Code Enterprise Support - 2 Year (5662-VSE)**\n\n| Program number | Feature description | Billing (OTC) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5662-VSE | IBM i Extensions for Visual Studio Code Support 2 year | 0001 | A1BF | P0X5C6 |\n\n| Program number | Feature description | Process option (No-charge) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5662-VSE | Electronic SW Delivery Only | 3453 | - | - |\n\n| Program number | Feature description | Supply feature code (No-charge) |\n|---|---|---|\n| 5662-VSE | IBM i Extensions for Visual Studio Code Enterprise Support | 5809 |\n\n**IBM i Extensions for Visual Studio Code Enterprise Support - 3 Year (5663-VSE)**\n\n| Program number | Feature description | Billing (OTC) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5663-VSE | IBM i Extensions for Visual Studio Code Support 3 year | 0001 | A1GJ | P0STDH |\n\n| Program number | Feature description | Process option (No-charge) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5663-VSE | Electronic SW Delivery Only | 3453 | - | - |\n\n| Program number | Feature description | Supply feature code (No-charge) |\n|---|---|---|\n| 5663-VSE | IBM i Extensions for Visual Studio Code Enterprise Support | 5809 |\n\n**IBM i Extensions for Visual Studio Code Enterprise Support - 4 Year (5664-VSE)**\n\n| Program number | Feature description | Billing (OTC) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5664-VSE | IBM i Extensions for Visual Studio Code Support 4 year | 0001 | A2KL | H1B7DD |\n\n| Program number | Feature description | Process option (No-charge) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5664-VSE | Electronic SW Delivery Only | 3453 | - | - |\n\n| Program number | Feature description | Supply feature code (No-charge) |\n|---|---|---|\n| 5664-VSE | IBM i Extensions for Visual Studio Code Enterprise Support | 5809 |\n\n**IBM i Extensions for Visual Studio Code Enterprise Support - 5 Year (5665-VSE)**\n\n| Program number | Feature description | Billing (OTC) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5665-VSE | IBM i Extensions for Visual Studio Code Support 5 year | 0001 | A5MB | M1C92B |\n\n| Program number | Feature description | Process option (No-charge) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5665-VSE | Electronic SW Delivery Only | 3453 | - | - |\n\n| Program number | Feature description | Supply feature code (No-charge) |\n|---|---|---|\n| 5665-VSE | IBM i Extensions for Visual Studio Code Enterprise Support | 5809 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "| Program identifier | Support offering name | Terms document number |\n|---|---|---|\n| 5661-VSE5662-VSE5663-VSE5664-VSE5665-VSE | IBM i Extensions for Visual Studio Code Enterprise Support | GC52-1418-00 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "7e357740b3978ec65c0e26f66c4ea8324179be9d3a7e205576463aa2ffc8a2fd",
+ "id": "AD25-1271",
+ "url": "https://www.ibm.com/docs/en/announcements/i-extensions-vs-code-enterprise-support",
+ "scraped_at": "2026-11-30T14:26:48.733232",
+ "index": {
+  "title": "IBM i Extensions for VS Code Enterprise Support",
+  "year": "2025",
+  "quarter": "2025-4Q",
+  "month": "October"
+ }
+}

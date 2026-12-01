@@ -1,0 +1,46 @@
+{
+ "page_title": "IBM i Subscription: add administrative feature codes",
+ "published": "14 October 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "31 October 2025\n\nFor configurator (e-config) support dates, see Ordering Information.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "For IBM i Subscription offerings, additional administrative feature codes are required by IBM's internal processing systems. Note that e-config will add the feature codes automatically when needed. Order placers do not add the new feature codes. Also note that the feature codes do not provide IBM i subscription transfer support. Instead they simply provide the correct indicators for IBM's internal systems to recognize subscriptions for the fulfillment systems.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "| Program number | VRM | Program name |\n|---|---|---|\n| 5770-SS1 | 7.x | IBM i |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "**E-config support date:**\n\n- 28 October 2025\n\nIBM i (5770-SS1)\n\n| Program number | Feature description | Process option (No-charge) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5770-SS1 | IBM i Per Processor Subscription License Convert or Transfer Reg. | 6948 | 6948 | 6948 |\n| 5770-SS1 | IBM i Per 5 Users (incremented in quantity of 10) Subscription Convert or Transfer Reg. | 6951 | 6951 | 6951 |\n| 5770-SS1 | IBM i Unlimited Users Subscription Convert or Transfer Reg. | 6952 | 6952 | 6952 |\n| 5770-SS1 | IBM i External Access User Subscription Convert or Transfer Reg. | 6954 | 6954 | 6954 |\n| 5770-SS1 | IBM i Unlimited Collaboration User Subscription Convert or Transfer Reg. | 6953 | 6953 | 6953 |\n| 5770-SS1 | IBM i Application Server Subscription Convert or Transfer Reg. | 6949 | 6949 | 6949 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "5ee33b5b66ddce6a3a61ffe0ea00aceefeb0226681fa55a41a6f7c505ab6c3ec",
+ "id": "AD25-1443",
+ "url": "https://www.ibm.com/docs/en/announcements/i-subscription-add-administrative-feature-codes",
+ "scraped_at": "2026-11-30T14:26:19.581582",
+ "index": {
+  "title": "IBM i Subscription: add administrative feature codes for conversion to subscription and transfer subscriptiona",
+  "year": "2025",
+  "quarter": "2025-4Q",
+  "month": "October"
+ }
+}

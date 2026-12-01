@@ -1,0 +1,76 @@
+{
+ "page_title": "IBM Power Virtualization and Platform Enhancements 4Q 2025",
+ "published": "11 November 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "5 December 2025 for:\n\n- IBM PowerVM VIOS 4.1.2\n- IBM PowerVM Novalink 2.3.2\n- IBM PowerVC for Private Cloud 2.3.2\n\n12 December 2025 for:\n\n- IBM PowerVM Hypervisor FW1110.10\n- IBM Power Hardware Management Console (HMC), and the virtual HMC (vHMC) 11.1.1111\n- IBM Cloud Management Console (CMC) 1.24",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "This Platform Enhancements notice combines product announcements for several IBM Power virtualization and management offerings.\n\n- IBM PowerVM is the foundation for server virtualization on IBM Power servers. It delivers industrial-strength enterprise virtualization for IBM AIX®, IBM i, and Linux environments on Power. Primary components include the PowerVM Hypervisor, PowerVM Virtual I/O Server (VIOS), and PowerVM Novalink.\n- IBM PowerVC is a virtualization and cloud management software solution designed for IBM Power Systems. It’s based on Openstack and it simplifies the management of AIX, IBM i, and Linux virtual machines running on Power Systems.\n- IBM Cloud Management Console (CMC) is a cloud based service that provides a centralized platform for monitoring and it provides insights of IBM Power Systems infrastructure. CMC is also a foundational component required for Power Enterprise Pools 2.0 (PEP 2.0).\n- The Hardware Management Console (HMC) is an appliance used to configure and manage one or more Power systems. It facilitates Power server hardware management, Power hypervisor & virtualization management, service and update management, monitoring, and is an integration point for other Power solutions. The HMC product options include the HMC hardware appliance (HMC) and the virtual HMC (vHMC) software appliance.\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "**IBM PowerVM Virtual I/O Server (VIOS) 4.1.2**\n\nEnhancements for improved Availability, Performance, Security, RAS:\n\n- vNIC failover / failback improvements\n- Bypass Port Level Validation in LPM\n- Virtual FC (NPIV): Faster failover, performance improvements, RAS, and diagnostic enhancements\n\n**IBM PowerVM Hypervisor FW1110.10**\n\nSecurity, RAS, Virtual I/O enhancements:\n\n- Hardened communication channel between HMC and AIX operating system (LPAR)\n- SR-IOV: LLDP enhancements\n- Support of auto-provisioning vTPM signed endorsement key certificate\n\n**IBM PowerVC 2.3.2**\n\n- Enhancements to Virtual Persistent Memory (vPMEM) support\n- Affinity Hard Enforce Rules: Options to fail or warn if low affinity score at LPAR activation\n- Affinity hints\n- PowerVC Appliance: Introducing a new PowerVC deployment model where PowerVC and the underlying OS are bundled together into a single image. Install PowerVC directly onto your PowerVM LPAR (no need to bring your own Linux to host PowerVC).\n  - Classic deploy model (bring your own Linux) continues to be an option with PowerVC 2.3.2\n\n**IBM PowerVM Novalink 2.3.2**\n\n- Affinity Hard Enforce Rules: Options to fail or warn if low affinity score at LPAR activation\n\n**IBM Power Hardware Management Console (HMC), and the virtual HMC (vHMC) V11.1.1111**\n\n- Hardened communication channel between HMC and LPAR / OS\n- Automated System Maintenance: LPM evacuate one-to-many (multiple target systems)\n- SR-IOV: LLDP enhancements\n- New I/O adapter and I/O drawer support\n\n**IBM Cloud Management Console (CMC) 1.24**\n\n- Resource Groups Monitoring",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "| Program number | VRM | Program name |\n|---|---|---|\n| 5765-VE4 | 4.1.2 | IBM PowerVM |\n| 5765-VL4 | 4.1.2 | IBM PowerVM for Linux |\n| 5765-VC2 | 2.3.2 | IBM PowerVC for Private Cloud |\n| 5765-Z14 | 2.3.2 | IBM PowerVC for Private Cloud Subscription |\n| 5765-CMT | 1.24 | IBM Cloud Management Console |\n| 5765-Z41 | 1.0.0 | IBM PowerVC for Private Cloud Subs Billing 1Y |\n| 5765-Z42 | 1.0.0 | IBM PowerVC for Private Cloud Subs Billing 2Y |\n| 5765-Z43 | 1.0.0 | IBM PowerVC for Private Cloud Subs Billing 3Y |\n| 5765-Z44 | 1.0.0 | IBM PowerVC for Private Cloud Subs Billing 4Y |\n| 5765-Z45 | 1.0.0 | IBM PowerVC for Private Cloud Subs Billing 5Y |\n| 5771-Z14 | 1.1.1 | IBM PowerVC for Private Cloud Sub 1Y |\n| 5772-Z14 | 1.1.1 | IBM PowerVC for Private Cloud Sub 2Y |\n| 5773-Z14 | 1.1.1 | IBM PowerVC for Private Cloud Sub 3Y |\n| 5774-Z14 | 1.1.1 | IBM PowerVC for Private Cloud Sub 4Y |\n| 5775-Z14 | 1.1.1 | IBM PowerVC for Private Cloud Sub 5Y |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Key requirements",
+   "text": "An IBM Power9, Power10, or Power11 technology-based server is required.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "IBM PowerVC for Private Cloud Subscription (5765-Z14)\n\n| Program number | Feature description | Billing (OTC) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-Z14 | Per Proc Core Med Ser Subs | 0016 | C4ER | V8YUBG |\n| 5765-Z14 | Per Proc Core Small Ser Subs | 0017 | C4ET | V8YRBG |\n\n| Program number | Feature description | Process option (No-charge) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-Z14 | Per Proc Core Small Subs Ent | 6000 | 6000 | 6000 |\n| 5765-Z14 | Per ProcCore Medium Subs Ent | 6100 | 6100 | 6100 |\n\nIBM PowerVC for Private Cloud Subs Billing 1Y (5765-Z41)\n\n| Program number | Feature description | Billing (OTC) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-Z41 | Per Proc Core Med Ser Subs 1Y | 0001 | C4EU | V8YTBG |\n| 5765-Z41 | Upg from Small Per Proc Core Subs 1Y | 0002 | C4EV | XIWCBG |\n| 5765-Z41 | Per Proc Core Small Ser Subs 1Y | 0003 | C4EW | V8YSBG |\n\nIBM PowerVC for Private Cloud Subs Billing 2Y (5765-Z42)\n\n| Program number | Feature description | Billing (OTC) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-Z42 | Per Proc Core Med Ser Subs 2Y | 0001 | C4FA | V8YWBG |\n| 5765-Z42 | Upg from Small Per Proc Core Subs 2Y | 0002 | C4FB | XIWDBG |\n| 5765-Z42 | Per Proc Core Small Ser Subs 2Y | 0003 | C4FC | V8YVBG |\n\nIBM PowerVC for Private Cloud Subs Billing 3Y (5765-Z43)\n\n| Program number | Feature description | Billing (OTC) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-Z43 | Per Proc Core Med Ser Subs 3Y | 0001 | C4FG | V8YYBG |\n| 5765-Z43 | Upg from Small Per Proc Core Subs 3Y | 0002 | C4FH | XIWEBG |\n| 5765-Z43 | Per Proc Core Small Ser Subs 3Y | 0003 | C4FJ | V8YXBG |\n\nIBM PowerVC for Private Cloud Subs Billing 4Y (5765-Z44)\n\n| Program number | Feature description | Billing (OTC) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-Z44 | Per Proc Core Med Ser Subs 4Y | 0001 | C4FD | V8Y0BG |\n| 5765-Z44 | Upg from Small Per Proc Core Subs 4Y | 0002 | C4FE | XIWFBG |\n| 5765-Z44 | Per Proc Core Small Ser Subs 4Y | 0003 | C4FF | V8YZBG |\n\nIBM PowerVC for Private Cloud Subs Billing 5Y (5765-Z45)\n\n| Program number | Feature description | Billing (OTC) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-Z45 | Per Proc Core Med Ser Subs 5Y | 0001 | C4FK | V8Y2BG |\n| 5765-Z45 | Upg from Small Per Proc Core Subs 5Y | 0002 | C4FL | XIWGBG |\n| 5765-Z45 | Per Proc Core Small Ser Subs 5Y | 0003 | C4FM | V8Y1BG |\n\nPowerVC Private Cloud Sub 1Y (5771-Z14)\n\n| Program number | Feature description | Process option (No-charge) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5771-Z14 | 1Y Registration Small Ser | 6000 | 6000 | 6000 |\n| 5771-Z14 | 1Y Registration Medium Ser | 6100 | 6100 | 6100 |\n\nPowerVC Private Cloud Sub 2Y (5772-Z14)\n\n| Program number | Feature description | Process option (No-charge) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5772-Z14 | 2Y Registration Small Ser | 6000 | 6000 | 6000 |\n| 5772-Z14 | 2Y Registration Medium Ser | 6100 | 6100 | 6100 |\n\nPowerVC Private Cloud Sub 3Y (5773-Z14)\n\n| Program number | Feature description | Process option (No-charge) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5773-Z14 | 3Y Registration Small Ser | 6000 | 6000 | 6000 |\n| 5773-Z14 | 3Y Registration Medium Ser | 6100 | 6100 | 6100 |\n\nPowerVC Private Cloud Sub 4Y (5774-Z14)\n\n| Program number | Feature description | Process option (No-charge) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5774-Z14 | 4Y Registration Small Ser | 6000 | 6000 | 6000 |\n| 5774-Z14 | 4Y Registration Medium Ser | 6100 | 6100 | 6100 |\n\nPowerVC Private Cloud Sub 5Y (5775-Z14)\n\n| Program number | Feature description | Process option (No-charge) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5775-Z14 | 5Y Registration Small Ser | 6000 | 6000 | 6000 |\n| 5775-Z14 | 5Y Registration Medium Ser | 6100 | 6100 | 6100 |\n\nSystem Program Order (SPO)(5692-A6P)\n\n| Program number | Feature description | Supply feature code (no-charge) |\n|---|---|---|\n| 5692-A6P | IBM PowerVC Appliance | 2330 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "For all local charges, contact your IBM representative or IBM Business Partner.\n\nIBM PowerVC for Private Cloud Subscription (5765-Z14)\n\n| Program number | Feature description | Billing (OTC) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-Z14 | Per Proc Core Med Ser Subs | 0016 | C4ER | V8YUBG |\n| 5765-Z14 | Per Proc Core Small Ser Subs | 0017 | C4ET | V8YRBG |\n\nIBM PowerVC for Private Cloud Subs Billing 1Y (5765-Z41)\n\n| Program number | Feature description | Billing (OTC) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-Z41 | Per Proc Core Med Ser Subs 1Y | 0001 | C4EU | V8YTBG |\n| 5765-Z41 | Upg from Small Per Proc Core Subs 1Y | 0002 | C4EV | XIWCBG |\n| 5765-Z41 | Per Proc Core Small Ser Subs 1Y | 0003 | C4EW | V8YSBG |\n\nIBM PowerVC for Private Cloud Subs Billing 2Y (5765-Z42)\n\n| Program number | Feature description | Billing (OTC) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-Z42 | Per Proc Core Med Ser Subs 2Y | 0001 | C4FA | V8YWBG |\n| 5765-Z42 | Upg from Small Per Proc Core Subs 2Y | 0002 | C4FB | XIWDBG |\n| 5765-Z42 | Per Proc Core Small Ser Subs 2Y | 0003 | C4FC | V8YVBG |\n\nIBM PowerVC for Private Cloud Subs Billing 3Y (5765-Z43)\n\n| Program number | Feature description | Billing (OTC) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-Z43 | Per Proc Core Med Ser Subs 3Y | 0001 | C4FG | V8YYBG |\n| 5765-Z43 | Upg from Small Per Proc Core Subs 3Y | 0002 | C4FH | XIWEBG |\n| 5765-Z43 | Per Proc Core Small Ser Subs 3Y | 0003 | C4FJ | V8YXBG |\n\nIBM PowerVC for Private Cloud Subs Billing 4Y (5765-Z44)\n\n| Program number | Feature description | Billing (OTC) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-Z44 | Per Proc Core Med Ser Subs 4Y | 0001 | C4FD | V8Y0BG |\n| 5765-Z44 | Upg from Small Per Proc Core Subs 4Y | 0002 | C4FE | XIWFBG |\n| 5765-Z44 | Per Proc Core Small Ser Subs 4Y | 0003 | C4FF | V8YZBG |\n\nIBM PowerVC for Private Cloud Subs Billing 5Y (5765-Z45)\n\n| Program number | Feature description | Billing (OTC) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-Z45 | Per Proc Core Med Ser Subs 5Y | 0001 | C4FK | V8Y2BG |\n| 5765-Z45 | Upg from Small Per Proc Core Subs 5Y | 0002 | C4FL | XIWGBG |\n| 5765-Z45 | Per Proc Core Small Ser Subs 5Y | 0003 | C4FM | V8Y1BG |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "| Program identifier | License Information document title | License Information document number |\n|---|---|---|\n| 5765-VE4 | IBM PowerVM 4.1.2 | L-GXTY-5KZW67 |\n| 5765-VL4 | IBM PowerVM for Linux 4.1.2 | L-HRHM-TP98B6 |\n| 5765-VC25765-Z14 | IBM PowerVC for Private Cloud 2.3.2IBM PowerVC for Private Cloud Subscription 2.3.2 | L-SZHS-NDDKVM |\n| 5765-CMT | IBM Cloud Management Console 1.24 | Not applicable1 |\n\nNote: Note:\n\n1\n\nIBM Cloud Management Console (CMC) 1.24 is IBM Cloud SaaS offering and is not licensed. For additional information, see the\n\nservice description for CMC\n\n.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical support",
+   "text": "Program technical support is based on the policy as detailed on the IBM Software Support Lifecycle Policies page. Additional details may be available on the Product lifecycle page.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "5d38dcdae5a8c530e2a757b3356fb331cac7b8978eaa335f999855e4696476c5",
+ "id": "AD25-1300",
+ "url": "https://www.ibm.com/docs/en/announcements/power-virtualization-platform-enhancements-4q-2025",
+ "scraped_at": "2026-11-30T14:23:55.551938",
+ "index": {
+  "title": "IBM Power Virtualization and Platform Enhancements 4Q 2025",
+  "year": "2025",
+  "quarter": "2025-4Q",
+  "month": "November"
+ }
+}

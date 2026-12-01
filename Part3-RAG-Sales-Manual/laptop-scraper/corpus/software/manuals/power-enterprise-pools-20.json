@@ -1,0 +1,278 @@
+{
+ "page_title": "Family 5819+01 IBM Power Enterprise Pools 2.0",
+ "published": "3 May 2022",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Type Model | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|\n| 5819-CRD | 2019-04-23 | 2019-05-17 | - | - |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "As more enterprises look at ways to reduce costs while maintaining the scalability required to stay competitive in today's fast-paced business environment, pay-as-you-go or consumption-based infrastructure models have grown increasingly popular. These purchase models enable clients to quickly scale their IT infrastructure up or down to optimize costs while quickly adapting to dynamic business environments. To maintain a competitive advantage, you need an IT model that helps you adapt rapidly to the changing tech landscape. That's where a consumption-based IT thrives because it:\n\n- Balances the flexibility of cloud infrastructure with the control, security, and reliability you'd expect from your on-premises data centers\n- Pays for IT resources and capacity on demand, reducing up-front CapEx and other costs associated with traditional procurement processes (that is, energy, cooling, and so on)\n- Enables rapid infrastructure expansion to accommodate the needs of new projects and workloads\n\nAll these benefits contribute to a greater alignment between business and IT leaders, and when both sides of an organization are aligned, you're better prepared to deliver innovative products and services to your customers. Regardless of industry or company size, the shift to consumption-based IT is clear.\n\nIBM Power Enterprise Pools 2.0 delivers enhanced multisystem resource sharing and by-the-minute consumption of on-premises compute resources for clients deploying and managing a private cloud infrastructure. This flexibility combined with the Power E980 security, reliability, and scalability provide clients with the consumption-based-IT solution required in today's dynamic, hyper-competitive market. Power Enterprise Pools 2.0 simplifies system management, so clients can focus on optimizing their business results instead of moving resources around within their data center. Resources are easily tracked and monitored by the IBM Cloud Management Console with HMC, which automatically tracks usage by the minute and debits against Capacity Credits based on actual usage. With Power Enterprise Pools 2.0, clients no longer need to worry about over-provisioning capacity to support growth.\n\nBase Capacity is processor and memory resource that is purchased on each Power E980 system and is then aggregated across a defined pool of systems for consumption monitoring.\n\nMetered Capacity is the additional installed processor and memory resource above a system's Base Capacity, activated and made available for immediate use when a pool is started, then monitored by the minute and metered by an IBM Cloud Management Console.\n\nMetered resource usage is charged only for minutes exceeding the pool's aggregate Base resources, and Metered Capacity charges are debited against a client's purchased Capacity Credits on a real-time basis.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Model abstract 5819-CRD",
+     "text": "The IBM 5819 Power Enterprise Pools 2.0 Model CRD is an IBM Power E980 offering designed to deliver enhanced multisystem resource sharing and by-the-minute consumption of on-premises Power E980 compute resources to clients deploying and managing a private cloud infrastructure.\n\n- All installed processors and memory on servers in a Power Enterprise Pool (2.0) are activated and made available for immediate use when a pool is started. There is no need to reallocate mobile resources from server to server.\n- System capacity may be seamlessly made available when it is needed without requiring human awareness or intervention.\n- Permanent, Capacity Upgrade on Demand processor and memory activations (Base Capacity) and corresponding license entitlements are purchased on each Power E980 system. These Base Processor and Memory Activation resources are then aggregated across a pool.\n- Unpurchased (inactive upon shipment) processor and memory capacity in the pool is activated when a pool is started and can subsequently be used on a pay-as-you-go basis (Metered Capacity) from Capacity Credits purchased from IBM or an authorized IBM Business Partner.\n- Processor resource within a pool is tracked by the minute, based on actual consumption by shared processor partitions.\n- Memory resource within a pool is tracked by the minute, based on the assignment of resources to partitions, not based on operating system usage of the memory.\n- Metered Capacity consumption on one system may be offset by idle Base Capacity elsewhere in the pool during the same period.\n- A single Power Enterprise Pool (2.0) may support up to 1000 shared processor partitions across up to 32 Power E980 systems within a single enterprise, within a single country, with up to 500 virtual machines supported per HMC.\n- Power Systems Firmware level 940, or later is required.\n- Each Power Enterprise Pool (2.0) is monitored and managed from a Cloud Management Console in the IBM Cloud.\n- Capacity Credits may be purchased from IBM, an authorized IBM Business Partner, or online through the IBM Entitled System Support website, where available.\n- Clients may more easily identify capacity usage and trends across their Power E980 systems in a pool by viewing web-accessible aggregated data without spreadsheets or custom analysis tools.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "IBM Power Enterprise Pools 2.0 is a new IBM Power E980 offering designed to deliver enhanced multisystem resource sharing and by-the-minute consumption of on-premises Power E980 compute resources to clients deploying and managing a private cloud infrastructure.\n\n- All installed processors and memory on servers in a Power Enterprise Pool (2.0) are activated and made available for immediate use when a pool is started. There is no need to reallocate mobile resources from server to server.\n- System capacity may be seamlessly made available when it is needed without requiring human awareness or intervention.\n- Permanent, Capacity Upgrade on Demand processor and memory activations (Base Capacity) and corresponding license entitlements are purchased on each Power E980 system. These Base Processor and Memory Activation resources are then aggregated across a pool.\n- Unpurchased (inactive upon shipment) processor and memory capacity in the pool is activated when a pool is started and can subsequently be used on a pay-as-you-go basis (Metered Capacity) from Capacity Credits purchased from IBM or an authorized IBM Business Partner.\n- Processor resource within a pool is tracked by the minute, based on actual consumption by shared processor partitions.\n- Memory resource within a pool is tracked by the minute, based on the assignment of resources to partitions, not based on operating system usage of the memory.\n- Metered Capacity consumption on one system may be offset by idle Base Capacity elsewhere in the pool during the same period.\n- A single Power Enterprise Pool (2.0) may support up to 1000 shared processor partitions across up to 32 Power E980 systems within a single enterprise, within a single country, with up to 500 virtual machines supported per HMC.\n- Power Systems Firmware level 940, or later is required.\n- Each Power Enterprise Pool (2.0) is monitored and managed from a Cloud Management Console in the IBM Cloud.\n- Capacity Credits may be purchased from IBM, an authorized IBM Business Partner, or online through the IBM Entitled System Support website, where available.\n- Clients may more easily identify capacity usage and trends across their Power E980 systems in a pool by viewing web-accessible aggregated data without spreadsheets or custom analysis tools.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "Pools 2.0 provides new innovation beyond the initial Power Enterprise Pools offering, by allowing Base Processor Activations, Base Memory Activations, and their corresponding license entitlements to be effectively shared across a collection of Power E980 systems without having to move Mobile activation resources through the Hardware Management Console (HMC).\n\nPools 2.0 enables a group of Power E980 systems, using shared processor partitions, to be defined as a pool of collective Base Capacity resources, activates all available processor and memory resources systems within the pool, and then monitors the collective processor, memory, AIX, and IBM i license entitlement resource utilization of the pool by the minute. Any individual resource consumption above the pool's Base (purchased) resources is charged as Metered Capacity by the minute.\n\nA new Cloud Management Console (CMC) application entitled Enterprise Pools 2.0 enables clients to monitor their Base and Metered Capacity across the pool, providing summary and sophisticated drill-down views of realtime and historical resource consumption by virtual machine (VM).\n\nClients pay for Metered Capacity consumption by purchasing Capacity Credits , which are then debited realtime as processor, memory, and/or license entitlement resources above the pool's Base are consumed by the minute.\n\nPower Enterprise Pools 2.0 process for enabling Utility Capacity:\n\n- Clients purchase one or more Power E980 systems with Base Processor and Memory Activations, as well as corresponding software license entitlements.\n- Clients purchase an initial quantity of Capacity Credits from an IBM Business Partner, directly from IBM Sales or where available, on the IBM Entitled System Support site, to pay for potential Metered Capacity consumption (minutes of consumption above a pool's collective Base Capacity for a given resource).\n- A system administrator creates a Pool ID through the Entitled System Support using the serial number of a Power E980 system with associated Capacity Credits.\n- An administrator accesses the Cloud Management Console and defines a Power Enterprise Pool using the Pool ID and assigns Power E980 systems to it by serial number.\n- All resources are subsequently activated on all E980 systems in the pool, and the Cloud Management Console begins monitoring the pool.\n- Metered resource minutes consumed above the pool's aggregate Base for that resource are debited against the pool's Capacity Credits by the Cloud Management Console and updated in Entitled System Support daily.\n\nThe Enterprise Pools 2.0 application provides features to:\n\n- Start a pool\n- Add Power E980 systems to a pool\n- Set a monthly budget for Metered Capacity consumption\n- Analyze total or Metered minutes, Capacity Credits, core, memory, or operating system resource usage\n- Monitor Base and Metered Capacity used within a pool over time\n- Analyze trends within a pool and adjust time scale to review by minutes, hours, days, weeks, or month\n- Drill down within a selected time period to see more detailed usage by VM\n- Show Capacity Credits consumed and breakdown usage by resource within a pool\n- Display Capacity Credit balance, budget status, Metered resource rate table, and Capacity Credit purchase history\n- Monitor and maintain monthly Capacity Credit budget\n- Tailor alerts and thresholds for a pool based upon budget and resource consumption\n\nBoth core and memory usage are tracked and charged by the minute. Both are based on the average usage for one minute and not the peak usage during the minute.\n\n- Core usage is tracked based on actual consumption by partitions.\n- Memory usage is tracked based on the assignment of memory to partitions and is not tracked based on the operating system usage of the memory. Only memory assigned to active partitions is tracked and charged.\n\nCore usage is tracked and charged by operating system. Pools 2.0 has two different types of Base Processor Activation resources, and software license entitlement is monitored and metered independently of processor activations; therefore, there are four different types of core-related Metered Capacity charges:\n\n- A core that may run any operating system supported on Power\n- A core that may run only Linux/VIOS\n- IBM AIX software (licensed per core)\n- IBM i software (licensed per core)\n\nThere are no software charges for Linux or VIOS partitions. Linux license entitlement must be procured separately as required to support the appropriate cores/sockets activated and available for use by Pools 2.0.\n\nMetered Capacity resources consumed will be debited against 1 Capacity Credit at the following rates:\n\nMetered resource Usage Ratio (Minutes: 1 Capacity Credit) ----------------------------------- ------------- 1 Core Activation - any OS 20,000 1 Core Activation - Linux/VIOS only 40,000 AIX software 30,000 IBM i software 1,500 1GB Memory Activation 1,500,000\n\nOnly Power E980 servers are allowed in Power Enterprise Pools 2.0, that is, no Power E880C, Power E870C, or earlier generation servers may co-exist in this new pool. Because all available resources in Pools 2.0 are fully-active and available for use by the minute, there is no requirement or support for using Elastic COD to activate resources by the day or need to reallocate any Mobile activation resources offered with the initial Power Enterprise Pools offering, so these options are not supported on a system configured for Power Enterprise Pools 2.0. Power Enterprise Pools with Mobile activations and Elastic Capacity on Demand remain available as discrete for Power E980 and previous generation high-end systems.\n\nRequirements for Power Enterprise Pools 2.0:\n\n- One to sixteen Power E980 systems, each having at least 25% of its installed processors activated through Base Processor Activation features and at least 50% of its installed memory activation features activated through Base Memory Activation features.\n- All VMs on Power E980 systems within a Power Enterprise Pool (2.0) must be configured as shared processor partitions. Dedicated processor partitions are not allowed.\n- A maximum of 1000 virtual machines are supported in an instance of Cloud Management Console managing a Power Enterprise Pool (2.0) , with up to 500 virtual machines supported per HMC.\n- Power Systems Firmware level 940, or later is required.\n- Hardware Management Console 930.\n- All Power E980 servers in a Power Enterprise Pool (2.0) must be under warranty or current IBM Hardware Maintenance contract with the same service level.\n- All core activated by Base Processor Activations must be licensed for supported operating system and registered for associated Software Subscription and Support.\n- All cores activated by Base Processor Activations must be licensed for either IBM Power Systems Enterprise Cloud Edition (5765-ECB) or IBM Power Systems Enterprise Cloud Edition with AIX (5765-CBA) and registered for associated Software Subscription and Support.\n- A connection to an IBM Cloud Management Console (subscription included as part of Enterprise Cloud Edition above).\n- Capacity Credits purchased through IBM or IBM Business Partner or IBM Entitled System Support, where available.\n\nAn Attachment for Power Enterprise Pools 2.0 with Cloud Management (Z126-8404) either signed with purchase of capacity credits or accepted online as part of a capacity credit purchase transaction through Entitled System Support.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Models",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Model summary matrix",
+     "text": "| Model | Used on this system |\n|---|---|\n| CRD | 9080-M9S |",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Customer setup (CSU)",
+     "text": "Yes.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Devices supported",
+     "text": "Not applicable.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Model conversions",
+     "text": "Not available.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Technical description",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Physical specifications",
+     "text": "Not applicable.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Operating environment",
+     "text": "Not applicable.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Limitations",
+     "text": "Not applicable.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "This Enterprise Pools 2.0 offering is available to use for the following IBM Power System:\n\n- IBM Power High End system 9080-M9S\n- HMC 930\n- IBM Cloud Management Console",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "IBM Power Systems Enterprise Cloud Edition (5765-ECB) or IBM Power Systems Enterprise Cloud Edition with AIX (5765-CBA)\n\nIf installing the AIX operating system LPAR with any I/O configuration (one of these):\n\n- AIX 7.2 with the 7200-03 Technology Level, or later\n- AIX 7.2 with the 7200-02 Technology Level and Service Pack 7200-02-03-1845, or later\n- AIX 7.2 with the 7200-01 Technology Level and Service Pack 7200-01-05-1845, or later\n- AIX 7.1 with the 7100-05 Technology Level and Service Pack 7100-05-03-1838, or later\n- AIX 7.1 with the 7100-04 Technology Level and Service Pack 7100-04-07-1845, or later\n- AIX 6.1 with the 6100-09 Technology Level and Service Pack 6100-09-12-1838, or later (AIX 6.1 service extension required)\n\nIf installing the AIX operating system Virtual I/O only LPAR (one of these):\n\n- AIX 7.2 with the 7200-02 Technology Level and Service Pack 7200-02-01-1732, or later\n- AIX 7.2 with the 7200-01 Technology Level and Service Pack 7200-01-01-1642, or later\n- AIX 7.2 with the 7200-00 Technology Level and Service Pack 7200-00-02-1614, or later\n- AIX 7.1 with the 7100-05 Technology Level and Service Pack 7100-05-01-1731, or later\n- AIX 7.1 with the 7100-04 Technology Level and Service Pack 7100-04-02-1614, or later\n- AIX 6.1 with the 6100-09 Technology Level and Service Pack 6100-09-07-1614, or later (AIX 6.1 service extension required)\n\nIf installing the IBM i operating system (one of these):\n\n- IBM i 7.2 TR9, or later\n- IBM i 7.3 TR5, or later\n\nSee the IBM Prerequisite website for compatibility information for hardware features and the corresponding AIX and IBM i Technology Levels.\n\nIf installing the Linux operating system (one of these):\n\n- Red Hat Enterprise Linux 7.5 for Power LE (p8compat), or later\n- Red Hat Enterprise Linux for SAP with Red Hat Enterprise Linux 7 for Power LE version 7.5, or later\n- SUSE Linux Enterprise Server 12 Service Pack 3, or later\n- SUSE Linux Enterprise Server for SAP with SUSE Linux Enterprise Server 12 Service Pack 3, or later\n- SUSE Linux Enterprise Server for SAP with SUSE Linux Enterprise Server 11 Service Pack 4 , or later\n- SUSE Linux Enterprise Server 15, or later\n\nNote: Note:\n\nThe above list applies to the installation of the Linux operating system LPAR in nonproduction SAP HANA implementations.\n\nIf installing VIOS:\n\n- VIOS 2.2.6.31, or later\n- VIOS 3.1.0.10 or later\n\nJava is supported on POWER9 servers. For the best use of the performance capabilities and the most recent improvements of POWER9 technology, IBM recommends upgrading Java-based applications to Java 7, Java 8, or later, whenever possible. For those clients who want to run Java in AIX environments, see the AIX Download and service information website.\n\nFor Linux (including Linux on Power), see the Linux Download information website.\n\nFor those clients who want to run Java in IBM i environments, read the following planning statements:\n\n- Java 6 is not a supported environment for IBM i 7.3 and is no longer supported in IBM i 7.2.\n- For those clients who want to run Java on IBM i, see the Java on IBM website.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "Not applicable\n\nTo access the IBM Publications Center Portal, go to the IBM Publications Center website.\n\nThe Publications Center is a worldwide central repository for IBM product publications and marketing material with a catalog of 70,000 items. Extensive search facilities are provided. A large number of publications are available online in various file formats, which can currently be downloaded.\n\n**National language support**\n\nNot Applicable",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Features",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Features - No charge",
+     "text": "- NONE",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Features - Chargeable",
+     "text": "",
+     "children": [
+      {
+       "level": 4,
+       "title": "Special Features - Initial Orders",
+       "text": "- Administrative\n  - (#ESCT) -Virtual Capacity Expedited Shipment\n- Miscellaneous\n  - (#EP9B) -1 Capacity Credit (Pools 2.0)\n  - (#EP9C) -10 Capacity Credits (Pools 2.0)\n  - (#EP9D) -100 Capacity Credits (Pools 2.0)\n  - (#EP9E) -1,000 Capacity Credits (Pools 2.0)\n  - (#EP9F) -10,000 Capacity Credits (Pools 2.0)\n  - (#EP9J) -1 Capacity Credit (Pools 2.0) - Digital\n  - (#EP9K) -10 Capacity Credits (Pools 2.0) - Digital\n  - (#EP9L) -100 Capacity Credits (Pools 2.0) - Digital\n  - (#EP9M) -1,000 Capacity Credits (Pools 2.0) - Digital\n  - (#EP9N) -10,000 Capacity Credits (Pools 2.0) - Digital",
+       "children": []
+      },
+      {
+       "level": 4,
+       "title": "Special Features - Plant and/or Field Installable",
+       "text": "- NONE",
+       "children": []
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "title": "Feature availability matrix",
+     "text": "The following feature availability matrix for MT 5819 uses the letter \"A\" to indicate features that are available and orderable on the specified models. \"S\" indicates a feature that is supported on the new model during a model conversion; these features will work on the new model, but additional quantities of these features cannot be ordered on the new model; they can only be removed. \"N\" indicates that the feature is not supported on the new model and must be removed during the model conversion. As additional features are announced, supported, or withdrawn, this list will be updated. Please check with your Marketing Representative for additional information.\n\n|C| A = AVAILABLE S = SUPPORTED |R| N = NOT SUPPORTED, MUST BE REMOVED |D| | | FEAT/PN | | DESCRIPTION --------|-|---------------------------------------------------------- EP9B |A| 1 Capacity Credit (Pools 2.0) EP9C |A| 10 Capacity Credits (Pools 2.0) EP9D |A| 100 Capacity Credits (Pools 2.0) EP9E |A| 1,000 Capacity Credits (Pools 2.0) EP9F |A| 10,000 Capacity Credits (Pools 2.0) EP9J |A| 1 Capacity Credit (Pools 2.0) - Digital EP9K |A| 10 Capacity Credits (Pools 2.0) - Digital EP9L |A| 100 Capacity Credits (Pools 2.0) - Digital EP9M |A| 1,000 Capacity Credits (Pools 2.0) - Digital EP9N |A| 10,000 Capacity Credits (Pools 2.0) - Digital ESCT |A| Virtual Capacity Expedited Shipment",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Feature descriptions",
+     "text": "Note: Note:\n\nNot all of the following features are available in all countries. Check with your country representative for specific feature availability.\n\nThe following is a list of all feature codes in numeric order for the IBM Power Systems 5819 machine type.\n\nAttributes, as defined in the following feature descriptions, state the interaction of requirements among features.\n\nMinimums and maximums are the absolute limits for a single feature without regard to interaction with other features. The maximum valid quantity for MES orders may be different than for initial orders. The maximums listed below refer to the largest quantity of these two possibilities.\n\nThe order type defines if a feature is orderable only on initial orders, only on MES orders, on both initial and MES orders, or if a feature is supported on a model due to a model conversion. Supported features cannot be ordered on the converted model, only left on or removed from the converted model.",
+     "children": [
+      {
+       "level": 4,
+       "title": "(#EP9B) - 1 Capacity Credit (Pools 2.0)",
+       "text": "Feature code #EP9B provides 1 Capacity Credit for 9080-M9S\n\n- Attributes provided: 1 Capacity Credit for 9080-M9S\n- Attributes required: An IBM Power High End server.\n- Minimum required: 0\n- Maximum allowed: 9999 (Initial order maximum: 9999)\n- OS level required:\n- Initial Order/MES/Both/Supported: Initial\n- CSU: Yes\n- Return parts MES: No",
+       "children": []
+      },
+      {
+       "level": 4,
+       "title": "(#EP9C) - 10 Capacity Credits (Pools 2.0)",
+       "text": "Feature code #EP9C provides 10 Capacity Credits for 9080-M9S\n\n- Attributes provided: 10 Capacity Credits for 9080-M9S\n- Attributes required: An IBM Power High End server.\n- Minimum required: 0\n- Maximum allowed: 9999 (Initial order maximum: 9999)\n- OS level required:\n- Initial Order/MES/Both/Supported: Initial\n- CSU: Yes\n- Return parts MES: No",
+       "children": []
+      },
+      {
+       "level": 4,
+       "title": "(#EP9D) - 100 Capacity Credits (Pools 2.0)",
+       "text": "Feature code #EP9D provides 100 Capacity Credits for 9080-M9S\n\n- Attributes provided: 100 Capacity Credits for 9080-M9S\n- Attributes required: An IBM Power High End server.\n- Minimum required: 0\n- Maximum allowed: 9999 (Initial order maximum: 9999)\n- OS level required:\n- Initial Order/MES/Both/Supported: Initial\n- CSU: Yes\n- Return parts MES: No",
+       "children": []
+      },
+      {
+       "level": 4,
+       "title": "(#EP9E) - 1,000 Capacity Credits (Pools 2.0)",
+       "text": "Feature code #EP9E provides 1,000 Capacity Credits for 9080-M9S\n\n- Attributes provided: 1,000 Capacity Credits for 9080-M9S\n- Attributes required: An IBM Power High End server.\n- Minimum required: 0\n- Maximum allowed: 9999 (Initial order maximum: 9999)\n- OS level required:\n- Initial Order/MES/Both/Supported: Initial\n- CSU: Yes\n- Return parts MES: No",
+       "children": []
+      },
+      {
+       "level": 4,
+       "title": "(#EP9F) - 10,000 Capacity Credits (Pools 2.0)",
+       "text": "Feature code #EP9F provides 10,000 Capacity Credits for 9080-M9S\n\n- Attributes provided: 10,000 Capacity Credits for 9080-M9S\n- Attributes required: An IBM Power High End server.\n- Minimum required: 0\n- Maximum allowed: 9999 (Initial order maximum: 9999)\n- OS level required:\n- Initial Order/MES/Both/Supported: Initial\n- CSU: Yes\n- Return parts MES: No",
+       "children": []
+      },
+      {
+       "level": 4,
+       "title": "(#EP9J) - 1 Capacity Credit (Pools 2.0) - Digital",
+       "text": "Feature code #EP9J provides 1 Capacity Credit for 9080-M9S\n\n- Attributes provided: 1 Capacity Credit for 9080-M9S\n- Attributes required: An IBM Power High End server.\n- Minimum required: 0\n- Maximum allowed: 9999 (Initial order maximum: 9999)\n- OS level required:\n- Initial Order/MES/Both/Supported: Initial\n- CSU: N/A\n- Return parts MES: No",
+       "children": []
+      },
+      {
+       "level": 4,
+       "title": "(#EP9K) - 10 Capacity Credits (Pools 2.0) - Digital",
+       "text": "Feature code #EP9K provides 10 Capacity Credits for 9080-M9S\n\n- Attributes provided: 10 Capacity Credits for 9080-M9S\n- Attributes required: An IBM Power High End server.\n- Minimum required: 0\n- Maximum allowed: 9999 (Initial order maximum: 9999)\n- OS level required:\n- Initial Order/MES/Both/Supported: Initial\n- CSU: N/A\n- Return parts MES: No",
+       "children": []
+      },
+      {
+       "level": 4,
+       "title": "(#EP9L) - 100 Capacity Credits (Pools 2.0) - Digital",
+       "text": "Feature code #EP9L provides 100 Capacity Credits for 9080-M9S\n\n- Attributes provided: 100 Capacity Credits for 9080-M9S\n- Attributes required: An IBM Power High End server.\n- Minimum required: 0\n- Maximum allowed: 9999 (Initial order maximum: 9999)\n- OS level required:\n- Initial Order/MES/Both/Supported: Initial\n- CSU: N/A\n- Return parts MES: No",
+       "children": []
+      },
+      {
+       "level": 4,
+       "title": "(#EP9M) - 1,000 Capacity Credits (Pools 2.0) - Digital",
+       "text": "Feature code #EP9M provides 1,000 Capacity Credits for 9080-M9S\n\n- Attributes provided: 1,000 Capacity Credits for 9080-M9S\n- Attributes required: An IBM Power High End server.\n- Minimum required: 0\n- Maximum allowed: 9999 (Initial order maximum: 9999)\n- OS level required:\n- Initial Order/MES/Both/Supported: Initial\n- CSU: N/A\n- Return parts MES: No",
+       "children": []
+      },
+      {
+       "level": 4,
+       "title": "(#EP9N) - 10,000 Capacity Credits (Pools 2.0) - Digital",
+       "text": "Feature code #EP9N provides 10,000 Capacity Credits for 9080-M9S\n\n- Attributes provided: 10,000 Capacity Credits for 9080-M9S\n- Attributes required: An IBM Power High End server.\n- Minimum required: 0\n- Maximum allowed: 9999 (Initial order maximum: 9999)\n- OS level required:\n- Initial Order/MES/Both/Supported: Initial\n- CSU: N/A\n- Return parts MES: No",
+       "children": []
+      },
+      {
+       "level": 4,
+       "title": "(#ESCT) - Virtual Capacity Expedited Shipment",
+       "text": "This feature will instruct the Manufacture scheduling team to schedule shipment of orders with only activation features immediately (within 24 hours). Set (ESCT = 1) to trigger the expedite and receive and electronic notification. Set (ESCT = 0) to receive the paper notification and normal order scheduling.\n\n- Attributes provided: None\n- Attributes required: None\n- Minimum required: 0\n- Maximum allowed: 1 (Initial order maximum: 1)\n- OS level required:\n- Initial Order/MES/Both/Supported: Initial\n- CSU: Yes\n- Return parts MES: No",
+       "children": []
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "title": "Feature exchanges",
+     "text": "Not applicable.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Accessories",
+   "text": "None.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer replacement parts",
+     "text": "None.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Supplies",
+   "text": "None.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Supplemental media",
+     "text": "None.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "7686dd2d8e0a0d33df2c61fa8c89379cc159cdd950bb87283d5d5f2c8b751e1c",
+ "id": "power-enterprise-pools-20",
+ "url": "https://www.ibm.com/docs/en/announcements/power-enterprise-pools-20",
+ "scraped_at": "2026-11-30T17:58:38.410218",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5819-CRD"
+ ],
+ "product_key": "M5819-01",
+ "last_updated": "2022-05-03",
+ "index_title": "Family 5819+01 IBM Power Enterprise Pools 2.0"
+}

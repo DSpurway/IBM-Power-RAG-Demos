@@ -1,0 +1,34 @@
+{
+ "page_title": "IBM Concert Subscription for Power - Versioning model information",
+ "published": "25 August 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "This announcement provides information regarding the release sequence of IBM Concert Subscription for Power.\n\nFollowing the announcement of IBM Concert Subscription for Power 2.1, versions 2.2 and 2.3 were subsequently released. The next publicly announced release is v2.4.\n\nAs a result, the version numbering progressed directly from the publicly announced v2.1 release to v2.4. No action is required from users.\n\n**Program information**\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.\n\nIBM Concert Subscription for Power is using the V.M.F. versioning model.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Reference information",
+   "text": "For more information about IBM Concert Subscription for Power 2.1, see software announcement AD25-1423, dated 21 November 2025.\n\nFor more information about IBM Concert Subscription for Power 2.4, see software announcement AD26-0515, dated 1 May 2026.\n\nAdditional details may be available on the Product lifecycle page",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "61c4eced364de84c641925cf625cb20b6ce3513e92f4b8df9b77e1ee74e36aa7",
+ "id": "AD26-0895",
+ "url": "https://www.ibm.com/docs/en/announcements/concert-subscription-power-clarification-version-numbering",
+ "scraped_at": "2026-11-30T14:20:02.625347",
+ "index": {
+  "title": "IBM Concert Subscription for Power - Versioning model information",
+  "year": "2026",
+  "quarter": "2026 3Q",
+  "month": "August"
+ }
+}

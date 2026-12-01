@@ -1,0 +1,58 @@
+{
+ "page_title": "IBM Cloud Enterprise Savings Plan Support for IBM Power Virtual Server Private Cloud Solution offers clients choice and flexibility with Cloud support offerings is now available in Japan",
+ "published": "11 November 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "8 December 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "At a glace",
+   "text": "IBM is extending the capabilities of our IBM Power Virtual Server with the introduction of IBM Power Virtual Server Private Cloud to provide managed infrastructure as a service at the clients’ location, with fully metered consumption, and no upfront cost. With IBM Power Virtual Server Private Cloud, clients can feel comfortable as their sensitive/regulated data and workloads remains on their premises, while receiving the advantages of no upfront investment required and managed infrastructure, allowing the focus on business outcomes.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM Power Virtual Server Private Cloud is an integrated as-a-service offering delivered deployment-ready for enterprise workloads. It comes with configurable compute, storage, and network infrastructure residing in your data center, and managed using IBM Cloud. With multiple IBM Cloud regions, the Power Virtual Server Private Cloud control plane software can meet your geographic regulatory needs, as all other Power Virtual services do today. You access the same control console through the IBM Power Virtual Server on IBM Cloud and deploy and manage your on-premises and cloud-based resources from the same single pane of glass.\n\n- Private and secure – The flexibility of as-a-service and cloud in terms of consumption and management capabilities, while maintaining security and data sovereignty benefits of having your data on-premises in your data center, meeting the needs for regional compliance and governance. Examples include GDPR or other governmental data security objectives.\n- Hybrid cloud enabled – The same integrated user experience as available in Power Virtual Server and on IBM Cloud.\n- Metered usage-based pricing with flexible consumption and acquisition – Compute, memory, storage and operating system licenses are fully metered; allowing clients to pay for what they use each month with no upfront payment.\n- Streamlined IT operations and accelerated client Time to Value – IBM provides the expertise, maintaining and operating the infrastructure platform up to Virtual Machine allowing Clients to focus on their business outcomes.\n\nSolution availability with IBM Business Partners:\n\nIBM Power Virtual Server Private Cloud is also available from registered Business Partners, who can assist with the solution. To locate a partner, visit\n\nIBM’s partner directory\n\nwebsite.\n\n**Program information**\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "Clients can select the Point of Delivery (Pod) hardware configuration which best matches their needs. Pods contain optimized rack(s), servers, storage, networking switches, and software integrated, which connect to the IBM Cloud delivering the same as-a-Service experience as hosted Power VS offerings do today.Clients can use the cost estimator to customize a plan for the products that fit their business needs. See\n\nIBM Cloud estimator\n\nwebsite. The Service is an infrastructure as a service (IaaS) offering where the operating system, middleware and application software is licensed and managed by client, and the hardware is owned and maintained by IBM. The service infrastructure is installed in client’s designated datacenter. For information about IBM Power Virtual Server Private Cloud offering, see the following Hardware Announcement:\n\n- IBM Power Virtual Server Private Cloud, AD24-0420 , dated 21 May 2024",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "- IBM Cloud Enterprise Savings Plan Advanced Support 1-year (5771-AC1)\n- IBM Cloud Enterprise Savings Plan Advanced Support 3-year (5771-AC3)\n- IBM Cloud Enterprise Savings Plan Advanced Support 4-year (5771-AD4)\n- IBM Cloud Enterprise Savings Plan Advanced Support 5-year (5771-AC5)\n- IBM Cloud Enterprise Savings Plan Premium Support 1-year(5771-PR1)\n- IBM Cloud Enterprise Savings Plan Premium Support 3-year (5771-PR3)\n- IBM Cloud Enterprise Savings Plan Premium Support 4-year (5771-PD4)\n- IBM Cloud Enterprise Savings Plan Premium Support 5-year (5771-PR5)\n- IBM Cloud Pay As You Go (5771-PYG)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "**IBM Cloud Enterprise Savings Plan Advanced Support introduces the following 1-year feature numbers**\n\n| Program number | Description | Japan feature number |\n|---|---|---|\n| 5771-AC1 | 1 Year IBM Cloud Enterprise Savings Plan Advanced Support | A1DM |\n|  | Cloud Support pricing for 1,000,000 of Platform commitment | A1EB |\n|  | Cloud Support for 100,000 of Platform commitment | A1EF |\n|  | Cloud Support for 10,000 of Platform commitment | A1ED |\n|  | Cloud Support for 1,000 of Platform commitment | A1EC |\n|  | Cloud Support for 100 of Platform commitment | A1EE |\n\n**IBM Cloud Enterprise Savings Plan Advanced Support introduces the following 3-year feature numbers**\n\n| Program number | Description | Japan feature number |\n|---|---|---|\n| 5771-AC3 | 3 Year IBM Cloud Enterprise Savings Plan Advanced Support | A1DR |\n|  | Cloud Support pricing for 1,000,000 of Platform commitment | A1FA |\n|  | Cloud Support for 100,000 of Platform commitment | A1EW |\n|  | Cloud Support for 10,000 of Platform commitment | A1EU |\n|  | Cloud Support for 1,000 of Platform commitment | A1ET |\n|  | Cloud Support for 100 of Platform commitment | A1EV |\n\n**IBM Cloud Enterprise Savings Plan Advanced Support introduces the following 4-year feature numbers**\n\n| Program number | Description | Japan feature number |\n|---|---|---|\n| 5771-AD4 | 4 Year IBM Cloud Enterprise Savings Plan Advanced Support | A1GW |\n|  | Cloud Support pricing for 1,000,000 of Platform commitment | A1HE |\n|  | Cloud Support for 100,000 of Platform commitment | A1HD |\n|  | Cloud Support for 10,000 of Platform commitment | A1HA |\n|  | Cloud Support for 1,000 of Platform commitment | A1HC |\n|  | Cloud Support for 100 of Platform commitment | A1HB |\n\n**IBM Cloud Enterprise Savings Plan Advanced Support the following 5-year feature numbers**\n\n| Program number | Description | Japan feature number |\n|---|---|---|\n| 5771-AC5 | 5 Year IBM Cloud Enterprise Savings Plan Advanced Support | A1DQ |\n|  | Cloud Support pricing for 1,000,000 of Platform commitment | A1FF |\n|  | Cloud Support for 100,000 of Platform commitment | A1FE |\n|  | Cloud Support for 10,000 of Platform commitment | A1FC |\n|  | Cloud Support for 1,000 of Platform commitment | A1FB |\n|  | Cloud Support for 100 of Platform commitment | A1FD |\n\n**IBM Cloud Enterprise Savings Plan Premium Support introduces the following 1-year feature numbers**\n\n| Program number | Description | Japan feature number |\n|---|---|---|\n| 5771-PR1 | 1 Year IBM Cloud Enterprise Savings Plan Premium Support | A1DU |\n|  | Cloud Support pricing for 1,000,000 of Platform commitment | A1FG |\n|  | Cloud Support for 100,000 of Platform commitment | A1FK |\n|  | Cloud Support for 10,000 of Platform commitment | A1FJ |\n|  | Cloud Support for 1,000 of Platform commitment | A1FH |\n|  | Cloud Support for 100 of Platform commitment | A1FL |\n\n**IBM Cloud Enterprise Savings Plan Premium Support introduces the following 3-year feature numbers**\n\n| Program number | Description | Japan feature number |\n|---|---|---|\n| 5771-PR3 | 3 Year IBM Cloud Enterprise Savings Plan Premium Support | A1DV |\n|  | Cloud Support pricing for 1,000,000 of Platform commitment | A1EM |\n|  | Cloud Support for 100,000 of Platform commitment | A1EQ |\n|  | Cloud Support for 10,000 of Platform commitment | A1EP |\n|  | Cloud Support for 1,000 of Platform commitment | A1EN |\n|  | Cloud Support for 100 of Platform commitment | A1ER |\n\n**IBM Cloud Enterprise Savings Plan Premium Support introduces the following 4-year feature numbers**\n\n| Program number | Description | Japan feature number |\n|---|---|---|\n| 5771-PD4 | 4 Year IBM Cloud Enterprise Savings Plan Premium Support | A1HF |\n|  | Cloud Support pricing for 1,000,000 of Platform commitment | A1HL |\n|  | Cloud Support for 100,000 of Platform commitment | A1HK |\n|  | Cloud Support for 10,000 of Platform commitment | A1HJ |\n|  | Cloud Support for 1,000 of Platform commitment | A1HH |\n|  | Cloud Support for 100 of Platform commitment | A1HG |\n\n**IBM Cloud Enterprise Savings Plan Premium Support introduces the following 5-year feature numbers**\n\n| Program number | Description | Japan feature number |\n|---|---|---|\n| 5771-PR5 | 5 Year IBM Cloud Enterprise Savings Plan Premium Support | A1DW |\n|  | Cloud Support pricing for 1,000,000 of Platform commitment | A1EG |\n|  | Cloud Support for 100,000 of Platform commitment | A1EK |\n|  | Cloud Support for 10,000 of Platform commitment | A1EJ |\n|  | Cloud Support for 1,000 of Platform commitment | A1EH |\n|  | Cloud Support for 100 of Platform commitment | A1EL |\n\n**IBM Cloud Pay As You Go introduces the following feature numbers**\n\n| Program number | Description | Japan feature number |\n|---|---|---|\n| 5771-PYG | IBM Pay As You Go | A1EA |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "ed08003e37e9ea5c25d499d299710aa5e9d584496794a14a446d0b28928edb84",
+ "id": "AD25-1613",
+ "url": "https://www.ibm.com/docs/en/announcements/cloud-software-power-virtual-server-private-cloud-in-japan",
+ "scraped_at": "2026-11-30T14:24:54.001756",
+ "index": {
+  "title": "IBM Cloud Enterprise Savings Plan Support for IBM Power Virtual Server Private Cloud Solution offers clients choice and flexibility with Cloud support offerings is now available in Japan",
+  "year": "2025",
+  "quarter": "2025-4Q",
+  "month": "November"
+ }
+}

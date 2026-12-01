@@ -1,0 +1,46 @@
+{
+ "page_title": "IBM Extends hardware capabilities",
+ "published": "8 April 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "18 April 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM i 7.6 Indicator (#EB76)\n\nSelected Power servers with Power10 technology-based processors now support the IBM i 7.6 indicator feature. IBM i 7.6 contains enhancements to many base operating system components and to the Licensed Program Products in the IBM i Portfolio.\n\nIBM i 7.6 delivers greater performance, improved ease-of-use, increased efficiency to every user, new features, and enhancements across many of the components. For technical details for IBM i enhancements delivered with IBM i 7.6, see the IBM i Technology Updates wiki.\n\nProduct information including system requirements, tech notes, training, and more will be available on or before general availability in IBM Documentation",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "| Description | Machine type | Model | Feature |\n|---|---|---|---|\n| IBM i 7.6 indicator | 9028 | 21B | EB76 |\n| IBM i 7.6 indicator | 9080 | HEX | EB76 |\n| IBM i 7.6 indicator | 9105 | 22A | EB76 |\n| IBM i 7.6 indicator | 9105 | 22B | EB76 |\n| IBM i 7.6 indicator | 9105 | 41B | EB76 |\n| IBM i 7.6 indicator | 9105 | 42A | EB76 |\n| IBM i 7.6 indicator | 9786 | 22H | EB76 |\n| IBM i 7.6 indicator | 9786 | 42H | EB76 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "The following are newly announced features of the IBM Power 9105 machine type:\n\n| Description | Machine Type | Model | Feature number | Initial / MES / Both / Support | CSU | RP MES |\n|---|---|---|---|---|---|---|\n| IBM i 7.6 indicator | 9028 | 21B | EB76 | Both | Yes | No |\n| IBM i 7.6 indicator | 9080 | HEX | EB76 | Both | Yes | No |\n| IBM i 7.6 indicator | 9105 | 22A | EB76 | Both | Yes | No |\n| IBM i 7.6 indicator | 9105 | 22B | EB76 | Both | Yes | No |\n| IBM i 7.6 indicator | 9105 | 41B | EB76 | Both | Yes | No |\n| IBM i 7.6 indicator | 9105 | 42A | EB76 | Both | Yes | No |\n| IBM i 7.6 indicator | 9786 | 22H | EB76 | Both | Yes | No |\n| IBM i 7.6 indicator | 9786 | 42H | EB76 | Both | Yes | No |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "**Field-installable feature**\n\nYes.\n\n**Warranty period**\n\nTo obtain copies of the IBM Statement of Limited Warranty, contact your reseller or IBM. An IBM part or feature installed during the initial installation of an IBM machine is subject to the full warranty period specified by IBM. An IBM part or feature that replaces a previously installed part or feature assumes the remainder of the warranty period for the replaced part or feature. An IBM part or feature added to a machine without replacing a previously installed part or feature is subject to a full warranty. Unless specified otherwise, the warranty period, type of warranty service, and service level of a part or feature are the same as those for the machine in which it is installed.\n\n**Client setup**\n\nYes.\n\n**Machine code**\n\nSame license terms and conditions as base machine.\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "5eaad1ec8b29864e71081a938c635ce6e7776b17a3f15cda794e2f56c102ac19",
+ "id": "AD25-0049",
+ "url": "https://www.ibm.com/docs/en/announcements/extends-hardware-capabilities",
+ "scraped_at": "2026-11-30T14:47:59.129117",
+ "index": {
+  "title": "IBM Extends hardware capabilities",
+  "year": "2025",
+  "quarter": "2025-2Q",
+  "month": "April"
+ }
+}

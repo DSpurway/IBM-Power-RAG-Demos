@@ -1,0 +1,64 @@
+{
+ "page_title": "IBM Power Enterprise Pools Mobile and Shared Utility Capacity Subscription",
+ "published": "8 July 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "25 July 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM Power Enterprise Pools with Mobile Capacity or Power Enterprise Pools 2.0 with Shared Utility Capacity provides multi-system resource sharing across a collection of systems in a Power Enterprise Pool. This innovative and unique solution can enable IT teams to increase their on-premises infrastructure’s agility, resilience and deliver cloud-like economics with seamless, autonomous resource sharing and access to fully-active, pay-per use compute resources by the minute.\n\n- Power11 systems are primed for Power Enterprise Pools with a simplified Processor and Memory Activation structure to streamline configuration and deployment.\n- A new Power Enterprise Pools Subscription offering now provides the license entitlement on Power11 systems for utilizing Mobile Capacity or Shared Utility Capacity on a Power11 system in lieu of premium or conversion charges on a server’s standard processor and memory Activation or software license entitlement features, when a Power11 system is initially configured or upgraded for deployment in a pool.\n- New 1-5 Year Power Enterprise Pools Subscription Product IDs are priced per-socket by model and are required whenever #EB3E, #EDP5 (Mobile enablement) or #EP20 (Pools 2.0 enablement) are added to a Power11 system or MES order. A valid Power Enterprise Pools Subscriptions is required on any Power11 system before it will be allowed to be added to a Power Enterprise Pool. Power11 systems may co-exist and share resources with qualifying Power10 systems in the same Power Enterprise Pool.\n- The IBM Cloud Management Console Subscription continues to provide the real-time resource monitoring and drill-down historical views of consumption by system, compute resource and by Virtual Machine for the collection of systems in a pool.\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Key requirements",
+   "text": "IBM Cloud Management Console (5765-CMT) Subscription as corequisite on Initial order on Power11",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "| Program number | Program name | VRM |\n|---|---|---|\n| 5765-P2E | Power Enterprise Pools License Entitlement | 1.0.0 |\n| 5765-P21 | Power Enterprise Pools - 1 Year Subscription | 1.0.0 |\n| 5765-P22 | Power Enterprise Pools - 2 Year Subscription | 1.0.0 |\n| 5765-P23 | Power Enterprise Pools - 3 Year Subscription | 1.0.0 |\n| 5765-P24 | Power Enterprise Pools - 4 Year Subscription | 1.0.0 |\n| 5765-P25 | Power Enterprise Pools - 5 Year Subscription | 1.0.0 |\n| 5771-P2E | 1 Year Registration for 5765-P2E | 1.0.0 |\n| 5772-P2E | 2 Year Registration for 5765-P2E | 1.0.0 |\n| 5773-P2E | 3 Year Registration for 5765-P2E | 1.0.0 |\n| 5774-P2E | 4 Year Registration for 5765-P24 | 1.0.0 |\n| 5775-P2E | 5 Year Registration for 5765-P25 | 1.0.0 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "| Program identifier | Service Description document title | Service Description number |\n|---|---|---|\n| 5765-P2E | IBM License Supplement for IBM Power Systems Shared Utility Capacity on Enterprise Pools 2.0 | z126-8404 |\n| 5765-P2E | IBM License Supplement for Power Enterprise Pools - Mobile Capacity | z126-6228 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical support",
+   "text": "Program technical support is based on the policy as detailed on the IBM Software Support Lifecycle Policies page. Additional details may be available on the Product lifecycle page.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "Power Enterprise Pools License Entitlement\n\n| Program number | Feature description | OTC Feature code | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|---|\n| 5765-P2E | Mobile/Shared Utility Capacity - Per Socket, License | 0001 * | C4CQ * | V8XHBG * |\n\nNote: Note:\n\n* N/A for e-config build\n\n| Program number | Feature description | Process option N/C feature code |\n|---|---|---|\n| 5765-P2E | Mobile/Shared Utility Capacity - Per Socket, Scale-out | 6000 |\n| 5765-P2E | Mobile/Shared Utility Capacity - Per Socket, Midrange | 6100 |\n| 5765-P2E | Mobile/Shared Utility Capacity - Per Socket, High-end | 6200 |\n| 5765-P2E | Subscription Term Registration | 3439 |\n\nPower Enterprise Pools - 1 Year Subscription\n\n| Program number | Feature description | OTC Feature code | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|---|\n| 5765-P21 | Monthly Charge Per Socket - High-end | 0001 | C4CR | V8XJBG |\n| 5765-P21 | Monthly Charge Per Socket - Midrange | 0002 | C4CT | V8XKBG |\n| 5765-P21 | Monthly Charge Per Socket - Scale-out | 0003 | C4CU | V8XLBG |\n| 5765-P21 | Yearly Charge Per Socket - High-end | 0004 | C4CV | V8XMBG |\n| 5765-P21 | Yearly Charge Per Socket - Midrange | 0005 | C4CW | V8XNBG |\n| 5765-P21 | Yearly Charge Per Socket - Scale-out | 0006 | C4DA | V8XPBG |\n\nPower Enterprise Pools - 2 Year Subscription\n\n| Program number | Feature description | OTC Feature code | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|---|\n| 5765-P22 | Monthly Charge Per Socket - High-end | 0001 | C4DB | V8XRBG |\n| 5765-P22 | Monthly Charge Per Socket - Midrange | 0002 | C4DC | V8XSBG |\n| 5765-P22 | Monthly Charge Per Socket - Scale-out | 0003 | C4DD | V8XTBG |\n| 5765-P22 | Yearly Charge Per Socket - High-end | 0004 | C4DE | V8XUBG |\n| 5765-P22 | Yearly Charge Per Socket - Midrange | 0005 | C4DF | V8XVBG |\n| 5765-P22 | Yearly Charge Per Socket - Scale-out | 0006 | C4DG | V8XWBG |\n\nPower Enterprise Pools - 3 Year Subscription\n\n| Program number | Feature description | OTC Feature code | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|---|\n| 5765-P23 | Monthly Charge Per Socket - High-end | 0002 | C4DJ | V8XYBG |\n| 5765-P23 | Monthly Charge Per Socket - Midrange | 0003 | C4DK | V8XZBG |\n| 5765-P23 | Monthly Charge Per Socket - Scale-out | 0001 | C4DH | V8XXBG |\n| 5765-P23 | Yearly Charge Per Socket - High-end | 0004 | C4DL | V8X0BG |\n| 5765-P23 | Yearly Charge Per Socket - Midrange | 0005 | C4DM | V8X1BG |\n| 5765-P23 | Yearly Charge Per Socket - Scale-out | 0006 | C4DN | V8X2BG |\n\nPower Enterprise Pools - 4 Year Subscription\n\n| Program number | Feature description | OTC Feature code | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|---|\n| 5765-P24 | Monthly Charge Per Socket - High-end | 0001 | C4DP | V8X3BG |\n| 5765-P24 | Monthly Charge Per Socket - Midrange | 0002 | C4DQ | V8X4BG |\n| 5765-P24 | Monthly Charge Per Socket - Scale-out | 0003 | C4DR | V8X5BG |\n| 5765-P24 | Yearly Charge Per Socket - High-end | 0004 | C4DT | V8X6BG |\n| 5765-P24 | Yearly Charge Per Socket - Midrange | 0005 | C4DU | V8X7BG |\n| 5765-P24 | Yearly Charge Per Socket - Scale-out | 0006 | C4DV | V8X8BG |\n\nPower Enterprise Pools - 5 Year Subscription\n\n| Program number | Feature description | OTC Feature code | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|---|\n| 5765-P25 | Monthly Charge Per Socket - High-end | 0001 | C4DW | V8X9BG |\n| 5765-P25 | Monthly Charge Per Socket - Midrange | 0002 | C4EA | V8YABG |\n| 5765-P25 | Monthly Charge Per Socket - Scale-out | 0003 | C4EB | V8YBBG |\n| 5765-P25 | Yearly Charge Per Socket - High-end | 0005 | C4ED | V8YDBG |\n| 5765-P25 | Yearly Charge Per Socket - Midrange | 0006 | C4EE | V8YEBG |\n| 5765-P25 | Yearly Charge Per Socket - Scale-out | 0004 | C4EC | V8YCBG |\n\n1 Year Registration for 5765-P2E\n\n| Program number | Feature description | OTC Feature code | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|---|\n| 5771-P2E | 1 Year Registration Term | 0001 * | A1HP * | Z2GDJA * |\n\nNote: Note:\n\n* N/A for e-config build\n\n| Program number | Feature description | Process option N/C feature code |\n|---|---|---|\n| 5771-P2E | 1 Year Registration | 6000 |\n\n2 Year Registration for 5765-P2E\n\n| Program number | Feature description | OTC Feature code | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|---|\n| 5772-P2E | 2 Year Registration Term | 0256 * | 0256 * | M0EJTA * |\n\nNote: Note:\n\n* N/A for e-config build\n\n| Program number | Feature description | Process option N/C feature code |\n|---|---|---|\n| 5772-P2E | 2 Year Registration | 6000 |\n\n3 Year Registration for 5765-P2E\n\n| Program number | Feature description | OTC Feature code | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|---|\n| 5773-P2E | 3 Year Registration Term | 0001 * | A1AA * | U1WPC5 * |\n\nNote: Note:\n\n* N/A for e-config build\n\n| Program number | Feature description | Process option N/C feature code |\n|---|---|---|\n| 5773-P2E | 3 Year Registration | 6000 |\n\n4 Year Registration for 5765-P24\n\n| Program number | Feature description | OTC Feature code | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|---|\n| 5774-P2E | 4 Year Registration Term | 0214 * | 0214 * | M3ZJTB * |\n\nNote: Note:\n\n* N/A for e-config build\n\n| Program number | Feature description | Process option N/C feature code |\n|---|---|---|\n| 5774-P2E | 4 Year Registration | 6000 |\n\n5 Year Registration for 5765-P25\n\n| Program number | Feature description | OTC Feature code | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|---|\n| 5775-P2E | 5 Year Registration Term | 0001 * | A0QW * | MAGVTC * |\n\nNote: Note:\n\n* N/A for e-config build\n\n| Program number | Feature description | Process option N/C feature code |\n|---|---|---|\n| 5775-P2E | 5 Year Registration | 6000 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "b40b5bf833d5e2f1bd0d3828b14c8196db7813ca356a0a2f48649b70b92e30c8",
+ "id": "AD25-1056",
+ "url": "https://www.ibm.com/docs/en/announcements/power-enterprise-pools-mobile-shared-utility-capacity-subscription",
+ "scraped_at": "2026-11-30T14:41:06.370495",
+ "index": {
+  "title": "IBM Power Enterprise Pools Mobile and Shared Utility Capacity Subscription",
+  "year": "2025",
+  "quarter": "2025-3Q",
+  "month": "July"
+ }
+}

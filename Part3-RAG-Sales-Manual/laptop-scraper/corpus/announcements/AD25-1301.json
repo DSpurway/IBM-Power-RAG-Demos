@@ -1,0 +1,58 @@
+{
+ "page_title": "4Q 2025 Software withdrawal from marketing and end of support",
+ "published": "11 November 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "**End of marketing and end of support for:**\n\n- IBM AIX 7 Enterprise Edition V1.13.x\n- IBM AIX 7 Enterprise Edition Subscription V1.13.x\n- IBM Private Cloud Edition with AIX 7 1.x.x\n- IBM Private Cloud Edition 1.x.x\n- IBM Private Cloud Edition with AIX 7 Subs 1.x.x\n- IBM Private Cloud Edition Subs 1.x.x\n\n**End of marketing for:**\n\n- IBM Cloud Management Console Monthly Term offering V1.23\n- IBM PowerVC for Private Cloud Subscription *\n\nNote: Note:\n\n* Only selected feature numbers are withdrawn. This program remains available.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Discontinuance of support of selected releases",
+   "text": "Effective on the dates shown, IBM will discontinue support of selected releases of the following licensed programs as subscribed to under the applicable IBM agreement.\n\nReplacement releases are available as indicated.\n\n| Program number | Program name | VRM | Discontinuance of support date | Replacement product information |\n|---|---|---|---|---|\n| 5765-CD3 | IBM AIX 7 Enterprise Edition | 1.13.0 | 30 April 2027 | IBM AIX 7 Enterprise Edition 1.14 |\n| 5765-2E1 | IBM AIX 7 Enterprise Edition Subscription | 1.13.0 | 30 April 2027 | IBM AIX 7 Enterprise Edition Subscription 1.14 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Discontinuance of support of all Software programs",
+   "text": "Effective on the dates shown, IBM will discontinue support for all currently supported programs licensed under the IBM International Program License Agreement:\n\n| Program number | Program name | VRM | Discontinuance of support date | Replacement product information |\n|---|---|---|---|---|\n| 5765-CBA | IBM Private Cloud Edition with AIX 7 | 1.x.x | 30 April 2027 | IBM AIX 7 Enterprise Edition 1.14 |\n| 5765-ECB | IBM Private Cloud Edition | 1.x.x | 30 April 2027 | - |\n| 5765-2C1 | IBM Private Cloud Edition with AIX 7 Subs | 1.x.x | 30 April 2027 | IBM AIX 7 Enterprise Edition Subscription 1.14 |\n| 5765-6C1 | IBM Private Cloud Edition Subs | 1.x.x | 30 April 2027 | - |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Withdrawal from marketing of selected versions",
+   "text": "Effective on the dates shown, IBM will withdraw from marketing selected releases from the following products as licensed under the IBM International Program License Agreement for licensed products.\n\nReplacement releases are available as indicated. See your IBM representative or IBM Business Partner for replacement product details. These programs remain active and supported.\n\n| Program number | Program name | VRM | Effective date | Replacement VRM |\n|---|---|---|---|---|\n| 5765-CD3 | IBM AIX 7 Enterprise Edition | 1.13.0 | 5 December 2025 | 1.14.0 |\n| 5765-2E1 | IBM AIX 7 Enterprise Edition Subscription | 1.13.0 | 5 December 2025 | 1.14.0 |\n| 5765-CMT | IBM Cloud Management Console Monthly Term offering | 1.23 | 12 December 2025 | 1.24 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Withdrawal from marketing of all feature numbers",
+   "text": "Effective on the dates shown, IBM will end marketing of the following programs as licensed under the applicable license agreement.\n\nFor the programs in the following table, all feature codes are withdrawn on the effective end of marketing dates.\n\n| Program number | Program name and identifier | Effective end of marketing date | Replacement program name and identifier |\n|---|---|---|---|\n| 5765-CBA | IBM Private Cloud Edition with AIX 7 1.x.x | 20 February 2026 | IBM AIX 7 Enterprise Edition 1.14 (5765-CD3) |\n| 5765-ECB | IBM Private Cloud Edition 1.x.x | 20 February 2026 | - |\n| 5765-2C1 | IBM Private Cloud Edition with AIX 7 Subs 1.x.x | 20 February 2026 | IBM AIX 7 Enterprise Edition Subscription 1.14 (5765-2E1) |\n| 5765-6C1 | IBM Private Cloud Edition Subs 1.x.x | 20 February 2026 | - |\n| 5771-CBA | IBM Private Cloud Edition with AIX 7 1yr SWMA | 20 February 2026 | - |\n| 5772-CBA | IBM Private Cloud Edition with AIX 7 2Y SWMA | 20 February 2026 | - |\n| 5773-CBA | IBM Private Cloud Edition with AIX 7 3yr SWMA | 20 February 2026 | - |\n| 5774-CBA | IBM Private Cloud Edition with AIX 7 4yr SWMA | 20 February 2026 | - |\n| 5775-CBA | IBM Private Cloud Edition with AIX 7 5yr SWMA | 20 February 2026 | - |\n| 5771-CBB | IBM Private Cloud Edition with AIX 7 ALC | 20 February 2026 | - |\n| 5771-ECB | IBM Private Cloud Edition 1yr SWMA | 20 February 2026 | - |\n| 5772-ECB | IBM Private Cloud Edition 2yr SWMA | 20 February 2026 | - |\n| 5773-ECB | IBM Private Cloud Edition 3yr SWMA | 20 February 2026 | - |\n| 5774-ECB | IBM Private Cloud Edition 4yr SWMA | 20 February 2026 | - |\n| 5775-ECB | IBM Private Cloud Edition 5yr SWMA | 20 February 2026 | - |\n| 5771-ECA | IBM Private Cloud Edition ALC | 20 February 2026 | - |\n| 5771-2C1 | Private Cloud AIX Sub 1Y Reg SWMA | 20 February 2026 | - |\n| 5772-2C1 | Private Cloud AIX Sub 2yr Reg SWMA | 20 February 2026 | - |\n| 5773-2C1 | Private Cloud AIX Subs 3Y Reg SWMA | 20 February 2026 | - |\n| 5774-2C1 | Private Cloud AIX Sub 4yr Reg SWMA | 20 February 2026 | - |\n| 5775-2C1 | Private Cloud AIX Subs 5yr Reg SWMA | 20 February 2026 | - |\n| 5771-6C1 | Private Cloud Ed Subs 1Y Reg SWMA | 20 February 2026 | - |\n| 5772-6C1 | Private Cloud Ed Sub 2yr Reg SWMA | 20 February 2026 | - |\n| 5773-6C1 | Private Cloud Ed Subs 3Y Reg SWMA | 20 February 2026 | - |\n| 5774-6C1 | Private Cloud Ed Sub 4yr Reg SWMA | 20 February 2026 | - |\n| 5775-6C1 | Private Cloud Ed Subs 5yr Reg SWMA | 20 February 2026 | - |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Withdrawal from marketing of selected feature numbers",
+   "text": "Effective on the dates shown, IBM will withdraw from marketing selected feature numbers which are no longer used from the following program as licensed under the applicable license agreement.\n\nOnly selected feature numbers are withdrawn. This program remains available.\n\nIBM PowerVC for Private Cloud Subscription (5765-Z14)\n\n| License feature number (billing structure) |  |  |  |  | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa | Feature description | Effective date |\n|---|---|---|---|---|---|---|---|---|---|\n| 0001 | C3PT | V8TZBG | Per Proc Core Med Ser Subs 1Y | 5 December 2025 |\n| 0002 | C3PU | XIVQBG | Upg from Small Per Proc Core Subs 1Y | 5 December 2025 |\n| 0003 | C3PV | V8TYBG | Per Proc Core Small Ser Subs 1Y | 5 December 2025 |\n| 0004 | C3PW | V8T1BG | Per Proc Core Med Ser Subs 2Y | 5 December 2025 |\n| 0005 | C3QA | XIVRBG | Upg from Small Per Proc Core Subs 2Y | 5 December 2025 |\n| 0006 | C3QB | V8T0BG | Per Proc Core Small Ser Subs 2Y | 5 December 2025 |\n| 0007 | C3QC | V8T3BG | Per Proc Core Med Ser Subs 3Y | 5 December 2025 |\n| 0008 | C3QD | XIVSBG | Upg from Small Per Proc Core Subs 3Y | 5 December 2025 |\n| 0009 | C3QE | V8T2BG | Per Proc Core Small Ser Subs 3Y | 5 December 2025 |\n| 0010 | C3QF | V8T5BG | Per Proc Core Med Ser Subs 4Y | 5 December 2025 |\n| 0011 | C3QG | XIVTBG | Upg from Small Per Proc Core Subs 4Y | 5 December 2025 |\n| 0012 | C3QH | V8T4BG | Per Proc Core Small Ser Subs 4Y | 5 December 2025 |\n| 0013 | C3QJ | V8T7BG | Per Proc Core Med Ser Subs 5Y | 5 December 2025 |\n| 0014 | C3QK | XIVUBG | Upg from Small Per Proc Core Subs 5Y | 5 December 2025 |\n| 0015 | C3QL | V8T6BG | Per Proc Core Small Ser Subs 5Y | 5 December 2025 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical support",
+   "text": "Technical support continues to be available based on the announced lifecycle policy, as detailed on the IBM Support Product lifecycle page, until end of support date.",
+   "children": []
+  }
+ ],
+ "html_sha256": "d6a5de46b5b6b4a578d1cb2cda809f05850d97451fb0a1f788a5b0517bd6e856",
+ "id": "AD25-1301",
+ "url": "https://www.ibm.com/docs/en/announcements/4q-2025-software-withdrawal-from-marketing-end-support",
+ "scraped_at": "2026-11-30T14:25:36.705412",
+ "index": {
+  "title": "4Q 2025 Software withdrawal from marketing and end of support",
+  "year": "2025",
+  "quarter": "2025-4Q",
+  "month": "November"
+ }
+}

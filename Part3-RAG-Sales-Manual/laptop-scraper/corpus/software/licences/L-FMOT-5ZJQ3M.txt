@@ -1,0 +1,22 @@
+
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following terms and conditions in addition to those of the International Program License Agreement.
+
+Program Name:  V4R2M0 IBM Advanced Function Printing Fonts for AS/400
+Program Number:  5769-FNT
+Authorization for Use on Home/Portable Computer:  2
+
+EXPLANATIONS OF TERMS:
+
+Authorization for Use on Home/Portable Computer:
+"1" means that the Program may be stored on the primary machine and another machine, provided that the Program is not in active use on both machines at the same time.
+"2" means that You may not copy and use this Program on another computer without paying additional license fees.
+
+Specified Operating Environment
+
+The Program's specifications and specified operating environment information may be found in documentation accompanying the Program, if available, such as a read-me file, or other information published by IBM, such as an announcement letter.
+
+
+D/N:  GC52-1072-00
+P/N:  L-FMOT-5ZJQ3M 

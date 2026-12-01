@@ -1,0 +1,82 @@
+{
+ "page_title": "IBM introduces IBM Concert Subscription for Power Version 3",
+ "published": "8 September 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "8 September 2026",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM Concert Subscription for Power makes the Power specific subset of IBM Concert capabilities for Power Infrastructure Vulnerability Management available to Power customers as a stand-alone product orderable through IBM Power sales channels under a subscription license.\n\nIBM Concert Subscription for Power V3 is based on and aligned with IBM Concert V3. The Support Lifecycle Policy of IBM Concert Subscription for Power follows the support lifecycle for IBM Concert V3 as Support Cycle-3.\n\n**Program information**\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "- IBM Concert Subscription for Power makes the Power specific subset of IBM Concert capabilities (dimensions) providing Power Vulnerability Management available to Power customers as a stand-alone product orderable through IBM Power sales channels. IBM Concert Subscription for Power enables automated discovery assessment and remediation of vulnerabilities across your IBM Power environment.\n- IBM Concert Subscription for Power Version 3 is based on and aligned with IBM Concert V3.\n- The existing Software Maintenance Agreement (SWMA) PIDs for Concert Subscription for Power will not change. This means that entitled customers will be able to obtain the V3 release and future major or minor version releases under their existing SWMA.\n- IBM Sellers and Business Partners should use the new License PID for Concert Subscription for Power Version 3 when quoting/creating orders.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Key requirements",
+   "text": "IBM Concert Subscription for Power can be deployed on Power on a single Linux VM or on Red Hat OpenShift Container Platform, or on X86 platform.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "| Program number | Program name | VRM |\n|---|---|---|\n| 5765-CO3 | IBM Concert Subscription for Power V3 | 3.0.0 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "Note: Note:\n\nThis product is delivered via electronic download from the Entitled Systems Support site.\n\nIBM Concert Subscription for Power V3 (5765-CO3)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-CO3 | Concert Subs V3 per RU | 0001 | C4QN | V9DTBG |\n\n| Program number | Feature description | Supply information / Function feature code (No-charge) |\n|---|---|---|\n| 5765-CO3 | Concert Subs for Power V3 | 5810 |\n\n| Program number | Feature description | Process option (No-charge) feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-CO3 | Subscription Entitlement | 6000 | 6000 | 6000 |\n| 5765-CO3 | Subscription Term Registration | 3439 | 3439 | 3439 |\n| 5765-CO3 | Electronic SW download | 3450 | 3450 | 3450 |\n| 5765-CO3 | ESD only | 3453 | - | - |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "For all local charges, contact your IBM representative or IBM Business Partner.\n\nIBM Concert Subscription for Power V3 (5765-CO3)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-CO3 | Concert Subs V3 per RU | 0001 | C4QN | V9DTBG |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "| Program identifier | License Information document title | License Information document number |\n|---|---|---|\n| 5765-CO3 | IBM Concert Subscription for Power 3.0.1.1 | L-MGKF-DYH5T2 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical support",
+   "text": "Program technical support is based on the policy as detailed on the IBM Software Support Lifecycle Policies page. Additional details may be available on the Product lifecycle page.\n\nNote: Note:\n\n- The support Lifecycle Policy for IBM Concert Subscription for Power Version 3.x will be Support Cycle-3, aligning with the policy for the IBM Concert product.\n- The versioning for Concert Subscription for Power going forward will be VMF.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Reference information",
+   "text": "For more information about IBM Concert Software v3.0, see announcement AD26-0677.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "5415b1434fe970f228d4e8ade3821a2858cc4a437751b97d2c195b33037297da",
+ "id": "AD26-0779",
+ "url": "https://www.ibm.com/docs/en/announcements/introduces-concert-subscription-power-version-3",
+ "scraped_at": "2026-11-30T14:16:28.673568",
+ "index": {
+  "title": "IBM introduces IBM Concert Subscription for Power Version 3",
+  "year": "2026",
+  "quarter": "2026 3Q",
+  "month": "September"
+ }
+}

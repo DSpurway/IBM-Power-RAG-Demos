@@ -1,0 +1,46 @@
+{
+ "page_title": "IBM PowerSC offers new enhancements and capabilities",
+ "published": "7 October 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "05 December 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM PowerSC, the security and compliance solution optimized for virtualized environments on IBM Power servers running IBM AIX, IBM i, Linux, or Linux on X86, offers the following enhancements with PowerSC 2.3.0.2 fix pack to support the IBM Power Cyber Vault:\n\n- IBM PowerSC integrates with Safeguarded Copy to provide visibility and assurance that storage volumes on PowerSC-managed endpoints are protected by a Cyber Vault Safeguarded Copy policy.\n- The PowerSC UI displays a ransomware protection via Safeguarded Copy status dashboard indication and allows drill-down to view details of Safeguarded Copy status information.\n- The integration is performed via IBM Storage Copy Services Manager (CSM) APIs.\n\nAdditionally, the PowerSC 2.3.0.2 fix pack includes the following enhancements:\n\n- Extends the capability introduced in PowerSC Version 2.3 to configure IBM Storage Insights for ransomware alerts, by performing correlation of the IBM Storage FCM4 ransomware detection alerts with IBM PowerSC security events such as EDR (Endpoint Detection and Response), anti-malware and File Integrity Monitoring (FIM) to increase the accuracy of ransomware detection.\n- The integration is performed via the IBM Storage Insights Pro service.\n\n**Integration Benefits**\n\n- Enhanced Visibility and improved anomaly detection accuracy.\n- Operational Assurance across both Power and Storage resources.\n- Compliance and Audit-Readiness\n\nThis enhancement underscores IBM PowerSC’s commitment to tightly integrated, enterprise-grade security and resilience for critical workloads, while simplifying operational management through unified dashboards and intelligent automation.\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "| Program number | VRM | Program name |\n|---|---|---|\n| 5765-SC2 | 2.3.0 | IBM PowerSC |\n| 5765-S2S | 2.3.0 | IBM PowerSC Subscription |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical support",
+   "text": "Program technical support is based on the policy as detailed on the IBM Software Support Lifecycle Policies page. Additional details may be available on the Product lifecycle page.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "6e0bc6f2625e2640a3b781a199c51ef518c3be1cd52fb5f2d2878c098b81aef0",
+ "id": "AD25-1587",
+ "url": "https://www.ibm.com/docs/en/announcements/powersc-offers-new-enhancements-capabilities-2025-10-07",
+ "scraped_at": "2026-11-30T14:29:58.234019",
+ "index": {
+  "title": "IBM PowerSC offers new enhancements and capabilities",
+  "year": "2025",
+  "quarter": "2025-4Q",
+  "month": "October"
+ }
+}

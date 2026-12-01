@@ -1,0 +1,1068 @@
+{
+ "AD24-0350": {
+  "rag_software_5722_ip1": 2,
+  "rag_software_5722_ivp": 2,
+  "rag_software_5722_svp": 2,
+  "rag_software_5733_b45": 2,
+  "rag_software_5733_itl": 3,
+  "rag_software_5733_nky": 3,
+  "rag_software_5733_wqb": 2,
+  "rag_software_5733_wqr": 2,
+  "rag_software_5733_wqx": 3,
+  "rag_software_5733_xt2": 2,
+  "rag_software_5761_ss1": 4,
+  "rag_software_5769_fn1": 2,
+  "rag_software_5769_fnt": 4,
+  "rag_software_5770_ss1": 3
+ },
+ "AD24-0646": {
+  "rag_software_5639_tex": 5
+ },
+ "AD25-0006": {
+  "9043-01": 11,
+  "9043-02": 11,
+  "9080-04": 11,
+  "9080-05": 11,
+  "9105-01": 11,
+  "9105-02": 11,
+  "9824-01": 11,
+  "9824-02": 11
+ },
+ "AD25-0031": {
+  "rag_software_5661_sp1": 44,
+  "rag_software_5661_su1": 44,
+  "rag_software_5662_sp1": 44,
+  "rag_software_5662_su1": 44,
+  "rag_software_5663_sp1": 44,
+  "rag_software_5663_su1": 44,
+  "rag_software_5664_sp1": 44,
+  "rag_software_5664_su1": 44,
+  "rag_software_5665_sp1": 44,
+  "rag_software_5665_su1": 44,
+  "rag_software_5722_ip1": 45,
+  "rag_software_5722_we2": 44,
+  "rag_software_5733_ac1": 45,
+  "rag_software_5733_ao1": 45,
+  "rag_software_5733_are": 45,
+  "rag_software_5733_b45": 45,
+  "rag_software_5733_cy3": 45,
+  "rag_software_5733_icc": 44,
+  "rag_software_5733_itl": 44,
+  "rag_software_5733_nky": 44,
+  "rag_software_5733_omf": 45,
+  "rag_software_5733_po2": 44,
+  "rag_software_5733_po4": 44,
+  "rag_software_5733_po5": 44,
+  "rag_software_5733_rdw": 44,
+  "rag_software_5733_sp2": 44,
+  "rag_software_5733_sp3": 44,
+  "rag_software_5733_sp4": 44,
+  "rag_software_5733_sp5": 44,
+  "rag_software_5733_spe": 44,
+  "rag_software_5733_spm": 44,
+  "rag_software_5733_spn": 44,
+  "rag_software_5733_spo": 44,
+  "rag_software_5733_spp": 44,
+  "rag_software_5733_we3": 44,
+  "rag_software_5733_xt2": 44,
+  "rag_software_5761_ap1": 45,
+  "rag_software_5761_cm1": 44,
+  "rag_software_5761_db1": 44,
+  "rag_software_5761_ds2": 44,
+  "rag_software_5769_fn1": 45,
+  "rag_software_5769_fnt": 45,
+  "rag_software_5770_amt": 44,
+  "rag_software_5770_br1": 44,
+  "rag_software_5770_br2": 47,
+  "rag_software_5770_dbm": 46,
+  "rag_software_5770_dfh": 44,
+  "rag_software_5770_dg1": 45,
+  "rag_software_5770_has": 45,
+  "rag_software_5770_js1": 45,
+  "rag_software_5770_jv1": 45,
+  "rag_software_5770_nae": 45,
+  "rag_software_5770_nlv": 49,
+  "rag_software_5770_pt1": 45,
+  "rag_software_5770_qu1": 45,
+  "rag_software_5770_rd1": 43,
+  "rag_software_5770_ss1": 47,
+  "rag_software_5770_st1": 45,
+  "rag_software_5770_tc1": 45,
+  "rag_software_5770_ts1": 45,
+  "rag_software_5770_ume": 44,
+  "rag_software_5770_wds": 46,
+  "rag_software_5770_xh2": 44,
+  "rag_software_5770_xw1": 45,
+  "rag_software_5798_fax": 44
+ },
+ "AD25-0033": {
+  "9080-04": 179,
+  "9080-05": 243
+ },
+ "AD25-0034": {
+  "9043-01": 97,
+  "9043-02": 115
+ },
+ "AD25-0035": {
+  "9105-01": 111,
+  "9105-02": 111,
+  "9105-04": 111,
+  "9824-01": 111,
+  "9824-02": 111,
+  "9856-01": 111
+ },
+ "AD25-0036": {
+  "9080-04": 110,
+  "9105-02": 110,
+  "9786-01": 110,
+  "9824-01": 110,
+  "9824-02": 110,
+  "9856-02": 110
+ },
+ "AD25-0037": {
+  "9105-01": 100,
+  "9824-01": 100,
+  "9856-01": 100
+ },
+ "AD25-0038": {
+  "9824-01": 100,
+  "9856-01": 100,
+  "9856-02": 100
+ },
+ "AD25-0049": {
+  "9028-01": 4,
+  "9080-04": 4,
+  "9105-01": 4,
+  "9105-02": 4,
+  "9105-04": 4,
+  "9786-01": 4,
+  "9786-02": 4
+ },
+ "AD25-0057": {
+  "9009-01": 7,
+  "9009-02": 7,
+  "9009-03": 7,
+  "9009-05": 7,
+  "9009-06": 7,
+  "9028-01": 7,
+  "9040-01": 7,
+  "9043-01": 7,
+  "9080-03": 7,
+  "9080-04": 7,
+  "9105-01": 7,
+  "9105-02": 7,
+  "9105-04": 7,
+  "9223-03": 7,
+  "9223-04": 7,
+  "9786-01": 7,
+  "9786-02": 7
+ },
+ "AD25-0067": {
+  "rag_software_5765_2c1": 8,
+  "rag_software_5765_2e1": 8,
+  "rag_software_5765_6c1": 8,
+  "rag_software_5765_cba": 8,
+  "rag_software_5765_cd3": 8,
+  "rag_software_5765_cmt": 6,
+  "rag_software_5765_drg": 8,
+  "rag_software_5765_ecb": 8,
+  "rag_software_5765_rd2": 8,
+  "rag_software_5765_rh2": 8,
+  "rag_software_5765_vrm": 8
+ },
+ "AD25-0068": {
+  "rag_software_5765_cmt": 13,
+  "rag_software_5765_h1d": 14,
+  "rag_software_5765_h1u": 14,
+  "rag_software_5765_h2d": 14,
+  "rag_software_5765_h2u": 14,
+  "rag_software_5765_h3d": 14,
+  "rag_software_5765_h3u": 14,
+  "rag_software_5765_h4d": 14,
+  "rag_software_5765_h4u": 14,
+  "rag_software_5765_h5d": 14,
+  "rag_software_5765_h5u": 14,
+  "rag_software_5765_hmd": 16,
+  "rag_software_5765_hmu": 16,
+  "rag_software_5765_hpd": 16,
+  "rag_software_5765_hxu": 16,
+  "rag_software_5765_vc2": 13,
+  "rag_software_5765_ve4": 13,
+  "rag_software_5765_vl4": 13,
+  "rag_software_5765_z14": 13,
+  "rag_software_5771_z11": 14,
+  "rag_software_5771_z12": 14,
+  "rag_software_5772_z11": 14,
+  "rag_software_5772_z12": 14,
+  "rag_software_5773_z11": 14,
+  "rag_software_5773_z12": 14,
+  "rag_software_5774_z11": 14,
+  "rag_software_5774_z12": 14,
+  "rag_software_5775_z11": 14,
+  "rag_software_5775_z12": 14
+ },
+ "AD25-0069": {
+  "rag_software_5639_12s": 4,
+  "rag_software_5639_15s": 6,
+  "rag_software_5639_sap": 3
+ },
+ "AD25-0070": {
+  "rag_software_5639_15s": 4,
+  "rag_software_5639_sap": 4
+ },
+ "AD25-0077": {
+  "rag_software_5733_rdw": 22,
+  "rag_software_5770_br2": 22,
+  "rag_software_5770_dbm": 22,
+  "rag_software_5770_has": 22,
+  "rag_software_5770_rd1": 22,
+  "rag_software_5770_ss1": 23,
+  "rag_software_5770_wds": 22
+ },
+ "AD25-0088": {
+  "rag_software_5639_txz": 6
+ },
+ "AD25-0102": {
+  "rag_software_5639_mlm": 7,
+  "rag_software_5639_smm": 7
+ },
+ "AD25-0172": {
+  "rag_software_5639_kya": 5
+ },
+ "AD25-0178": {
+  "rag_software_5771_ac4": 3,
+  "rag_software_5771_pr4": 3
+ },
+ "AD25-0188": {
+  "9080-05": 12,
+  "9824-01": 12,
+  "9824-02": 12,
+  "9856-01": 12,
+  "9856-02": 12
+ },
+ "AD25-0193": {
+  "rag_software_5660_rdw": 9,
+  "rag_software_5661_rdw": 9,
+  "rag_software_5662_rdw": 9,
+  "rag_software_5663_rdw": 9,
+  "rag_software_5664_rdw": 9,
+  "rag_software_5665_rdw": 9,
+  "rag_software_5666_rdw": 9,
+  "rag_software_5667_rdw": 9,
+  "rag_software_5724_y99": 11,
+  "rag_software_5733_rdw": 12
+ },
+ "AD25-0790": {
+  "rag_software_5639_rh8": 11,
+  "rag_software_5639_rhs": 11,
+  "rag_software_5639_rle": 11
+ },
+ "AD25-0835": {
+  "9043-01": 10
+ },
+ "AD25-0836": {
+  "9008-01": 3,
+  "9009-01": 3,
+  "9009-02": 3,
+  "9009-03": 3,
+  "9009-04": 3,
+  "9009-05": 3,
+  "9009-06": 3,
+  "9028-01": 3,
+  "9040-01": 3,
+  "9043-01": 3,
+  "9080-03": 5,
+  "9080-04": 3,
+  "9105-01": 3,
+  "9105-02": 3,
+  "9105-04": 3,
+  "9183-01": 3,
+  "9223-03": 4,
+  "9223-04": 4,
+  "9786-01": 3,
+  "9786-02": 3
+ },
+ "AD25-0851": {
+  "9009-01": 5,
+  "9009-02": 5,
+  "9009-03": 5,
+  "9009-04": 5,
+  "9009-05": 5,
+  "9009-06": 5,
+  "9028-01": 5,
+  "9080-03": 5,
+  "9080-04": 5,
+  "9105-01": 5,
+  "9105-02": 5,
+  "9105-04": 5
+ },
+ "AD25-0861": {
+  "9043-02": 7,
+  "9080-05": 7,
+  "9824-01": 7,
+  "9824-02": 7,
+  "9856-01": 7,
+  "9856-02": 7
+ },
+ "AD25-0890": {
+  "9009-01": 5
+ },
+ "AD25-0893": {
+  "rag_software_5771_ad4": 4,
+  "rag_software_5771_pd4": 4
+ },
+ "AD25-0894": {
+  "rag_software_5639_tex": 11,
+  "rag_software_5722_we2": 13,
+  "rag_software_5733_b45": 11,
+  "rag_software_5733_cy3": 13,
+  "rag_software_5733_omf": 11,
+  "rag_software_5733_we3": 13,
+  "rag_software_5733_wqb": 3,
+  "rag_software_5733_wqe": 3,
+  "rag_software_5733_wqm": 3,
+  "rag_software_5733_wqr": 3,
+  "rag_software_5733_wqs": 3,
+  "rag_software_5770_br2": 13,
+  "rag_software_5770_dbm": 13,
+  "rag_software_5770_has": 13,
+  "rag_software_5770_nlv": 13,
+  "rag_software_5770_rd1": 4,
+  "rag_software_5770_ss1": 13,
+  "rag_software_5770_wds": 13
+ },
+ "AD25-0901": {
+  "rag_software_5771_ac4": 3,
+  "rag_software_5771_ad4": 3,
+  "rag_software_5771_pd4": 3,
+  "rag_software_5771_pr4": 3
+ },
+ "AD25-0916": {
+  "9043-02": 11,
+  "9080-05": 11,
+  "9824-01": 11
+ },
+ "AD25-0970": {
+  "9043-02": 12,
+  "9080-05": 12,
+  "9824-01": 12,
+  "9824-02": 12,
+  "9856-01": 12,
+  "9856-02": 12
+ },
+ "AD25-1055": {
+  "rag_software_5765_2c1": 4,
+  "rag_software_5765_2e1": 4,
+  "rag_software_5765_6c1": 4,
+  "rag_software_5765_cba": 4,
+  "rag_software_5765_cd3": 4,
+  "rag_software_5765_cmt": 3,
+  "rag_software_5765_drg": 4,
+  "rag_software_5765_ecb": 4,
+  "rag_software_5765_hmd": 3,
+  "rag_software_5765_hmu": 3,
+  "rag_software_5765_hpd": 3,
+  "rag_software_5765_hxu": 3,
+  "rag_software_5765_rd2": 4,
+  "rag_software_5765_rh2": 4,
+  "rag_software_5765_s2s": 4,
+  "rag_software_5765_sc2": 4,
+  "rag_software_5765_vhp": 4,
+  "rag_software_5765_vhx": 4,
+  "rag_software_5765_vrm": 4,
+  "rag_software_5765_z11": 4,
+  "rag_software_5765_z12": 4
+ },
+ "AD25-1056": {
+  "rag_software_5765_cmt": 5,
+  "rag_software_5765_p21": 6,
+  "rag_software_5765_p22": 6,
+  "rag_software_5765_p23": 6,
+  "rag_software_5765_p24": 6,
+  "rag_software_5765_p25": 6,
+  "rag_software_5765_p2e": 7,
+  "rag_software_5771_p2e": 6,
+  "rag_software_5772_p2e": 6,
+  "rag_software_5773_p2e": 6,
+  "rag_software_5774_p2e": 6,
+  "rag_software_5775_p2e": 6
+ },
+ "AD25-1098": {
+  "9080-04": 25,
+  "9080-05": 25,
+  "9105-02": 25,
+  "9824-02": 25,
+  "9856-02": 25
+ },
+ "AD25-1110": {
+  "9008-01": 3,
+  "9009-01": 3,
+  "9009-02": 3,
+  "9009-03": 3,
+  "9009-04": 3,
+  "9009-05": 3,
+  "9009-06": 3,
+  "9028-01": 3,
+  "9040-01": 3,
+  "9043-01": 4,
+  "9080-03": 3,
+  "9080-04": 4,
+  "9105-01": 4,
+  "9105-02": 4,
+  "9105-04": 4,
+  "9223-03": 3,
+  "9223-04": 3,
+  "9786-01": 4,
+  "9786-02": 4
+ },
+ "AD25-1152": {
+  "9080-04": 5,
+  "9080-05": 5
+ },
+ "AD25-1164": {
+  "rag_software_5771_ac1": 3,
+  "rag_software_5771_ac3": 3,
+  "rag_software_5771_ac5": 3,
+  "rag_software_5771_ad4": 3,
+  "rag_software_5771_pd4": 3,
+  "rag_software_5771_pr1": 3,
+  "rag_software_5771_pr3": 3,
+  "rag_software_5771_pr5": 3,
+  "rag_software_5771_pyg": 3
+ },
+ "AD25-1230": {
+  "9105-02": 10,
+  "9824-02": 10,
+  "9856-02": 10
+ },
+ "AD25-1258": {
+  "9043-02": 6,
+  "9824-01": 6,
+  "9824-02": 6,
+  "9856-02": 6
+ },
+ "AD25-1271": {
+  "rag_software_5661_vse": 6,
+  "rag_software_5662_vse": 6,
+  "rag_software_5663_vse": 6,
+  "rag_software_5664_vse": 6,
+  "rag_software_5665_vse": 6,
+  "rag_software_5900_bvj": 3
+ },
+ "AD25-1272": {
+  "9105-02": 17,
+  "9824-02": 17,
+  "9856-02": 17
+ },
+ "AD25-1275": {
+  "9043-02": 14,
+  "9080-05": 15,
+  "9824-01": 14,
+  "9824-02": 15,
+  "9856-01": 14
+ },
+ "AD25-1276": {
+  "9028-01": 5,
+  "9043-01": 5,
+  "9043-02": 5,
+  "9080-05": 5,
+  "9824-01": 5,
+  "9824-02": 5,
+  "9856-01": 5,
+  "9856-02": 5
+ },
+ "AD25-1291": {
+  "9043-02": 3,
+  "9080-05": 3,
+  "9824-01": 3,
+  "9824-02": 3,
+  "9856-01": 3,
+  "9856-02": 3
+ },
+ "AD25-1299": {
+  "rag_software_5765_2b1": 14,
+  "rag_software_5765_2e1": 15,
+  "rag_software_5765_cd3": 15,
+  "rag_software_5765_drg": 14,
+  "rag_software_5765_g98": 14,
+  "rag_software_5765_h37": 15,
+  "rag_software_5765_h39": 15,
+  "rag_software_5765_h43": 15,
+  "rag_software_5765_h44": 15,
+  "rag_software_5765_h7e": 15,
+  "rag_software_5765_h7s": 15,
+  "rag_software_5765_rd2": 14,
+  "rag_software_5765_rh2": 14,
+  "rag_software_5765_vrm": 14
+ },
+ "AD25-1300": {
+  "rag_software_5692_a6p": 8,
+  "rag_software_5765_cmt": 9,
+  "rag_software_5765_vc2": 8,
+  "rag_software_5765_ve4": 9,
+  "rag_software_5765_vl4": 9,
+  "rag_software_5765_z14": 10,
+  "rag_software_5765_z41": 10,
+  "rag_software_5765_z42": 10,
+  "rag_software_5765_z43": 10,
+  "rag_software_5765_z44": 10,
+  "rag_software_5765_z45": 10,
+  "rag_software_5771_z14": 9,
+  "rag_software_5772_z14": 9,
+  "rag_software_5773_z14": 9,
+  "rag_software_5774_z14": 9,
+  "rag_software_5775_z14": 9
+ },
+ "AD25-1301": {
+  "rag_software_5765_2c1": 5,
+  "rag_software_5765_2e1": 6,
+  "rag_software_5765_6c1": 5,
+  "rag_software_5765_cba": 5,
+  "rag_software_5765_cd3": 6,
+  "rag_software_5765_cmt": 4,
+  "rag_software_5765_ecb": 5,
+  "rag_software_5765_z14": 5,
+  "rag_software_5771_2c1": 4,
+  "rag_software_5771_6c1": 4,
+  "rag_software_5771_cba": 4,
+  "rag_software_5771_cbb": 4,
+  "rag_software_5771_eca": 4,
+  "rag_software_5771_ecb": 4,
+  "rag_software_5772_2c1": 4,
+  "rag_software_5772_6c1": 4,
+  "rag_software_5772_cba": 4,
+  "rag_software_5772_ecb": 4,
+  "rag_software_5773_2c1": 4,
+  "rag_software_5773_6c1": 4,
+  "rag_software_5773_cba": 4,
+  "rag_software_5773_ecb": 4,
+  "rag_software_5774_2c1": 4,
+  "rag_software_5774_6c1": 4,
+  "rag_software_5774_cba": 4,
+  "rag_software_5774_ecb": 4,
+  "rag_software_5775_2c1": 4,
+  "rag_software_5775_6c1": 4,
+  "rag_software_5775_cba": 4,
+  "rag_software_5775_ecb": 4
+ },
+ "AD25-1310": {
+  "rag_software_5733_rdw": 26,
+  "rag_software_5770_br2": 26,
+  "rag_software_5770_dbm": 26,
+  "rag_software_5770_jv1": 26,
+  "rag_software_5770_ss1": 28,
+  "rag_software_5770_wds": 26
+ },
+ "AD25-1312": {
+  "rag_software_5733_rdw": 26,
+  "rag_software_5770_br2": 26,
+  "rag_software_5770_dbm": 26,
+  "rag_software_5770_jv1": 26,
+  "rag_software_5770_ss1": 27,
+  "rag_software_5770_wds": 26
+ },
+ "AD25-1353": {
+  "9824-01": 4,
+  "9824-02": 4,
+  "9856-01": 4,
+  "9856-02": 4
+ },
+ "AD25-1362": {
+  "rag_software_5770_30e": 3
+ },
+ "AD25-1365": {
+  "rag_software_5639_ri1": 10,
+  "rag_software_5639_ri2": 10,
+  "rag_software_5639_ri3": 10,
+  "rag_software_5639_ri4": 10,
+  "rag_software_5639_ri5": 10,
+  "rag_software_5639_ris": 11,
+  "rag_software_5639_sa1": 10,
+  "rag_software_5639_sa2": 10,
+  "rag_software_5639_sa3": 10,
+  "rag_software_5639_sa4": 10,
+  "rag_software_5639_sa5": 10,
+  "rag_software_5639_sai": 11,
+  "rag_software_5639_spa": 11,
+  "rag_software_5639_spy": 11,
+  "rag_software_5639_sy1": 10,
+  "rag_software_5639_sy2": 10,
+  "rag_software_5639_sy3": 10,
+  "rag_software_5639_sy4": 10,
+  "rag_software_5639_sy5": 10,
+  "rag_software_5771_ris": 10,
+  "rag_software_5771_sai": 10,
+  "rag_software_5771_spy": 10,
+  "rag_software_5772_ris": 10,
+  "rag_software_5772_sai": 10,
+  "rag_software_5772_spy": 10,
+  "rag_software_5773_ris": 10,
+  "rag_software_5773_sai": 10,
+  "rag_software_5773_spy": 10,
+  "rag_software_5774_ris": 10,
+  "rag_software_5774_sai": 10,
+  "rag_software_5774_spy": 10,
+  "rag_software_5775_ris": 10,
+  "rag_software_5775_sai": 10,
+  "rag_software_5775_spy": 10
+ },
+ "AD25-1386": {
+  "9043-02": 17,
+  "9080-05": 17,
+  "9824-01": 17,
+  "9824-02": 17,
+  "9856-01": 17,
+  "9856-02": 17
+ },
+ "AD25-1423": {
+  "rag_software_5765_cn1": 6,
+  "rag_software_5765_cn2": 6,
+  "rag_software_5765_cn3": 6,
+  "rag_software_5765_cn4": 6,
+  "rag_software_5765_cn5": 6,
+  "rag_software_5765_con": 8,
+  "rag_software_5771_con": 6,
+  "rag_software_5772_con": 6,
+  "rag_software_5773_con": 6,
+  "rag_software_5774_con": 6,
+  "rag_software_5775_con": 6
+ },
+ "AD25-1425": {
+  "rag_software_5639_tex": 5,
+  "rag_software_5639_txz": 5
+ },
+ "AD25-1443": {
+  "rag_software_5770_ss1": 3
+ },
+ "AD25-1484": {
+  "rag_software_5900_an9": 3
+ },
+ "AD25-1533": {
+  "9006-01": 4,
+  "9006-02": 4,
+  "9008-01": 4,
+  "9009-01": 4,
+  "9009-02": 4,
+  "9009-03": 4,
+  "9009-04": 4,
+  "9009-05": 4,
+  "9009-06": 4,
+  "9028-01": 5,
+  "9040-01": 4,
+  "9043-01": 5,
+  "9043-02": 5,
+  "9080-03": 4,
+  "9080-04": 5,
+  "9080-05": 5,
+  "9105-01": 5,
+  "9105-02": 5,
+  "9105-04": 5,
+  "9183-01": 4,
+  "9223-03": 4,
+  "9223-04": 4,
+  "9786-01": 5,
+  "9786-02": 5,
+  "9824-01": 5,
+  "9824-02": 5,
+  "9856-01": 5,
+  "9856-02": 5
+ },
+ "AD25-1583": {
+  "9080-04": 2,
+  "9080-05": 2
+ },
+ "AD25-1587": {
+  "rag_software_5765_s2s": 4,
+  "rag_software_5765_sc2": 4
+ },
+ "AD25-1612": {
+  "9043-01": 4,
+  "9043-02": 4,
+  "9080-04": 4,
+  "9080-05": 4,
+  "9105-01": 4,
+  "9824-01": 4
+ },
+ "AD25-1613": {
+  "rag_software_5771_ac1": 7,
+  "rag_software_5771_ac3": 7,
+  "rag_software_5771_ac5": 7,
+  "rag_software_5771_ad4": 7,
+  "rag_software_5771_pd4": 7,
+  "rag_software_5771_pr1": 7,
+  "rag_software_5771_pr3": 7,
+  "rag_software_5771_pr5": 7,
+  "rag_software_5771_pyg": 7
+ },
+ "AD26-0032": {
+  "9242-01": 30
+ },
+ "AD26-0033": {
+  "9242-01": 27
+ },
+ "AD26-0122": {
+  "9028-01": 96,
+  "9105-01": 96,
+  "9105-04": 96,
+  "9242-01": 127,
+  "9824-01": 96
+ },
+ "AD26-0128": {
+  "9043-01": 19,
+  "9043-02": 19,
+  "9080-04": 20,
+  "9080-05": 21,
+  "9105-01": 19,
+  "9824-01": 21,
+  "9824-02": 21,
+  "9856-01": 19,
+  "9856-02": 21
+ },
+ "AD26-0207": {
+  "rag_software_5765_2b1": 11,
+  "rag_software_5765_2e1": 12,
+  "rag_software_5765_cd3": 12,
+  "rag_software_5765_drg": 12,
+  "rag_software_5765_g98": 11,
+  "rag_software_5765_rd2": 12,
+  "rag_software_5765_rh2": 12,
+  "rag_software_5765_s21": 13,
+  "rag_software_5765_s22": 13,
+  "rag_software_5765_s23": 13,
+  "rag_software_5765_s24": 13,
+  "rag_software_5765_s25": 13,
+  "rag_software_5765_s2s": 13,
+  "rag_software_5765_vrm": 12,
+  "rag_software_5771_s2s": 12,
+  "rag_software_5772_s2s": 12,
+  "rag_software_5773_s2s": 12,
+  "rag_software_5774_s2s": 12,
+  "rag_software_5775_s2s": 12
+ },
+ "AD26-0208": {
+  "9242-01": 20
+ },
+ "AD26-0240": {
+  "rag_software_5771_cso": 6,
+  "rag_software_5771_csr": 6,
+  "rag_software_5772_cso": 6,
+  "rag_software_5772_csr": 6,
+  "rag_software_5773_cso": 6,
+  "rag_software_5773_csr": 6,
+  "rag_software_5774_cso": 6,
+  "rag_software_5774_csr": 6,
+  "rag_software_5775_cso": 6,
+  "rag_software_5775_csr": 6
+ },
+ "AD26-0251": {
+  "9856-01": 6
+ },
+ "AD26-0252": {
+  "rag_software_5770_ds1": 6,
+  "rag_software_5770_ds2": 6,
+  "rag_software_5770_ds3": 6,
+  "rag_software_5770_ds4": 6,
+  "rag_software_5770_ds5": 6,
+  "rag_software_5770_ds6": 6,
+  "rag_software_5770_is1": 6,
+  "rag_software_5770_is2": 6,
+  "rag_software_5770_is3": 6,
+  "rag_software_5770_is4": 6,
+  "rag_software_5770_is5": 6,
+  "rag_software_5770_is6": 6
+ },
+ "AD26-0420": {
+  "rag_software_5648_12f": 3,
+  "rag_software_5648_13f": 3,
+  "rag_software_5648_f55": 3,
+  "rag_software_5648_f56": 3,
+  "rag_software_5648_f57": 3,
+  "rag_software_5648_f58": 3,
+  "rag_software_5648_f59": 3,
+  "rag_software_5648_f60": 3,
+  "rag_software_5648_f61": 3,
+  "rag_software_5648_f62": 3,
+  "rag_software_5648_f63": 3,
+  "rag_software_5648_f64": 3,
+  "rag_software_5648_f90": 3,
+  "rag_software_5648_f91": 3,
+  "rag_software_5648_f95": 3,
+  "rag_software_5648_f96": 3,
+  "rag_software_5725_c73": 4,
+  "rag_software_5725_c75": 4,
+  "rag_software_5765_2e1": 4,
+  "rag_software_5765_cd3": 4,
+  "rag_software_5765_cmt": 7,
+  "rag_software_5765_drg": 4,
+  "rag_software_5765_hmd": 4,
+  "rag_software_5765_hmu": 4,
+  "rag_software_5765_hpd": 4,
+  "rag_software_5765_hxu": 4,
+  "rag_software_5765_j20": 4,
+  "rag_software_5765_j21": 4,
+  "rag_software_5765_j22": 4,
+  "rag_software_5765_j23": 4,
+  "rag_software_5765_rd2": 4,
+  "rag_software_5765_rh2": 4,
+  "rag_software_5765_s2s": 6,
+  "rag_software_5765_vrm": 4,
+  "rag_software_5771_j22": 3,
+  "rag_software_5771_j23": 3,
+  "rag_software_5772_cmc": 3,
+  "rag_software_5772_j22": 3,
+  "rag_software_5772_j23": 3,
+  "rag_software_5773_cmc": 3,
+  "rag_software_5773_cmt": 6,
+  "rag_software_5773_j22": 3,
+  "rag_software_5773_j23": 3,
+  "rag_software_5774_cmc": 3,
+  "rag_software_5774_j22": 3,
+  "rag_software_5774_j23": 3,
+  "rag_software_5775_cmc": 3,
+  "rag_software_5775_j22": 3,
+  "rag_software_5775_j23": 3,
+  "rag_software_5776_j22": 3,
+  "rag_software_5776_j23": 3
+ },
+ "AD26-0443": {
+  "9242-01": 7
+ },
+ "AD26-0446": {
+  "9043-02": 4,
+  "9080-05": 4
+ },
+ "AD26-0459": {
+  "rag_software_5692_a6p": 6,
+  "rag_software_5765_ao1": 8,
+  "rag_software_5765_ao2": 8,
+  "rag_software_5765_ao3": 8,
+  "rag_software_5765_ao4": 8,
+  "rag_software_5765_ao5": 8,
+  "rag_software_5765_aop": 9,
+  "rag_software_5771_aop": 8,
+  "rag_software_5772_aop": 8,
+  "rag_software_5773_aop": 8,
+  "rag_software_5774_aop": 8,
+  "rag_software_5775_aop": 8
+ },
+ "AD26-0528": {
+  "9080-05": 3
+ },
+ "AD26-0585": {
+  "9242-01": 5
+ },
+ "AD26-0634": {
+  "9080-03": 4
+ },
+ "AD26-0767": {
+  "9028-01": 25,
+  "9043-01": 5,
+  "9043-02": 5,
+  "9080-04": 6,
+  "9080-05": 5,
+  "9824-01": 5,
+  "9824-02": 5,
+  "9856-01": 5,
+  "9856-02": 5
+ },
+ "AD26-0779": {
+  "rag_software_5765_co3": 9
+ },
+ "AD26-0784": {
+  "rag_software_5666_msl": 2,
+  "rag_software_5770_mw1": 5,
+  "rag_software_5770_mw2": 5,
+  "rag_software_5770_mw3": 5,
+  "rag_software_5770_mw4": 5,
+  "rag_software_5770_mw5": 5,
+  "rag_software_5770_mw6": 5
+ },
+ "AD26-0812": {
+  "rag_software_5661_vse": 7,
+  "rag_software_5662_vse": 7,
+  "rag_software_5663_vse": 7,
+  "rag_software_5664_vse": 7,
+  "rag_software_5665_vse": 7,
+  "rag_software_5770_bs1": 7,
+  "rag_software_5770_bs2": 7,
+  "rag_software_5770_bs3": 7,
+  "rag_software_5770_bs4": 7,
+  "rag_software_5770_bs5": 7,
+  "rag_software_5770_bs6": 7,
+  "rag_software_5770_mw6": 6
+ },
+ "AD26-0814": {
+  "9028-01": 2,
+  "9105-04": 2,
+  "9242-01": 2
+ },
+ "AD26-0816": {
+  "rag_software_5765_ao1": 7,
+  "rag_software_5765_ao2": 7,
+  "rag_software_5765_ao3": 7,
+  "rag_software_5765_ao4": 7,
+  "rag_software_5765_ao5": 7,
+  "rag_software_5765_aop": 8,
+  "rag_software_5771_aop": 7,
+  "rag_software_5772_aop": 7,
+  "rag_software_5773_aop": 7,
+  "rag_software_5774_aop": 7,
+  "rag_software_5775_aop": 7
+ },
+ "AD26-0818": {
+  "rag_software_5765_ao1": 3,
+  "rag_software_5765_ao2": 3,
+  "rag_software_5765_ao3": 3,
+  "rag_software_5765_ao4": 3,
+  "rag_software_5765_ao5": 3,
+  "rag_software_5765_aop": 2,
+  "rag_software_5771_aop": 3,
+  "rag_software_5772_aop": 3,
+  "rag_software_5773_aop": 3,
+  "rag_software_5774_aop": 3,
+  "rag_software_5775_aop": 3
+ },
+ "AD26-0840": {
+  "9242-01": 4
+ },
+ "AD26-0847": {
+  "9242-01": 2
+ },
+ "AD26-0873": {
+  "9043-01": 4,
+  "9043-02": 4,
+  "9080-04": 4,
+  "9080-05": 5,
+  "9105-01": 4,
+  "9105-02": 4,
+  "9105-04": 4,
+  "9824-01": 5,
+  "9824-02": 5,
+  "9856-01": 4,
+  "9856-02": 5
+ },
+ "AD26-0879": {
+  "rag_software_5770_br2": 20,
+  "rag_software_5770_nlv": 21,
+  "rag_software_5770_ss1": 21,
+  "rag_software_5770_wds": 20
+ },
+ "AD26-0880": {
+  "rag_software_5770_br2": 20,
+  "rag_software_5770_nlv": 21,
+  "rag_software_5770_ss1": 21,
+  "rag_software_5770_wds": 20
+ },
+ "AD26-0904": {
+  "9028-01": 4,
+  "9105-01": 4,
+  "9105-02": 4,
+  "9105-04": 4,
+  "9786-01": 4,
+  "9786-02": 4
+ },
+ "AD26-0905": {
+  "9043-02": 7,
+  "9080-05": 7,
+  "9242-01": 10,
+  "9824-01": 7,
+  "9824-02": 7,
+  "9856-01": 7,
+  "9856-02": 7
+ },
+ "AD26-0911": {
+  "rag_software_5771_cso": 4,
+  "rag_software_5771_csr": 5,
+  "rag_software_5772_cso": 4,
+  "rag_software_5772_csr": 4,
+  "rag_software_5773_cso": 4,
+  "rag_software_5773_csr": 4,
+  "rag_software_5774_cso": 5,
+  "rag_software_5774_csr": 4,
+  "rag_software_5775_cso": 4,
+  "rag_software_5775_csr": 4
+ },
+ "AD26-0913": {
+  "rag_software_5692_a6p": 2,
+  "rag_software_5765_2e1": 4,
+  "rag_software_5765_3vc": 4,
+  "rag_software_5765_cd3": 4,
+  "rag_software_5765_s2s": 4,
+  "rag_software_5765_sc2": 4,
+  "rag_software_5765_vc2": 4,
+  "rag_software_5765_vc3": 4,
+  "rag_software_5765_z14": 4
+ },
+ "AD26-0917": {
+  "rag_software_5765_2b1": 16,
+  "rag_software_5765_2e1": 17,
+  "rag_software_5765_amt": 16,
+  "rag_software_5765_cd3": 17,
+  "rag_software_5765_g98": 16,
+  "rag_software_5765_h37": 17,
+  "rag_software_5765_h39": 17,
+  "rag_software_5765_h43": 17,
+  "rag_software_5765_h44": 17,
+  "rag_software_5765_h7e": 17,
+  "rag_software_5765_h7s": 17,
+  "rag_software_5765_s2s": 17,
+  "rag_software_5765_sc2": 17
+ },
+ "AD26-0918": {
+  "rag_software_5692_a6p": 11,
+  "rag_software_5765_3vc": 14,
+  "rag_software_5765_hmd": 12,
+  "rag_software_5765_hmu": 12,
+  "rag_software_5765_hpd": 12,
+  "rag_software_5765_hxu": 12,
+  "rag_software_5765_vc3": 14,
+  "rag_software_5765_ve4": 12,
+  "rag_software_5765_vl4": 12,
+  "rag_software_5765_vs2": 11
+ },
+ "AD26-0973": {
+  "9242-01": 8
+ },
+ "AD26-1071": {
+  "rag_software_5773_ead": 4,
+  "rag_software_5774_ead": 4,
+  "rag_software_5775_ead": 4
+ },
+ "AD26-1098": {
+  "9043-02": 3,
+  "9080-05": 3,
+  "9824-01": 3,
+  "9824-02": 3,
+  "9856-01": 3,
+  "9856-02": 3
+ },
+ "AD26-1102": {
+  "9043-02": 1,
+  "9080-04": 2,
+  "9080-05": 2,
+  "9824-01": 2,
+  "9824-02": 1,
+  "9856-01": 2,
+  "9856-02": 1
+ },
+ "AD26-1150": {
+  "9043-01": 3,
+  "9043-02": 3,
+  "9080-04": 3,
+  "9080-05": 3,
+  "9105-02": 3,
+  "9242-01": 3,
+  "9824-01": 3,
+  "9824-02": 3,
+  "9856-01": 3,
+  "9856-02": 3
+ },
+ "AD26-1158": {
+  "rag_software_5639_gp2": 3,
+  "rag_software_5639_gp3": 3,
+  "rag_software_5639_gpu": 3
+ },
+ "AD26-1209": {
+  "9824-01": 3
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "page_title": "5733-XT2 IBM XML Toolkit for i",
+ "published": "27 September 2022",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5733-XT2 | 01.02.00 | 2008-01-29 | 2008-03-21 | 2022-12-23 | 2023-09-30 |\n| 5733-XT2 | 01.01.00 | 2006-05-09 | 2006-06-23 | 2022-12-23 | 2023-09-30 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM XML Toolkit for i (5733-XT2)\n- Remove Keys/ePoE for Transferred Software (5733-NKY)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "eXtensible Markup Language (XML) allows the exchange of information between diverse platforms and applications, geographic boundaries, and businesses.\n\nXML Toolkit for i is a key application enablement component, XML parser that lets you use XML for general application or business-to-business (B2B) solutions.\n\nBenefits of XML parsers include improved XML parsing capabilities, namespace, and schema support. XML parsers let you build the next generation of applications that use XML as both a message exchange or data store.\n\n**New in 1.2**\n\n- XML4C and XML4PR parsers -- Includes C++ and procedural parsers\n- XSLT4C transformer -- Reformats or reorganizes XML documents to other formats\n- XML Scripting i -- Includes C++ code that uses Apache Software Foundation's Ant 1.5.4 written in Java as a base\n\nXML Toolkit for i includes software developed by the Apache Software Foundation. For more information, see\n\n- http://www.apache.org",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "XML Toolkit for i allows the exchange of information between applications and within business-to-business (B2B) environments by:\n\n- Including XML parser for C++, C, RPG and COBOL\n- Including XSL transformer for C++\n- Aligning with Apache Software for XML parser and XSL transformer\n- Reducing XML document development time with tested, supported functions\n  - Generate\n  - Parse\n  - Modify\n- Promoting code re-use - - Eliminates application dependency on an XML parser from imbedding its own parsers\n- Supporting ASCII, EBCDIC, and Unicode data\n- Including XML Scripting for IBM System i",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "**XML Toolkit for i (5733-XT2)**\n\nXML is widely touted as a solution to the challenge of information exchange between applications and within B2B environments. Simple, extensible, and nonproprietary, XML parsers' APIs assist in the creation, navigation, or modification of XML document content.\n\nXML Toolkit for i also assists in the industry's general movement toward XML by providing an interface to an XML parser for procedural language use, such as RPG, C, or COBOL, (common application language choices on i). Also, an XSL transformer is delivered that can reformat or reorganize XML documents to other formats (for example, XML or HTML). The XML Toolkit includes XML Scripting for iSeries, which provides an XML-based build tool.\n\n**XML4C and XML4PR parsers**\n\nWith the XML Toolkit 1.2 product, C++ (XML4C) and Procedural XML (XML4PR) parsers are delivered and are consistent with the XML 1.0 and XML1.1 recommendations and associated standards (DOM Level 1.0, DOM Level 2.0, SAX 1.0, SAX 2.0, namespaces, schema support and some Level 3.0 DOM support). The XML parser XML4C 5.6.3 offering is consistent with Apache Software Foundation's Xerces-C 2.6 with fixes.\n\n**XSLT4C transformer**\n\nWith the XML Toolkit for i 1.2 product, the C++ (XSLT4C) transformer is included. The XSL transformer 1.2 offering is consistent with Apache Software Foundation's Xalan-C 1.10.2\n\n**XML Scripting**\n\nXML Scripting for i 1.0 is also available in this release of the XML Toolkit 1.2. It includes C++ code that uses Apache Software Foundation's Ant 1.5.4 written in Java as a base.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Accessibility by people with disabilities",
+     "text": "A US Section 508 Voluntary Product Accessibility Template (VPAT) containing details on the products accessibility compliance can be requested via IBM's website at the following URL\n\n- http://www-3.ibm.com/able/product_accessibility/index.html",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "i.\n\n- IBM BladeCenter PS700, PS701, PS702 Express\n- IBM Power 750, 770, 780\n- IBM Power 520, 550, 560, 570, 595\n- IBM BladeCenter JS12, JS22, JS23, JS43\n- IBM System i models MMA, 515, 520, 525, 550, 570, 570, 595, 800, 810, 825, 870, 890",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "- IBM i 5.4\n- IBM i 6.1\n- IBM i 7.1",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "The client is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communication facilities.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "No publications are shipped with this program.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Security, auditability, and control",
+   "text": "IBM XML Toolkit uses the security and auditability features of the IBM i.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "3d36ab9f170b595adb8e5bd98bd60a8b092fc874f6cd29adf26bb4dd88bcca83",
+ "id": "xml-toolkit-i",
+ "url": "https://www.ibm.com/docs/en/announcements/xml-toolkit-i",
+ "scraped_at": "2026-11-30T17:50:47.166086",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5733-XT2"
+ ],
+ "product_key": "S5733XT2",
+ "last_updated": "2022-09-27",
+ "index_title": "5733-XT2 IBM XML Toolkit for i"
+}

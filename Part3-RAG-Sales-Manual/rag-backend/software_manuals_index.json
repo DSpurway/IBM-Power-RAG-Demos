@@ -1,0 +1,1434 @@
+{
+ "5639-12S": {
+  "date": "2021-10-19",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/suse-linux-enterprise-server-12-power-120",
+  "pids": [
+   "5639-12S"
+  ],
+  "product_key": "S563912S",
+  "title": "5639-12S SUSE Linux Enterprise Server 12 for POWER 12.0",
+  "urlKey": "suse-linux-enterprise-server-12-power-120"
+ },
+ "5639-15S": {
+  "date": "2021-10-19",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/suse-linux-enterprise-server-15-power-systems-150",
+  "pids": [
+   "5639-15S"
+  ],
+  "product_key": "S563915S",
+  "title": "5639-15S SUSE Linux Enterprise Server 15 for IBM Power Systems 15.0",
+  "urlKey": "suse-linux-enterprise-server-15-power-systems-150"
+ },
+ "5639-AN1": {
+  "date": "2022-02-08",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/red-hat-ansible-automation-1y-20",
+  "pids": [
+   "5639-AN1",
+   "5639-AN3"
+  ],
+  "product_key": "S5639AN1",
+  "title": "5639-AN1 Red Hat Ansible Automation 1Y 2.0",
+  "urlKey": "red-hat-ansible-automation-1y-20"
+ },
+ "5639-GP2": null,
+ "5639-GP3": null,
+ "5639-GPU": null,
+ "5639-KYA": null,
+ "5639-MLM": null,
+ "5639-RH8": {
+  "date": "2021-08-17",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/red-hat-enterprise-linux-8-power-80",
+  "pids": [
+   "5639-RH8"
+  ],
+  "product_key": "S5639RH8",
+  "title": "5639-RH8 Red Hat Enterprise Linux 8 for Power 8.0",
+  "urlKey": "red-hat-enterprise-linux-8-power-80"
+ },
+ "5639-RHS": null,
+ "5639-RI1": null,
+ "5639-RI2": null,
+ "5639-RI3": null,
+ "5639-RI4": null,
+ "5639-RI5": null,
+ "5639-RIS": null,
+ "5639-RLE": {
+  "date": "2021-08-17",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/red-hat-enterprise-linux-7-power-little-endian-70",
+  "pids": [
+   "5639-RLE"
+  ],
+  "product_key": "S5639RLE",
+  "title": "5639-RLE Red Hat Enterprise Linux 7 for Power, little endian 7.0",
+  "urlKey": "red-hat-enterprise-linux-7-power-little-endian-70"
+ },
+ "5639-SA1": null,
+ "5639-SA2": null,
+ "5639-SA3": null,
+ "5639-SA4": null,
+ "5639-SA5": null,
+ "5639-SAI": null,
+ "5639-SAP": {
+  "date": "2021-10-19",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/suse-linux-enterprise-server-sap-applications-power-110",
+  "pids": [
+   "5639-SAP"
+  ],
+  "product_key": "S5639SAP",
+  "title": "5639-SAP SUSE Linux Enterprise Server for SAP Applications for Power 11.0",
+  "urlKey": "suse-linux-enterprise-server-sap-applications-power-110"
+ },
+ "5639-SMM": null,
+ "5639-SPA": null,
+ "5639-SPY": null,
+ "5639-SY1": null,
+ "5639-SY2": null,
+ "5639-SY3": null,
+ "5639-SY4": null,
+ "5639-SY5": null,
+ "5639-TEX": null,
+ "5639-TXZ": null,
+ "5648-12F": null,
+ "5648-13F": null,
+ "5648-F55": null,
+ "5648-F56": null,
+ "5648-F57": null,
+ "5648-F58": null,
+ "5648-F59": null,
+ "5648-F60": null,
+ "5648-F61": null,
+ "5648-F62": null,
+ "5648-F63": null,
+ "5648-F64": null,
+ "5648-F90": null,
+ "5648-F91": null,
+ "5648-F95": null,
+ "5648-F96": null,
+ "5660-RDW": null,
+ "5661-E1Y": null,
+ "5661-RDW": null,
+ "5661-S1Y": null,
+ "5661-SP1": null,
+ "5661-SU1": null,
+ "5661-VSE": null,
+ "5662-E2Y": null,
+ "5662-RDW": null,
+ "5662-S2Y": null,
+ "5662-SP1": null,
+ "5662-SU1": null,
+ "5662-VSE": null,
+ "5663-E3Y": null,
+ "5663-RDW": null,
+ "5663-S3Y": null,
+ "5663-SP1": null,
+ "5663-SU1": null,
+ "5663-VSE": null,
+ "5664-E4Y": null,
+ "5664-RDW": null,
+ "5664-S4Y": null,
+ "5664-SP1": null,
+ "5664-SU1": null,
+ "5664-VSE": null,
+ "5665-E5Y": null,
+ "5665-RDW": null,
+ "5665-S5Y": null,
+ "5665-SP1": null,
+ "5665-SU1": null,
+ "5665-VSE": null,
+ "5666-MSL": null,
+ "5666-RDW": null,
+ "5667-RDW": null,
+ "5692-A6P": null,
+ "5722-IP1": null,
+ "5722-IVP": null,
+ "5722-SVP": null,
+ "5722-WE2": null,
+ "5724-Y99": {
+  "date": "2025-10-07",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/rational-developer-i-98",
+  "pids": [
+   "5724-Y99",
+   "5724-Z00",
+   "5724-Z01",
+   "5725-L11",
+   "5733-RDA",
+   "5733-RDB",
+   "5733-RDC",
+   "5733-RDD",
+   "5733-RDE",
+   "5733-RDG",
+   "5733-RDH",
+   "5733-RDJ",
+   "5733-RDP",
+   "5733-RDW",
+   "5733-RDX"
+  ],
+  "product_key": "S5724Y99",
+  "title": "5724-Y99 IBM Rational Developer for i 9.8",
+  "urlKey": "rational-developer-i-98"
+ },
+ "5725-C73": {
+  "date": "2021-04-13",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/xl-cc-linux-131",
+  "pids": [
+   "5725-C73",
+   "5765-J08",
+   "5765-J03"
+  ],
+  "product_key": "S5725C73",
+  "title": "5725-C73 IBM XL C/C++ for Linux 13.1",
+  "urlKey": "xl-cc-linux-131"
+ },
+ "5725-C75": {
+  "date": "2021-04-13",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/xl-fortran-linux-151",
+  "pids": [
+   "5725-C75",
+   "5765-J05",
+   "5765-J10"
+  ],
+  "product_key": "S5725C75",
+  "title": "5725-C75 IBM XL Fortran for Linux 15.1",
+  "urlKey": "xl-fortran-linux-151"
+ },
+ "5733-AC1": {
+  "date": "2022-09-27",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/arcad-rpg-converter-i-11",
+  "pids": [
+   "5733-AC1",
+   "5733-AO1"
+  ],
+  "product_key": "S5733AC1",
+  "title": "5733-AC1 ARCAD RPG Converter for IBM i 1.1",
+  "urlKey": "arcad-rpg-converter-i-11"
+ },
+ "5733-AO1": {
+  "date": "2022-09-27",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/arcad-rpg-converter-i-11",
+  "pids": [
+   "5733-AC1",
+   "5733-AO1"
+  ],
+  "product_key": "S5733AC1",
+  "title": "5733-AC1 ARCAD RPG Converter for IBM i 1.1",
+  "urlKey": "arcad-rpg-converter-i-11"
+ },
+ "5733-ARE": null,
+ "5733-B45": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/afp-font-collection-i-31",
+  "pids": [
+   "5733-B45",
+   "5733-QU2",
+   "5733-QU3",
+   "5733-QU4",
+   "5733-QUB",
+   "5761-SS1",
+   "5761-PT1",
+   "5770-SS1"
+  ],
+  "product_key": "S5733B45",
+  "title": "5733-B45 IBM AFP Font Collection for i 3.1",
+  "urlKey": "afp-font-collection-i-31"
+ },
+ "5733-CY3": {
+  "date": "2022-09-27",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/cryptographic-device-manager-i-75",
+  "pids": [
+   "5733-CY3"
+  ],
+  "product_key": "S5733CY3",
+  "title": "5733-CY3 IBM Cryptographic Device Manager for i 7.5",
+  "urlKey": "cryptographic-device-manager-i-75"
+ },
+ "5733-ICC": null,
+ "5733-ITL": null,
+ "5733-NKY": null,
+ "5733-OMF": {
+  "date": "2022-09-27",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/omnifind-text-search-server-db2-i5os-11",
+  "pids": [
+   "5733-OMF"
+  ],
+  "product_key": "S5733OMF",
+  "title": "5733-OMF IBM OmniFind Text Search Server for DB2 for i5/OS 1.1",
+  "urlKey": "omnifind-text-search-server-db2-i5os-11"
+ },
+ "5733-PO2": null,
+ "5733-PO4": null,
+ "5733-PO5": null,
+ "5733-RDW": {
+  "date": "2025-10-07",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/rational-developer-i-98",
+  "pids": [
+   "5724-Y99",
+   "5724-Z00",
+   "5724-Z01",
+   "5725-L11",
+   "5733-RDA",
+   "5733-RDB",
+   "5733-RDC",
+   "5733-RDD",
+   "5733-RDE",
+   "5733-RDG",
+   "5733-RDH",
+   "5733-RDJ",
+   "5733-RDP",
+   "5733-RDW",
+   "5733-RDX"
+  ],
+  "product_key": "S5724Y99",
+  "title": "5724-Y99 IBM Rational Developer for i 9.8",
+  "urlKey": "rational-developer-i-98"
+ },
+ "5733-SP2": null,
+ "5733-SP3": null,
+ "5733-SP4": null,
+ "5733-SP5": null,
+ "5733-SPE": null,
+ "5733-SPM": null,
+ "5733-SPN": null,
+ "5733-SPO": null,
+ "5733-SPP": null,
+ "5733-WE3": null,
+ "5733-WQB": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/db2-web-query-i-24",
+  "pids": [
+   "5733-WQX",
+   "5733-WQR",
+   "5733-WQB",
+   "5733-WQS"
+  ],
+  "product_key": "S5733WQX",
+  "title": "5733-WQX IBM Db2 Web Query for i 2.4",
+  "urlKey": "db2-web-query-i-24"
+ },
+ "5733-WQE": null,
+ "5733-WQM": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/db2-web-query-i-datamigrator-etl-extension-21",
+  "pids": [
+   "5733-WQM",
+   "5733-NKY"
+  ],
+  "product_key": "S5733WQM",
+  "title": "5733-WQM IBM DB2 Web Query for i DataMigrator ETL Extension 2.1",
+  "urlKey": "db2-web-query-i-datamigrator-etl-extension-21"
+ },
+ "5733-WQR": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/db2-web-query-i-24",
+  "pids": [
+   "5733-WQX",
+   "5733-WQR",
+   "5733-WQB",
+   "5733-WQS"
+  ],
+  "product_key": "S5733WQX",
+  "title": "5733-WQX IBM Db2 Web Query for i 2.4",
+  "urlKey": "db2-web-query-i-24"
+ },
+ "5733-WQS": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/db2-web-query-i-24",
+  "pids": [
+   "5733-WQX",
+   "5733-WQR",
+   "5733-WQB",
+   "5733-WQS"
+  ],
+  "product_key": "S5733WQX",
+  "title": "5733-WQX IBM Db2 Web Query for i 2.4",
+  "urlKey": "db2-web-query-i-24"
+ },
+ "5733-WQX": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/db2-web-query-i-24",
+  "pids": [
+   "5733-WQX",
+   "5733-WQR",
+   "5733-WQB",
+   "5733-WQS"
+  ],
+  "product_key": "S5733WQX",
+  "title": "5733-WQX IBM Db2 Web Query for i 2.4",
+  "urlKey": "db2-web-query-i-24"
+ },
+ "5733-XT2": {
+  "date": "2022-09-27",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/xml-toolkit-i",
+  "pids": [
+   "5733-XT2",
+   "5733-NKY"
+  ],
+  "product_key": "S5733XT2",
+  "title": "5733-XT2 IBM XML Toolkit for i",
+  "urlKey": "xml-toolkit-i"
+ },
+ "5761-AP1": null,
+ "5761-CM1": {
+  "date": "2022-09-27",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/communications-utilities-system-i-61",
+  "pids": [
+   "5761-CM1"
+  ],
+  "product_key": "S5761CM1",
+  "title": "5761-CM1 IBM Communications Utilities for System i, 6.1",
+  "urlKey": "communications-utilities-system-i-61"
+ },
+ "5761-DB1": {
+  "date": "2022-09-27",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/system38-utilities-system-i-61",
+  "pids": [
+   "5761-DB1"
+  ],
+  "product_key": "S5761DB1",
+  "title": "5761-DB1 IBM System/38 Utilities for System i, 6.1",
+  "urlKey": "system38-utilities-system-i-61"
+ },
+ "5761-DS2": null,
+ "5761-SS1": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/afp-font-collection-i-31",
+  "pids": [
+   "5733-B45",
+   "5733-QU2",
+   "5733-QU3",
+   "5733-QU4",
+   "5733-QUB",
+   "5761-SS1",
+   "5761-PT1",
+   "5770-SS1"
+  ],
+  "product_key": "S5733B45",
+  "title": "5733-B45 IBM AFP Font Collection for i 3.1",
+  "urlKey": "afp-font-collection-i-31"
+ },
+ "5765-2B1": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/aix-7-standard-edition-subscription-73",
+  "pids": [
+   "5765-2B1",
+   "5765-2E1"
+  ],
+  "product_key": "S57652B1",
+  "title": "5765-2B1 IBM AIX 7 Standard Edition Subscription 7.3",
+  "urlKey": "aix-7-standard-edition-subscription-73"
+ },
+ "5765-2C1": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/private-cloud-edition-subscription-19",
+  "pids": [
+   "5765-6C1",
+   "5765-2C1"
+  ],
+  "product_key": "S57656C1",
+  "title": "5765-6C1 IBM Private Cloud Edition Subscription 1.9",
+  "urlKey": "private-cloud-edition-subscription-19"
+ },
+ "5765-2E1": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/aix-7-standard-edition-subscription-73",
+  "pids": [
+   "5765-2B1",
+   "5765-2E1"
+  ],
+  "product_key": "S57652B1",
+  "title": "5765-2B1 IBM AIX 7 Standard Edition Subscription 7.3",
+  "urlKey": "aix-7-standard-edition-subscription-73"
+ },
+ "5765-3VC": null,
+ "5765-6C1": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/private-cloud-edition-subscription-19",
+  "pids": [
+   "5765-6C1",
+   "5765-2C1"
+  ],
+  "product_key": "S57656C1",
+  "title": "5765-6C1 IBM Private Cloud Edition Subscription 1.9",
+  "urlKey": "private-cloud-edition-subscription-19"
+ },
+ "5765-AMT": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/aix-standard-edition-monthly-term-offering-73",
+  "pids": [
+   "5765-AMT"
+  ],
+  "product_key": "S5765AMT",
+  "title": "5765-AMT IBM AIX Standard Edition Monthly Term Offering 7.3",
+  "urlKey": "aix-standard-edition-monthly-term-offering-73"
+ },
+ "5765-AO1": null,
+ "5765-AO2": null,
+ "5765-AO3": null,
+ "5765-AO4": null,
+ "5765-AO5": null,
+ "5765-AOP": null,
+ "5765-C3M": null,
+ "5765-C6M": null,
+ "5765-CBA": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/private-cloud-edition-19",
+  "pids": [
+   "5765-ECB",
+   "5765-CBA"
+  ],
+  "product_key": "S5765ECB",
+  "title": "5765-ECB IBM Private Cloud Edition 1.9",
+  "urlKey": "private-cloud-edition-19"
+ },
+ "5765-CD3": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/aix-7-enterprise-edition-19",
+  "pids": [
+   "5765-CD3",
+   "5765-CD1"
+  ],
+  "product_key": "S5765CD3",
+  "title": "5765-CD3 IBM AIX 7 Enterprise Edition 1.9",
+  "urlKey": "aix-7-enterprise-edition-19"
+ },
+ "5765-CM1": null,
+ "5765-CM2": null,
+ "5765-CM3": null,
+ "5765-CM4": null,
+ "5765-CM5": null,
+ "5765-CMT": {
+  "date": "2023-12-12",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/cloud-management-console-monthly-term-offering-119",
+  "pids": [
+   "5765-CMT"
+  ],
+  "product_key": "S5765CMT",
+  "title": "5765-CMT IBM Cloud Management Console Monthly Term offering 1.19",
+  "urlKey": "cloud-management-console-monthly-term-offering-119"
+ },
+ "5765-CN1": null,
+ "5765-CN2": null,
+ "5765-CN3": null,
+ "5765-CN4": null,
+ "5765-CN5": null,
+ "5765-CO3": null,
+ "5765-CON": null,
+ "5765-DRG": {
+  "date": "2023-12-12",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/vm-recovery-manager-dr-power-systems-subscription-17",
+  "pids": [
+   "5765-DRG",
+   "5765-RD2"
+  ],
+  "product_key": "S5765DRG",
+  "title": "5765-DRG IBM VM Recovery Manager DR for Power Systems with Subscription 1.7",
+  "urlKey": "vm-recovery-manager-dr-power-systems-subscription-17"
+ },
+ "5765-ECB": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/private-cloud-edition-19",
+  "pids": [
+   "5765-ECB",
+   "5765-CBA"
+  ],
+  "product_key": "S5765ECB",
+  "title": "5765-ECB IBM Private Cloud Edition 1.9",
+  "urlKey": "private-cloud-edition-19"
+ },
+ "5765-G98": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/aix-standard-edition-73",
+  "pids": [
+   "5765-G98",
+   "5765-G97",
+   "5765-G99"
+  ],
+  "product_key": "S5765G98",
+  "title": "5765-G98 IBM AIX Standard Edition 7.3",
+  "urlKey": "aix-standard-edition-73"
+ },
+ "5765-H1D": null,
+ "5765-H1U": null,
+ "5765-H2D": null,
+ "5765-H2U": null,
+ "5765-H37": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/powerha-systemmirror-enterprise-edition-subscription-72",
+  "pids": [
+   "5765-H37",
+   "5765-H39",
+   "5765-H43",
+   "5765-H44"
+  ],
+  "product_key": "S5765H37",
+  "title": "5765-H37 IBM PowerHA SystemMirror Enterprise edition with Subscription 7.2",
+  "urlKey": "powerha-systemmirror-enterprise-edition-subscription-72"
+ },
+ "5765-H39": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/powerha-systemmirror-enterprise-edition-subscription-72",
+  "pids": [
+   "5765-H37",
+   "5765-H39",
+   "5765-H43",
+   "5765-H44"
+  ],
+  "product_key": "S5765H37",
+  "title": "5765-H37 IBM PowerHA SystemMirror Enterprise edition with Subscription 7.2",
+  "urlKey": "powerha-systemmirror-enterprise-edition-subscription-72"
+ },
+ "5765-H3D": null,
+ "5765-H3U": null,
+ "5765-H43": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/powerha-systemmirror-enterprise-edition-subscription-72",
+  "pids": [
+   "5765-H37",
+   "5765-H39",
+   "5765-H43",
+   "5765-H44"
+  ],
+  "product_key": "S5765H37",
+  "title": "5765-H37 IBM PowerHA SystemMirror Enterprise edition with Subscription 7.2",
+  "urlKey": "powerha-systemmirror-enterprise-edition-subscription-72"
+ },
+ "5765-H44": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/powerha-systemmirror-enterprise-edition-subscription-72",
+  "pids": [
+   "5765-H37",
+   "5765-H39",
+   "5765-H43",
+   "5765-H44"
+  ],
+  "product_key": "S5765H37",
+  "title": "5765-H37 IBM PowerHA SystemMirror Enterprise edition with Subscription 7.2",
+  "urlKey": "powerha-systemmirror-enterprise-edition-subscription-72"
+ },
+ "5765-H4D": null,
+ "5765-H4U": null,
+ "5765-H5D": null,
+ "5765-H5U": null,
+ "5765-H7E": null,
+ "5765-H7S": null,
+ "5765-HMD": null,
+ "5765-HMU": null,
+ "5765-HPD": null,
+ "5765-HXU": null,
+ "5765-J20": {
+  "date": "2022-07-12",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/open-xl-cc-linux-power-171",
+  "pids": [
+   "5765-J20",
+   "5725-C73",
+   "5765-J22"
+  ],
+  "product_key": "S5765J20",
+  "title": "5765-J20 IBM Open XL C/C++ for Linux on Power 17.1",
+  "urlKey": "open-xl-cc-linux-power-171"
+ },
+ "5765-J21": {
+  "date": "2022-07-12",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/open-xl-fortran-linux-power-171",
+  "pids": [
+   "5765-J21",
+   "5725-C75",
+   "5765-J23"
+  ],
+  "product_key": "S5765J21",
+  "title": "5765-J21 IBM Open XL Fortran for Linux on Power  17.1",
+  "urlKey": "open-xl-fortran-linux-power-171"
+ },
+ "5765-J22": {
+  "date": "2022-07-12",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/open-xl-cc-linux-power-171",
+  "pids": [
+   "5765-J20",
+   "5725-C73",
+   "5765-J22"
+  ],
+  "product_key": "S5765J20",
+  "title": "5765-J20 IBM Open XL C/C++ for Linux on Power 17.1",
+  "urlKey": "open-xl-cc-linux-power-171"
+ },
+ "5765-J23": {
+  "date": "2022-07-12",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/open-xl-fortran-linux-power-171",
+  "pids": [
+   "5765-J21",
+   "5725-C75",
+   "5765-J23"
+  ],
+  "product_key": "S5765J21",
+  "title": "5765-J21 IBM Open XL Fortran for Linux on Power  17.1",
+  "urlKey": "open-xl-fortran-linux-power-171"
+ },
+ "5765-P21": null,
+ "5765-P22": null,
+ "5765-P23": null,
+ "5765-P24": null,
+ "5765-P25": null,
+ "5765-P2E": null,
+ "5765-RD2": {
+  "date": "2023-12-12",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/vm-recovery-manager-dr-power-systems-subscription-17",
+  "pids": [
+   "5765-DRG",
+   "5765-RD2"
+  ],
+  "product_key": "S5765DRG",
+  "title": "5765-DRG IBM VM Recovery Manager DR for Power Systems with Subscription 1.7",
+  "urlKey": "vm-recovery-manager-dr-power-systems-subscription-17"
+ },
+ "5765-RH2": {
+  "date": "2023-12-12",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/vm-recovery-manager-ha-power-systems-subscription-17",
+  "pids": [
+   "5765-VRM",
+   "5765-RH2"
+  ],
+  "product_key": "S5765VRM",
+  "title": "5765-VRM IBM VM Recovery Manager HA for Power Systems with Subscription 1.7",
+  "urlKey": "vm-recovery-manager-ha-power-systems-subscription-17"
+ },
+ "5765-S21": null,
+ "5765-S22": null,
+ "5765-S23": null,
+ "5765-S24": null,
+ "5765-S25": null,
+ "5765-S2S": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/powersc-subscription-21",
+  "pids": [
+   "5765-S2S"
+  ],
+  "product_key": "S5765S2S",
+  "title": "5765-S2S IBM PowerSC Subscription 2.1",
+  "urlKey": "powersc-subscription-21"
+ },
+ "5765-SC2": {
+  "date": "2025-07-08",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/powersc-21",
+  "pids": [
+   "5765-SC2"
+  ],
+  "product_key": "S5765SC2",
+  "title": "5765-SC2 IBM PowerSC 2.1",
+  "urlKey": "powersc-21"
+ },
+ "5765-VC2": {
+  "date": "2023-12-12",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/powervc-21",
+  "pids": [
+   "5765-VS2",
+   "5765-VC2",
+   "5765-Z14"
+  ],
+  "product_key": "S5765VS2",
+  "title": "5765-VS2 IBM PowerVC 2.1",
+  "urlKey": "powervc-21"
+ },
+ "5765-VC3": null,
+ "5765-VE4": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/powervm-version-4",
+  "pids": [
+   "5765-VE4",
+   "5765-VL4"
+  ],
+  "product_key": "S5765VE4",
+  "title": "IBM PowerVM Version 4",
+  "urlKey": "powervm-version-4"
+ },
+ "5765-VHP": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/hmc-virtual-appliance-power-102",
+  "pids": [
+   "5765-VHP",
+   "5765-VHX",
+   "5765-Z12",
+   "5765-Z11"
+  ],
+  "product_key": "S5765VHP",
+  "title": "5765-VHP IBM HMC Virtual Appliance Power 10.2",
+  "urlKey": "hmc-virtual-appliance-power-102"
+ },
+ "5765-VHX": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/hmc-virtual-appliance-power-102",
+  "pids": [
+   "5765-VHP",
+   "5765-VHX",
+   "5765-Z12",
+   "5765-Z11"
+  ],
+  "product_key": "S5765VHP",
+  "title": "5765-VHP IBM HMC Virtual Appliance Power 10.2",
+  "urlKey": "hmc-virtual-appliance-power-102"
+ },
+ "5765-VL4": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/powervm-version-4",
+  "pids": [
+   "5765-VE4",
+   "5765-VL4"
+  ],
+  "product_key": "S5765VE4",
+  "title": "IBM PowerVM Version 4",
+  "urlKey": "powervm-version-4"
+ },
+ "5765-VRM": {
+  "date": "2023-12-12",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/vm-recovery-manager-ha-power-systems-subscription-17",
+  "pids": [
+   "5765-VRM",
+   "5765-RH2"
+  ],
+  "product_key": "S5765VRM",
+  "title": "5765-VRM IBM VM Recovery Manager HA for Power Systems with Subscription 1.7",
+  "urlKey": "vm-recovery-manager-ha-power-systems-subscription-17"
+ },
+ "5765-VS2": {
+  "date": "2023-12-12",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/powervc-21",
+  "pids": [
+   "5765-VS2",
+   "5765-VC2",
+   "5765-Z14"
+  ],
+  "product_key": "S5765VS2",
+  "title": "5765-VS2 IBM PowerVC 2.1",
+  "urlKey": "powervc-21"
+ },
+ "5765-Z11": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/hmc-virtual-appliance-power-102",
+  "pids": [
+   "5765-VHP",
+   "5765-VHX",
+   "5765-Z12",
+   "5765-Z11"
+  ],
+  "product_key": "S5765VHP",
+  "title": "5765-VHP IBM HMC Virtual Appliance Power 10.2",
+  "urlKey": "hmc-virtual-appliance-power-102"
+ },
+ "5765-Z12": {
+  "date": "2023-10-10",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/hmc-virtual-appliance-power-102",
+  "pids": [
+   "5765-VHP",
+   "5765-VHX",
+   "5765-Z12",
+   "5765-Z11"
+  ],
+  "product_key": "S5765VHP",
+  "title": "5765-VHP IBM HMC Virtual Appliance Power 10.2",
+  "urlKey": "hmc-virtual-appliance-power-102"
+ },
+ "5765-Z14": {
+  "date": "2023-12-12",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/powervc-21",
+  "pids": [
+   "5765-VS2",
+   "5765-VC2",
+   "5765-Z14"
+  ],
+  "product_key": "S5765VS2",
+  "title": "5765-VS2 IBM PowerVC 2.1",
+  "urlKey": "powervc-21"
+ },
+ "5765-Z41": null,
+ "5765-Z42": null,
+ "5765-Z43": null,
+ "5765-Z44": null,
+ "5765-Z45": null,
+ "5769-FN1": null,
+ "5769-FNT": null,
+ "5770-20S": null,
+ "5770-30E": null,
+ "5770-AF1": null,
+ "5770-AMT": {
+  "date": "2022-09-27",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/rational-application-management-toolset-i-72",
+  "pids": [
+   "5770-AMT"
+  ],
+  "product_key": "S5770AMT",
+  "title": "5770-AMT IBM Rational Application Management Toolset for i 7.2",
+  "urlKey": "rational-application-management-toolset-i-72"
+ },
+ "5770-BR1": {
+  "date": "2024-08-27",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/backup-recovery-media-services-i-75",
+  "pids": [
+   "5770-BR1"
+  ],
+  "product_key": "S5770BR1",
+  "title": "5770-BR1 IBM Backup, Recovery and Media Services for i 7.5",
+  "urlKey": "backup-recovery-media-services-i-75"
+ },
+ "5770-BR2": {
+  "date": "2024-08-27",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/backup-recovery-media-services-i-75",
+  "linked_by": "page",
+  "pids": [
+   "5770-BR1"
+  ],
+  "product_key": "S5770BR1",
+  "title": "5770-BR1 IBM Backup, Recovery and Media Services for i 7.5",
+  "urlKey": "backup-recovery-media-services-i-75"
+ },
+ "5770-BS1": null,
+ "5770-BS2": null,
+ "5770-BS3": null,
+ "5770-BS4": null,
+ "5770-BS5": null,
+ "5770-BS6": null,
+ "5770-DBM": {
+  "date": "2024-10-22",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/db2-mirror-i-75",
+  "pids": [
+   "5770-DBM"
+  ],
+  "product_key": "S5770DBM",
+  "title": "5770-DBM IBM Db2 Mirror for i 7.5",
+  "urlKey": "db2-mirror-i-75"
+ },
+ "5770-DE1": null,
+ "5770-DFH": null,
+ "5770-DG1": null,
+ "5770-DP4": null,
+ "5770-DS1": null,
+ "5770-DS2": null,
+ "5770-DS3": null,
+ "5770-DS4": null,
+ "5770-DS5": null,
+ "5770-DS6": null,
+ "5770-E1Y": null,
+ "5770-E2Y": null,
+ "5770-E3Y": null,
+ "5770-E4Y": null,
+ "5770-E5Y": null,
+ "5770-HAS": {
+  "date": "2024-10-22",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/powerha-systemmirror-i-75",
+  "pids": [
+   "5770-HAS",
+   "5660-HAE",
+   "5660-HAM",
+   "5661-HAE",
+   "5661-HAM",
+   "5662-HAE",
+   "5662-HAM",
+   "5663-HAE",
+   "5663-HAM",
+   "5664-HAE",
+   "5664-HAM",
+   "5733-ITL",
+   "5733-NKY"
+  ],
+  "product_key": "S5770HAS",
+  "title": "5770-HAS IBM PowerHA SystemMirror for i 7.5",
+  "urlKey": "powerha-systemmirror-i-75"
+ },
+ "5770-ID1": null,
+ "5770-IP1": null,
+ "5770-IS1": null,
+ "5770-IS2": null,
+ "5770-IS3": null,
+ "5770-IS4": null,
+ "5770-IS5": null,
+ "5770-IS6": null,
+ "5770-JS1": null,
+ "5770-JV1": null,
+ "5770-MW1": null,
+ "5770-MW2": null,
+ "5770-MW3": null,
+ "5770-MW4": null,
+ "5770-MW5": null,
+ "5770-MW6": null,
+ "5770-NAE": null,
+ "5770-NLV": null,
+ "5770-OAR": null,
+ "5770-PT1": {
+  "date": "2022-09-27",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/performance-tools-i-74",
+  "pids": [
+   "5770-PT1"
+  ],
+  "product_key": "S5770PT1",
+  "title": "5770-PT1 IBM Performance Tools for i 7.4",
+  "urlKey": "performance-tools-i-74"
+ },
+ "5770-QU1": null,
+ "5770-RD1": {
+  "date": "2022-12-13",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/content-manager-ondemand-i-74",
+  "pids": [
+   "5770-RD1"
+  ],
+  "product_key": "S5770RD1",
+  "title": "5770-RD1 IBM Content Manager OnDemand for i 7.4",
+  "urlKey": "content-manager-ondemand-i-74"
+ },
+ "5770-S1Y": null,
+ "5770-S2Y": null,
+ "5770-S3Y": null,
+ "5770-S4Y": null,
+ "5770-S5Y": null,
+ "5770-SS1": {
+  "date": "2025-04-08",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/i-operating-system-75",
+  "pids": [
+   "5770-SS1"
+  ],
+  "product_key": "S5770SS1",
+  "title": "5770-SS1 IBM i Operating System 7.5",
+  "urlKey": "i-operating-system-75"
+ },
+ "5770-SSA": null,
+ "5770-SSB": null,
+ "5770-SSC": null,
+ "5770-ST1": {
+  "date": "2022-09-27",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/db2-query-manager-sql-development-kit-i-75",
+  "pids": [
+   "5770-ST1"
+  ],
+  "product_key": "S5770ST1",
+  "title": "5770-ST1 IBM DB2 Query Manager and SQL Development Kit for IBM i 7.5",
+  "urlKey": "db2-query-manager-sql-development-kit-i-75"
+ },
+ "5770-TC1": null,
+ "5770-TS1": null,
+ "5770-UME": null,
+ "5770-WDS": {
+  "date": "2024-10-08",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/rational-development-studio-i-75",
+  "pids": [
+   "5770-WDS"
+  ],
+  "product_key": "S5770WDS",
+  "title": "5770-WDS IBM Rational Development Studio for i 7.5",
+  "urlKey": "rational-development-studio-i-75"
+ },
+ "5770-XH2": null,
+ "5770-XW1": null,
+ "5771-2C1": null,
+ "5771-6C1": null,
+ "5771-AC1": {
+  "date": "2025-11-11",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution",
+  "pids": [
+   "5771-AC1",
+   "5771-AC3",
+   "5771-AC5",
+   "5771-PR1",
+   "5771-PR3",
+   "5771-PR5",
+   "5771-PYG"
+  ],
+  "product_key": "S5771AC1",
+  "title": "5771 Cloud Enterprise Savings Plan Support for IBM Power Virtual Server Private Cloud Solution",
+  "urlKey": "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution"
+ },
+ "5771-AC3": {
+  "date": "2025-11-11",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution",
+  "pids": [
+   "5771-AC1",
+   "5771-AC3",
+   "5771-AC5",
+   "5771-PR1",
+   "5771-PR3",
+   "5771-PR5",
+   "5771-PYG"
+  ],
+  "product_key": "S5771AC1",
+  "title": "5771 Cloud Enterprise Savings Plan Support for IBM Power Virtual Server Private Cloud Solution",
+  "urlKey": "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution"
+ },
+ "5771-AC4": null,
+ "5771-AC5": {
+  "date": "2025-11-11",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution",
+  "pids": [
+   "5771-AC1",
+   "5771-AC3",
+   "5771-AC5",
+   "5771-PR1",
+   "5771-PR3",
+   "5771-PR5",
+   "5771-PYG"
+  ],
+  "product_key": "S5771AC1",
+  "title": "5771 Cloud Enterprise Savings Plan Support for IBM Power Virtual Server Private Cloud Solution",
+  "urlKey": "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution"
+ },
+ "5771-AD4": null,
+ "5771-AOP": null,
+ "5771-CBA": null,
+ "5771-CBB": null,
+ "5771-CMT": null,
+ "5771-CON": null,
+ "5771-CSO": null,
+ "5771-CSR": null,
+ "5771-EAD": null,
+ "5771-ECA": null,
+ "5771-ECB": null,
+ "5771-J22": null,
+ "5771-J23": null,
+ "5771-P2E": null,
+ "5771-PAD": {
+  "date": "2025-07-08",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/expert-care-premium-adder",
+  "pids": [
+   "5771-PAD",
+   "5772-PAD",
+   "5773-PAD",
+   "5774-PAD",
+   "5775-PAD",
+   "N/A-"
+  ],
+  "product_key": "S5771PAD",
+  "title": "Expert Care Premium Adder",
+  "urlKey": "expert-care-premium-adder"
+ },
+ "5771-PD4": null,
+ "5771-PR1": {
+  "date": "2025-11-11",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution",
+  "pids": [
+   "5771-AC1",
+   "5771-AC3",
+   "5771-AC5",
+   "5771-PR1",
+   "5771-PR3",
+   "5771-PR5",
+   "5771-PYG"
+  ],
+  "product_key": "S5771AC1",
+  "title": "5771 Cloud Enterprise Savings Plan Support for IBM Power Virtual Server Private Cloud Solution",
+  "urlKey": "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution"
+ },
+ "5771-PR3": {
+  "date": "2025-11-11",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution",
+  "pids": [
+   "5771-AC1",
+   "5771-AC3",
+   "5771-AC5",
+   "5771-PR1",
+   "5771-PR3",
+   "5771-PR5",
+   "5771-PYG"
+  ],
+  "product_key": "S5771AC1",
+  "title": "5771 Cloud Enterprise Savings Plan Support for IBM Power Virtual Server Private Cloud Solution",
+  "urlKey": "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution"
+ },
+ "5771-PR4": null,
+ "5771-PR5": {
+  "date": "2025-11-11",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution",
+  "pids": [
+   "5771-AC1",
+   "5771-AC3",
+   "5771-AC5",
+   "5771-PR1",
+   "5771-PR3",
+   "5771-PR5",
+   "5771-PYG"
+  ],
+  "product_key": "S5771AC1",
+  "title": "5771 Cloud Enterprise Savings Plan Support for IBM Power Virtual Server Private Cloud Solution",
+  "urlKey": "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution"
+ },
+ "5771-PYG": {
+  "date": "2025-11-11",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution",
+  "pids": [
+   "5771-AC1",
+   "5771-AC3",
+   "5771-AC5",
+   "5771-PR1",
+   "5771-PR3",
+   "5771-PR5",
+   "5771-PYG"
+  ],
+  "product_key": "S5771AC1",
+  "title": "5771 Cloud Enterprise Savings Plan Support for IBM Power Virtual Server Private Cloud Solution",
+  "urlKey": "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution"
+ },
+ "5771-RIS": null,
+ "5771-S2S": null,
+ "5771-SAI": null,
+ "5771-SPY": null,
+ "5771-Z11": null,
+ "5771-Z12": null,
+ "5771-Z14": null,
+ "5772-2C1": null,
+ "5772-6C1": null,
+ "5772-AOP": null,
+ "5772-CBA": null,
+ "5772-CMC": null,
+ "5772-CMT": null,
+ "5772-CON": null,
+ "5772-CSO": null,
+ "5772-CSR": null,
+ "5772-EAD": null,
+ "5772-ECB": null,
+ "5772-J22": null,
+ "5772-J23": null,
+ "5772-P2E": null,
+ "5772-PAD": {
+  "date": "2025-07-08",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/expert-care-premium-adder",
+  "pids": [
+   "5771-PAD",
+   "5772-PAD",
+   "5773-PAD",
+   "5774-PAD",
+   "5775-PAD",
+   "N/A-"
+  ],
+  "product_key": "S5771PAD",
+  "title": "Expert Care Premium Adder",
+  "urlKey": "expert-care-premium-adder"
+ },
+ "5772-RIS": null,
+ "5772-S2S": null,
+ "5772-SAI": null,
+ "5772-SPY": null,
+ "5772-Z11": null,
+ "5772-Z12": null,
+ "5772-Z14": null,
+ "5773-2C1": null,
+ "5773-6C1": null,
+ "5773-AOP": null,
+ "5773-CBA": null,
+ "5773-CMC": null,
+ "5773-CMT": null,
+ "5773-CON": null,
+ "5773-CSO": null,
+ "5773-CSR": null,
+ "5773-EAD": null,
+ "5773-ECB": null,
+ "5773-J22": null,
+ "5773-J23": null,
+ "5773-P2E": null,
+ "5773-PAD": {
+  "date": "2025-07-08",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/expert-care-premium-adder",
+  "pids": [
+   "5771-PAD",
+   "5772-PAD",
+   "5773-PAD",
+   "5774-PAD",
+   "5775-PAD",
+   "N/A-"
+  ],
+  "product_key": "S5771PAD",
+  "title": "Expert Care Premium Adder",
+  "urlKey": "expert-care-premium-adder"
+ },
+ "5773-RIS": null,
+ "5773-S2S": null,
+ "5773-SAI": null,
+ "5773-SPY": null,
+ "5773-Z11": null,
+ "5773-Z12": null,
+ "5773-Z14": null,
+ "5774-2C1": null,
+ "5774-6C1": null,
+ "5774-AOP": null,
+ "5774-CBA": null,
+ "5774-CMC": null,
+ "5774-CMT": null,
+ "5774-CON": null,
+ "5774-CSO": null,
+ "5774-CSR": null,
+ "5774-EAD": null,
+ "5774-ECB": null,
+ "5774-J22": null,
+ "5774-J23": null,
+ "5774-P2E": null,
+ "5774-PAD": {
+  "date": "2025-07-08",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/expert-care-premium-adder",
+  "pids": [
+   "5771-PAD",
+   "5772-PAD",
+   "5773-PAD",
+   "5774-PAD",
+   "5775-PAD",
+   "N/A-"
+  ],
+  "product_key": "S5771PAD",
+  "title": "Expert Care Premium Adder",
+  "urlKey": "expert-care-premium-adder"
+ },
+ "5774-RIS": null,
+ "5774-S2S": null,
+ "5774-SAI": null,
+ "5774-SPY": null,
+ "5774-Z11": null,
+ "5774-Z12": null,
+ "5774-Z14": null,
+ "5775-2C1": null,
+ "5775-6C1": null,
+ "5775-AOP": null,
+ "5775-CBA": null,
+ "5775-CMC": null,
+ "5775-CMT": null,
+ "5775-CON": null,
+ "5775-CSO": null,
+ "5775-CSR": null,
+ "5775-EAD": null,
+ "5775-ECB": null,
+ "5775-J22": null,
+ "5775-J23": null,
+ "5775-P2E": null,
+ "5775-PAD": {
+  "date": "2025-07-08",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/expert-care-premium-adder",
+  "pids": [
+   "5771-PAD",
+   "5772-PAD",
+   "5773-PAD",
+   "5774-PAD",
+   "5775-PAD",
+   "N/A-"
+  ],
+  "product_key": "S5771PAD",
+  "title": "Expert Care Premium Adder",
+  "urlKey": "expert-care-premium-adder"
+ },
+ "5775-RIS": null,
+ "5775-S2S": null,
+ "5775-SAI": null,
+ "5775-SPY": null,
+ "5775-Z11": null,
+ "5775-Z12": null,
+ "5775-Z14": null,
+ "5776-CMT": null,
+ "5776-J22": null,
+ "5776-J23": null,
+ "5777-CMT": null,
+ "5798-FAX": null,
+ "5799-20C": null,
+ "5799-20S": null,
+ "5819-CRD": {
+  "date": "2022-05-03",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/power-enterprise-pools-20",
+  "pids": [
+   "5819-CRD"
+  ],
+  "product_key": "M5819-01",
+  "title": "Family 5819+01 IBM Power Enterprise Pools 2.0",
+  "urlKey": "power-enterprise-pools-20"
+ },
+ "5838-PS1": null,
+ "5838-PS5": null,
+ "5838-S51": {
+  "date": "2026-07-21",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/family-583801-power-virtual-server-private-cloud",
+  "pids": [
+   "5838-S51",
+   "5838-S53",
+   "5838-S55",
+   "5838-S71",
+   "5838-S73",
+   "5838-S75"
+  ],
+  "product_key": "M5838-01",
+  "title": "Family 5838+01 IBM Power Virtual Server Private Cloud",
+  "urlKey": "family-583801-power-virtual-server-private-cloud"
+ },
+ "5838-S53": {
+  "date": "2026-07-21",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/family-583801-power-virtual-server-private-cloud",
+  "pids": [
+   "5838-S51",
+   "5838-S53",
+   "5838-S55",
+   "5838-S71",
+   "5838-S73",
+   "5838-S75"
+  ],
+  "product_key": "M5838-01",
+  "title": "Family 5838+01 IBM Power Virtual Server Private Cloud",
+  "urlKey": "family-583801-power-virtual-server-private-cloud"
+ },
+ "5838-S55": {
+  "date": "2026-07-21",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/family-583801-power-virtual-server-private-cloud",
+  "pids": [
+   "5838-S51",
+   "5838-S53",
+   "5838-S55",
+   "5838-S71",
+   "5838-S73",
+   "5838-S75"
+  ],
+  "product_key": "M5838-01",
+  "title": "Family 5838+01 IBM Power Virtual Server Private Cloud",
+  "urlKey": "family-583801-power-virtual-server-private-cloud"
+ },
+ "5838-S71": {
+  "date": "2026-07-21",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/family-583801-power-virtual-server-private-cloud",
+  "pids": [
+   "5838-S51",
+   "5838-S53",
+   "5838-S55",
+   "5838-S71",
+   "5838-S73",
+   "5838-S75"
+  ],
+  "product_key": "M5838-01",
+  "title": "Family 5838+01 IBM Power Virtual Server Private Cloud",
+  "urlKey": "family-583801-power-virtual-server-private-cloud"
+ },
+ "5838-S73": {
+  "date": "2026-07-21",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/family-583801-power-virtual-server-private-cloud",
+  "pids": [
+   "5838-S51",
+   "5838-S53",
+   "5838-S55",
+   "5838-S71",
+   "5838-S73",
+   "5838-S75"
+  ],
+  "product_key": "M5838-01",
+  "title": "Family 5838+01 IBM Power Virtual Server Private Cloud",
+  "urlKey": "family-583801-power-virtual-server-private-cloud"
+ },
+ "5838-S75": {
+  "date": "2026-07-21",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/family-583801-power-virtual-server-private-cloud",
+  "pids": [
+   "5838-S51",
+   "5838-S53",
+   "5838-S55",
+   "5838-S71",
+   "5838-S73",
+   "5838-S75"
+  ],
+  "product_key": "M5838-01",
+  "title": "Family 5838+01 IBM Power Virtual Server Private Cloud",
+  "urlKey": "family-583801-power-virtual-server-private-cloud"
+ },
+ "5900-AN9": {
+  "date": "2023-02-14",
+  "fullurl": "https://www.ibm.com/docs/en/announcements/i-modernization-engine-lifecycle-integration-10",
+  "pids": [
+   "5900-AN9"
+  ],
+  "product_key": "S5900AN9",
+  "title": "5900-AN9 IBM i Modernization Engine for Lifecycle Integration 1.0",
+  "urlKey": "i-modernization-engine-lifecycle-integration-10"
+ },
+ "5900-BVJ": null
+}

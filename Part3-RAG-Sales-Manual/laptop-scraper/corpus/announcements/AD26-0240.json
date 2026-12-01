@@ -1,0 +1,58 @@
+{
+ "page_title": "Introducing IBM Machine Microcode Services for IBM Power: Remote and On-site Programs",
+ "published": "11 August 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "- 4 August 2026",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM provides Microcode Services for the supported microcode and firmware levels provided that the client has a license for the eligible products and their internal disks and adapter.\n\nMicrocode Services is offered through the following two delivery models designed to meet different operational needs:\n\n- Remote The remote option enables code updates to be performed by IBM support personnel without requiring a physical presence, providing flexibility and efficiency for eligible environments.\n- On-site The on-site option involves an IBM Service Support Representative (SSR) to perform updates at the client’s location, helping to ensure hands-on support for environments that require on-premises execution.\n\nBoth options are designed to deliver consistent, reliable microcode management aligned with client infrastructure requirements.\n\nMicrocode Services also includes the following services:\n\n**Microcode Services – Analysis**\n\nIBM will provide Analysis Services for the number of instances and will verify whether the recorded Microcode levels of the inventoried Eligible Products are current, considering any dependencies on the operating system and driver levels. Any dependencies between connected Eligible Products will also be verified for Products that have been included in the inventory for the Microcode Services.\n\nOutput of the analysis includes support plan specifying detailed information about whether the Microcode levels for the respective Eligible Products are current, including recommendations for an upgrade, and the recommended upgrade levels, if necessary. In case the Microcode upgrade recommendations require upgrades of device drivers, the resulting recommendations of device driver updates will also be provided.\n\n**Microcode Services – Updates**\n\nIBM will provide Update Services for the number of instances if purchased with or as standalone option to Microcode Services – Analysis as specified above. IBM will implement updates of the Microcode and software levels at the Specified Locations. If Remote Code Load is selected, IBM will provide hardware and software code updates for the covered products, on targeted systems at the specified locations, remotely by remote support personnel. If On-Site Code Load is selected, IBM will dispatch Service Support Representative to perform code updates at the specified locations.\n\n**Program information**\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "| Program number | V.R.M. | Description |\n|---|---|---|\n| 5771-CSO | 1.0.0 | IBM Machine Microcode Services Onsite 1 Year |\n| 5772-CSO | 1.0.0 | IBM Machine Microcode Services Onsite 2 Year |\n| 5773-CSO | 1.0.0 | IBM Machine Microcode Services Onsite 3 Year |\n| 5774-CSO | 1.0.0 | IBM Machine Microcode Services Onsite 4 Year |\n| 5775-CSO | 1.0.0 | IBM Machine Microcode Services Onsite 5 Year |\n| 5771-CSR | 1.0.0 | IBM Machine Microcode Services Remote 1 Year |\n| 5772-CSR | 1.0.0 | IBM Machine Microcode Services Remote 2 Year |\n| 5773-CSR | 1.0.0 | IBM Machine Microcode Services Remote 3 Year |\n| 5774-CSR | 1.0.0 | IBM Machine Microcode Services Remote 4 Year |\n| 5775-CSR | 1.0.0 | IBM Machine Microcode Services Remote 5 Year |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical support",
+   "text": "Program technical support is based on the policy as detailed on the IBM Software Support Lifecycle Policies page. Additional details may be available on the Product lifecycle page.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "IBM Machine Microcode Service Onsite offers the following 1 year to 5 year On-site options\n\n| Program number | Description | OTC Features | US | CAN, AP, JPN | EMEA, LA |\n|---|---|---|---|---|---|\n| 5771-CSO | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Onsite HE 1 Year | 0001 | A1NG | P2JYDA |\n| 5771-CSO | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Onsite MR 1 Year | 0002 | A1NH | P2JZDA |\n| 5771-CSO | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Onsite SCO 1 Year | 0003 | A1NJ | P2J0DA |\n| 5771-CSO | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Onsite HE 1 Year | 0007 | A1NV | P2KGDA |\n| 5771-CSO | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Onsite MR 1 Year | 0008 | A1NW | P2KHDA |\n| 5771-CSO | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Onsite SCO 1 Year | 0009 | A1PA | P2KJDA |\n| 5772-CSO | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Onsite HE 2 Year | 0271 | 0271 | P0EVC6 |\n| 5772-CSO | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Onsite MR 2 Year | 0272 | 0272 | P0EWC6 |\n| 5772-CSO | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Onsite SCO 2 Year | 0273 | 0273 | P0EXC6 |\n| 5772-CSO | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Onsite HE 2 Year | 0282 | 0282 | P0E9C6 |\n| 5772-CSO | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Onsite MR 2 Year | 0283 | 0283 | P0FAC6 |\n| 5772-CSO | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Onsite SCO 2 Year | 0284 | 0284 | P0FBC6 |\n| 5773-CSO | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Onsite HE 3 Year | 0001 | A1CN | P1XYDH |\n| 5773-CSO | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Onsite MR 3 Year | 0002 | A1CP | P1XZDH |\n| 5773-CSO | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Onsite SCO 3 Year | 0003 | A1CQ | P1X0DH |\n| 5773-CSO | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Onsite HE 3 Year | 0007 | A1DH | P1YDDH |\n| 5773-CSO | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Onsite MR 3 Year | 0008 | A1DJ | P1YEDH |\n| 5773-CSO | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Onsite SCO 3 Year | 0009 | A1DK | P1YFDH |\n| 5774-CSO | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Onsite HE 4 Year | 0233 | 0233 | H3ZWDD |\n| 5774-CSO | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Onsite MR 4 Year | 0234 | 0234 | H3ZXDD |\n| 5774-CSO | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Onsite SCO 4 Year | 0235 | 0235 | H3ZYDD |\n| 5774-CSO | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Onsite HE 4 Year | 0247 | 0247 | H4AADD |\n| 5774-CSO | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Onsite MR 4 Year | 0248 | 0248 | H4ABDD |\n| 5774-CSO | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Onsite SCO 4 Year | 0249 | 0249 | H4ACDD |\n| 5775-CSO | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Onsite HE 5 Year | 0001 | A0UM | MAH32B |\n| 5775-CSO | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Onsite MR 5 Year | 0002 | A0UN | MAH42B |\n| 5775-CSO | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Onsite SCO 5 Year | 0003 | A0UP | MAH52B |\n| 5775-CSO | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Onsite HE 5 Year | 0007 | A0VG | MAJJ2B |\n| 5775-CSO | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Onsite MR 5 Year | 0008 | A0VH | MAJK2B |\n| 5775-CSO | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Onsite SCO 5 Year | 0009 | A0VJ | MAJL2B |\n\nIBM Machine Microcode Service Remote offers the following 1 year to 5 year remote options\n\n| Program number | Description | OTC |  |  | US | CAN AP JPN | EMEA LA |\n|---|---|---|---|---|---|---|---|\n| 5771-CSR | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Remote 1 Year | 0001 | A1NN | P2J1DA |\n| 5771-CSR | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Remote 1 Year | 0004 | A1PB | P2KKDA |\n| 5772-CSR | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Remote 2 Year | 0277 | 0277 | P0EYC6 |\n| 5772-CSR | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Remote 2 Year | 0285 | 0285 | P0FCC6 |\n| 5773-CSR | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Remote 3 Year | 0001 | A1CK | P1X1DH |\n| 5773-CSR | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Remote 3 Year | 0004 | A1DL | P1YGDH |\n| 5774-CSR | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Remote 4 Year | 0230 | 0230 | H3ZZDD |\n| 5774-CSR | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Remote 4 Year | 0250 | 0250 | H4ADDD |\n| 5775-CSR | IBM Machine Microcode Services - 2 Code Analyses & 2 Code Load Remote 5 Year | 0001 | A0UJ | MAH62B |\n| 5775-CSR | IBM Machine Microcode Services - 1 Code Analysis & 2 Code Load Remote 5 Year | 0004 | A0VK | MAJM2B |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional Availability",
+   "text": "North America:\n\nUnited States, and Canada\n\nLatin America:\n\nMexico, Brazil, Argentina, Chile, Colombia, Ecuador, Peru, and Uruguay\n\nJapan:\n\nJapan\n\nEurope, Middle East, and Africa:\n\nAustria, Bulgaria, Belgium, Croatia, Czech Republic, Denmark, France, Finland, Germany, Greece, Hungary, Ireland, Israel, Italy, Norway, Netherlands, Luxembourg, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, South Africa, Switzerland, Sweden, Turkey, and United Kingdom*\n\nAsia Pacific:\n\nIndonesia, Malaysia, Philippines, Singapore, Thailand, Viet Nam, Australia, New Zealand, India, Sri Lanka, Honk Kong, Macao, Taiwan, and South Korea.\n\nNote: Note:\n\n* United Kingdom mainland only",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "d012333d25728524bfb105eed4de85b4d0164d374891b1529346d1ff8298ae80",
+ "id": "AD26-0240",
+ "url": "https://www.ibm.com/docs/en/announcements/machine-microcode-services-remote-site",
+ "scraped_at": "2026-11-30T14:17:54.753091",
+ "index": {
+  "title": "Introducing IBM Machine Microcode Services for IBM Power: Remote and On-site Programs",
+  "year": "2026",
+  "quarter": "2026 3Q",
+  "month": "August"
+ }
+}

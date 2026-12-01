@@ -9,6 +9,7 @@ export const CLARIFICATION_PARAM = {
   mtm_clarification_needed: 'server_mtm',
   server_clarification_needed: 'server_model',
   lifecycle_clarification_needed: 'lifecycle_field',
+  pid_clarification_needed: 'product_id',
 };
 
 // Escape HTML so angle brackets in answers are shown as text, not interpreted as markup.

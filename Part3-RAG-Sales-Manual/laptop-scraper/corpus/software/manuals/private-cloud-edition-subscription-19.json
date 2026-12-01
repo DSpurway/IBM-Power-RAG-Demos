@@ -1,0 +1,99 @@
+{
+ "page_title": "5765-6C1 IBM Private Cloud Edition Subscription 1.10 and 5765-2C1 IBM Private Cloud Edition with AIX 7 Subscription 1.10",
+ "published": "10 October 2023",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5765-6C1 | 01.10.00 | 2023-10-10 | 2023-11-10 | - | - |\n| 5765-6C1 | 01.09.00 | 2022-10-11 | 2022-12-02 | 2024-01-12 | 2025-04-30 |\n| 5765-6C1 | 01.08.00 | 2022-05-03 | 2022-05-20 | 2022-12-02 | 2024-04-30 |\n| 5765-6C1 | 01.07.00 | 2021-10-19 | 2021-12-10 | 2022-12-02 | 2024-04-30 |\n| 5765-6C1 | 01.06.00 | 2021-09-08 | 2021-09-10 | 2022-12-02 | 2024-04-30 |\n| 5765-2C1 | 01.10.00 | 2023-10-10 | 2023-11-10 | - | - |\n| 5765-2C1 | 01.09.00 | 2022-10-11 | 2022-12-02 | 2024-01-12 | 2025-04-30 |\n| 5765-2C1 | 01.08.00 | 2022-05-03 | 2022-05-20 | 2022-12-02 | 2024-04-30 |\n| 5765-2C1 | 01.07.00 | 2021-10-19 | 2021-12-10 | 2022-12-02 | 2024-04-30 |\n| 5765-2C1 | 01.06.00 | 2021-09-08 | 2021-09-10 | 2022-12-02 | 2024-04-30 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM Private Cloud Edition Subscription 1.10.0 (5765-6C1)\n- IBM Private Cloud Edition with AIX 7 Subscription 1.10.0 (5765-2C1)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "IBM Enterprise Cloud Edition is renamed IBM Private Cloud Edition.\n\nIBM Private Cloud Edition and IBM Private Cloud Edition with AIX 7.2 are now available with a new subscription pricing option to provide more flexibility for license mobility at a lower cost. These subscription options provide all the same technical capabilities as the existing one-time license charge version.\n\n- Take advantage of new hybrid cloud use cases with an ongoing, low cost to entry approach to running your workloads either on-premises or off-premises.\n- Pay for what you need on a subscription basis, with Software Subscription and Support included.\n- One-year and three-year subscriptions available.\n\nAn increasing number of enterprises run within a mixed hybrid environment of on-premises and off-premises. The new Enterprise Cloud Edition subscription offering enables you to take advantage of both environments.\n\nPrivate Cloud Edition subscriptions can be ordered from IBM Advanced Administration System (AAS) ordering systems. Perpetual one- time charge license options remain unchanged through AAS.\n\nNote: Note:\n\nProgram number 5765-2C1 is delivered with AIX 7.2.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "Not applicable",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "**IBM Private Cloud Edition 1.10**\n\nIBM has updated the Private Cloud Edition and its corresponding subscription offering to version 1.10. The bundled software components offered with Private Cloud Edition 1.10 (5765-ECB and 5765-6C1) now include:\n\n- PowerSC 2.2\n- PowerVC for Private Cloud 2.2\n- VM Recovery Manager DR 1.7\n- Tivoli Monitoring 6.3\n\nThe components are enhanced as follows:\n\n- PowerSC has been updated from 2.1.0.3 to 2.2.\n- PowerVC for Private Cloud has been updated from 2.1 to 2.2, as described in Software AnnouncementEMEA⇒(RFA 78386)ZP23-0498, dated October 10, 2023.⇐EMEAAP⇒(RFA 78386)AP23-0498, dated October 10, 2023.⇐APUS⇒(RFA 78386)223-0498, dated October 10, 2023.⇐USLA⇒(RFA 78386)LP23-0498, dated October 10, 2023.⇐LACAN⇒(RFA 78386)A23-0498, dated October 10, 2023.⇐CANJPN⇒(RFA 78386)JP23-0498, dated October 10, 2023.⇐JPN\n- Cloud Management Console has been updated from 1.19 to 1.20\n\n**IBM Private Cloud Edition with AIX 1.10**\n\nIBM has updated Private Cloud Edition with AIX and its corresponding subscription offering to version 1.10. The bundled software components offered with Private Cloud Edition with AIX 1.10 (5765-CBA and 5765-2C1) now include:\n\n- AIX 7.3 TL2 or AIX 7.2 TL5\n- PowerSC 2.2\n- PowerVC for Private Cloud 2.2\n- VM Recovery Manager DR 1.7\n- Tivoli Monitoring 6.3\n\nThe components are enhanced as follows:\n\n- PowerSC has been updated from 2.1.0.3 to 2.2.\n- PowerVC for Private Cloud has been updated from 2.1 to 2.2, as described in Software AnnouncementEMEA⇒(RFA 78386)ZP23-0498, dated October 10, 2023.⇐EMEAAP⇒(RFA 78386)AP23-0498, dated October 10, 2023.⇐APUS⇒(RFA 78386)223-0498, dated October 10, 2023.⇐USLA⇒(RFA 78386)LP23-0498, dated October 10, 2023.⇐LACAN⇒(RFA 78386)A23-0498, dated October 10, 2023.⇐CANJPN⇒(RFA 78386)JP23-0498, dated October 10, 2023.⇐JPN\n- Cloud Management Console has been updated from 1.19 to 1.20\n\nAdditional information\n\nPrivate Cloud Edition 1.10 and Private Cloud Edition 1.10 with AIX 7 each include an entitlement for a three-year subscription to IBM Cloud Management Console (5765-CMT).\n\nClients with active SWMA or subscriptions for earlier versions of Private Cloud Edition or Private Cloud with AIX are entitled to upgrade at no charge. To update, download, or install, see the IBM Entitled Systems Support website.\n\nClients can choose either AIX 7.3 TL2 or AIX 7.2 TL5.\n\nClients selecting AIX 7.2 TL5 can later upgrade to AIX 7.3 TL2 at any time, provided SWMA or subscription is current.\n\nClients with AIX Enterprise Edition can upgrade to Private Cloud Edition with AIX.\n\n**IBM Private Cloud Edition 1.9**\n\nIBM hasupdated thePrivate Cloud Edition and its corresponding subscription offering to version 1.9. The bundled software components offered with Private Cloud Edition 1.9 (5765-ECB and 5765-6C1) now include:\n\n- PowerSC 2.1.0.3\n- PowerVC for Private Cloud 2.1\n- VM Recovery Manager DR 1.7\n- Tivoli Monitoring 6.3\n\nThe components are enhanced as follows:\n\n- PowerSC has been updated from 2.1 to 2.1.0.3\n- PowerVC for Private Cloud has been updated from 2.0.3 to 2.1\n- VM Recovery Manager for HA has been updated from 1.6 to 1.7\n\n**IBM Private Cloud Edition with AIX 1.9**\n\nIBM hasupdatedPrivate Cloud Edition with AIX and its corresponding subscription offering to version 1.9. The bundled software components offered withPrivate Cloud Edition with AIX 1.9 (5765-CBA and 5765-2C1) now include:\n\n- AIX 7.3 or AIX 7.2\n- PowerSC 2.1.0.3\n- PowerVC for Private Cloud 2.1\n- VM Recovery Manager DR 1.7\n- Tivoli Monitoring 6.3\n\nThe components are enhanced as follows:\n\n- PowerSC has been updated from 2.1 to 2.1.0.3\n- PowerVC for Private Cloud has been updated from 2.0.3 to 2.1\n- VM Recovery Manager for HA has been updated from 1.6 to 1.7\n\nAdditional information\n\nPrivate Cloud Edition 1.9 and Private Cloud Edition 1.9 with AIX 7 each include an entitlement for a three-year subscription to IBM Cloud Management Console (5765-CMT).\n\nClients with active SWMA or subscriptions for earlier versions of Private Cloud Edition or Private Cloud with AIX are entitled to upgrade at no charge. To update, download, or install, see the IBM Entitled Systems Support website.\n\nClients can choose either AIX 7.3 or AIX 7.2.\n\nClients selecting AIX 7.2 can later update to AIX 7.3 at any time, providing SWMA or subscription is current.\n\nClients with AIX Enterprise Edition can upgrade to Private Cloud Edition with AIX.\n\n**IBM Private Cloud Edition 1.8**\n\nThe bundled software components offered with Private Cloud Edition 1.8 (5765-ECB and 5765-6C1) now include:\n\n- IBM PowerSC 2.1\n- IBM PowerVC for Private Cloud 2.0.3\n- IBM VM Recovery Manager DR 1.6\n- IBM Tivoli Monitoring 6.3\n\nThe components have been changed as follows:\n\n- IBM PowerSC has been updated from 2.0 to 2.1.\n- IBM PowerVC has been updated from 2.0.2 to 2.0.3.\n- IBM Aspera Endpoint 100 Mbps 1.0 is no longer included. Aspera Endpoint provided with previous versions of Enterprise Cloud Edition will be supported until April 30, 2023.\n\n**IBM Private Cloud Edition 1.8 with AIX 7**\n\nThe bundled software components offered with Private Cloud Edition 1.8 with AIX 7 (5765-CBA and 5765-2C1) now include:\n\n- IBM AIX 7.3 or IBM AIX 7.2\n- PowerSC 2.1\n- PowerVC for Private Cloud 2.0.3\n- IBM VM Recovery Manager DR 1.6\n- IBM Tivoli Monitoring 6.3\n\nThe components have been changed as follows:\n\n- PowerSC has been updated from 2.0 to 2.1.\n- PowerVC has been updated from 2.0.2 to 2.0.3.\n- Aspera Endpoint 100 Mbps 1.0 is no longer included. Aspera Endpoint provided with previous versions of Enterprise Cloud Edition will be supported until April 30, 2023.\n\n**Additional information**\n\nClients with active Software Maintenance (SWMA) for earlier versions of Private Cloud Edition 1.8 with AIX 7 are entitled to upgrade to version 1.8 at no charge. To update, download, or install, see the IBM Entitled Systems Support website.\n\nClients have a choice of AIX 7.3 or AIX 7.2.\n\nClients selecting AIX 7.2 can later update to AIX 7.3 at any time, providing SWMA is current.\n\nPrivate Cloud Edition 1.8 and Private Cloud Edition 1.8 with AIX 7 each include an entitlement for a three-year subscription to IBM Cloud Management Console (5765-CMT).\n\n**IBM Enterprise Cloud Editions 1.7**\n\nThe bundled software components offered with IBM Enterprise Cloud Editions 1.7 (5765-6C1) now include:\n\n- IBM PowerVC for Private Cloud 2.0\n- IBM PowerSC 2.0\n- IBM VM Recovery Manager DR 1.6\n- IBM Aspera Endpoint 100 Mbps 1.0\n- IBM Tivoli Monitoring 6.3\n\nThe component have been enhanced as follows:\n\n- VM Recovery Manager DR updated to version 1.6\n\n**IBM Enterprise Cloud Edition with AIX 7**\n\nThe bundled software components offered with IBM Enterprise Cloud Edition with AIX 7 (5765-2C1) now include:\n\n- IBM AIX 7.3 or IBM AIX 7.2\n- IBM PowerVC for Private Cloud 2.0\n- IBM PowerSC 2.0\n- IBM VM Recovery Manager DR 1.6\n- IBM Aspera Endpoint 100 Mbps 1.0\n- IBM Tivoli Monitoring 6.3",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "Enterprise Cloud Edition is only supported on POWER8, or later, technology-based server.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "Not applicable",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "Not applicable",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "None",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "e878a33b8d4d0c0d5d6d53d6cb04b872613ad0b8a19c22a806ee933fe45559ce",
+ "id": "private-cloud-edition-subscription-19",
+ "url": "https://www.ibm.com/docs/en/announcements/private-cloud-edition-subscription-19",
+ "scraped_at": "2026-11-30T17:51:42.916625",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5765-6C1",
+  "5765-2C1"
+ ],
+ "product_key": "S57656C1",
+ "last_updated": "2023-10-10",
+ "index_title": "5765-6C1 IBM Private Cloud Edition Subscription 1.9"
+}

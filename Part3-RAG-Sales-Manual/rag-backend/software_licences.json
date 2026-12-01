@@ -1,0 +1,583 @@
+{
+ "default_terms": {
+  "Z126-6556": {
+   "clause": "b. Programs are for use within Client's Enterprise only. Client may not sublicense, assign, or transfer the license for any Program (except to the extent assignment or transfer may not be legally restricted or as is expressly permitted in a TD or as otherwise agreed by IBM in writing). Additional rights may be available for additional fees or under different terms.",
+   "section": "1.b",
+   "title": "IBM Product Attachment for Programs (Z126-6556)"
+  },
+  "i125-3301": {
+   "clause": "h. Licensee may not sublicense, assign, or transfer the license for any Program (except to the extent assignment or transfer may not be legally restricted or as is expressly permitted in a TD or as otherwise agreed by IBM). IBM may assign its rights and obligations under this Agreement in conjunction with the sale of the portion of IBM's business that includes a Program. IBM may share this Agreement and related documents in conjunction with any assignment.",
+   "section": "Part 1, 7.h",
+   "title": "IBM International Program License Agreement (i125-3301)"
+  }
+ },
+ "licences": {
+  "L-BDJP-PPAACW": {
+   "effective_date": "2024-06-14",
+   "licence_id": "L-BDJP-PPAACW",
+   "section": "1. Transfer of Program Rights and Obligations",
+   "shortname": "Power Hardware Management Console Virtual Appliance V10-1060",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following: Licensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-BDJP-PPAACW&lc=en"
+  },
+  "L-BFCZ-S4UPSQ": {
+   "effective_date": "2025-04-08",
+   "licence_id": "L-BFCZ-S4UPSQ",
+   "section": null,
+   "shortname": "IBM i Access Family V7.6",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-BFCZ-S4UPSQ&lc=en"
+  },
+  "L-BPEX-52VCDB": {
+   "effective_date": "2025-04-08",
+   "licence_id": "L-BPEX-52VCDB",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "IBM i (5770-SS1) V7.6",
+   "transfer_class": "other_party_only",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of thisAgreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Programs to another party separate from the transfer of the machine on which Licensee is entitled to operate the Programs. When the machine and the Programs are transferred, Licensee must provide a printed copy of the Agreement and, if electronic licensing is used for the Program, take the necessary actions that will require electronic acceptance of the Agreement by the transferee prior to the first use of the Program. Licensee must also transfer the \"Software License Key\" sheets for IBM i and all other documentation relating to the machine or Programs. Any transfer of Licensee's Programs terminates Licensee's authorization to use the Programs under the PoE.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-BPEX-52VCDB&lc=en"
+  },
+  "L-CEWT-724REV": {
+   "effective_date": "2008-02-29",
+   "licence_id": "L-CEWT-724REV",
+   "section": "TRANSFER OF PROGRAM RIGHTS AND OBLIGATIONS",
+   "shortname": "V6R1 Tiered/Eval",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "You may not transfer the Program to another party. You may move the Program, subject to Your PoE, to another machine within Your Enterprise. An Enterprise is any legal entity (such as a corporation) and the subsidiaries it owns by more than 50 percent.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-CEWT-724REV&lc=en"
+  },
+  "L-CEWT-724RFV": {
+   "effective_date": "2008-02-29",
+   "licence_id": "L-CEWT-724RFV",
+   "section": "TRANSFER OF PROGRAM RIGHTS AND OBLIGATIONS",
+   "shortname": "V6R1 Tiered",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "You may not transfer the Program to another party. You may move the Program, subject to Your PoE, to another machine within Your Enterprise. An Enterprise is any legal entity (such as a corporation) and the subsidiaries it owns by more than 50 percent.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-CEWT-724RFV&lc=en"
+  },
+  "L-CEWT-724RGW": {
+   "effective_date": "2008-02-29",
+   "licence_id": "L-CEWT-724RGW",
+   "section": "TRANSFER OF PROGRAM RIGHTS AND OBLIGATIONS",
+   "shortname": "V6R1 Flat/Eval",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "You may not transfer the Program to another party. You may move the Program, subject to Your PoE, to another machine within Your Enterprise. An Enterprise is any legal entity (such as a corporation) and the subsidiaries it owns by more than 50 percent.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-CEWT-724RGW&lc=en"
+  },
+  "L-CEWT-724RHH": {
+   "effective_date": "2008-02-29",
+   "licence_id": "L-CEWT-724RHH",
+   "section": "TRANSFER OF PROGRAM RIGHTS AND OBLIGATIONS",
+   "shortname": "V6R1 Flat",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "You may not transfer the Program to another party. You may move the Program, subject to Your PoE, to another machine within Your Enterprise. An Enterprise is any legal entity (such as a corporation) and the subsidiaries it owns by more than 50 percent.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-CEWT-724RHH&lc=en"
+  },
+  "L-CEWT-724RSQ": {
+   "effective_date": "2008-02-29",
+   "licence_id": "L-CEWT-724RSQ",
+   "section": "TRANSFER OF PROGRAM RIGHTS AND OBLIGATIONS",
+   "shortname": "V6R1 XT2",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "You may not transfer the Program to another party. You may move the Program, subject to Your PoE, to another machine within Your Enterprise. An Enterprise is any legal entity (such as a corporation) and the subsidiaries it owns by more than 50 percent.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-CEWT-724RSQ&lc=en"
+  },
+  "L-CFER-ZJJ642": {
+   "effective_date": "2026-10-30",
+   "licence_id": "L-CFER-ZJJ642",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "IBM Db2 Mirror for i and IBM i Migrate While Active 7.4 (5770-DBM)",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following: Licensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred.\n\nTrade-up If the Program is a trade-up Program (per Section 3.1.1 of the Agreement), Licensee is authorized to continue to use the previous version or release of the Program (\"Previous Program\") only if Licensee is an authorized user of that Previous Program, and provided Licensee (i) installs the trade-up Program on the same machine as the Previous Program, and (ii) has acquired sufficient entitlements to cover both the Previous Program and the trade-up Program.\n\nCommercial Hosting Services Notwithstanding anything to the contrary in this Agreement, IBM grants Licensee the limited right to use the Programs to provide Commercial Hosting Services for its clients (\"End Users\"). \"Commercial Hosting Services\", for purposes of this Agreement, are defined as processing, storage, networks, and other fundamental computing resources, provided to single or multiple End Users, up to Licensee's Authorized Use. Licensee may allow its End Users to interact with the Programs and use their functions. Licensee may not allow the End User to read, display, copy, transfer, or transmit the actual code or documentation of any Program. Licensee is responsible for the End User's compliance with the terms of the Agreement. Licensee shall implement adequate controls on physical access, communications, and software access to prevent the End User from reading, displaying, copying or transmitting the actual code or documentation of the Programs. Licensee shall notify the End User that at no time is any right to the Program under the license agreement between IBM and Licensee transferred to the End User. Licensee shall also notify End User that: a. \"SUBJECT TO ANY STATUTORY WARRANTIES WHICH CAN NOT BE EXCLUDED, IBM MAKES NO WARRANTIES OR CONDITIONS, EITHER EXPRESS OR IMPLIED, WITH RESPECT TO THE USE OF THE PROGRAM, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES OR CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT\"; and b. IBM is not liable for any lost profits, lost savings, or any incidental or other economic consequential damages resulting from the End User's use of the Program, even if Licensee or IBM have been advised of the possibility of such damages. Except as expressly stated herein, Licensee is not otherwise authorized to use the Program to provide commercial IT services to any third party. Licensee is not authorized to timeshare, rent, lease or sublicense the Program. Additional rights may be available to Licensee subject to the payment of additional fees and/or under different or supplementary terms. IBM reserves the right to determine whether to make such additional rights available to Licensee.\n\nL/N: L-CFER-ZJJ642 D/N: L-CFER-ZJJ642 P/N: L-CFER-ZJJ642",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-CFER-ZJJ642&lc=en"
+  },
+  "L-CPLC-7VUAT8": {
+   "effective_date": "2025-07-25",
+   "licence_id": "L-CPLC-7VUAT8",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "IBM Private Cloud Edition v1.13 - July 2025",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program, subject to Licensee's Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-CPLC-7VUAT8&lc=en"
+  },
+  "L-CTUR-CERK7P": {
+   "effective_date": "2022-09-20",
+   "licence_id": "L-CTUR-CERK7P",
+   "section": null,
+   "shortname": "IBM Web Enablement for i (updates for WAS V9)",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-CTUR-CERK7P&lc=en"
+  },
+  "L-DKMR-FSXQV2": {
+   "effective_date": "2026-07-17",
+   "licence_id": "L-DKMR-FSXQV2",
+   "section": "1. Transfer of Program Rights and Obligations",
+   "shortname": "IBM VM Recovery Manager DR for Power Systems  1.10.0",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following: Licensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-DKMR-FSXQV2&lc=en"
+  },
+  "L-EJUL-DRVV5V": {
+   "effective_date": "2025-04-08",
+   "licence_id": "L-EJUL-DRVV5V",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "IBM OmniFind Text Search Server for Db2 for i (5733-OMF) 1.7",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-EJUL-DRVV5V&lc=en"
+  },
+  "L-EPVS-JHDEWE": {
+   "effective_date": "2025-04-08",
+   "licence_id": "L-EPVS-JHDEWE",
+   "section": "Restrictions on Transfer of the Program",
+   "shortname": "IBM Rational Development Studio for i 7.6",
+   "transfer_class": "other_party_only",
+   "transfer_clause": "Licensee may not transfer the Program to a third party, unless otherwise agreed to in writing by IBM.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-EPVS-JHDEWE&lc=en"
+  },
+  "L-ESLP-SBWTB9": {
+   "effective_date": "2026-07-24",
+   "licence_id": "L-ESLP-SBWTB9",
+   "section": "1. Transfer of Program Rights and Obligations",
+   "shortname": "Power Hardware Management Console V11-1120",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following: Licensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-ESLP-SBWTB9&lc=en"
+  },
+  "L-ESPT-URCYQW": {
+   "effective_date": "2025-07-25",
+   "licence_id": "L-ESPT-URCYQW",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "IBM Private Cloud Edition with AIX 7.3 v 1.13 ( 73F)  - July 2025",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program, subject to Licensee's Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-ESPT-URCYQW&lc=en"
+  },
+  "L-EUVD-QF9V8D": {
+   "effective_date": "2025-04-08",
+   "licence_id": "L-EUVD-QF9V8D",
+   "section": "TRANSFER OF PROGRAM RIGHTS AND OBLIGATIONS",
+   "shortname": "Rational Developer for i 9.9",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "Licensee may not transfer the Program to another party. Licensee may move the Program, subject to Licensee's entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program on a different machine within Licensee's Enterprise with a greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program has been transferred.\n\nL/N: L-EUVD-QF9V8D D/N: GC52-1394-08 P/N: L-EUVD-QF9V8D",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-EUVD-QF9V8D&lc=en"
+  },
+  "L-EWKY-C6BWH8": {
+   "effective_date": "2026-07-17",
+   "licence_id": "L-EWKY-C6BWH8",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "IBM AIX 7.3 TL4 SP1  (73H) Standard Edition - GA License July 2026",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program, subject to Licensee's Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-EWKY-C6BWH8&lc=en"
+  },
+  "L-FMOT-5ZJQ3M": {
+   "effective_date": "2004-06-11",
+   "licence_id": "L-FMOT-5ZJQ3M",
+   "section": null,
+   "shortname": "LID for 5769-FNT",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-FMOT-5ZJQ3M&lc=en"
+  },
+  "L-GGZJ-6LQL9A": {
+   "effective_date": "2026-07-17",
+   "licence_id": "L-GGZJ-6LQL9A",
+   "section": "1.0 Program Transfer",
+   "shortname": "IBM PowerVM Virtual I/O Server (Linux) Version 4.1.2.10 - GA License July 2026",
+   "transfer_class": "other_party_only",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement are modified to include: Licensee may not transfer the Programs to another party separate from the transfer of the machine on which Licensee is entitled to operate the Programs.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-GGZJ-6LQL9A&lc=en"
+  },
+  "L-HLDJ-FBTJYZ": {
+   "effective_date": "2026-06-12",
+   "licence_id": "L-HLDJ-FBTJYZ",
+   "section": null,
+   "shortname": "IBM PowerVC for Private Cloud 2.3.3",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-HLDJ-FBTJYZ&lc=en"
+  },
+  "L-HQYH-5WYQAH": {
+   "effective_date": "2023-04-28",
+   "licence_id": "L-HQYH-5WYQAH",
+   "section": "1. Transfer of Program Rights and Obligations",
+   "shortname": "IBM PowerVC and IBM PowerVC for Private Cloud 2.1.1",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program, subject to Licensee's entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIn the event Licensee wishes to use the Program on a different machine within Licensee's Enterprise with a greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program has been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-HQYH-5WYQAH&lc=en"
+  },
+  "L-JJAT-CQRB68": {
+   "effective_date": "2025-04-08",
+   "licence_id": "L-JJAT-CQRB68",
+   "section": null,
+   "shortname": "IBM Query for i  (5770-QU1) V7.6",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-JJAT-CQRB68&lc=en"
+  },
+  "L-JWOG-97PQA2": {
+   "effective_date": "2014-04-15",
+   "licence_id": "L-JWOG-97PQA2",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "AMTS 7.2",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program, subject to Licensee's entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program on a different machine within Licensee's Enterprise with a greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program has been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-JWOG-97PQA2&lc=en"
+  },
+  "L-JYIP-CCSNNZ": {
+   "effective_date": "2022-07-12",
+   "licence_id": "L-JYIP-CCSNNZ",
+   "section": null,
+   "shortname": "IBM Open XL C/C++ for Linux on Power 17.1.1 GA",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-JYIP-CCSNNZ&lc=en"
+  },
+  "L-JYIP-CCSNSF": {
+   "effective_date": "2022-07-12",
+   "licence_id": "L-JYIP-CCSNSF",
+   "section": null,
+   "shortname": "IBM Open XL Fortran for Linux on Power 17.1.1 GA",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-JYIP-CCSNSF&lc=en"
+  },
+  "L-JZQA-F5DJUS": {
+   "effective_date": "2026-07-24",
+   "licence_id": "L-JZQA-F5DJUS",
+   "section": null,
+   "shortname": "IBM CMC VM Data Collector v1.0.2",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-JZQA-F5DJUS&lc=en"
+  },
+  "L-KGBJ-5PPFXR": {
+   "effective_date": "2025-04-08",
+   "licence_id": "L-KGBJ-5PPFXR",
+   "section": null,
+   "shortname": "IBM Transform Services for i V7.6",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-KGBJ-5PPFXR&lc=en"
+  },
+  "L-KJCR-NGUUB8": {
+   "effective_date": "2026-07-17",
+   "licence_id": "L-KJCR-NGUUB8",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "IBM AIX 7.2 TL5 SP12 (72Z) Standard Edition - GA License July 2026",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program, subject to Licensee's Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-KJCR-NGUUB8&lc=en"
+  },
+  "L-KKDB-BTY56F": {
+   "effective_date": "2026-09-23",
+   "licence_id": "L-KKDB-BTY56F",
+   "section": null,
+   "shortname": "IBM Power Autonomous Operations v1.0.0",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-KKDB-BTY56F&lc=en"
+  },
+  "L-KWJB-XKEU5M": {
+   "effective_date": "2025-12-05",
+   "licence_id": "L-KWJB-XKEU5M",
+   "section": "1.0 Transfer of Program Rights and Obligations",
+   "shortname": "IBM PowerHA SystemMirror for AIX Enterprise Edition, V7.2.10 - GA License - Dec 2025",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program, subject to Licensee's Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Programs are moved to another machine within Licensee's Enterprise, use of the Programs shall remain governed by this Agreement. In the event Licensee wishes to use the Programs on a different machine within Licensee's Enterprise with either i) a greater number of processors or ii) any number of processors within a different processor group than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Programs. The transfer of the Programs to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Programs have been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-KWJB-XKEU5M&lc=en"
+  },
+  "L-LHIH-7QPHZ6": {
+   "effective_date": "2009-04-28",
+   "licence_id": "L-LHIH-7QPHZ6",
+   "section": null,
+   "shortname": "Temp Use - Created stand-alone agreement #2",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-LHIH-7QPHZ6&lc=en"
+  },
+  "L-LHIH-7WFQUN": {
+   "effective_date": "2010-04-13",
+   "licence_id": "L-LHIH-7WFQUN",
+   "section": "TRANSFER OF PROGRAM RIGHTS AND OBLIGATIONS",
+   "shortname": "V7R1 IBM i - Tiered/Eval",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "Licensee may not transfer the Program to another party. Licensee may move the Program, subject to Licensee's PoE, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (such as a corporation) and the subsidiaries it owns by more than 50 percent.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-LHIH-7WFQUN&lc=en"
+  },
+  "L-LHIH-9AUQ23": {
+   "effective_date": "2013-09-20",
+   "licence_id": "L-LHIH-9AUQ23",
+   "section": "4. Primary and/or CBU Machine Sale, Discontinuation, Transfer",
+   "shortname": "CBU SS1 Amendment #6",
+   "transfer_class": "needs_review",
+   "transfer_clause": "If the Primary Machine or the corresponding CBU Machine is sold or discontinued from use, then any IBM i entitlements and 5250 enterprise enablements that were temporarily moved from the Primary Machine must be removed from the CBU Machine. If the corresponding CBU Machine is sold or transferred to another party, the machine is no longer registered and cannot be designated as a CBU Machine. Licensee must send an email to the IBM Key Center (wwswkeys@dk.ibm.com) to deactivate the temporary keys that were obtained for the CBU Machine before transferring the machine. If the Primary Machine is sold or discontinued from use, the remaining CBU Machine may be paired with a new Primary Machine using the CBU registration process at the IBM CBU web site (www.ibm.com/systems/power/hardware/cbu).",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-LHIH-9AUQ23&lc=en"
+  },
+  "L-LHIH-9ECSMD": {
+   "effective_date": "2014-04-28",
+   "licence_id": "L-LHIH-9ECSMD",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "V7R2 IBM i - Tiered/Eval",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1 General Terms; section 7. Program Transfer of this agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-LHIH-9ECSMD&lc=en"
+  },
+  "L-LHIH-9ECTGW": {
+   "effective_date": "2014-04-28",
+   "licence_id": "L-LHIH-9ECTGW",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "V7R2 IBM i - XH2",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-LHIH-9ECTGW&lc=en"
+  },
+  "L-LHIH-9FFS8D": {
+   "effective_date": "2014-04-28",
+   "licence_id": "L-LHIH-9FFS8D",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "V7R2 IBM i - UME",
+   "transfer_class": "other_party_only",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party separate from the transfer of the machine on which Licensee is entitled to operate the Program. When the machine and the Programs are transferred, Licensee must provide a printed copy of the Agreement and, if electronic licensing is used for the Program, take the necessary actions that will require electronic acceptance of the Agreement by the transferee prior to the first use of the Program. Licensee must also transfer all other documentation relating to the Program. Any transfer of Licensee's Program terminates Licensee's authorization to use the Program under the PoE.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-LHIH-9FFS8D&lc=en"
+  },
+  "L-LHIH-9YET2D": {
+   "effective_date": "2016-04-05",
+   "licence_id": "L-LHIH-9YET2D",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "V7R3 IBM i - Tiered/Eval",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1 General Terms; section 7. Program Transfer of this agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-LHIH-9YET2D&lc=en"
+  },
+  "L-LHIH-A8Z27B": {
+   "effective_date": "2016-06-07",
+   "licence_id": "L-LHIH-A8Z27B",
+   "section": null,
+   "shortname": "IBM Web Enablement for i (updates for WAS V9)",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-LHIH-A8Z27B&lc=en"
+  },
+  "L-LHIH-AGERBL": {
+   "effective_date": "2017-04-11",
+   "licence_id": "L-LHIH-AGERBL",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "ARCAD Observer for IBM i, V1.1",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1 General Terms; section 7. Program Transfer of this agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-LHIH-AGERBL&lc=en"
+  },
+  "L-LHIH-APEPH9": {
+   "effective_date": "2017-10-03",
+   "licence_id": "L-LHIH-APEPH9",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "IBM Cloud Storage Solutions for i V1.2",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's Enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred.\n\nL/N:  L-LHIH-APEPH9 D/N:  GC52-1401-01 P/N:  L-LHIH-APEPH9",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-LHIH-APEPH9&lc=en"
+  },
+  "L-LHIH-AXSDAJ": {
+   "effective_date": "2019-04-23",
+   "licence_id": "L-LHIH-AXSDAJ",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "V7R4 IBM i - MG1, FAX, DFH, ARE",
+   "transfer_class": "other_party_only",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party separate from the transfer of the machine on which Licensee is entitled to operate the Program. When the machine and the Programs are transferred, Licensee must provide a printed copy of the Agreement and, if electronic licensing is used for the Program, take the necessary actions that will require electronic acceptance of the Agreement by the transferee prior to the first use of the Program. Licensee must also transfer all other documentation relating to the Program. Any transfer of Licensee's Program terminates Licensee's authorization to use the Program under the PoE.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-LHIH-AXSDAJ&lc=en"
+  },
+  "L-LHIH-AXSESL": {
+   "effective_date": "2019-04-23",
+   "licence_id": "L-LHIH-AXSESL",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "V7R4 IBM i - PT1",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-LHIH-AXSESL&lc=en"
+  },
+  "L-LHIH-BS7MFJ": {
+   "effective_date": "2020-10-06",
+   "licence_id": "L-LHIH-BS7MFJ",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "IBM Db2 Web Query for i, V2.3.0",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-LHIH-BS7MFJ&lc=en"
+  },
+  "L-LHIH-BS8JQU": {
+   "effective_date": "2020-08-04",
+   "licence_id": "L-LHIH-BS8JQU",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "ARCAD RPG Converter for IBM i, V1.1",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1 General Terms; section 7. Program Transfer of this agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-LHIH-BS8JQU&lc=en"
+  },
+  "L-LHIH-BWXN4U": {
+   "effective_date": "2022-05-03",
+   "licence_id": "L-LHIH-BWXN4U",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "V7R5 IBM i - BR1",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-LHIH-BWXN4U&lc=en"
+  },
+  "L-MCVP-F84JRV": {
+   "effective_date": "2025-04-08",
+   "licence_id": "L-MCVP-F84JRV",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "IBM Network Authentication Enablement for i 7.6",
+   "transfer_class": "other_party_only",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party separate from the transfer of the machine on which Licensee is entitled to operate the Program. When the machine and the Programs are transferred, Licensee must provide a printed copy of the Agreement and, if electronic licensing is used for the Program, take the necessary actions that will require electronic acceptance of the Agreement by the transferee prior to the first use of the Program. Licensee must also transfer all other documentation relating to the Program. Any transfer of Licensee's Program terminates Licensee's authorization to use the Program under the PoE.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-MCVP-F84JRV&lc=en"
+  },
+  "L-NYGU-V6JZ63": {
+   "effective_date": "2025-07-08",
+   "licence_id": "L-NYGU-V6JZ63",
+   "section": null,
+   "shortname": "IBM i P20 Standard",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-NYGU-V6JZ63&lc=en"
+  },
+  "L-PPQD-EBHDPZ": {
+   "effective_date": "2025-04-15",
+   "licence_id": "L-PPQD-EBHDPZ",
+   "section": null,
+   "shortname": "IBM Content Manager OnDemand for i Enhanced Retention Management V7.6",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-PPQD-EBHDPZ&lc=en"
+  },
+  "L-QTCF-VT8QBT": {
+   "effective_date": "2026-07-17",
+   "licence_id": "L-QTCF-VT8QBT",
+   "section": "1.0 Program Transfer",
+   "shortname": "IBM PowerVM Virtual I/O Server (Enterprise) Version 4.1.2.10 for AIX - GA License July 2026",
+   "transfer_class": "other_party_only",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement are modified to include: Licensee may not transfer the Programs to another party separate from the transfer of the machine on which Licensee is entitled to operate the Programs.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-QTCF-VT8QBT&lc=en"
+  },
+  "L-RKDK-5UXTH5": {
+   "effective_date": "2004-06-11",
+   "licence_id": "L-RKDK-5UXTH5",
+   "section": "TRANSFER OF PROGRAM RIGHTS AND OBLIGATIONS",
+   "shortname": "Infoprint Server for iSeries: License Information",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "You may not transfer the Program to another party. You may move the Program, subject to Your Entitlement, to another machine within Your Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-RKDK-5UXTH5&lc=en"
+  },
+  "L-SCTL-KXYPCB": {
+   "effective_date": "2025-04-08",
+   "licence_id": "L-SCTL-KXYPCB",
+   "section": null,
+   "shortname": "IBM HTTP Server for i V7.6",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-SCTL-KXYPCB&lc=en"
+  },
+  "L-TMUF-MWPSFW": {
+   "effective_date": "2025-04-08",
+   "licence_id": "L-TMUF-MWPSFW",
+   "section": "Restrictions on Transfer of the Program",
+   "shortname": "IBM Backup, Recovery and Media Services for i 7.6 (5770-BR2)",
+   "transfer_class": "other_party_only",
+   "transfer_clause": "Licensee may not transfer the Program to a third party, unless otherwise agreed to in writing by IBM.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-TMUF-MWPSFW&lc=en"
+  },
+  "L-TNWH-QRBXGM": {
+   "effective_date": "2025-12-05",
+   "licence_id": "L-TNWH-QRBXGM",
+   "section": "1.0 Transfer of Program Rights and Obligations",
+   "shortname": "IBM PowerHA SystemMirror for AIX Standard Edition, V7.2.10 - GA License - Dec 2025",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program, subject to Licensee's Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Programs are moved to another machine within Licensee's Enterprise, use of the Programs shall remain governed by this Agreement. In the event Licensee wishes to use the Programs on a different machine within Licensee's Enterprise with either i) a greater number of processors or ii) any number of processors within a different processor group than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Programs. The transfer of the Programs to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Programs have been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-TNWH-QRBXGM&lc=en"
+  },
+  "L-TTFA-6TJTAS": {
+   "effective_date": "2025-04-08",
+   "licence_id": "L-TTFA-6TJTAS",
+   "section": null,
+   "shortname": "IBM TCP/IP Connectivity Utilities for i V7.6",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-TTFA-6TJTAS&lc=en"
+  },
+  "L-TXJH-Z8AEEK": {
+   "effective_date": "2026-07-17",
+   "licence_id": "L-TXJH-Z8AEEK",
+   "section": "Transfer of Program Rights and Obligations",
+   "shortname": "IBM AIX 7.3 TL4 SP1  (73H) Enterprise Edition V1.15 - GA License July 2026",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program, subject to Licensee's Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-TXJH-Z8AEEK&lc=en"
+  },
+  "L-UCCT-C8577N": {
+   "effective_date": "2026-07-17",
+   "licence_id": "L-UCCT-C8577N",
+   "section": "1. Transfer of Program Rights and Obligations",
+   "shortname": "IBM VM Recovery Manager HA for Power Systems 1.10.0",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following: Licensee may not transfer the Program to another party. Licensee may move the Program entitlement, subject to Licensee's Proof of Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program entitlement is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program entitlement has been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-UCCT-C8577N&lc=en"
+  },
+  "L-VQJC-3LY6AW": {
+   "effective_date": "2025-04-08",
+   "licence_id": "L-VQJC-3LY6AW",
+   "section": null,
+   "shortname": "IBM Developer Kit for Java V7.6",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-VQJC-3LY6AW&lc=en"
+  },
+  "L-WFMR-BK7LHT": {
+   "effective_date": "2025-04-08",
+   "licence_id": "L-WFMR-BK7LHT",
+   "section": null,
+   "shortname": "IBM DB2 Query Manager and SQL Development Kit for i (5770-ST1) V7.6",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-WFMR-BK7LHT&lc=en"
+  },
+  "L-XYXB-9C723U": {
+   "effective_date": "2025-04-08",
+   "licence_id": "L-XYXB-9C723U",
+   "section": "Transfer of Program",
+   "shortname": "IBM i PowerHA SystemMirror for i (5770-HAS) 7.6",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "Licensee may move the Program entitlement, subject to Licensee's proof of entitlement, to another machine within Licensee's Enterprise or to a virtual serial number that is assigned to a customer number within Licensee's Enterprise (the latter \"Licensee's Virtual Serial Number\"). An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Program entitlement is moved to another machine within Licensee's Enterprise or to Licensee's Virtual Serial Number, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program entitlement on a different machine within Licensee's Enterprise with a different or greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program entitlement to another machine within Licensee's enterprise or Licensee's Virtual Serial Number automatically terminates Licensee's authorization to use the Program on the machine or Licensee's Virtual Serial Number from which the Program entitlement has been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-XYXB-9C723U&lc=en"
+  },
+  "L-YSWP-QQ8D6T": {
+   "effective_date": "2024-05-07",
+   "licence_id": "L-YSWP-QQ8D6T",
+   "section": null,
+   "shortname": "IBM i Modernization Engine for Lifecycle Integration (MERLIN) V2",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-YSWP-QQ8D6T&lc=en"
+  },
+  "L-ZKFR-VKLQUC": {
+   "effective_date": "2025-12-11",
+   "licence_id": "L-ZKFR-VKLQUC",
+   "section": null,
+   "shortname": "IBM Spyre Enablement Stack for Power",
+   "transfer_class": "no_clause",
+   "transfer_clause": null,
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-ZKFR-VKLQUC&lc=en"
+  },
+  "L-ZNFS-GGQ4Z5": {
+   "effective_date": "2025-07-25",
+   "licence_id": "L-ZNFS-GGQ4Z5",
+   "section": "1. Transfer of Program Rights and Obligations",
+   "shortname": "PowerSC 2.3 - Spring 2025",
+   "transfer_class": "movable_within_enterprise",
+   "transfer_clause": "The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following:\n\nLicensee may not transfer the Program to another party. Licensee may move the Program, subject to Licensee's Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.\n\nIf the Programs are moved to another machine within Licensee's Enterprise, use of the Programs shall remain governed by this Agreement. In the event Licensee wishes to use the Programs on a different machine within Licensee's Enterprise with either i) a greater number of processors or ii) any number of processors within a different processor group than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Programs. The transfer of the Programs to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Programs have been transferred.",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=L-ZNFS-GGQ4Z5&lc=en"
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "page_title": "IBM Power Subscription offers a new 32TB option for the E1080",
+ "published": "13 May 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "- 30 May 2025 (except for Germany)\n- 31 December 2025, for Germany",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM Power Subscription is launching a new 32TB option with the E1080 to manage infrastructure at the clients’ location, dedicated for SAP HANA workloads running on Linux. With this offering, clients can focus on their SAP modernization journey and business outcomes while IBM can meet clients where they are (on-premises) and where they are headed (RISE with SAP with PowerVS on IBM Cloud).\n\nProduct information including system requirements, tech notes, training, and more will be available on or before general availability in IBM Documentation\n\n**Medium Pod options (Multiple racks):**\n\n| Server type | Number of Servers | Range Max | Server cores and usage | Server Memory and usage | Storage and usage |\n|---|---|---|---|---|---|\n| Power E1080 - 32TB | 2 to 5 | 2 to 5 | 240 to 600 (214 to 535 usable) | 32 TB (64 to 160 TB usable) | 460 TB total (438 TB usable) to 3,680 TB total (3,504 TB usable).Usable TB @ 2X compression: 876 to 7,007. |\n\n**Medium Pod feature options:**\n\n| Server Type/core/memory option | (MTM 5838-PS5) - 5 Years Term | (MTM 5838-PS1) - 1 Year Renewal Term | Notes |\n|---|---|---|---|\n| IBM Power E1080 120c 32 TB | EA22 | EA21 | Network Switches, Management Server, HMC, and LPM Server are included in the base configuration. |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "The following are newly announced feature on the specify 5838 machine type models:\n\n| Description | Machine type | Model | Feature |\n|---|---|---|---|\n| IBM Power Subscription E1080 120c 32TB | 5838 | PS1 | EA21 |\n| IBM Power Subscription E1080 120c 32TB | 5838 | PS5 | EA22 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Reference information",
+   "text": "For more information about IBM Power Subscription such as Software requirements, Hardware requirements, and additional information see Hardware Announcement AD25-0019, dated 11 February 2025.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "IBM standard agreements, transaction documents and other related documents supporting IBM offerings are available on the IBM Terms website.\n\n**MES discount applicable**\n\nNo\n\n**Field installable feature**\n\nYes\n\n**Model conversions**\n\nNo\n\n**Machine installation**\n\nInstallation is performed by IBM. IBM will install the machine in accordance with the IBM installation procedures for the machine. In the United States, contact IBM at 1-800-IBM-SERV (426-7378). In other countries, contact the local IBM office.\n\n**Warranty period**\n\nNot applicable\n\n**Maintenance service offerings**\n\nThese systems are supported with lifecycle management services for the entire duration of the contract.\n\n**Client setup**\n\nNo\n\n**Machine code**\n\nSame license terms and conditions as base machine\n\nProgram Technical Support will be available on or before the general availability date on the IBM Support Product Lifecycle website.\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "The following are newly announced features on the specific models of the IBM Power 5838 machine type:\n\n| Description | Machine type | Model | Feature | CSU | Price |\n|---|---|---|---|---|---|\n| IBM Power Subscription E1080 120c 32TB | 5838 | PS1 | EA21 | No | $XXXXX |\n| IBM Power Subscription E1080 120c 32TB | 5838 | PS5 | EA22 | No | $XXXXX |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "United States, Canada, Netherlands, Denmark, Austria, Germany, Belgium, Luxembourg, Switzerland, and United Kingdom.",
+   "children": []
+  }
+ ],
+ "html_sha256": "befd32c7fcf000e0d62f55d80c3a47b3be3733b90763a11d8a6cc18e88ecd0fa",
+ "id": "AD25-0971",
+ "url": "https://www.ibm.com/docs/en/announcements/power-subscription-add-e1080-32tb-option",
+ "scraped_at": "2026-11-30T14:46:44.584831",
+ "index": {
+  "title": "IBM Power Subscription offers a new 32TB option for the E1080",
+  "year": "2025",
+  "quarter": "2025-2Q",
+  "month": "May"
+ }
+}

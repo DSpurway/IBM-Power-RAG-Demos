@@ -1,0 +1,112 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following License Information terms and conditions in addition to the Program license terms previously agreed to by Client and IBM. If Client does not have previously agreed to license terms in effect for the Program, the International Program License Agreement (i125-3301-15) applies.
+
+Program Name (Program Number):
+IBM Power Autonomous Operations (5765-AOP)
+
+The following standard terms apply to Licensee's use of the Program.
+
+Modifiable Third Party Code
+
+To the extent, if any, in the NOTICES file IBM identifies third party code as "Modifiable Third Party Code," IBM authorizes Licensee to 1) modify the Modifiable Third Party Code and 2) reverse engineer the Program modules that directly interface with the Modifiable Third Party Code provided that it is only for the purpose of debugging Licensee's modifications to such third party code. IBM's service and support obligations, if any, apply only to the unmodified Program.
+
+Separately Licensed Code
+
+Each of the components listed in the NON_IBM_LICENSE file is considered "Separately Licensed Code" licensed to Licensee under the terms of the applicable third party license agreement(s) set forth in the NON_IBM_LICENSE file(s) that accompanies the Program, and not this Agreement. Future Program updates or fixes may contain additional Separately Licensed Code. Such additional Separately Licensed Code and related licenses are listed in the applicable NON_IBM_LICENSE file that accompanies the Program update or fix. 
+
+Note: Notwithstanding any of the terms in the third party license agreement, the Agreement, or any other agreement Licensee may have with IBM, with respect to the Separately Licensed Code: 
+(a) IBM provides it to Licensee WITHOUT WARRANTIES OF ANY KIND AND DISCLAIMS ANY AND ALL EXPRESS AND IMPLIED WARRANTIES AND CONDITIONS INCLUDING, BUT NOT LIMITED TO, THE WARRANTY OF TITLE, NON-INFRINGEMENT OR NON-INTERFERENCE, AND THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE;
+(b) IBM is not liable for any direct, indirect, incidental, special, exemplary, punitive or consequential damages including, but not limited to, lost data, lost savings, and lost profits.
+
+The following units of measure may apply to Licensee's use of the Program.
+
+Resource Unit
+
+Resource Unit is a unit of measure by which the Program can be licensed. Resource Unit is an independent measure of a resource managed by, processed by, or related to the use of the Program. Sufficient entitlements must be obtained to cover every resource managed by, processed by, or related to the use of the Program.
+
+In addition to the above, the following terms apply to Licensee's use of the Program.
+
+Payment for Licensee’s  subscription to the Program is a function of the number of Resource Units that they license . 
+Number of Resource Units is calculated from number of Permanently Activated Power Processor Cores Licensee will be managing upon licensing a subscription to the Program, which is determined by the following : Processor Core is a functional unit within a computing device that interprets and executes instructions. A Processor Core consists of at least an instruction control unit and one or more arithmetic or logic units. With multi-core technology, each core is considered a Processor Core.   Permanently Activated Power Processor Core is a Processor Core that has been permanently activated via the purchase or lease of a processor activation feature on a Power server, and is licensed for a supported operating system. For Power Enterprise Pools 2.0 (PEP 2.0), Permanently Activated Power Processor Cores correspond to the base cores. 
+For cloud environments where management of the server via Hardware Management Console (HMC) is not available — including IBM Power Virtual Server (PowerVS), licensing is based on the licensed cores of the LPARs under management. 
+Licensee is responsible for accurately declaring the number of Resource Units needed at the time of licensing a subscription and at each renewal. 
+For the Program :   Each Permanently Activated Power Processor Core requires the Resource Units defined below:
+Resource Unit (“RU”) Consumption Mapping to Permanently Activated Power Processor Cores Table
+
+Tier Range Active Cores 				RU Mapping
+    1 - 250 Cores					1 RU : 2 Cores
+    251 – 1500 Cores					1 RU : 4 Cores
+    1501 – 3000 Cores					1 RU : 5 Cores
+    Above  3000 Cores					1RU : 7 Cores
+Note: RU consumption are incremental for each sizing tier
+
+Examples :
+Number of Active Cores				Rus Required
+       50							     25
+      350							    150
+      750							    250
+     1500						    438
+     2900						    718
+     5000						    1024
+    10000						    1738
+ 
+Sufficient entitlements of Resource Units must be licensed by Licensee to cover the total number of Permanently Activated Power Processor Cores across all systems being managed by each instance of the Program. 
+Licensee’s subscription charge for the Program is calculated by multiplying the number of Resource Units required under this document by the applicable price per Resource Unit stated in Licensee’s Transaction Document.
+
+ 
+
+
+
+
+
+Terms for the Program and for IBM Paver cloud-based inferencing: Licensee’s entitlement to the Program includes the Program’s access to IBM Paver for cloud-based inferencing capabilities. IBM Paver, when used to connect to cloud-based inferencing, is an IBM-hosted function of the Program that IBM makes available via a network. The following terms apply to Licensee’s use of the Program, whether or not the Program is connected to or uses IBM Paver. Terms that by their nature apply only to IBM Paver apply when the Program is connected to or uses IBM Paver. A reference in these terms to the Program and IBM Paver is a reference to each of them, and applies to the Program alone when the Program is not connected to and does not use IBM Paver. Licensee will provide connectivity to access and use the Program and IBM Paver. The Program and IBM Paver may not be used to undertake any activity or host Content that (i) is unlawful, fraudulent, harmful, malicious, obscene, or offensive; (ii) threatens or violates the rights of others; (iii) disrupts or gains (or intends to disrupt or gain) unauthorized access to data, services, networks, or computing environments within or external to IBM; (iv) sends unsolicited, abusive, or deceptive messages of any type; or (v) distributes any form of malware. Licensee may not use the Program or IBM Paver: i) for crypto-mining, unless otherwise agreed by IBM in writing; or ii) if failure or interruption of the Program or IBM Paver could lead to death, serious bodily injury, or property or environmental damage. 
+
+Content consists of all data, software, and information that Licensee or its authorized users provides, authorizes access to, or inputs to the Program and IBM Paver. Licensee grants the rights and permissions to IBM, its affiliates, and contractors of either, to use, provide, store, and otherwise process Content solely for the purpose of providing the functionality of the Program and IBM Paver. Use of the Program and IBM Paver will not affect Licensee's ownership or license rights in Content. IBM, its affiliates, and contractors of either, will access and use the Content solely for the purpose of providing and managing the functionality of the Program and IBM Paver. Licensee is responsible for obtaining all necessary rights and permissions to permit processing of Content in the Program and IBM Paver. Licensee will make disclosures and obtain consent required by law before Licensee provides, authorizes access, or inputs individuals' information, including personal or other regulated data, for processing via the Program and IBM Paver. If any Content could be subject to governmental regulation or may require security measures beyond those specified by IBM for the Program and IBM Paver, Licensee will not provide, allow access to, or input the Content for processing in the Program and IBM Paver or provide or allow access of Content to IBM to provide the functionality of the Program and IBM Paver unless IBM has first agreed in writing to implement additional security and other measures. Licensee is responsible for adequate back-up of Content on Licensee managed systems prior to providing or allowing access to IBM to provide the Program and IBM Paver functionality. IBM Data Security and Privacy Principles (DSP), at http://www.ibm.com/cloud/data-security, applies to the Program and IBM Paver. Licensee is responsible for selecting, ordering, enabling, and using available data protection features appropriate to support Licensee’s use of the Program and IBM Paver. Licensee is responsible for assessing the suitability of the Program and IBM Paver for the Content and Licensee's intended use or the use of Content with the Program and IBM Paver. Licensee acknowledges that use of the Program and IBM Paver meets Licensee's requirements and processing instructions required to comply with applicable laws. IBM's Data Processing Addendum at http://ibm.com/dpa (DPA) and the Data Processing and Protection Data Sheet(s) (referred to as data sheet(s) or DPA Exhibit(s)) in the links below applies to IBM’s processing of personal data on behalf of Licensee. Link(s) to the applicable Data Sheet(s):  https://ibm.biz/paver-dpa
+ 
+The following prevails over anything to the contrary in the Content and Data Protection section above: IBM will not use or disclose the results arising from Licensee’s use of the Program and IBM Paver that are unique to Licensee’s Content or that otherwise identify Licensee. IBM may however use Content and other information that results from Content in the course of managing and providing the functionality of the Program and IBM Paver provided that any data subject to applicable privacy regulations will be rendered into a form that no longer constitutes personal data. IBM will use Licensee’s Content and other information that results from Content, excluding personal data, only for research, testing, and offering development. IBM may share threat identifiers and other security information embedded in Licensee personal data for threat detection and protection purposes. The provisions of this section will survive the termination or expiration of the transaction. For the Program’s and IBM Paver’s self-managed features, Licensee can remove Content at any time. Otherwise, IBM will return or remove Content from IBM computing resources upon the expiration, withdrawal, termination, or cancellation of the Program or IBM Paver or earlier upon Licensee's request. IBM does not archive Content; however, some Content may remain in the Program’s or IBM Paver’s backup files until expiration of such files as governed by IBM's backup retention practices. At any time and at IBM’s discretion, IBM may change (i) the Program and IBM Paver; and (ii) the DSP and other published data security and privacy documentation for the Program and IBM Paver. The intent of any change to the above will be to (i) make available additional features and functionality; (ii) improve and clarify existing commitments; or (iii) maintain alignment to current adopted operational and security standards or applicable laws. Changes will not degrade the security or data protection features or functionality of the Program and IBM Paver. Changes to published documents as specified above, will be effective when published or on the specified effective date. Any changes that do not meet conditions specified above will only take effect, and Licensee accepts, upon notification from IBM of the change effective date, such notice to be no less than thirty (30) days. IBM may withdraw IBM Paver on twelve (12) months notice. In addition to the Program warranties, IBM warrants that it provides the functionality of IBM Paver using commercially reasonable care and skill. While IBM endeavors to provide security measures to keep all data secure, IBM does not warrant IBM can prevent all third-party disruptions or unauthorized third-party access to the functionality of the Program and IBM Paver. IBM may suspend or limit, to the extent necessary, Licensee's use of the Program and IBM Paver if IBM reasonably determines there is a (i) material breach of Licensee's obligations; (ii) security breach; (iii) violation of law; or (iv) breach of the Acceptable Use Terms. IBM will provide notice prior to a suspension as commercially reasonable. If the cause of a suspension can reasonably be remedied, IBM will provide notice of the actions Licensee must take to reinstate the Program and IBM Paver. If Licensee fails to take such actions within a reasonable time, IBM may terminate the Program and IBM Paver. 
+
+
+AI Technology Terms1. Foundation and Embedding Models
+The IBM Program, including IBM Paver, may include generative AI foundation models.   IBM-developed AI models made available with the Program are considered part of the Program and cannot be used separately from the Program. Some models included in this Program are Non-IBM Products.  The available IBM-developed and third-party developed foundation models are considered part of the IBM Program. Licensee is prohibited from extracting the Model Weights. “Model Weights” means the numerical values associated with the parameters of the training, optimization and
+performance of a model.  Some models included with this Program are a Non-IBM Program and are separately licensed to Licensee under the terms of the applicable third party license agreements(s) and not this agreement.  By using a model that is a Non-IBM Program, Licensee accepts the applicable license terms, including any associated obligations and use restrictions specified in the third party license agreement.For the avoidance of doubt, Licensee is prohibited from extracting the model weights of any model. All Licensee inputs to any model, including by inferencing or prompting the model, and any content provided by Licensee for further training of a model, including fine-tuning or prompt-tuning, are Licensee Content. Except as set forth in Section 3 Output Indemnity for IBM Power Autonomous Operations below, Licensee is solely responsible for Outputs generated by any model. IBM does not claim to have ownership rights to the Output. Unless separately authorized by Licensee through a voluntary feedback submission, IBM will not use the Licensee Content or model Outputs to train any foundation models or embedding models.
+
+
+2. Agentic AI and AI Use Restrictions
+This Program contains agentic AI features. Licensee is solely responsible for: (i) authorizing any
+agentic AI feature to access or connect to any data, applications, and systems; (ii) the actions and tasks
+performed by any agentic AI feature; (iii) determining whether the use of an agentic AI feature is
+appropriate for its use case; and (iv) determining the appropriate level of human supervision over the
+agentic AI feature. The actions or tasks that an agentic AI feature performs are not Output.
+This Program is not intended for use in a high-risk context as defined under applicable regulations,
+including the EU AI Act.  The Program may not be used to undertake any activity that threatens or violates the rights of others.
+
+3. Output Indemnity for IBM Power Autonomous Operations
+For the IBM Power Autonomous Operations Program only,
+IBM’s obligation to protect Licensee against third party claims as set forth in the applicable base agreement includes third party claims that the result generated by the Covered Model in response to a Licensee’s prompt or other input (collectively, “Output”) infringes that third party’s patent or copyright provided that (in addition to the exclusions and Licensee obligations provided in the relevant base agreement):
+a. Licensee has a paid subscription to the Program at the time Licensee generates the Output.
+b. Licensee enables all available filters and logging features recommended by IBM in the product
+documentation or delivered with the Program, and Licensee supplies information collected by
+such filters and features as requested by IBM in connection with a third party claim;
+c. if applicable, Licensee was using a supported version of the Covered Model;
+d. the Output at issue was generated in connection with an Indemnified Use Case;
+e. Licensee takes mitigating actions reasonably requested by IBM, which may include ceasing use of the
+allegedly infringing Output; and
+f. Licensee had no reasonable basis to know that the Content or Output was infringing or likely to cause
+an infringement.
+“Covered Model” means an IBM developed generative model made available with the Program (“IBM Covered Model”) and a third-party generative model provided with the Program or as a separate add-on to the Program and identified in the product documentation or in its separate transaction document as being an indemnified third party model (“Third Party Covered Model”).
+
+Indemnified Use Cases” means use within Licensee’s enterprise (a) of an IBM Covered Model in a manner consistent with such model’s intended use and (b) of a Third Party Covered Model to analyze, summarize or classify Content or extract information or insights from Content provided that Licensee has accepted and complied with the applicable third party license.
+
+
+4. Liability for Infringement Claims Against Third Party Covered Models 
+IBM’s entire liability associated with its obligation to defend Licensee against claims that a Third Party Covered Model or its Output infringes a third party patent or copyright and pay amounts related to such claim as set forth in the applicable base agreement is limited to the amounts paid by Licensee that are attributable to the applicable Third Party Covered Model in the 12 months preceding the claim. All other terms of the Liability and Intellectual Property Protection terms in the base agreement remain in effect.
+
+
+
+
+
+L/N: L-KKDB-BTY56F
+D/N: L-KKDB-BTY56F
+P/N: L-KKDB-BTY56F
+

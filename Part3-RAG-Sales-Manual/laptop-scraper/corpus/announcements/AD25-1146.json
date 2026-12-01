@@ -1,0 +1,82 @@
+{
+ "page_title": "IBM Power Virtual Server Hybrid Cloud Package",
+ "published": "8 July 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "July 25, 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "At a Glance",
+   "text": "IBM Power Virtual Server Hybrid Cloud Package is designed to:\n\n- Add hybrid cloud capability to IBM Power11 servers in an easy to consume package.\n- Enable clients to strengthen business resiliency of on-premises environments by adding hybrid cloud capacity in IBM Power Virtual Server.\n- Enable clients to perform application development and test without impacting production workloads and accelerate application modernization projects by adding IBM Power Virtual Server to their on-premises environments.\n- Reduce the friction of extending IBM Power workloads into the IBM Cloud with the robust, secure, virtualized platform, IBM Power Virtual Server.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM Power Virtual Server is a cloud-based service designed to provide a hybrid cloud experience powered by IBM Power Systems technology. It enables businesses to engage in business-driven intentional workload placement for deploying and manage high-performance workloads in the cloud without the need for additional on-premises hardware investments.\n\nIBM Power Virtual Server Hybrid Cloud Package is an integrated offering that adds IBM Power Virtual Server capacity to select IBM Power11 servers delivering a hybrid cloud package that can be utilized for use cases such as adding back-up or disaster recovery in cloud and/or adding application development/test and modernization capability in cloud. Other use cases are also possible.\n\nIBM Power Virtual Server Hybrid Cloud Package services include:\n\n- Selected Power11 server hardware.\n- A subscription for IBM Power Virtual Server cloud capacity including IBM Cloud VPC services to get started with hybrid cloud.\n- IBM Cloud Advanced Support for the included cloud capacity.\n- Technology Expert Labs (TEL) services for a TEL-led client engagement inclusive of a co-create workshop for use case selection and service provisioning.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "Clients can select the IBM Power Virtual Server Hybrid Cloud Package hardware configuration option which best matches their needs. The IBM Power Virtual Server Hybrid Cloud Package is available in three sizes:\n\n- Small option with IBM Power11 scale-out servers\n- Medium option with IBM Power11 midrange servers\n- Large option with IBM Power11 high-end servers\n\nThe three options are easily selected via e-configurator tool when configuring an IBM Power11 server.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "The following are newly announced models on the specify 6931 machine type:\n\n| Description | Machine type | Model |\n|---|---|---|\n| IBM Power Virtual Server Capacity | 6931 | PVS |\n| IBM Cloud Advanced support | 6931 | CAS |\n\nThe following are newly announced feature on the specify 6931 machine type models:\n\n| Description | Machine type | Model | Feature |\n|---|---|---|---|\n| IBM Power Virtual Server Capacity - Large | 6931 | PVS | PVSL |\n| IBM Power Virtual Server Capacity - Medium | 6931 | PVS | PVSM |\n| IBM Power Virtual Server Capacity - Small | 6931 | PVS | PVSS |\n| IBM Cloud Advanced Support - Large | 6931 | CAS | CASL |\n| IBM Cloud Advanced Support - Medium | 6931 | CAS | CASM |\n| IBM Cloud Advanced Support - Small | 6931 | CAS | CASS |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Business Partner information",
+   "text": "If you are an IBM Business Partner acquiring IBM products or services directly from IBM, you may link directly to Business Partner information for this announcement on Seismic .",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Hardware requirements",
+   "text": "In Power E1180, E1150, S1124, or S1122 e-configurator Edition section, select IBM Power Virtual Server Hybrid Cloud Package Solution Indicator (feature #PVS1).\n\nOnce #PVS1 is selected this will result in addition of the two MTMs specified below:\n\n- 6931-PVS IBM Power Virtual Server Capacity – Large, Medium, or Small\n- 6931-CAS IBM Cloud Advanced Support – Large, Medium, or Small\n\nNOTE: 6931-PVS has a subscription uplift to include 1 unit of Technology Expert Labs Build on IBM Cloud for PowerVS professional services.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Software requirements",
+   "text": "Visit hardware announcement letters for Power E1180, E1150, S1124, and S1122 for supported operating systems information.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "Orders can be entered into iERP beginning July 25, 2025.\n\nOrders can be entered into iERP now. Schedule dates will be assigned sequentially. Orders involving multiple units are subject to an extension of schedule. No delivery commitments are to be made to clients until confirmed schedules are in iERP.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "The following are newly announced features on the specific models of the IBM Power 6931 machine type:\n\n| Description | Machine type | Model | Feature number | Price | CSU | RP MES |\n|---|---|---|---|---|---|---|\n| IBM Power Virtual Server Capacity | 6931 | PVS |  | $xxx.xx | No | No |\n| IBM Power Virtual Server Capacity - Large | 6931 | PVS | PVSL | $xxx.xx | N/A | No |\n| IBM Power Virtual Server Capacity - Medium | 6931 | PVS | PVSM | $xxx.xx | N/A | No |\n| IBM Power Virtual Server Capacity - Small | 6931 | PVS | PVSS | $xxx.xx | N/A | No |\n| IBM Cloud Advanced support | 6931 | CAS |  | $xxx.xx | No | No |\n| IBM Cloud Advanced Support - Large | 6931 | CAS | CASL | $xxx.xx | N/A | No |\n| IBM Cloud Advanced Support - Medium | 6931 | CAS | CASM | $xxx.xx | N/A | No |\n| IBM Cloud Advanced Support - Small | 6931 | CAS | CASS | $xxx.xx | N/A | No |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "IBM standard agreements, transaction documents and other related documents supporting IBM offerings are available on the IBM Terms website.\n\nNote: Note:\n\nQualification terms may apply. Contact your IBM representative, or your IBM Business Partner for further information and\n\nqualification\n\nrequirements.\n\n**MES discount applicable**\n\nNo.\n\n**Field installable feature**\n\nYes.\n\n**Model conversions**\n\nNo.\n\n**Machine installation**\n\nN/A.\n\n**Warranty period**\n\nNot applicable.\n\n**Maintenance service offerings**\n\nThese systems are supported with lifecycle management services for the entire duration of the contract.\n\n**Client setup**\n\nNo.\n\n**Machine code**\n\nSame license terms and conditions as base machine.\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries, states, or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.\n\n**Regional availability**\n\nWorldwide.",
+   "children": []
+  }
+ ],
+ "html_sha256": "be2993fbda153eab511e036173dea8b73ac4ce1670a14db755c68bd4455433b6",
+ "id": "AD25-1146",
+ "url": "https://www.ibm.com/docs/en/announcements/power-virtual-server-hybrid-cloud-package",
+ "scraped_at": "2026-11-30T14:42:13.971009",
+ "index": {
+  "title": "IBM Power Virtual Server Hybrid Cloud Package",
+  "year": "2025",
+  "quarter": "2025-3Q",
+  "month": "July"
+ }
+}

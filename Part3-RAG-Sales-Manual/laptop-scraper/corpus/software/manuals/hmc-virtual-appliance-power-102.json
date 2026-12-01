@@ -1,0 +1,82 @@
+{
+ "page_title": "5765-VHP IBM HMC Virtual Appliance Power 10.3",
+ "published": "10 October 2023",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5765-VHP | 10.03.01 | 2023-10-10 | 2023-11-17 | 2025-10-08 | 2026-09-30 |\n| 5765-VHP | 10.02.01 | 2022-10-11 | 2022-12-02 | 2024-01-12 | 2025-04-30 |\n| 5765-VHP | 10.01.01 | 2022-07-12 | 2022-07-22 | 2022-12-02 | 2024-04-30 |\n| 5765-VHP | 10.01.00 | 2021-09-08 | 2021-09-17 | 2022-12-02 | 2024-04-30 |\n| 5765-VHX | 10.03.01 | 2023-10-10 | 2023-11-17 | 2025-10-08 | 2026-09-30 |\n| 5765-VHX | 10.02.01 | 2022-10-11 | 2022-12-02 | 2024-01-12 | 2025-04-30 |\n| 5765-VHX | 10.01.01 | 2022-07-12 | 2022-07-22 | 2022-12-02 | 2024-04-30 |\n| 5765-VHX | 10.01.00 | 2021-09-08 | 2021-09-17 | 2022-12-02 | 2024-04-30 |\n| 5765-Z12 | 10.03.01 | 2023-10-10 | 2023-11-17 | - | - |\n| 5765-Z12 | 10.02.01 | 2023-04-11 | 2023-05-19 | 2024-01-12 | 2025-04-30 |\n| 5765-Z11 | 10.03.01 | 2023-10-10 | 2023-11-10 | - | - |\n| 5765-Z11 | 10.02.01 | 2023-04-11 | 2023-05-19 | 2024-01-12 | 2025-04-30 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM HMC Virtual Appliance Power 10.3.1050 (5765-VHP)\n- IBM HMC Virtual Appliance x86 10.3.1050 (5765-VHX)\n- IBM HMC Virtual Appliance Power Subscription 10.3.1050 (5765-Z12)\n- IBM HMC Virtual Appliance x86 Subscription 10.3.1050 (5765-Z11)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "IBM Power Systems Hardware Management Console (HMC) Virtual Appliance 10.1 provides support for the new IBM Power10 platform.\n\nKey new functionality includes:\n\n- Power10 enterprise server and I/O device support\n- Supports the inclusion of Power10 servers in IBM Power Enterprise Pools 2.0\n- VIOS management enhancements\n  - VIOS maintenance tool provides backup and restore, verifies redundancy of dual VIOS and VIOS setup\n  - Command line and scheduled operations support for VIOS backup and restore\n  - Option to failover all virtual network interface cards (VNICs) from one VIOS to another\n- Supports only 128 MB or 256 MB Logical Memory Block (LMB) sizes in Power10 servers\n- Automatically chooses fastest network for LPM (Live Partition Mobility) memory transfer\n- HMC user experience enhancements\n  - Usability and performance improvements\n  - Enhancements to help content global search\n  - Quick view of serviceable events\n  - Additional progress information for UI wizards\n- Enables LPM or remote restart when the virtual optical device is assigned to a VM\n- Ability to configure:\n  - Login retries\n  - Suspended time (Users can decide how much time the user id should be suspended if the limit on failed login retried is hit.)\n  - Support for inactivity expiration in password policy\n- Ability to specify HMC location and data replication for groups\n\nThe HMC virtual appliance is available in e-config to manage all IBM Power8, Power9, and Power10 hardware that includes IBM PowerVM.\n\nWith this release of the HMC, management of older IBM Power7 technology-based platforms is no longer supported.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "Not applicable",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "**IBM Power Hardware Management Console appliance (vHMC) and the virtual HMC (vHMC) 10.3.1050**\n\nThe Power HMC appliance and virtual HMC (vHMC) 10.3.1050 are enhanced with:\n\n- Support for FW1050\n- Support for VIOS upgrade from HMC\n- Support for additional memory regions sizes (Logical Memory Blocks)\n- User experience and usability enhancements across different functions in the HMC\n- Remote Restart Support for Virtual Persistent Memory\n- IPv6 support on Service interfaces for Power10 scale-out and mid-range systems\n- New encryption level support for vTPM 2.0\n- Custom key management support for Linux Secure and Trusted Boot\n- Ability to apply multiple HMC Service Packs or PTFs in one update flow\n\n**IBM Power virtual Hardware Management Console appliance (vHMC) 10.2.1040**\n\nThe Power vHMC appliance 10.2.1040 is enhanced with:\n\n- Support for firmware levels FW1030.20 and FW1040\n- Support for NED24 NVMe Expansion Drawer (#ESR0), which requires firmware level FW1040, or later\n- Enhanced security for HMC certificates with options for better effective strength\n- Usability enhancements with dashboard and upgraded HMC user interface\n\n**IBM Power virtual Hardware Management Console appliance (vHMC) 10.2.1030**\n\nThe Power vHMC appliance 10.2.1030 is enhanced with:\n\n- Support for all Power10 server models\n- Support for additional I/O adapters\n- User interface improvements\n- Ability to perform VIOS updates using vHMC\n- Ability to label FC ports for use in LPM and Remote Restart (RR) operations\n- SR-IOV LPM improvements that enable auto-handling of physical adapter redundancy and the ability to use labels for VIOS mapping for SR-IOV virtual Network Interface Card (vNIC)\n- Ability to list updates and update vHMC using IBM website option\n- Remote Code Load (RCL) enablement\n- Secure boot support for vHMC running on VMware ESXi and Kernel-based Virtual Machine (KVM) hypervisors\n- IBM PowerSC profiles for vHMC\n- Additional options for Lightweight Directory Access Protocol (LDAP) group-based authentication\n- Ability to view physical port Media Access Control (MAC) address for SR-IOV adapters\n\n**The IBM Power virtual Hardware Management Console appliance (vHMC) 10.1.1020 is enhanced with:**\n\n- Optimized system, virtualization, and service management for IBM Power10 scale-out, mid-range systems, and I/O adapters\n- Virtual I/O Server (VIOS) management improvements with command line for importing and managing VIOS images and scheduled operation support for VIOS backup and VIOS Shared Storage Pool (SSP) configuration backup\n- Ability to enable or disable single root I/O virtualization (SR-IOV) virtual network interface card (vNIC) auto-failover at system level\n- Ability to specify VIOS level labels for selection of virtual storage and Mover Service Partition (MSP) mapping for Live Partition Mobility (LPM) and remote restart operations\n- User experience improvements\n- Transport Layer Security (TLS) 1.3 support\n- HMC appliance management upgrades",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "Minimum requirements for running the HMC virtual appliance:\n\n- 4 CPUs\n- 16 GB of memory\n- 4 virtual processors\n- 2 network interfaces (maximum of 4 allowed)\n- 1 disk drive that contains 500 GB of available disk space\n\n**5765-VHP (Power based)**\n\nThe Power Systems HMC virtual appliance requires a Powerserver with a POWER8, or later, technology-based processor. For additional information, see the Installing the HMC Virtual Appliance web page.\n\n**5765-VHX (x86 based)**\n\nThe x86-based HMC virtual appliance requires an x86 64-bit hardware with hardware virtualization assists (Intel VT-x or AMD-V).",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "**5765-VHP (Power based)**\n\n- PowerVM\n\n**5765-VHX (x86 based)**\n\n- KVM 2.5.0 on Ubuntu 16.04 LTS or Red Hat Enterprise Linux 7\n- Xen on SUSE Linux Enterprise Server 12 or Ubuntu 16.04\n- VMware ESXi 6.0, or later",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "a296e7ef2752795335577d5540ac6e11f2864e4bde49ef8e2072b13c24976788",
+ "id": "hmc-virtual-appliance-power-102",
+ "url": "https://www.ibm.com/docs/en/announcements/hmc-virtual-appliance-power-102",
+ "scraped_at": "2026-11-30T17:55:15.229757",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5765-VHP",
+  "5765-VHX",
+  "5765-Z12",
+  "5765-Z11"
+ ],
+ "product_key": "S5765VHP",
+ "last_updated": "2023-10-10",
+ "index_title": "5765-VHP IBM HMC Virtual Appliance Power 10.2"
+}

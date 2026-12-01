@@ -1,0 +1,22 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following License Information terms and conditions in addition to the Program license terms previously agreed to by Client and IBM. If Client does not have previously agreed to license terms in effect for the Program, the International Program License Agreement (i125-3301-15) applies.
+
+Program Name (Program Number):
+IBM DB2 Query Manager and SQL Development Kit for i 7.6 (5770-ST1)
+
+In addition to the above, the following terms apply to Licensee's use of the Program.
+
+Licensee is authorized to use the Program to the same extent as provided in the PoE(s) for IBM i (5770-SS1). 
+Commercial Hosting Services  
+Notwithstanding anything to the contrary in this Agreement, IBM grants Licensee the limited right to use the Programs to provide Commercial Hosting Services for its clients ("End Users"). "Commercial Hosting Services", for purposes of this Agreement, are defined as processing, storage, networks, and other fundamental computing resources, provided to single or multiple End Users, up to Licensee's Authorized Use. 
+Licensee may allow its End Users to interact with the Programs and use their functions. Licensee may not allow the End User to read, display, copy, transfer, or transmit the actual code or documentation of any Program. Licensee is responsible for the End User's compliance with the terms of the Agreement. Licensee shall implement adequate controls on physical access, communications, and software access to prevent the End User from reading, displaying, copying or transmitting the actual code or documentation of the Programs. Licensee shall notify the End User that at no time is the license to the Program transferred to the End User. Licensee shall also notify End User that:
+a. "SUBJECT TO ANY STATUTORY WARRANTIES WHICH CAN NOT BE EXCLUDED, IBM MAKES NO WARRANTIES OR CONDITIONS, EITHER EXPRESS OR IMPLIED, WITH RESPECT TO THE USE OF THE PROGRAM, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES OR CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT"; and 
+b. IBM is not liable for any lost profits, lost savings, or any incidental or other economic consequential damages resulting from the End User's use of the Program, even if Licensee or IBM have been advised of the possibility of such damages.  
+Except as expressly stated herein, Licensee is not otherwise authorized to use the Program to provide commercial IT services to any third party. Licensee is not authorized to timeshare, rent, lease or sublicense the Program. Additional rights may be available to Licensee subject to the payment of additional fees or under different or supplementary terms. IBM reserves the right to determine whether to make such additional rights available to Licensee.
+
+
+L/N: L-WFMR-BK7LHT
+D/N: GC52-1410-02
+P/N: L-WFMR-BK7LHT
+

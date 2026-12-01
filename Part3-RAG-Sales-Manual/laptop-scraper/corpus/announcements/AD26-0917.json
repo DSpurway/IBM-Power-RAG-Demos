@@ -1,0 +1,102 @@
+{
+ "page_title": "IBM AIX and Availability Enhancements 4Q 2026 deliver updated capabilities for enterprise infrastructure",
+ "published": "27 October 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "4 December 2026",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "The IBM AIX operating system is an open standards-based UNIX operating system that has been the foundation of mission-critical workloads and databases for tens of thousands of customers for over 40 years. AIX provides an enterprise-class IT infrastructure that delivers the reliability, availability, performance, and security that is required for organizations to be successful in a global economy.\n\nNow, IBM offers the following updates and enhancements to the AIX operating system, products that include AIX and related programs:\n\n- IBM AIX Standard Edition 7.3 TL5\n- IBM AIX 7 Enterprise Edition 1.16\n- IBM PowerHA SystemMirror Standard and Enterprise Edition 7.2.11\n- IBM PowerSC 2.4\n\n**Program information**\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "AIX 7.3 TL5",
+     "text": "AIX 7.3 TL5 introduces new capabilities that enhance availability and workload performance, strengthen security, and improve administrative efficiency through open technologies.\n\n**Respond faster to business demands**\n\n- Added support for storage connectivity to NVMe over TCP through a physical network assigned to AIX LPAR.\n- AIX UDP networking has been enhanced to support improved performance and scalability on multi-core LPARs, including packet processing across multiple network interfaces.\n- AIX Virtual Ethernet includes multi-buffer posting enhancements on systems running Power System firmware 1120 or later.\n- The maximum supported memory configuration for AIX is increased to 64 TB.\n- JFS2 Concurrent I/O has been enhanced for synchronous and asynchronous I/O operations involving ABNR extents and file holes.\n- Dynamic Resource Manager (DRMGR) has been enhanced to improve the performance of CPU add and remove operations.\n\n**Maximize availability and reliability**\n\n- Live Kernel Update (LKU) enhancements have been introduced in the following areas:\n  - LKU checkpointing: Updates to checkpointing for systems with large shared memory, heap, stack, and mmap configurations.\n  - File descriptor checkpointing: Updates to support checkpointing of non-shared file descriptors.\n  - LPAR resource configuration: Support for resizing LPAR maximum CPU and memory resources during LKU using PowerVC compute templates.\n  - Processor Compatibility Mode: Support for changing processor compatibility mode during LKU through HMC and PowerVC.\n  - Reduced LKU restrictions:\n    - LPARs with PCI-DSS or CIS PowerSC security profiles applied can now be used with LKU.\n    - The previous restriction associated with configurations supporting more than 64K file descriptors has been removed.\n  - LKU boot processing: LKU now uses a single surrogate boot.\n- AHAFS has been enhanced to support filesystem level monitoring of file operation events.\n- AIX networking and tcpdump have been enhanced to support capture of RoCE packets.\n- Geographic Logical Volume Manager (GLVM) introduces a tunable for application I/O resumption following varyonvg.\n- AIX raso introduces the dump_on_reboot tunable. When set to 1, the tunable causes a system dump to be initiated during a graceful system reboot.\n\n**Protect data from core to cloud**\n\n- AIX IPsec filter is optimized for better performance in high network throughput scenarios.\n- OpenSSL 3.5 is included with this release of AIX. OpenSSL 3.5 includes support for post-quantum cryptographic algorithms.\n- OpenSSH 10.5 is included with this release of AIX. The release includes support for post-quantum cryptographic algorithms.\n- sudo is included with the AIX operating system to provide privilege management capabilities.\n- AIX Trusted Execution supports a permissive mode in which policy violations are logged without enforcement of the corresponding policy.\n- AIX cryptographic discovery introduces a framework for identifying and assessing cryptographic usage within the environment.\n- Network Installation Manager (NIM) supports a CA-signed certificate mode for secure communication between the NIM master and NIM clients using certificates issued by a trusted Certificate Authority (CA).\n\n**Streamline insights and automation for enhanced administration efficiency**\n\nThe AIX Collection for Ansible introduces several significant enhancements in 2026, expanding automation, event-driven management, and system administration capabilities for AIX environments.\n\nThe following Event-Driven Ansible (EDA) plugins have been added to enable automated responses to system and infrastructure events:\n\n- flrt_monitor\n- aix_filesystem_watch\n- aix_file_watch\n- errpt_monitor\n- audit_monitor\n- disk_watch\n\nThe AIX Ansible collection now includes several new modules to simplify network and system administration tasks:\n\n- errclear\n- traceroute\n- genfilt\n- tcpdump\n- nslookup\n- ssh_config\n\nNew roles have been introduced to streamline common administration and security tasks:\n\nipsec\n\nA role for configuring and managing IPsec tunnels.\n\nPopulate lvupdate.data\n\nAutomates the creation and maintenance of the lvupdate.data file.\n\nIPsec XML Management\n\nAutomates the management of XML configuration files used by IPsec.\n\nNew demonstration playbooks have been added to showcase the capabilities and usage of the newly introduced roles, modules, and EDA plugins, helping users accelerate adoption and deployment.\n\nThe AIX Collection for Ansible is available through Ansible Galaxy for IBM AIX users. Community feedback and contributions are encouraged. For customers using the Red Hat Ansible Automation Platform, the same content is also available through Ansible Automation Hub as fully supported content.\n\nFor additional information about Ansible solutions on IBM Power Systems, visit the Power Business Continuity and Automation site.\n\n**Additional enhancements**\n\nThe following Open Source based programs included with AIX have been updated to newer versions as follows:\n\n- OpenSSL 3.5.8\n- OpenSSH 10.5\n- ksh93 u+m/1.0.10\n- Python 3.14.7\n- Perl 5.42.0\n- BIND 9.18.49\n- rsyslog 8.2412.0\n\nThe ping command has been enhanced to optionally send and receive UDP or TCP probes, providing an alternative when ICMP traffic is blocked by network policies. This enables latency measurement between LPARs using UDP or TCP protocols. The utility can also operate as an echo server, returning received packets unchanged to ensure compatibility with standard echo clients. In addition, all existing ICMP ping options are supported for UDP and TCP probe operations where applicable. These enhancements are supported only for IPv4 networks.\n\nThe Simple Authentication and Security Layer (SASL) library has been enhanced to provide support for OpenSSL 3.0. This update ensures compatibility with OpenSSL 3.0-based environments, enabling applications that rely on SASL for authentication and security services to take advantage of the latest cryptographic framework and security enhancements.\n\nksh93 has been upgraded from ksh93u+ to ksh93 u+m/1.0.10, incorporating community bug fixes, security updates and POSIX compliance enhancements.\n\nThe LLDB (LLVM community’s Low Level Debugger) has been enhanced with support for disassembly-related debugging, watchpoints, 32-bit live debugging, multithreaded application debugging, improved STL compatibility, and numerous stability and quality improvements. LLDB for AIX is available as a web download package from AIX web download site.\n\nRecent AIX Toolbox for Open Source Software updates\n\nSeveral important new packages have been added to the AIX Toolbox, including postgresql18-vector, lmdb, opentelemetry-cpp, otelcol, uv, ripgrep, cfengine, python3-pydantic-core, and z3.\n\nIn addition, many existing packages have been updated to their latest community-supported versions, and security fixes have been delivered for numerous packages to help maintain a secure and up-to-date software environment.\n\nThe introduction of new packages, updates to existing packages, and notifications of security updates are announced in the AIX Open Source discussion forum. There, users can also interact with the IBM open source team and other users and post questions about packages.\n\nSignificant changes to AIX Toolbox are mentioned on the What’s new page.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "IBM AIX 7 Enterprise Edition 1.16",
+     "text": "IBM has updated the AIX 7 Enterprise Edition and its corresponding subscription offering to version 1.16 The bundled software components offered with AIX 7 Enterprise Edition 1.16 (5765-CD3 and 5765-2E1) now include:\n\n- IBM AIX 7.3 TL5 or IBM AIX 7.2 TL5\n- IBM PowerVC for Private Cloud V3\n- IBM PowerSC 2.4\n- IBM VM Recovery Manager DR 1.10\n- IBM Tivoli Monitoring 6.3\n\nThe bundle components are updated as follows:\n\n- AIX 7.3 TL4 has been updated to TL5\n- IBM PowerVC for Private Cloud has been updated from 2.3.3 to new version IBM PowerVC for Private Cloud V3\n\nAdditional information:\n\n- Clients with active Software Maintenance (SWMA) or subscriptions for earlier versions of AIX Standard Edition or AIX Enterprise Edition are entitled to upgrade at no charge. To update, download, or install, see the IBM Entitled Systems Support website.\n- Clients can choose either AIX 7.3 TL5 or AIX 7.2 TL5.\n- Clients selecting AIX 7.2 TL5 can later upgrade to AIX 7.3 TL5 at any time, provided SWMA or subscription is current.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "PowerSC 2.4",
+     "text": "**CVE/CVSS visibility for AIX fixes (Compliance Automation)**\n\n- PowerSC Compliance Automation displays Common Vulnerabilities and Exposures (CVE) identifiers and Common Vulnerability Scoring System (CVSS) scores associated with proposed AIX fixes in the PowerSC graphical user interface (GUI).\n- The information provides administrators with vulnerability identifiers and severity information associated with applicable AIX fixes for use in remediation assessment and prioritization activities.\n\n**Virtual Trusted Platform Module (vTPM) 2.0 support**\n\nPowerSC 2.4 introduces initial support for vTPM 2.0. The PowerSC GUI displays vTPM-related information for manually configured partitions.\n\n**Center for Internet Security (CIS) Ubuntu profile**\n\nPowerSC Compliance Automation adds a compliance profile based on the CIS Benchmark for Ubuntu for supported Power and x86 endpoints. The profile enables administrators to assess Ubuntu system configurations against the applicable CIS Benchmark recommendations and, where supported, apply remediation through the PowerSC Compliance Automation workflow.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "PowerHA SystemMirror for AIX",
+     "text": "IBM PowerHA SystemMirror 7.2.11 introduces the following enhancements:",
+     "children": [
+      {
+       "level": 4,
+       "title": "Policy Based High Availability (PBHA) and Policy Based Replication (PBR)",
+       "text": "Unified application-aware HA and DR orchestration across clustering and replication with automated failover and recovery for improved continuity, lower RTO, reduced operational complexity for business critical workloads.",
+       "children": []
+      },
+      {
+       "level": 4,
+       "title": "Policy Based Replication (PBR) with Partition Support (PowerHA and VMRM)",
+       "text": "**Enhanced partition-aware replication for PBR**\n\nPowerHA 7.2.11 release extends PBR capabilities with support for partition-aware storage replication, enabling organizations to protect and recover data at a more granular level within replicated storage environments, with following benefits :\n\n- Partition level protection and recovery using storage replication technologies.\n- Enables partition-aware protection compared to system replication models by leveraging underlying synchronous and asynchronous storage replication across supported IBM storage platforms.\n- Accelerates recovery of business critical applications while reducing downtime and avoiding failover of unaffected workloads.\n- Reduced operational complexity through integration with existing PBR workflows.\n- Enhanced disaster recovery efficiency while maintaining consistent storage based data protection.",
+       "children": []
+      },
+      {
+       "level": 4,
+       "title": "PowerVS Overlay Network Support (PowerHA)",
+       "text": "Simplified cloud networking maintains connectivity during resource group failover operations and supports workload mobility across cloud environments.\n\n- Maintains application accessibility during failover without requiring manual network configuration changes, preserving connectivity for users, client applications, and dependent business services.\n- Automatically preserves network communication paths as workloads move between sites or cloud environments, reducing service disruption and downtime.\n- Supports workload mobility across cloud environments so that critical applications remain available and accessible during planned migrations and unplanned failover events.\n\nSync and Async GLVM Assistant (PowerHA)\n\nGuided deployment and validation for faster replication setup and DR readiness for faster setup with automation validation to accelerate adoption and improve DR readiness.\n\nNFS Tie breaker priority support (PowerHA)\n\nConsistent priority based arbitration for improved cluster stability and resiliency through improved cluster stability, recovery predictability, deployment flexibility across diverse environments, and prevent shared storage access conflict.\n\nResource group support (VMRM)\n\nEnables PowerHA protection and management for additional resource group configurations, improving workload availability and operational flexibility.\n\nPre-emption of low priority VMs (VMRM)\n\nAutomatically prioritizes critical workloads by reclaiming resources from lower priority virtual machines during capacity constraints.",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "| Program number | Program name | V.R.M |\n|---|---|---|\n| 5765-G98 | IBM AIX Standard Edition V7 | 7.2, 7.3 TL5 |\n| 5765-AMT | IBM AIX 7 Monthly term offering | 7.2, 7.3 TL5 |\n| 5765-2B1 | IBM AIX 7 Standard Edition Subscription | 7.2, 7.3 TL5 |\n| 5765-CD3 | IBM AIX 7 Enterprise Edition | 1.16 |\n| 5765-2E1 | IBM AIX 7 Enterprise Edition Subscription | 1.16 |\n| 5765-SC2 | IBM PowerSC | 2.4 |\n| 5765-S2S | IBM PowerSC Subscription | 2.4 |\n| 5765-H39 | IBM PowerHA SystemMirror Standard Edition | 7.2.11 |\n| 5765-H7S | IBM PowerHA SystemMirror Standard Edition Monthly Term | 7.2.11 |\n| 5765-H43 | IBM PowerHA SystemMirror Standard Edition Subscription | 7.2.11 |\n| 5765-H37 | IBM PowerHA SystemMirror Enterprise Edition | 7.2.11 |\n| 5765-H7E | IBM PowerHA SystemMirror Enterprise Edition Monthly Term | 7.2.11 |\n| 5765-H44 | IBM PowerHA SystemMirror Enterprise Edition Subscription | 7.2.11 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "| Program identifier | License Information document title | License Information document number |\n|---|---|---|\n| 5765-CD3 | AIX 7.2 Enterprise Edition 1.16 | L-KHXN-H5QKCT |\n| 5765-2E1 | AIX 7.2 Enterprise Edition 1.16 Subscription | L-KHXN-H5QKCT |\n| 5765-CD3 | AIX 7.3 Enterprise Edition 1.16 | L-GKRQ-W8MY8G |\n| 5765-2E1 | AIX 7.3 Enterprise Edition 1.16 Subscription | L-GKRQ-W8MY8G |\n| 5765-SC2 | IBM PowerSC 2.4 | L-VLDX-5WUH9F |\n| 5765-S2S | IBM PowerSC 2.4 Subscription | L-VLDX-5WUH9F |\n| 5765-H39 | IBM PowerHA SystemMirror Standard Edition 7.2.11 | L-WHLV-WW8D9J |\n| 5765-H7S | IBM PowerHA SystemMirror Standard Edition Monthly Term 7.2.11 | L-WHLV-WW8D9J |\n| 5765-H43 | IBM PowerHA SystemMirror Standard Edition Subscription 7.2.11 | L-WHLV-WW8D9J |\n| 5765-H37 | IBM PowerHA SystemMirror Enterprise Edition 7.2.11 | L-RYZP-URU4KN |\n| 5765-H7E | IBM PowerHA SystemMirror Enterprise Edition Monthly Term 7.2.11 | L-RYZP-URU4KN |\n| 5765-H44 | IBM PowerHA SystemMirror Enterprise Edition Subscription 7.2.11 | L-RYZP-URU4KN |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "Worldwide",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "1ce365fb076ec42ddc063ab47624bdf3f22ad14707a5a79709c96c55825c9bea",
+ "id": "AD26-0917",
+ "url": "https://www.ibm.com/docs/en/announcements/aix-availability-enhancements-4q-2026-aix-73-tl5-aix-72-73-ent-ed-116-powerha-7211-powersc-24",
+ "scraped_at": "2026-11-30T14:15:02.013879",
+ "index": {
+  "title": "IBM AIX and Availability Enhancements 4Q 2026 deliver updated capabilities for enterprise infrastructure",
+  "year": "2026",
+  "quarter": "2026-4Q",
+  "month": "October"
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "page_title": "5765-VRM IBM VM Recovery Manager HA for Power Systems with Subscription 1.7",
+ "published": "12 December 2023",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5765-VRM | 01.07.00 | 2022-10-11 | 2022-12-02 | - | - |\n| 5765-VRM | 01.06.00 | 2021-10-19 | 2021-12-10 | 2024-03-15 | 2026-04-30 |\n| 5765-VRM | 01.05.00 | 2020-10-06 | 2020-11-13 | 2024-03-15 | 2025-04-30 |\n| 5765-VRM | 01.04.00 | 2019-10-08 | 2019-12-13 | 2020-11-13 | 2022-04-30 |\n| 5765-VRM | 01.03.00 | 2018-10-09 | 2018-11-09 | 2020-11-13 | 2022-04-30 |\n| 5765-RH2 | 01.07.00 | 2022-10-11 | 2022-12-02 | - | - |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM VM Recovery Manager HA for Power Systems 1.7.0 (5765-VRM)\n- IBM VM Recovery Manager HA Subscription 1.7.0 (5765-RH2)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "IBM VM Recovery Manager provides a simple to deploy and manage high availability (HA) solution for IBM Power Systems. It provides a data center HA solution ideal for cloud deployments.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "VM Recovery Manager HA for Power Systems key features:\n\n- Business continuity through automated restart of virtual machines (VM) for unplanned outage events.\n- Support for manual failovers through advisory mode\n- Planned outage management is provided by Live Partition Mobility\n- Provides extensive monitoring that detects failures of hosts, VMs, and applications\n- Flexible policies such as collocation and anticollocation policies to manage VMs and their relationships\n- Use of spare capacity by relocating VMs using a best fit mechanism, thus avoiding one-to-one hardware redundancy\n- Custom application monitoring framework for applications inside IBM AIX or Linux VMs\n- A graphical interface that enables you to deploy, monitor, and manage your HA environment from a single pane of glass\n\nVM Recovery Manager HA for Power Systems provides for easy-to-use planned and unplanned HA management and protects against failures of servers or hosts, individual LPARs (VMs), or even applications inside the LPARs.\n\nIn the event of a software, hardware, or network interruption, VM Recovery Manager HA for Power Systems can fail over VMs automatically or in the advisory mode alert administrators about the failure and provide a failover plan that they can use to do the failover manually.\n\nThe solution provides for a lightweight application monitoring framework that can be used by a VM administrator to monitor and manage application-level start sequences and HA within the VM.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "VM Recovery Manager enables you to deploy a virtual machine (VM) restart-based high availability (HA) solution across a group of servers to help achieve better business continuity without the requirement for one-to-one backup hardware.\n\nVM Recovery Manager 1.7 delivers the following enhancements:\n\n- Support for multi-tenant hosting.\n- Support for maintaining Independent Software Vendor (ISV) compliance with logical partition (LPAR) shared processor pools management between the source and target to preserve processor pool configuration upon restart at disaster recovery (DR) host.\n- Enhanced security with multifactor authentication (MFA) for the VM Recovery Manager graphical user interface (GUI).\n- VM Recovery Manager redundant orchestrator capability -- controller system (KSYS):\n  - The redundant orchestrator enables multiple instances of KSYS to be incorporated into an HA and DR cluster configuration. If the primary KSYS goes offline, a secondary KSYS node becomes master automatically.\n- VM Recovery Manager DR workgroup mapping support:\n  - Virtual local area network (VLAN) or virtual switch mapping between the source and target at the workgroup level is enabled. VMs in a workgroup no longer require custom scripts to map connections between sites, making deployment and management easier.\n- Reduced VM Recovery Manager DR infrastructure:\n  - DR host and target configurations can now have reduced paths to the target, allowing for fewer Fibre Channel (FC) adapters on the target side.\n- VM Recovery Manager DR provides more detailed messages:\n  - More detailed messaging and enhanced documentation helps enable client installation with minimal outside assistance.\n\n**IBM VM Recovery Manager 1.6:**\n\nVM Recovery Manager 1.6 updates include:\n\n- Disabling Live Partition Mobility (LPM) to address potential independent software vendor (ISV) licensing issues\n- Deployment and useability enhancements:\n  - Prepopulated network configuration details\n  - Configuration error validation\n    - LUN masking validation for N-Port ID Virtualization (NPIV) disks from IBM SAN Volume Controller (SVC), Dell EMC, and Hitachi\n    - Additional vSwitch and VLAN environment validations\n- Scalability improvements:\n  - IBM Virtual Machine Recovery Manager (VMRM) DR support expanded up to 1,000 VMs\n- EMC Unity sync replication support\n- Asymmetric storage area network (SAN) paths and ports between source and target site when all paths are redundant\n- HA restart with port-level validation\n\n**IBM VM Recovery Manager 1.5 enhancements**\n\n- Support for HA management on both DR sites\n  - Enables both source and target sites to support VM Recovery Manager HA deployment through VM Recovery Manager DR\n- Expanded role-based management\n  - Enables the administrator to establish the administrative authorities for administrator users through the GUI\n- Single root I/O virtualization (SR-IOV) override support for DR failovers\n  - Ensures the relationship between the SR-IOV source and target physical disks are mapped correctly, regardless of the SR-IOV representation\n- Health monitoring improvements for HA management\n  - Checks for near disk full conditions for VIOS-critical file systems and provides more extended monitoring of the Fibre channel\n\nThe IBM VM Recovery Manager family provides simple to deploy and manage high availability (HA) and disaster recovery (DR) solutions for IBM Power Systems. The family offers data center HA and DR solutions that are ideal for cloud deployments:\n\n- IBM VM Recovery Manager HA for Power Systems, 1.4 (5765-VRM), which provides VM restart-based HA management\n- IBM VM Recovery Manager DR for Power Systems, 1.4 (5765-DRG), which provides VM restart-based HA and DR capabilities\n\n**VM Recovery Manager HA for Power Systems, 1.4**\n\nVM Recovery Manager HA for Power Systems provides an easy to deploy and manage high availability solution for the data center. It enables a VM restart-based HA solution across a group of hosts (servers). The offering helps achieve better business continuity without the requirement for one-to-one backup hardware. By using host groups, servers can back each other up in case of unplanned outages. Additionally, host groups allow for the planned, nondisruptive relocation of VMs through Live Partition Mobility from one host to another within the group.\n\nWhen deployed for HA management within a data center, the VM Recovery Manager HA solution offers an easy-to-use graphical interface that can be used to deploy, monitor, and manage high availability for the entire data center. Also, a deployment wizard enables easy deployment of the solution.\n\n- Newly added Proactive HA management monitors VIOS-based CPU, memory, file system, and other health-related data and predicts potential failure of the host and alerts the administrator. The administrator can review the error and vacate the host through a one- click migrate option, thus avoiding a future outage.\n- Fencing improvements offer the ability to fence a VM when the HMC is down. During normal operation, the HMC manages the VM fencing to prevent a VM from being active on more than one node in the HA host group. If, however, the HMC is down, VIOS will block the secondary VMs in the host group from being active on any system other than the current host.\n- Graphical management updates enable and support cross-VM application orchestration from a GUI and enable proactive HA management to monitor VIOS health data related to the CPU, memory, and file system.\n- VM agent for SAP NetWeaver (NW), Postgres: With the SAP HANA replication through KSYS feature, VM agent can identify the SAP HANA replication role and decide with help from KSYS whether to start SAP HANA nodes in primary or secondary role.\n- An advanced monitoring and recovery feature handles health monitoring of HA in various contexts, mostly in local db mode, including access to VIOS Cluster Aware AIX, details or events in local mode, and access to application state changes in local mode.\n\n**VM Recovery ManagerDR for Power Systems, 1.4**\n\nVM Recovery Manager DR offers an easy-to-use automated disaster recovery solution that enables IBM PowerVM users to achieve very low recovery times for both planned and unplanned outages.\n\n- Support for HA and DR deployments provide the capability for one KSYS to manage both HA and DR operations and as well from the UI.\n- VM group DR management:\n  - The feature supports workgroups or VM groups for all DR operations, where users can select a list of VMs that need to be part of a workgroup.\n  - Selected VMs can span across different hosts to form a host group.\n  - Workgroups now work both in the 1:1 paired host model and on the M to N model. This includes the ability to:\n    - Create a workgroup with a list of VMs to perform DR operations\n    - Modify a VM list in a workgroup\n    - Delete a workgroup\n    - Perform a discovery operation at the workgroup level to manage disk pairs and disk groups\n    - Perform the verify operation at the workgroup level to validate a disk group or disk pair and VM feasibility to bring them up on the target site\n    - Perform planned and unplanned moves at a workgroup level to handle maintenance activities and disaster situations\n    - Perform recover, cleanup, and resync operations at the workgroup level to handle various failure scenarios\n- M to N server pairing across sites: Administrators can deploy and manage a DR environment where M number of servers on the home site are configured to failover to N servers at the backup site. For example, administrators can deploy six servers on the main site and two servers on the backup site. KSYS/GDR enables failover of these six servers to the two servers on the backup site through policy or designated target.\n- Graphical management updates for DR includes support of the Deployment Wizard from the GUI that can be used to add site, storage, HMC, and host group into the DR cluster.\n- Graphical management updates for HADR, where VMR DR is managing both HA and DR:\n  - Support of the Deployment Wizard from the GUI that can be used to add site, storage, HMC, and host group into the HADR cluster\n  - Support for dashboard, which allows monitoring and operations on HADR topology deployments\n  - Enables support from the GUI to configure M number of servers on the home site to failover to N servers on the backup site\n- Supports HADR policies, including Flex Capacity, user scripts, and network mapping for the GUI at the KSYS, site, host group, host, and VM level.\n- Supports the creation of workgroups or VM groups for all DR operations from the GUI, where users can select lists of VMs that need to be part of the workgroup. The selected VMs should be part of the same host group.\n\n**VM Recovery Manager HA for Power Systems, 1.3**\n\nVM Recovery Manager HA for Power Systems provides an easy to deploy and manage high availability solution for the data center. It enables a VM restart based HA solution across a group of hosts (servers). VM Recovery Manager HA for Power Systems helps achieve better business continuity without the requirement for one to one backup hardware. Host groups allow servers to back each other up in case of unplanned outage events. Additionally, host groups allow for planned, nondisruptive relocation of VMs via LPM from one host to another within the group.\n\nAn easy-to-use graphical interface can be used to deploy, monitor, and manage high availability for the entire data center. VM Recovery Manager HA for Power Systems environment provides a deployment wizard that can easily deploy the solution.\n\nVM Recovery Manager HA for Power Systems provides a number of flexible HA policies:\n\n- Automation that integrates with PowerVM components, such as HMC and VIOS, to enable easy to discover and deploy HA for the environment.\n- Easily manage HA for a large number of VMs. Enable or disable HA monitoring for host, host group, and VMs.\n- Automated restart/relocation/failover of VMs upon outages. Administrators can choose advisory mode to receive failure-related alerts and do the failovers manually.\n- Priority-based restart of VMs during recovery.\n- Priority-based capacity adjustment support during a recovery.\n- Control failure detection times for hosts and VMs. Application failure detection is done within the VM and hence those policies are controlled by the VM administrator.\n- Application HA monitoring support: Lightweight framework for AIX and Linux enables custom application monitoring capabilities. Control start and stop sequences of applications within a VM.\n- VM Recovery HA Solution is supported for VMs virtualized completely through PowerVM (NPIV, vSCSI, or SSP storage solutions).\n\nAdditionally, VM Recovery Manager HA for Power Systems exploits Live Partition Mobility for planned HA management that includes features such as:\n\n- Vacate a Host for maintenance: All the VMs in the host are redeployed using LPM to other hosts in the host group.\n- Restore a Host after repair: Bring back all the VMs that were part of this host originally. VM has the attribute \"Homehost\" and that will be used to search your VM list to see which VMs truly belong to host and they will be moved back to the repaired original host.\n\nIBM VM Recovery Manager provides a simple to deploy and manage high availability (HA) solution for IBM Power Systems. It provides a data center HA solution ideal for cloud deployments. IBM VM Recovery Manager, 1.3.0.2 releases key capabilities in the base product and extends the VM Recovery Manager for HA GUI capabilities to VM Recovery Manager for DR:\n\n- Support for A9000 (XIV) storage mirroring-based DR management\n- HA agent for Postgres database\n\nGraphical management enhancements for VM Recovery Manager DR:\n\n- HA management: topology view enhancements and operations history\n- Enable DR management operations (for example, Move, Failover rehearsal)\n- Improved topology reporting across sites (for example, Mirroring configuration)\n- Report HA-managed or DR-managed environment configuration (useful for license check purposes)\n\nIBM VM Recovery Manager DR for Power Systems, 1.3.0, is enhanced and includes VM Recovery Manager HA, 1.3.0. In this version of the program, you can deploy either in DR mode or HA mode. You will not be able to deploy in DR mode and HA mode, with both active.\n\nNote that the VM Recovery Manager HA program provides for a rich set of HA capabilities such as:\n\n- Business continuity through automated restart of virtual machines (VM) for unplanned outage events.\n- Support for manual failovers through advisory mode.\n- Planned outage management is provided by Live Partition Mobility.\n- Provides extensive monitoring that detects failures of hosts, VMs, and applications.\n- Flexible policies such as collocation and anticollocation policies to manage VMs and their relationships.\n- Use of spare capacity by relocating VMs using a best fit mechanism, thus avoiding one-to-one hardware redundancy.\n- Custom application monitoring framework for applications inside IBM AIX or Linux VMs.\n- A graphical interface that enables you to deploy, monitor, and manage your HA environment from a single pane of glass.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "A POWER7+, POWER8, or POWER9 technology-based server.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "- Guest OS in VMs (one of these): AIX 6.1, or later, IBM i 7.2, or later, Red Hat Linux (LE) 7.2, or later, SUSE Enterprise Linux (LE) 12.1, or later\n- VIOS: VIOS 3.1 SP1\n- HMC: V9 R9.1.0\n- Storage (one of these): For HA configurations (shared storage), if the storage is supported by the operating system in VIOS, it will work with HA.\n- KSYS LPAR: AIX 7.2 TL2 SP1, or later",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "Not applicable.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "None",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "37a11cf15085848796b41cd773c650eead5f4f32ea12a1ff4864cf88ff2a4de5",
+ "id": "vm-recovery-manager-ha-power-systems-subscription-17",
+ "url": "https://www.ibm.com/docs/en/announcements/vm-recovery-manager-ha-power-systems-subscription-17",
+ "scraped_at": "2026-11-30T17:54:04.894119",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5765-VRM",
+  "5765-RH2"
+ ],
+ "product_key": "S5765VRM",
+ "last_updated": "2023-12-12",
+ "index_title": "5765-VRM IBM VM Recovery Manager HA for Power Systems with Subscription 1.7"
+}

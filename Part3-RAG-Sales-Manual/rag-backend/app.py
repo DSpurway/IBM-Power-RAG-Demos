@@ -9,6 +9,7 @@ from flask_cors import CORS
 import os
 import re
 import logging
+import time
 import hashlib
 import numpy as np
 import json
@@ -399,6 +400,14 @@ def generate_chunk_id(doc_id, page_content):
 
 from server_mtm_mapper import SOURCES_FILE, get_collection_name_for_family
 from software_levels import MINIMUM_WORDS, oldest_levels, supported_releases
+from software_product_lookup import (
+    find_pids_in_query, is_software_query, search_by_name, software_collection as sw_collection,
+)
+from software_lifecycle_service import (
+    SoftwareLifecycleService, is_software_lifecycle_query,
+)
+from software_licence_service import is_licence_move_query, lookup_move
+from answer_guard import degenerate_reason
 
 
 @app.route('/api/sources', methods=['GET'])
@@ -1773,6 +1782,7 @@ def generate():
     - Regular queries: Full RAG with LLM
     """
     try:
+        start_time = time.time()
         data = request.get_json()
         prompt = data.get('prompt')
         temperature = data.get('temperature', 0.1)
@@ -1784,6 +1794,7 @@ def generate():
         server_mtm_override = data.get('server_mtm')  # MTM selected by user (e.g., "9009-42A")
         server_model_override = data.get('server_model')  # Server model selected by user (e.g., "S924")
         lifecycle_field_override = data.get('lifecycle_field')  # Lifecycle field selected by user
+        product_id_override = data.get('product_id')  # Program Number selected by user (e.g., "5765-H39")
         
         if not prompt:
             return jsonify({'error': 'prompt is required'}), 400
@@ -1827,8 +1838,232 @@ def generate():
         # can re-send them with the next choice (it re-sends the original question each time).
         resolved = {k: v for k, v in (('server_mtm', server_mtm_override),
                                       ('server_model', server_model_override),
-                                      ('lifecycle_field', lifecycle_field_override)) if v}
-        
+                                      ('lifecycle_field', lifecycle_field_override),
+                                      ('product_id', product_id_override)) if v}
+
+        # ------------------------------------------------------------------ Software product lookup
+        # When the user (or the auto-detector) identifies a software product, search
+        # the rag_software_<pid> collection via full RAG rather than the hardware path.
+        # This runs BEFORE the hardware MTM-clarification block so a "PowerHA" query never
+        # gets routed to the hardware server list.
+        active_pid = product_id_override
+        if not active_pid:
+            # Explicit PID typed by the user (e.g. "5765-H39")?
+            explicit_pids = find_pids_in_query(prompt)
+            if len(explicit_pids) == 1:
+                active_pid = explicit_pids[0]
+            elif is_software_query(prompt):
+                # Name-based search
+                matches = search_by_name(prompt)
+                if len(matches) == 1:
+                    active_pid = matches[0][0]
+                elif len(matches) > 1:
+                    # Too many matches — ask the user to pick
+                    # Limit to 10 options to keep the UI tidy
+                    options = matches[:10]
+                    logger.info(f"Software PID clarification needed: {len(options)} candidates for: {prompt[:60]}")
+                    return jsonify({
+                        'success': True,
+                        'content': 'I found several IBM software products that could match your question. Which one are you asking about?',
+                        'query_type': 'pid_clarification_needed',
+                        'clarification_options': [
+                            {'label': display, 'value': pid}
+                            for pid, display in options
+                        ],
+                        'resolved': resolved,
+                        'ai_services_used': ['software_product_lookup'],
+                        'processing_method': 'software_name_search',
+                    })
+                # else matches == 0: fall through to normal hardware RAG
+
+        if active_pid:
+            # 0. "Can I move it to another server?" is a licence question: quote the licence's transfer clause
+            #    (deterministic, no LLM). If the Program has no licence on file, fall through to the RAG path.
+            if is_licence_move_query(prompt):
+                lic_res = lookup_move(active_pid)
+                if lic_res.get('success'):
+                    logger.info(f"Software licence lookup successful for {active_pid} ({lic_res['transfer_class']})")
+                    return jsonify({
+                        'success': True,
+                        'content': lic_res['answer'],
+                        'query_type': 'licence_lookup',
+                        'product_id': active_pid,
+                        'product_name': lic_res.get('product_name'),
+                        'licence_id': lic_res.get('licence_id'),
+                        'transfer_class': lic_res.get('transfer_class'),
+                        'response_time_ms': int((time.time() - start_time) * 1000),
+                        'source_url': lic_res.get('source_url'),
+                        'source_filename': lic_res.get('source_filename'),
+                        'ai_services_used': ['software_product_lookup'],
+                        'processing_method': 'software_licence_lookup',
+                    })
+                logger.info(f"Software licence lookup had no match for {active_pid}: {lic_res.get('error')}, falling back")
+
+            # 1. Deterministic software lifecycle lookup (fast, exact, no LLM)
+            if is_software_lifecycle_query(prompt) or lifecycle_field_override:
+                sw_table_service = SoftwareLifecycleService(get_opensearch_client(), OPENSEARCH_DB_PREFIX)
+                sw_res = sw_table_service.lookup(pid=active_pid, query=prompt, field=lifecycle_field_override)
+                if sw_res.get('success'):
+                    logger.info(f"Software lifecycle table lookup successful for {active_pid}")
+                    return jsonify({
+                        'success': True,
+                        'content': sw_res['answer'],
+                        'query_type': 'table_lookup',
+                        'product_id': active_pid,
+                        'product_name': sw_res.get('product_name'),
+                        'field': sw_res.get('field'),
+                        'version': sw_res.get('version'),
+                        'response_time_ms': int((time.time() - start_time) * 1000),
+                        'chunks_found': sw_res.get('chunks_found', 1),
+                        'table_data': sw_res.get('table_data'),
+                        'source_url': sw_res.get('source_url'),
+                        'source_filename': sw_res.get('source_filename'),
+                        'ai_services_used': ['software_product_lookup', 'opensearch'],
+                        'processing_method': 'software_table_lookup',
+                    })
+                else:
+                    logger.info(f"Software lifecycle table lookup had no match for {active_pid}: {sw_res.get('error')}, falling back to RAG")
+
+            # 2. Route to the software RAG path: search rag_software_<pid> and answer with the LLM
+            collection_name = sw_collection(active_pid)
+            logger.info(f"Software RAG: PID={active_pid} collection={collection_name}")
+
+            embeddings = get_embeddings()
+            client = get_opensearch_client()
+            index_name = _generate_index_name(collection_name)
+
+            if not client.indices.exists(index=index_name):
+                return jsonify({
+                    'success': False,
+                    'error': f'No data found for {active_pid}',
+                    'query_type': 'software_rag',
+                    'content': (f'I don\'t have any indexed content for Program Number {active_pid} yet. '
+                                f'Please ensure the software manual has been ingested.'),
+                }), 404
+
+            # Hybrid search: BM25 + dense kNN, rerank, top-5
+            query_vector = embeddings.embed_query(prompt)
+            hybrid_body = {
+                'size': 20,
+                '_source': ['chunk_id', 'text', 'metadata'],
+                'query': {
+                    'bool': {
+                        'should': [
+                            {'match': {'text': {'query': prompt, 'boost': 1.0}}},
+                            {'knn': {'embedding': {'vector': query_vector, 'k': 20, 'boost': 2.0}}},
+                        ]
+                    }
+                }
+            }
+            try:
+                raw = client.search(index=index_name, body=hybrid_body)
+                hits = raw['hits']['hits']
+            except Exception as e:
+                logger.warning(f"Software RAG search failed for {index_name}: {e}")
+                hits = []
+
+            if not hits:
+                return jsonify({
+                    'success': True,
+                    'content': f'I found the software product index for {active_pid} but no chunks matched your question. Try rephrasing.',
+                    'query_type': 'software_rag',
+                    'product_id': active_pid,
+                    'chunks_found': 0,
+                })
+
+            # Rerank
+            reranker = get_reranker_service()
+            docs = [{'text': h['_source']['text'], 'metadata': h['_source'].get('metadata', {})} for h in hits]
+            reranked = reranker.rerank(prompt, docs, top_k=5)
+
+            context_parts = []
+            source_url = None
+            for doc in reranked:
+                context_parts.append(doc['text'])
+                if not source_url:
+                    source_url = doc.get('metadata', {}).get('source')
+
+            context = '\n\n---\n\n'.join(context_parts)
+
+            sw_prompt = (
+                f"You are an expert on IBM software products. "
+                f"Answer the following question using only the context provided.\n\n"
+                f"Context:\n{context}\n\n"
+                f"Question: {prompt}\n\n"
+                f"Instructions:\n"
+                f"- Answer concisely and accurately from the context, in your own words, in at most five sentences.\n"
+                f"- Do not copy passages from the context word for word and do not use quotation marks.\n"
+                f"- If the context contains a lifecycle date table, present it clearly.\n"
+                f"- Cite the program name and Program Number in your answer.\n"
+                f"- If the context does not contain the answer, say so.\n\n"
+                f"Answer:"
+            )
+
+            # The LLM sometimes derails into unrelated tokens mid-answer (see answer_guard.py). Check each answer
+            # against the context; retry once at temperature 0; if it still fails, show the best passage instead.
+            sw_answer = None
+            guard_failed = False
+            for attempt in (1, 2):
+                candidate = None
+                try:
+                    if LLM_BASE_URL:
+                        llm_url = f"{LLM_BASE_URL}/v1/chat/completions"
+                        llm_payload = {
+                            "model": LLM_MODEL,
+                            "messages": [{"role": "user", "content": sw_prompt}],
+                            "temperature": temperature if attempt == 1 else 0,
+                            "max_tokens": n_predict,
+                            "stream": False,
+                        }
+                    else:
+                        llm_url = f"http://{OLLAMA_HOST}:{OLLAMA_PORT}/api/chat"
+                        llm_payload = {
+                            "model": os.environ.get('OLLAMA_MODEL', 'granite4:latest'),
+                            "messages": [{"role": "user", "content": sw_prompt}],
+                            "stream": False,
+                            "options": {"temperature": temperature if attempt == 1 else 0, "num_predict": n_predict},
+                        }
+                    llm_resp = requests.post(llm_url, json=llm_payload, timeout=120)
+                    if llm_resp.status_code == 200:
+                        llm_json = llm_resp.json()
+                        if LLM_BASE_URL:
+                            candidate = llm_json['choices'][0]['message']['content'].strip()
+                        else:
+                            candidate = llm_json['message']['content'].strip()
+                except Exception as sw_llm_err:
+                    logger.warning(f"Software RAG LLM call failed: {sw_llm_err}")
+                    break
+                if not candidate:
+                    break
+                bad = degenerate_reason(candidate, context)
+                if not bad:
+                    sw_answer = candidate
+                    break
+                guard_failed = True
+                logger.warning(f"Software RAG answer rejected (attempt {attempt}): {bad}")
+
+            if sw_answer:
+                content = sw_answer
+            elif context_parts:
+                note = ("The language model returned an unreliable answer, so here is the most relevant passage "
+                        "from the manual instead:\n\n" if guard_failed else "")
+                content = note + context_parts[0][:1500]
+            else:
+                content = 'No answer generated.'
+
+            return jsonify({
+                'success': True,
+                'content': content,
+                'query_type': 'software_rag',
+                'product_id': active_pid,
+                'collection': collection_name,
+                'chunks_found': len(reranked),
+                'source_url': source_url,
+                'ai_services_used': ['opensearch', model],
+                'processing_method': 'software_rag',
+            })
+        # ------------------------------------------------------------------ end software path
+
         # A model with variants (S924 = A or G, different MTM and manual): ask which one,
         # whatever the question type. The UI sends the choice back as server_mtm.
         mtm_options = query_intent.get('mtm_options', [])
@@ -2424,15 +2659,32 @@ def generate():
                 fc_meta = fc_source.get('metadata', {})
                 raw_chunk = fc_source.get('text', '')
 
+                # Announcement letters that name this feature code (withdrawals, enhancements). They sit in the
+                # same family index (doc_type=announcement) and are newer than the Sales Manual text.
+                letters = ''
+                try:
+                    ann_hits = client.search(index=index_name, body={
+                        "size": 3, "_source": ["text", "metadata"],
+                        "query": {"bool": {
+                            "filter": [{"term": {"metadata.doc_type.keyword": "announcement"}}],
+                            "must": [{"match": {"text": feature_code}}]}}})['hits']['hits']
+                    letters = "\n\n".join(h['_source'].get('text', '') for h in ann_hits)
+                except Exception as ann_err:
+                    logger.warning(f"Announcement lookup failed for {feature_code}: {ann_err}")
+
                 # Build a tight, constrained prompt — LLM must answer only from
-                # the single chunk. No padding, no external context.
+                # the feature description (and any announcement letters). No external context.
                 fc_prompt = (
                     f"You are a technical assistant for IBM Power Systems sales manuals.\n"
-                    f"Answer the question using ONLY the feature description below.\n"
-                    f"Do not add any information not present in the description.\n"
+                    f"Answer the question using ONLY the feature description"
+                    f"{' and announcement letter extracts' if letters else ''} below.\n"
+                    f"Do not add any information not present in them.\n"
                     f"If the feature is withdrawn, state clearly when it was withdrawn.\n\n"
                     f"Feature description:\n{raw_chunk}\n\n"
-                    f"Question: {prompt}\n\n"
+                    + (f"Announcement letter extracts (each starts with its announcement id and date; cite them, "
+                       f"and use only the table row for feature {feature_code} on the machine asked about):\n"
+                       f"{letters}\n\n" if letters else "")
+                    + f"Question: {prompt}\n\n"
                     f"Answer:"
                 )
 

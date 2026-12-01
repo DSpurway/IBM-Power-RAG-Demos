@@ -1,0 +1,146 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following License Information terms and conditions in addition to the Program license terms previously agreed to by Client and IBM. If Client does not have previously agreed to license terms in effect for the Program, the International Program License Agreement (i125-3301-15) applies.
+
+Program Name (Program Number):
+IBM i 7.6 (5770-SS1)
+
+The following standard terms apply to Licensee's use of the Program.
+
+Modifiable Third Party Code
+
+To the extent, if any, in the NOTICES file IBM identifies third party code as "Modifiable Third Party Code," IBM authorizes Licensee to 1) modify the Modifiable Third Party Code and 2) reverse engineer the Program modules that directly interface with the Modifiable Third Party Code provided that it is only for the purpose of debugging Licensee's modifications to such third party code. IBM's service and support obligations, if any, apply only to the unmodified Program.
+
+Separately Licensed Code
+
+Each of the components listed in the NON_IBM_LICENSE file is considered "Separately Licensed Code" licensed to Licensee under the terms of the applicable third party license agreement(s) set forth in the NON_IBM_LICENSE file(s) that accompanies the Program, and not this Agreement. Future Program updates or fixes may contain additional Separately Licensed Code. Such additional Separately Licensed Code and related licenses are listed in the applicable NON_IBM_LICENSE file that accompanies the Program update or fix. 
+
+Note: Notwithstanding any of the terms in the third party license agreement, the Agreement, or any other agreement Licensee may have with IBM, with respect to the Separately Licensed Code: 
+(a) IBM provides it to Licensee WITHOUT WARRANTIES OF ANY KIND AND DISCLAIMS ANY AND ALL EXPRESS AND IMPLIED WARRANTIES AND CONDITIONS INCLUDING, BUT NOT LIMITED TO, THE WARRANTY OF TITLE, NON-INFRINGEMENT OR NON-INTERFERENCE, AND THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE;
+(b) IBM is not liable for any direct, indirect, incidental, special, exemplary, punitive or consequential damages including, but not limited to, lost data, lost savings, and lost profits.
+
+In addition to the above, the following terms apply to Licensee's use of the Program.
+
+These terms apply to the Program(s) and optionally installable part(s) ("Option(s)") of the Program(s) unless the Option(s) have a separate LI.
+
+Time-Limited Evaluation Use
+
+If Licensee has not acquired an entitlement to use the Program for productive use under the IBM International Program License Agreement (the "IPLA"), Licensee may use the Program for an evaluation period of no more than 70 days for internal evaluation, testing, or demonstration purposes on a trial basis ("Evaluation"). During the term of Licensee's Evaluation, the terms of the IBM International License Agreement for Evaluation of Programs (the "Evaluation License"), a copy of which accompanies the Program, apply to Licensee's use of the Program. By using the Program for Evaluation, Licensee agrees to the terms of the Evaluation License and its associated License Information document.
+
+If Licensee elects to retain the Program after the Evaluation by obtaining valid entitlements to use the Program, Licensee must then obtain a valid License Key, and the IBM International Program License Agreement (the "IPLA") will automatically apply to Licensee's use of the Program and the Evaluation License will cease to apply. 
+
+The Evaluation License and the IPLA are not in effect concurrently; neither modifies the other, and each is independent of the other.
+
+Authorized Use General
+
+Licensee is only authorized to use the Program to the same extent as provided in the PoE(s) for IBM i and on additional temporary processors for which Licensee has rightfully acquired, from IBM or Licensee's designated IBM Business Partner, the right to use on a temporary basis.
+
+For the following iSeries model machines Licensee is authorized to use the Program on the full purchased capacity of the machine: 890 (with a 0197, 0198, 2487 or 2488 feature processor card). When the Program is used with any other model machine, Licensee must acquire a PoE for IBM i for each processor that can be used by the Program in the machine, as measured or limited by any IBM provided tools. Within this document, the terms 'core' and 'processor' mean the functional unit that interprets and executes instructions. A multi-core chip has multiple processors and requires multiple processor authorizations.
+
+Licensee's license entitlement to the Program is for a number of processors on the specific machine on which the Program was originally installed. A hardware upgrade to a different model may change Licensee's entitlement to use the Program. The terms and conditions for IBM i on any such new model shall determine Licensee's entitlement for a Program, including the number of processor on which Licensee may use a Program.
+
+The number of processors used by the Program in a machine is the smaller value of either of the following methods:
+
+- The total number of activated processors in the machine, or
+
+- The sum of (a) and (b) as follows (any remaining fraction of a processor must be rounded up to a full processor in the final aggregation):
+
+(a) When the Program is run in partitions with dedicated processors, the sum of the processors assigned to those partitions, and
+
+(b) When the Program is run in partitions that are members of a shared processing pool, for each shared processor pool, the sum of the smaller of (i) or (ii):
+
+(i) the maximum capacity of the shared processor pool, or
+
+(ii) the sum of the virtual processors of each uncapped partition plus the processing units assigned in each capped partition running the Program
+
+Application Server Authorization
+
+The following terms apply to Licensee's use of the IBM i ( 5770-SS1) Program on a machine which offers Application Server pricing.
+
+An IBM i Application Server Processor entitlement allows the use of the Program and its individual components, except the DB2 (Database) function used to store and manage customer or application data, when used in a partition that is restricted to this type of Program entitlement.
+
+An IBM i Application Server Processor entitlement allows the use of the Program and its individual components, including the DB2 (Database) function licensed for use by IBM products, when used in a partition that is restricted to this type of Program entitlement.
+
+An IBM i Application Server processor entitlement allows the use of the Program in a partition, except that there are restrictions on the use of the integrated database, DB2 for i. These restrictions also apply to any other IBM i entitlements used in the same partition.
+
+Under an IBM i Application Server Processor entitlement Licensee is only entitled to use DB2 for i if: (i) the use is by an IBM software product that already includes in its license agreement any IBM DB2 entitlements; (ii) the use is by IBM i to perform function in support of IBM i; or (iii) the use is for minor, incidental purposes and is not intended for productive use of DB2 for IBM i for the storage, retrieval and management of data. By way of example only, incidental use of DB2 for IBM i would include the execution of a CL command such as DSPOBJD with output directed to a file for subsequent processing by a program; examples of uses not permitted would include the use of SQL, an interface that uses SQL, a remote access protocol such as DDM or DRDA, or non-SQL interfaces from programming languages.
+
+User Based Pricing Authorization
+
+The following terms apply to Licensee's use of the IBM i ( 5770-SS1) Program on a machine that offers user based pricing.
+
+Licensee may only use the Program on the number of processors and with the number of users for which Licensee has rightfully obtained entitlement from IBM to use.
+
+Licensee must acquire entitlement for the maximum number of IBM i Users simultaneously authenticated on the machine (concurrent IBM i Users). An IBM i User is a person who accesses the Program via one or more connections, exchanging credentials (form of user identification) directly with the Program or indirectly through application or middleware software supported by the Program.
+
+To authorize IBM i Users access to the Program who are: (1) employees or similar personnel of Licensee's Enterprise or (2) individuals to whom Licensee provides hosted services, Licensee must have (A) one IBM i User entitlement for each concurrent IBM i User or (B) one IBM i Unlimited Collaboration Users entitlement for the machine.
+
+To authorize IBM i Users such as customers or business partners, access to the Program who are NOT: (1) employees or similar personnel of Licensee's Enterprise or (2) individuals to whom Licensee provides hosted services, Licensee must have (A) one IBM i User entitlement for each concurrent IBM i User, (B) one IBM i External Access entitlement for the machine, or (C) one IBM i Unlimited Collaboration Users entitlement for the machine.
+
+An IBM i Unlimited Collaboration Users entitlement allows access to the Program only for the use of the following IBM Lotus collaboration products and for no other purpose:
+
+1. IBM Lotus Domino
+
+2. IBM Lotus Sametime
+
+3. IBM Lotus Quickr (The Domino Version)
+
+4. IBM Lotus Quickplace
+
+5. Any additional products listed at: http://www.ibm.com/systems/power/software/i/licensinginformation/
+
+An IBM i External Access entitlement does not entitle any of the following to access the Program: (1) employees or similar personnel of Licensee's Enterprise or (2) individuals to whom Licensee provides hosted services.
+
+Transfer of Program Rights and Obligations
+
+The terms of Part 1- General Terms; section 7. Program Transfer of thisAgreement do not apply and are replaced with the following: 
+
+Licensee may not transfer the Programs to another party separate from the transfer of the machine on which Licensee is entitled to operate the Programs. When the machine and the Programs are transferred, Licensee must provide a printed copy of the Agreement and, if electronic licensing is used for the Program, take the necessary actions that will require electronic acceptance of the Agreement by the transferee prior to the first use of the Program. Licensee must also transfer the "Software License Key" sheets for IBM i and all other documentation relating to the machine or Programs. Any transfer of Licensee's Programs terminates Licensee's authorization to use the Programs under the PoE.
+
+Built-in-Capacity
+
+A machine may include computing resources or capabilities that are to remain inactive, or whose use is restricted, until the right to access and use the resources or capabilities is purchased (Built-in-Capacity). Examples of such computing resources and capabilities include but are not limited to processors, memory, storage, processing capacity identified as interactive processing capacity, and/or workload specific resources or capabilities (such as limitations on the use for a specific operating system, programming language or application). Licensee is licensed to use the Program only to the extent of authorizations Licensee has acquired for access to and use of Built-in-Capacity. Licensee agrees that if Licensee's use of Built-in-Capacity exceeds the authorizations Licensee has acquired, Licensee will be liable to IBM for the full price of permanent, unrestricted use of the Built-in-Capacity at IBM's current list price.
+
+Built-in-Capacity is protected by certain technological measures. As a condition for Licensee's license to the Program under the Agreement, Licensee may not circumvent such technological measures, or use a third party or third party product to do so, or otherwise access or use unauthorized Built-in-Capacity. In the event IBM determines that changes are necessary to the technological measures designed to limit access to, or use of, Built-in-Capacity to that which has been purchased or otherwise authorized, IBM may provide Licensee with changes to such technological measures. As a condition for Licensee's license to the Program hereunder, Licensee agrees, at IBM's option, to apply or allow IBM to apply such changes.
+
+IBM Supplied Program Temporary Fixes (PTFs)
+
+Application of PTFs may disable or render ineffective programs that use system memory addresses not generated by the IBM translator, including programs that circumvent control technology designed to limit interactive capacity to purchased levels. By applying PTFs Licensee authorizes and agrees to the foregoing.
+
+Trade-up
+
+If the Program is a trade-up Program (per Section 3.1.1 of this Agreement), Licensee is authorized to continue to use the previous version or release of the Program ("Previous Program") only if Licensee is an authorized user of that Previous Program, and provided Licensee (i) installs the trade-up Program on the same machine as the Previous Program, and (ii) has acquired sufficient entitlements to cover both the Previous Program and the trade-up Program. 
+
+Special Terms for the Electronic Service Agent Component of IBM i
+
+The Electronic Service Agent component ("ESAc') is accessed using xxxSRVAGTx commands, SERVICE menu, and through the Electronic Service Agent or Service Agent component of Systems Navigator.
+
+Licensee agrees to allow IBM and its subsidiaries to store and use Licensee's support contact information collected during the ESAc activation process, including names, phone numbers, and e-mail addresses, anywhere they do business. Such information will be processed and used in connection with our business relationship, and may be provided to third parties under IBM direction, such as Support Center contractors, or assignees of IBM and its subsidiaries. The information will be used consistent with their collective business activities, including communicating with Licensee (for example, for processing orders, for promotions, for problem determination and for market research).
+
+The ESAc performs system utilization, performance and capacity planning ("Service Information") and system failure logs and preventative maintenance event ("Hardware Problem Reporting") monitoring functions. In addition, the ESAc may also provide a mechanism for transmitting additional information for IBM offerings for which Licensee has contracted.
+
+Service Information may include collection and retention of system utilization, performance, and system failure logs, part feature codes, part number, part serial number, part locations, software inventory, operating system applications, PTFs, maintenance levels and configuration values. Service Information does not otherwise include the collection or transmission of Licensee's company's financial statistical or personnel data, nor Licensee's business plans.
+
+Licensee agrees that IBM may use and share Licensee's data and Service Information within IBM, including third parties such as Support Center subcontractors or assignees under IBM direction. The data gathered from these monitoring functions (" Licensee's Information") will be used for purposes of problem determination, assisting Licensee with performance and capacity planning, assisting IBM to enhance IBM products and services and notifying Licensee of system status and solutions IBM has available.
+
+Licensee also agrees that Licensee's Information may be transferred to such entities in any country whether or not a member of the European Union.
+
+At any time Licensee may request to opt out of using the Program. Licensees wishing to opt out of using the Program should send an email to "esrv@us.ibm.com" and indicate their wish to opt out of this Agreement for the Electronic Service Agent. The email must also indicate the system type and serial number for which the Licensee is making the opt out request. Upon receiving this request, IBM will remove all support contact information from its databases collected during the use of this Program and any services in use by the Licensee that utilize program-supplied data will no longer be updated.
+
+Commercial Hosting Services
+
+Notwithstanding anything to the contrary in this Agreement, IBM grants Licensee the limited right to use the Programs to provide Commercial Hosting Services for its clients ("End Users"). "Commercial Hosting Services", for purposes of this Agreement, are defined as processing, storage, networks, and other fundamental computing resources, provided to single or multiple End Users, up to Licensee's Authorized Use. 
+
+Licensee may allow its End Users to interact with the Programs and use their functions. Licensee may not allow the End User to read, display, copy, transfer, or transmit the actual code or documentation of any Program. Licensee is responsible for the End User's compliance with the terms of the Agreement. Licensee shall implement adequate controls on physical access, communications, and software access to prevent the End User from reading, displaying, copying or transmitting the actual code or documentation of the Programs. Licensee shall notify the End User that at no time is the license to the Program transferred to the End User. Licensee shall also notify End User that:
+
+a. "SUBJECT TO ANY STATUTORY WARRANTIES WHICH CAN NOT BE EXCLUDED, IBM MAKES NO WARRANTIES OR CONDITIONS, EITHER EXPRESS OR IMPLIED, WITH RESPECT TO THE USE OF THE PROGRAM, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES OR CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT"; and 
+
+b. IBM is not liable for any lost profits, lost savings, or any incidental or other economic consequential damages resulting from the End User's use of the Program, even if Licensee or IBM have been advised of the possibility of such damages.
+
+Except as expressly stated herein, Licensee is not otherwise authorized to use the Program to provide commercial IT services to any third party. Licensee is not authorized to timeshare, rent, lease or sublicense the Program. Additional rights may be available to Licensee subject to the payment of additional fees or under different or supplementary terms. IBM reserves the right to determine whether to make such additional rights available to Licensee.
+
+
+L/N: L-BPEX-52VCDB
+D/N: GC52-0885-11
+P/N: L-BPEX-52VCDB
+

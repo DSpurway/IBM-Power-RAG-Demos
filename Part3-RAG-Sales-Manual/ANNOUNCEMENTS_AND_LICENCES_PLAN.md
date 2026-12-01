@@ -32,6 +32,18 @@ Findings below were verified on 2026-11-30 (laptop probes plus read-only checks 
 - Letter chunks use `section_type=content_section` (not a new type) plus `doc_type=announcement`, because
   retrieval's narrative pool filters on `content_section`; a new type would only compete in the feature-code
   dominated pool. Verify during retrieval testing.
+- **Software: how a question finds its Product ID (David, 2026-11-30).** Users type a product name or part of it
+  ("PowerHA"), rarely a version. Handle it like servers with several MTMs: match the typed text against a catalogue of
+  program names and, if more than one Program Number matches, ask the user to pick from the full Program Names, for
+  example "IBM PowerHA SystemMirror for AIX Standard Edition 7.2.10 (5765-H39)", "IBM PowerHA SystemMirror V7.2 Standard
+  Edition Monthly Term Licensed Program (5765-H7S)", "... Subscription (5765-H43)". The pick gives the Program Number, which
+  selects the per-Product-ID collection (letters) and the licence record. Several Program Numbers can share one licence.
+  Catalogue source (verified 2026-11-30): the IBM Terms search (`getDocumentBySearchText`, then
+  `details/getLicensePrograms/<_id>`) returns `licr_programs[]` with `ibmterms_programid` + `ibmterms_programname` for each
+  licence version, so names are authoritative; take the newest version's name per Program Number. Letters supply the seed
+  list of Program Numbers (417 found in the 124 letters; 305 have a name in a "Program number | Program name" table, but
+  some names are poor, for example "S&S 1 year Registration / Renewal").
+
 
 Two independent workstreams. A (announcement letters) builds on what we have and goes first.
 B (licences) is a new, small, structured source and can follow as its own task.
@@ -145,6 +157,37 @@ Answer "Can this software be moved between servers in an enterprise?" from the l
 1. A, steps 1-4 (pilot, then ingest). 2. B, steps 1-2 (cheap probe to size it). 3. B build. 4. Daily refresh for both.
 Keep each as its own task and checkpoint, per the content-file-size rule.
 
+### Licence decisions 2026-11-30 (David)
+- **Support products have no licence file and are out of scope** (e.g. 5639-RIS Red Hat AI Inference Server: support for
+  open-source software). Same for support, registration and billing SKUs.
+- **Subscription/term SKUs share the base program's licence.** The first digits encode the duration, the last three
+  characters identify the program: 5771-S2S to 5775-S2S (1-5 years) -> 5765-S2S "IBM PowerSC 2.3 Subscription"
+  (licence L-ZNFS-GGQ4Z5). Implemented in `build_software_catalogue.py` (`attach_duration_variants`): prefixes 5771-5777,
+  base in 5765/5639 with the same 3-character suffix, exactly one match. Result: 59 duration SKUs attached to 11 base
+  programs, 272 Program Numbers left without a licence. Look-alikes are deliberately not joined (5771-AC1 cloud savings
+  plan vs 5733-AC1 ARCAD). Not covered yet: 5660-5667-RDW -> 5733-RDW (Rational Developer subscriptions).
+- **Answer order for a licence question (for example "can I move it to another server?"):** 1. the Program's own licence
+  file, if it has the clause; 2. otherwise the standard terms: Product Attachment for Programs Z126-6556 (linked from the
+  CRA Z126-6548): Programs are for use within the Client's Enterprise only and may not be sublicensed, assigned or
+  transferred unless a TD / the licence expressly permits it or IBM agrees in writing. So "not in the licence file" means
+  "no transfer", and the answer must say which document it came from. Stored in `corpus/software/default_terms.json`.
+- Verified: licence text comes from `GET .../terms/details/getLicenseDocument/?path=<htmlfile>&docid=<_id>` (works with
+  the session cookie; PowerSC 2.3 Subscription is 5.8 KB, no transfer section). The Z126 documents are PDFs with an empty
+  `htmlfile`; they download from `GET .../terms/api/download/<_id>` (found in the site's `common.js`).
+- **Default terms stored in full (David's suggestion):** `laptop-scraper/fetch_default_terms.py` saves Z126-6556 as
+  `corpus/software/default_terms/Z126-6556.pdf` and `.txt` (3 pages, 16 KB; pypdf `layout` mode, because the plain mode
+  splits words such as "Program s"). Section 1.b is the transfer clause; the same document also covers warranty,
+  verification, term-based licences and support, so it serves other questions. Index the .txt as its own collection
+  (one chunk per numbered section) when the licence index is built. `default_terms.json` points at it.
+- Z126-6556 section 1 says all Programs are governed by the International Program License Agreement (i125-3301), and the
+  PowerSC licence says the IPLA applies when no other terms were agreed. FETCHED (David agreed):
+  `default_terms/i125-3301.pdf` and `.txt` (version 15, 10-2021; 50 KB). Its transfer clause is Part 1, 7.h and says the
+  same in substance as Z126-6556 1.b (may not sublicense, assign or transfer unless expressly permitted in a TD or agreed
+  by IBM), without the "Enterprise only" sentence, so the two do not conflict. Fallback chain for any clause: Program
+  licence file -> Z126-6556 -> IPLA. Part 2 (country required terms, about 3/4 of the text, from line 217) is long and
+  country specific: index it with country metadata or leave it out of general retrieval.
+
+
 ## Decisions needed
 1. Letters into family collections plus a general announcements collection (recommended above), or one separate
    announcements collection only?
@@ -186,3 +229,113 @@ Open points:
 5. Ask pilot questions in the UI; check letters surface (chunks use `section_type=content_section`) and tune.
 6. Daily scan on the LPAR timer: index fetch works from the LPAR; new letters need Selenium (laptop or Code Engine).
 7. Workstream B (licences): seed Product IDs from `announcement_letter.product_ids()` across the corpus.
+
+## Progress 2026-11-30 (afternoon)
+- Scrape complete: all 124 letters are in `laptop-scraper/corpus/announcements/`.
+- `laptop-scraper/ingest_announcements.py`: one POST per (letter, family) to `/api/ingest-chunks` (replace=false); ledger
+  `corpus/announcements/_ingested.json` (a letter is recorded only when all its families posted; reruns send only new
+  letters; chunk ids are stable, so clearing the ledger and rerunning overwrites). Letters with no family are skipped.
+- INGESTED on the LPAR: 54 hardware letters, 4920 chunks, into the family indexes. The other 70 letters
+  (software/services) wait for the per-Product-ID slicer.
+- `announcement_letter.py` 1.1.0: chunks carry "Applies to: S1124 (9824-42A)", because letters only say "9824 | 42A" and
+  Granite otherwise did not link the letter to the S1124.
+- `app.py` (DEPLOYED): the feature-code direct lookup also fetches up to 3 `doc_type=announcement` chunks naming the code.
+  Verified live: "Is feature code ECT9 withdrawn on the E1180, and when?" -> yes, AD26-1150, effective 27 November 2026.
+  A narrative question ("What did the November 2026 hardware withdrawal announcement say about adapters for the S1124?")
+  retrieves the letter chunks through normal RAG and answers correctly.
+- Known: "Which feature codes are being withdrawn from the S1124 ...?" is classified as a lifecycle `table_lookup`
+  (Sales Manual marketing-withdrawal date) and never reaches the letters. Needs a classifier tweak.
+- Software catalogue built: `laptop-scraper/build_software_catalogue.py` -> `corpus/software/software_programs.json`
+  (86 Program Numbers with a licence file, 61 distinct licences; each has name, licence id, effective date, `also_covers`)
+  and `corpus/software/no_licence.txt` (331 Program Numbers). Terms responses are cached in `corpus/software/cache/`
+  (reruns are free; add Program Numbers by hand in `corpus/software/software_pids_extra.txt`). The no-licence list is
+  mostly support, subscription-billing, term and registration SKUs ("Concert Subs for Power 3Y", "CMC 36-month Subs
+  Billing"), as expected, but a few are real products whose subscription number simply has no entry of its own on the
+  Terms site (e.g. 5639-RIS Red Hat AI Inference Server, 5771-S2S PowerSC Subscription 1Y). Decide whether those should
+  fall back to the base product's licence by name.
+
+- NOT committed to git yet.
+
+## Progress 2026-11-30 (evening) - software letters INGESTED per Product ID
+- `announcement_letter.py` 1.2.0 (`chunk_letter(letter, pid=...)`, `software_collection(pid)`, `pid_names`): a letter with no
+  Sales Manual family is sliced per Product ID into collection `rag_software_<pid>` (for example `rag_software_5765_j20`).
+  Rules per Product ID: table rows only if the row names the PID; prose that names PIDs only goes to those PIDs; prose that
+  names no PID is shared with every PID of the letter; a section built around program tables with no row for this PID is
+  dropped whole (its shared prose would wrongly suggest the program is affected); a table with no PIDs at all (feature
+  numbers) goes only to a PID named in its section or lead-in. Each chunk says "Applies to: <name> (<pid>)" (name from the
+  IBM Terms catalogue, else the letter's Program name cell) and has metadata `product_id`, `product_name`, `collection`.
+  `product_ids()` no longer returns machine types such as 5838-S51 (Power Subscription) that sit in a Machine Type | Model table.
+- `ingest_announcements.py` now posts software letters (`collection_name`, `replace=false`; ledger entry per collection).
+  INGESTED on the LPAR: 52 software letters, 6,937 chunks, 361 collections. Ledger now has 106 letters (54 hardware + 52
+  software). Spot-checked: `5765-J20` gets only its own rows (marketing withdrawal 15 January 2027, end of support 30 September 2028).
+- 2,895 of the 6,937 chunks come from one letter, AD25-0031 (IBM i 7.6 portfolio, 65 Product IDs): its prose is shared, so it
+  is stored in all 65 collections. Accepted for now (each collection is searched alone, so no duplicates inside one).
+- NOT sliced, 18 letters with neither a family nor a Product ID: services (Expert Labs AD26-0742, AD26-1025, Software Support
+  Services AD25-0048), Power Virtual Server / Power Subscription (5838-PS1/PS5, S51..S75: AD25-0019, 0055, 0897, 0971, 1116,
+  1146, 1219, 1529, 1594), price action AD25-1142, console kits AD25-0125, AD25-1665, statements of direction / versioning
+  AD25-1483, AD26-0895, and AD26-1253 (IBM i 7.5 TR9 / 7.6 TR3 availability change; names no Product ID). Decide where they go
+  (a general collection, or per product name).
+- NOT yet usable from the UI: nothing queries `rag_software_*` yet (step 3 below: product name -> Program Numbers -> pick).
+- Known cosmetic: the scraped letters contain "�" where IBM wrote a registered mark ("VM Recovery Manager� HA"); a scrape
+  encoding issue, harmless for retrieval.
+- `announcement_letter.py` carries a stray BOM at the start of the file; harmless.
+- NOT committed to git yet.
+
+## Next steps (updated 2026-11-30 evening)
+1. Backend: map a typed product name to Program Numbers (catalogue `software_programs.json` plus the letters' names), ask the
+   user to pick when several match, then search that PID's `rag_software_*` collection. Without this the 361 collections
+   cannot be reached from the UI.
+2. Classifier: route "withdrawn / announced / what changed" questions that name a letter or a period to full RAG.
+3. Decide on the 18 letters without a Product ID.
+4. Daily scan for new letters on the LPAR timer (index fetch works there; new letters need Selenium).
+5. Workstream B (licences).
+6. Commit and sync to GitHub.
+
+## Progress 2026-11-30 (late) - software Sales Manuals scraped; licence/version decisions
+- `laptop-scraper/scrape_software_manuals.py` (Selenium, laptop). IBM Docs search API
+  `/docs/api/v1/search/announcements?query=<pid>&type=salesManual` answers 403 to plain HTTP, so it is called with `fetch()` from inside
+  a loaded docs page. A hit has `urlKey`, `fullurl`, `product.key` (S5770SS1), `date`, and a `pids` tag list. The URL slug is no help
+  (`i-operating-system-75` is the 7.6 manual), so every Program Number is looked up.
+- Result: 87 of 417 seed Program Numbers have a manual (49 distinct manuals, all scraped to `corpus/software/manuals/<urlKey>.json`
+  + `.html.gz`; index `corpus/software/software_manuals_index.json`). 56 of the 86 licensed programs have one; 29 of the other 30 have
+  NO software Sales Manual (search returns nothing: for example 5770-JV1, DG1, QU1, TC1, TS1, XW1, NAE, DFH, JS1; HMC 5765-HMD/HMU).
+  The API's `pids` tags are incomplete (BRMS manual tagged 5770-BR1 only, page covers 5770-BR2), so `--link` also attaches a Program
+  Number to a manual whose page names it (2 attached).
+- Manuals parse with the existing `ibm_docs_tree.parse_page` unchanged; all 49 have a "Product life cycle dates" table (319 rows):
+  `Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued`. Median manual 9.6 KB, total 0.94 MB;
+  the big ones are AIX (100 KB), XL C/C++ and XL Fortran (65-70 KB), PowerHA (65 KB). No feature codes.
+- "Last Updated" in the search result is NOT reliable (Db2 Mirror manual 2024-10-22 already lists 7.6 of 2025-04-08; PowerHA table has 7.2.9
+  but is stamped 2023). So manuals are scraped once and `--refresh` re-scrapes all and reports changed html hashes.
+- Dates cells can carry a note ("2025-10-01 usage and known defect", BRMS 7.4/7.5): a parser must take the leading ISO date and keep the note.
+  "-" or blank = no date announced.
+- Freshness order of sources: announcement letters (newest, immutable) > Sales Manual life cycle table (can lag: the 5765-J20 manual of
+  2022 does not know the withdrawal of 15 January 2027 in letter AD26-0420) > Terms licence status. The Terms site lists
+  ALL 71 licences of 5770-SS1 (V7R2 .. 7.6) as "active", but the life cycle table says 7.4, 7.3, 7.2, 7.1 have Service Discontinued dates
+  (7.4: marketing withdrawn 2026-04-30, service ended 2026-09-30). "Active" at Terms therefore does not mean current or supported.
+- Decisions (user, 2026-11-30): keep only licences with status active; keep IBM i options (SS1 option 41 ...) as separate entries
+  (IBM publishes a separate licence for each); persistent -> subscription-only change for IBM i is relevant to licence questions.
+- Design for "what is current" (NOT built yet): per (Program Number, VRM) take the life cycle row, let a later letter override its
+  dates, and join the Terms licence of that release (V7R5 / 7.6 parsed from the licence short name). Status per version:
+  current (on sale) / withdrawn but supported / service ended. An IBM i LPP release cannot outlive its SS1 release, so the OS row bounds
+  the LPP rows whose own table lags (5770-HAS 7.4 shows no dates while SS1 7.4 service ended 2026-09-30).
+- Next: chunker for software manuals into `rag_software_<pid>` (one chunk per section, life cycle table kept whole and repeated in the
+  header facts, `doc_type=software_sales_manual`), version-aware licence catalogue, then the backend product-name lookup.
+- NOT committed to git: `scrape_software_manuals.py`, `corpus/software/manuals/`, `corpus/software/cache_manuals/`.
+
+## Progress 2026-12-01 - Software Lifecycle direct table lookup (DEPLOYED, TESTED)
+- **`rag-backend/software_lifecycle_service.py`** (new): deterministic lifecycle lookup from `rag_software_<pid>` collections.
+  - Parses Markdown lifecycle tables (`Program Number`, `VRM`, `Announced`, `Available`, `Marketing Withdrawn`, `Service Discontinued`).
+  - Matches requested version/VRM (e.g. `7.4`, `7.6`, `v7r4`, `07.04.00`) and field (`withdrawn`, `announced`, `available`, `discontinued` / `end of support`).
+  - Calculates support status (`supported`, `marketing withdrawn`, `service discontinued`) with historical vs scheduled date comparison.
+  - Queries announcement letter chunks (`doc_type=announcement`) for later marketing withdrawal or support discontinuance dates (e.g. 5765-J20 from AD26-0420).
+  - Returns `table_data` (clean Markdown table) so the UI displays the Carbon `@carbon/react` Table card.
+  - Responses take ~5 ms in backend instead of ~60 s LLM decode.
+- **`rag-backend/app.py`**: wired `SoftwareLifecycleService` into `/api/generate` for software queries before the software RAG path.
+- **Live verification on Spyre LPAR**:
+  - `What is the life cycle of 5770-SS1?` -> 5770-SS1 table with all versions from 7.1 to 7.6 + Carbon table card.
+  - `When is IBM i 7.4 withdrawn from marketing?` -> `IBM i 7.6 (5770-SS1) version 07.04.00 was withdrawn from marketing on 2026-04-30.` + Carbon table card.
+  - `When does service discontinue for IBM i 7.4?` -> `Service discontinuation (end of support) for IBM i 7.6 (5770-SS1) version 07.04.00 is 2026-09-30 (marketing withdrawal was 2026-04-30).` + Carbon table card.
+  - `Is IBM i 7.3 supported?` -> `Service for IBM i 7.6 (5770-SS1) version 07.03.00 discontinued on 2023-09-30 (marketing withdrawal was 2023-04-28).`
+  - `When is 5765-J20 withdrawn from marketing?` -> Sales Manual versions + Announcement update (`Marketing withdrawal effective 15 January 2027 (Announcement AD26-0420, published 14 July 2026)`).
+  - PowerHA clarification -> selection -> 5765-H37 filtered table rows.
+  - Zero regression on hardware queries (E980 withdrawal, ECT9 on E1180).

@@ -1,0 +1,112 @@
+{
+ "page_title": "5733-AC1 ARCAD RPG Converter for IBM i 1.1",
+ "published": "27 September 2022",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5733-AC1 | 01.01.06 | 2025-04-08 | 2025-04-18 | - | - |\n| 5733-AC1 | 01.01.05 | 2022-05-03 | 2022-05-10 | - | - |\n| 5733-AC1 | 01.01.03 | 2020-06-23 | 2020-06-26 | 2023-04-28 | 2023-09-30 |\n| 5733-AC1 | 01.01.02 | 2019-04-23 | 2019-06-21 | 2023-04-28 | 2023-09-30 |\n| 5733-AC1 | 01.01.00 | 2017-04-11 | 2017-06-23 | 2023-04-28 | 2023-09-30 |\n| 5733-AO1 | 01.01.06 | 2025-04-08 | 2025-04-18 | - | - |\n| 5733-AO1 | 01.01.05 | 2022-05-03 | 2022-05-10 | - | - |\n| 5733-AO1 | 01.01.03 | 2020-06-23 | 2020-06-26 | 2023-04-28 | 2023-09-30 |\n| 5733-AO1 | 01.01.02 | 2019-04-23 | 2019-06-21 | 2023-04-28 | 2023-09-30 |\n| 5733-AO1 | 01.01.00 | 2017-04-11 | 2017-06-23 | 2023-04-28 | 2023-09-30 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- ARCAD RPG Converter for IBM i 1.1.5 (5733-AC1)\n- ARCAD Observer for IBM i 1.1.5 (5733-AO1)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "ARCAD RPG Converter for IBM i automates the conversion of any RPG IV source code to RPG Free Format, achieving near 100% conversion accuracy. It supports unitary or mass conversion.\n\nNote: Note:\n\nARCAD Observer is not available in the People's Republic of China (China).",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "ARCAD Observer for IBM i supports the understanding of business applications. It includes:\n\n- Graphical diagramming of dependencies in business applications\n- I/O diagrams, data relationship model, and calling chains\n- Information synthesis and ease of navigation through millions of lines of code\n- Built-in diagram editor that enables enhancement and customization of diagrams and documentation\n- Impact analysis of simple and complex changes to your business applications\n\n**ARCAD RPG Converter for IBM i 1.1.3 (5733-AC1)**\n\nARCAD RPG Converter for IBM i automates the conversion of any RPG IV source code to RPG Free Format, achieving near 100% conversion accuracy. The new release of ARCAD RPG Converter for IBM i adds a new parameter to the Expand Copy with Calc Spec command (EXPCSPECPY), enabling direct expansion of C-specs in /COPY members.\n\n**ARCAD Observer for IBM i 1.1.3 (5733-AO1)**\n\nARCAD Observer for IBM i supports the understanding of business applications, using graphical diagramming of dependencies, I/O diagrams, data relationship models, calling chains, and much more. Responding to requirements from clients, ARCAD Observer for IBM i adds a new Version Types view, eliminates used /COPY members from audit reports, and adds new component actions for list entries.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "**ARCAD RPG Converter for IBM i**\n\nThe IBM RPG IV compiler includes the ability to use free-form-style coding, recognized as an important modernization language feature that can help productivity, application maintainability, and skills acquisition. The ARCAD RPG Converter for IBM i tool automates the conversion of any RPG IV source code to RPG Free Format, achieving near 100% conversion accuracy. For example, the solution converts calculation specifications (C) and declaration specifications (H, F, D, P), and can even convert GOTO statements.\n\nARCAD RPG Converter supports unitary or mass conversion. That is, individual modules can be converted in a statement-by-statement fashion under the control of the user or as a bulk operation on many source members at once. Flexible licensing options enable you to purchase the optimum number of conversions based on the size of your application suite.\n\n**ARCAD Observer for IBM i**\n\nFor those programmers needing to modernize and modularize their business application code, the first step is understanding the current code structure. The ARCAD Observer for IBM i provides support for understanding programs and applications, using a variety of techniques, including graphical diagramming of dependencies. It also provides I/O diagrams, data relationship models, and calling chain diagrams. The enhanced graphical diagramming of dependencies enables you to synthesize information and more easily navigate through millions of lines of code. With a built-in diagram editor, you can enhance and customize the diagrams and include them in documentation.\n\nARCAD Observer includes macroscopic views that enable you to define a functional decomposition of your application and assess dependencies between functional domains more easily. This helps developers do impact analysis of both simple and complex changes, giving them the complete understanding of a project before starting. It also improves productivity by allowing the developer to understand the scope of the changes and know what needs to be changed much faster.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Accessibility by people with disabilities",
+     "text": "A US Section 508 Voluntary Product Accessibility Template (VPAT), containing details about accessibility compliance, can be found on the Product accessibility information website.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "Available for IBM i 7.2, or later releases, and can be ordered on IBM POWER7, IBM POWER7+, and IBM POWER8 machines.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "For ARCAD RPG Converter for IBM i or ARCAD Observer for IBM i software requirements, go to the IBM i Techupdates website.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "Not applicable",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Limitations",
+     "text": "Additional information can be found on the License Information documents found on the IBM Software License Agreement website.\n\nARCAD Observer is not available in the People's Republic of China (China).",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "No publications are shipped with this program.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "9430cb2fc35cc3eb64776c1a4e190d649a92102b90de7efda214a232024e50dc",
+ "id": "arcad-rpg-converter-i-11",
+ "url": "https://www.ibm.com/docs/en/announcements/arcad-rpg-converter-i-11",
+ "scraped_at": "2026-11-30T17:49:23.035441",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5733-AC1",
+  "5733-AO1"
+ ],
+ "product_key": "S5733AC1",
+ "last_updated": "2022-09-27",
+ "index_title": "5733-AC1 ARCAD RPG Converter for IBM i 1.1"
+}

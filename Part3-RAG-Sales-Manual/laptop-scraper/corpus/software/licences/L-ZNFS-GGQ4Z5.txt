@@ -1,0 +1,49 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following License Information terms and conditions in addition to the Program license terms previously agreed to by Client and IBM. If Client does not have previously agreed to license terms in effect for the Program, the International Program License Agreement (i125-3301-15) applies.
+
+Program Name (Program Number):
+IBM PowerSC 2.3 (5765-SC2)
+IBM PowerSC 2.3 Subscription (5765-S2S)
+
+The following standard terms apply to Licensee's use of the Program.
+
+Modifiable Third Party Code
+
+To the extent, if any, in the NOTICES file IBM identifies third party code as "Modifiable Third Party Code," IBM authorizes Licensee to 1) modify the Modifiable Third Party Code and 2) reverse engineer the Program modules that directly interface with the Modifiable Third Party Code provided that it is only for the purpose of debugging Licensee's modifications to such third party code. IBM's service and support obligations, if any, apply only to the unmodified Program.
+
+Separately Licensed Code
+
+Each of the components listed in the NON_IBM_LICENSE file is considered "Separately Licensed Code" licensed to Licensee under the terms of the applicable third party license agreement(s) set forth in the NON_IBM_LICENSE file(s) that accompanies the Program, and not this Agreement. Future Program updates or fixes may contain additional Separately Licensed Code. Such additional Separately Licensed Code and related licenses are listed in the applicable NON_IBM_LICENSE file that accompanies the Program update or fix. 
+
+Note: Notwithstanding any of the terms in the third party license agreement, the Agreement, or any other agreement Licensee may have with IBM, with respect to the Separately Licensed Code: 
+(a) IBM provides it to Licensee WITHOUT WARRANTIES OF ANY KIND AND DISCLAIMS ANY AND ALL EXPRESS AND IMPLIED WARRANTIES AND CONDITIONS INCLUDING, BUT NOT LIMITED TO, THE WARRANTY OF TITLE, NON-INFRINGEMENT OR NON-INTERFERENCE, AND THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE;
+(b) IBM is not liable for any direct, indirect, incidental, special, exemplary, punitive or consequential damages including, but not limited to, lost data, lost savings, and lost profits.
+
+The following units of measure may apply to Licensee's use of the Program.
+
+Processor Core
+
+Processor Core (or Processor) is a unit of measure by which the Program can be licensed. Processor Core (or Processor) is a functional unit within a computing device that interprets and executes instructions. A Processor Core consists of at least an instruction control unit and one or more arithmetic or logic units. With multi-core technology, each core is considered a Processor Core. Entitlements must be acquired for all activated Processor Cores available for use on the server.
+
+In addition to the entitlements required for the Program directly, Licensee must obtain entitlements for this Program sufficient to cover the Processor Cores managed by the Program.
+
+In addition to the above, the following terms apply to Licensee's use of the Program.
+
+ 1. Transfer of Program Rights and Obligations
+
+The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following: 
+
+Licensee may not transfer the Program to another party. Licensee may move the Program, subject to Licensee's Entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.
+
+If the Programs are moved to another machine within Licensee's Enterprise, use of the Programs shall remain governed by this Agreement. In the event Licensee wishes to use the Programs on a different machine within Licensee's Enterprise with either i) a greater number of processors or ii) any number of processors within a different processor group than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Programs. The transfer of the Programs to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Programs have been transferred.
+
+2. Commercial Hosting Services
+
+Notwithstanding anything to the contrary in this Agreement, Licensee may use the Program to provide Commercial Hosting Services to its end-user customers ("End Users"), up to Licensee's Authorized Use. Commercial Hosting Services, for purposes of this Agreement, are defined as processing, storage, networks, and other fundamental computing resources, provided to single or multiple End Users. Licensee may sublicense the Program to End Users solely for the purpose of utilizing Licensee's Commercial Hosting Services. The terms of any such sublicense shall be substantially similar to those of the IBM International Program License Agreement (IPLA), including third party notices; provided that, Licensee may not grant its End Users the right to transfer, sublicense, rent or lease the Program. Furthermore, (i) each End User's license must terminate upon any termination of IBM's license to Licensee, (ii) Licensee must include IBM as a third party beneficiary of Licensee's agreement with End User, and (iii) Licensee must indemnify and hold IBM, its suppliers and distributors harmless from and against any claim arising out of End User's use of Licensee's Commercial Hosting Services. 
+
+
+L/N: L-ZNFS-GGQ4Z5
+D/N: LC27-8344-01
+P/N: L-ZNFS-GGQ4Z5
+

@@ -1,0 +1,40 @@
+{
+ "page_title": "Software withdrawal from marketing and support discontinuance: IBM Power 4Q 2026",
+ "published": "27 October 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "**IBM is withdrawing from the market and discontinuing support for selected releases:**\n\n- IBM AIX 7 Enterprise Edition\n- IBM AIX 7 Enterprise Edition subscription\n- IBM PowerSC\n- IBM PowerSC Subscription\n\n**IBM is withdrawing from the market and discontinuing support for whole programs:**\n\n- PowerVC for Private Cloud V2\n- IBM PowerVC Private Cloud subscription",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Software ordering completion (Withdrawal from marketing) for selected releases:",
+   "text": "Effective on the dates shown, the following selected releases will no longer be available for ordering.\n\nReplacement releases are available as indicated, see your IBM representative or IBM Business Partner for replacement product details. These programs remain active and supported.\n\n| Program number | Program name | Version | Effective date | Replacement version |\n|---|---|---|---|---|\n| 5765-CD3 | IBM AIX 7 Enterprise Edition | 1.15 | 4 December 2026 | 1.16 |\n| 5765-2E1 | IBM AIX 7 Enterprise Edition Subscription | 1.15 | 4 December 2026 | 1.16 |\n| 5765-SC2 | IBM PowerSC | 2.3 | 4 December 2026 | 2.4 |\n| 5765-S2S | IBM PowerSC Subscription | 2.3 | 4 December 2026 | 2.4 |\n\nSoftware ordering completion (Withdrawal from marketing) for whole programs:\n\nEffective on the dates shown, the following whole programs will no longer be available for ordering.\n\nReplacement releases are available as indicated, see your IBM representative or IBM Business Partner for replacement product details. These programs remain active and supported.\n\n| Program number | Program name | Effective date | Replacement program number | Replacement program name |\n|---|---|---|---|---|\n| 5765-VC2 | PowerVC for Private Cloud V2 | 4 December 2026 | 5765-VC3 | PowerVC for Private Cloud V3 |\n| 5765-Z14 | IBM PowerVC Private Cloud Subscription | 4 December 2026 | 5765-3VC | IBM PowerVC Private Cloud Subscription V3 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Support lifecycle completion (End of support) for select releases",
+   "text": "Effective on the dates shown, the support lifecycle will complete for select releases of the following programs.\n\nClients are encouraged to move to the latest version of the program.\n\n| Program number | Program name | Version | Effective date | Replacement version |\n|---|---|---|---|---|\n| 5765-CD3 | IBM AIX 7 Enterprise Edition | 1.15 | 30 April 2028 | 1.16 |\n| 5765-2E1 | IBM AIX 7 Enterprise Edition Subscription | 1.15 | 30 April 2028 | 1.16 |\n| 5765-SC2 | IBM PowerSC | 2.3 | 30 April 2028 | 2.4 |\n| 5765-S2S | IBM PowerSC Subscription | 2.3 | 30 April 2028 | 2.4 |\n\nSupport lifecycle completion (End of support) for whole programs:\n\nEffective on the dates shown, the support lifecycle will complete for the following whole programs.\n\nClients are encouraged to move to the latest version of the program.\n\n| Program number | Program name | Effective date | Replacement program number | Replacement program name |\n|---|---|---|---|---|\n| 5765-VC2 | PowerVC for Private Cloud V2 | 30 April 2028 | 5765-VC3 | PowerVC for Private Cloud V3 |\n| 5765-Z14 | IBM PowerVC Private Cloud Subscription | 30 April 2028 | 5765-3VC | IBM PowerVC Private Cloud Subscription V3 |\n\nSee the IBM Software product versioning explained web page for descriptions.\n\nMedia will remain available for the duration of your Base Support entitlement.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Software ordering completion for select feature codes",
+   "text": "Effective on the dates shown, select part numbers from the following programs will no longer be available for ordering.\n\nOnly these part numbers are affected, entitlement and support for all other part numbers in the program will continue for the duration of your contract.\n\nSystem program order 5692-A6P\n\n| Supply feature number (No-charge) | Feature code description | Effective date |\n|---|---|---|\n| 2285 | PowerVC for Private Cloud V2 | 30 April 2028 |\n| 2330 | PowerVC Appliance | 30 April 2028 |\n\nFor Monthly License or Subscription License parts, access remains available for the duration of your contract.\n\nSee your IBM representative or IBM Business Partner for alternative part number details.",
+   "children": []
+  }
+ ],
+ "html_sha256": "cec4b848035c9a004338be608dea77e93bc8ba8662ec873b26894a230e96dff9",
+ "id": "AD26-0913",
+ "url": "https://www.ibm.com/docs/en/announcements/software-withdrawal-from-marketing-support-discontinuance-power-4q-2026",
+ "scraped_at": "2026-11-30T13:18:43.587435",
+ "index": {
+  "title": "Software withdrawal from marketing and support discontinuance: IBM Power 4Q 2026",
+  "year": "2026",
+  "quarter": "2026-4Q",
+  "month": "October"
+ }
+}

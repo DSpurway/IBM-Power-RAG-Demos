@@ -1,0 +1,117 @@
+{
+ "page_title": "5733-OMF IBM OmniFind Text Search Server for DB2 for i5/OS 1.1",
+ "published": "27 September 2022",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5733-OMF | 01.04.00 | 2008-01-29 | 2008-05-09 | 2023-04-28 | 2023-09-30 |\n| 5733-OMF | 01.01.00 | 2008-01-29 | 2008-05-09 | 2017-09-30 | 2015-09-30 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM OmniFind Text Search Server for DB2 for i5/OS 1.1 (5733-OMF)\n- Remove Keys/ePoEs for Transferred Software (5733-NKY)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "**Omnifind for IBM i (5733-OMF)**\n\nThe OmniFind Text Search Server for DB2 for i product available for IBM i 7.1 has been enhanced to include additional SQL programmable interfaces that extend its support beyond traditional DB2 tables. These interfaces allow text indexing and searching of IBM i objects such as spool files and integrated file system files.\n\nPTF enablement:\n\n- SI40272\n\nOmniFind Text Search Server for DB2 for i5/OS enables full-text document searching in DB2. Text search allows you to select a DB2 record based on the text of one or more documents stored in the record itself. Documents stored in DB2 are indexed by a search server and the resulting index stored in the server's file system. When a full-text search is performed against the DB2 stored documents, the search expression is compared with the index. Any records that match the search criteria are returned in the result rows.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product positioning",
+   "text": "OmniFind Text Search Server delivers scalable and secure entry-level enterprise search for DB2 for i5/OS.\n\n- Enhances knowledge workers' ability to find the critical business information they need with OmniFind enabled applications.\n- Brings the flexibility, security, and rich functionality of OmniFind technology to System i enterprises.\n- Delivers improved semantic search and a framework for social search.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "OmniFind Text Search Server for DB2 for i5/OS delivers enhanced text search facilities within a database application development environment. OmniFind offers these technology and business benefits:\n\n- Improves knowledge worker productivity by breaking down information silos and making relevant information available quickly and easily.\n- Helps reduce the risk of unauthorized access by respecting the security of the underlying sources, and delivering a highly secure search experience every time.\n- Minimizes total cost of ownership by implementing a search system designed to integrate with your existing infrastructure.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "OmniFind Text Search Server for DB2 for i5/OS enables full-text document searching in DB2. Text search allows you to find a DB2 record based on the text contained in the document itself. Documents are processed by a search server and stored in a file system and DB2. When a full-text search is performed, the search expression is compared with the index, and any records that contain your search text are returned in the search results.\n\nThe following document types are supported:\n\n- XML\n- HTML\n- Rich Text Format (RTF)\n- JustSystems Ichitaro\n- Lotus 123\n- Lotus Freelance\n- Lotus WordPro\n- Microsoft Excel\n- Microsoft PowerPoint\n- Microsoft Word\n- PDF\n\nA text index can be created over any character or binary data column:\n\n- BINARY\n- VARBINARY\n- BLOB\n- CHAR (FOR bit data, for mixed data, for sbcs data)\n- VARCHAR (FOR bit data, for mixed data, for sbcs data)\n- CLOB\n- DBCLOB\n- GRAPHIC\n- VARGRAPHIC\n\nText search support offers a set of stored procedures and two built-in functions, CONTAINS and SCORES, that can be used to search documents stored in the DB2 table. The administrative procedures enable and disable text searching and create, update, and drop text indexes. Following is an example of searching using a text index:\n\n- Given a table, BOOKS, with a text index created over the STORY column\n- SELECT AUTHOR, STORY FROM BOOKS\n- WHERE CONTAINS(STORY, 'mice chasing cats') = 1 AND YEAR > = 2000 This would return AUTHOR and STORY for all of the rows where the STORY column matched on the string 'mice chasing cats' and YEAR is greater than or equal to 2000.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Accessibility by people with disabilities",
+     "text": "A US Section 508 Voluntary Product Accessibility Template (VPAT) containing details on accessibility compliance can be requested at\n\n- http://www.ibm.com/able/product_accessibility/index.html",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "The System i models: 515, 520, 525, 550, 570, 595, 800, 810, 825, 870, 890, and MMA.\n\nOmniFind Text Search Server is also supported on IBM BladeCenter model 7998-61X.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "i5/OS V6R1.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "The customer is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communication facilities.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "No publications are shipped with this programs.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Security, auditability, and control",
+   "text": "OmniFind Text Search Server for DB2 for i5/OS uses the security and auditability features of the i5/OS operating system.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "3a23f4991b980ae475be8f3079e2664436c3cabe2d2733d40bd7637f2ef371f0",
+ "id": "omnifind-text-search-server-db2-i5os-11",
+ "url": "https://www.ibm.com/docs/en/announcements/omnifind-text-search-server-db2-i5os-11",
+ "scraped_at": "2026-11-30T17:50:19.581578",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5733-OMF"
+ ],
+ "product_key": "S5733OMF",
+ "last_updated": "2022-09-27",
+ "index_title": "5733-OMF IBM OmniFind Text Search Server for DB2 for i5/OS 1.1"
+}

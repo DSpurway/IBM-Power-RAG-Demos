@@ -1,0 +1,76 @@
+{
+ "page_title": "IBM Agentic Operations for IBM Power: change in feature codes for Power Autonomous Operations",
+ "published": "11 August 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "23 September 2026",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "This announcement corrects the charge metric previously published in Software announcement AD26-0459, dated 14 July 2026. The originally announced charge metric was per active core. The correct charge metric is per resource unit.\n\n**Program information**\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Key requirements",
+   "text": "- An IBM Power10 or IBM Power11 technology-based server is required or Power Virtual Server instance\n- An IBM Power Hardware Management Console (HMC) or Virtual Hardware Management Console (vHMC) Version 11.2.1120 or later\n- An Outbound Connection for Inferencing and Power Virtual Server management",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "| Program number | Program name | VRM |\n|---|---|---|\n| 5765-AOP | IBM Power Autonomous Operations | 01.00.00 |\n| 5765-AO1 | IBM Power Autonomous Operations Subscription 1Y Billing | 01.00.00 |\n| 5765-AO2 | IBM Power Autonomous Operations Subscription 2Y Billing | 01.00.00 |\n| 5765-AO3 | IBM Power Autonomous Operations Subscription 3Y Billing | 01.00.00 |\n| 5765-AO4 | IBM Power Autonomous Operations Subscription 4Y Billing | 01.00.00 |\n| 5765-AO5 | IBM Power Autonomous Operations Subscription 5Y Billing | 01.00.00 |\n| 5771-AOP | IBM Power Autonomous Operations Subscription 1Y Registration | 01.00.00 |\n| 5772-AOP | IBM Power Autonomous Operations Subscription 2Y Registration | 01.00.00 |\n| 5773-AOP | IBM Power Autonomous Operations Subscription 3Y Registration | 01.00.00 |\n| 5774-AOP | IBM Power Autonomous Operations Subscription 4Y Registration | 01.00.00 |\n| 5775-AOP | IBM Power Autonomous Operations Subscription 5Y Registration | 01.00.00 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "IBM Power Autonomous Operations (5765-AOP)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-AOP | Per Resource Unit | 0002 | C4QP | V9DUBG |\n\nIBM Power Autonomous Operations Subscription 1Y Billing (5765-AO1)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-AO1 | Per Resource Unit 1Y | 0002 | C4QQ | V9DVBG |\n\nIBM Power Autonomous Operations Subscription 2Y Billing (5765-AO2)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-AO2 | Per Resource Unit 2Y | 0002 | C4QR | V9DWBG |\n\nIBM Power Autonomous Operations Subscription 3Y Billing (5765-AO3)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-AO3 | Per Resource Unit 3Y | 0002 | C4QT | V9DXBG |\n\nIBM Power Autonomous Operations Subscription 4Y Billing (5765-AO4)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-AO4 | Per Resource Unit 4Y | 0002 | C4QU | V9DYBG |\n\nIBM Power Autonomous Operations Subscription 5Y Billing (5765-AO5)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-AO5 | Per Resource Unit 5Y | 0002 | C4QV | V9DZBG |\n\nIBM Power Autonomous Operations Subscription 1Y Registration (5771-AOP)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5771-AOP | 1Y Registration Per Resource Unit | 0002 | A1PN | Z2KXJA |\n\nIBM Power Autonomous Operations Subscription 2Y Registration (5772-AOP)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5772-AOP | 2Y Registration Per Resource Unit | 0294 | 0294 | M0FMTA |\n\nIBM Power Autonomous Operations Subscription 3Y Registration (5773-AOP)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5773-AOP | 3Y Registration Per Resource Unit | 0002 | A1EB | U1Y0C5 |\n\nIBM Power Autonomous Operations Subscription 4Y Registration (5774-AOP)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5774-AOP | 4Y Registration Per Resource Unit | 0259 | 0259 | M4AVTB |\n\nIBM Power Autonomous Operations Subscription 5Y Registration (5775-AOP)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5775-AOP | 5Y Registration Per Resource Unit | 0002 | A0WA | MAJ5TC |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "For all local charges, contact your IBM representative or IBM Business Partner.\n\nIBM Power Autonomous Operations (5765-AOP)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-AOP | Per Resource Unit | 0002 | C4QP | V9DUBG |\n\nIBM Power Autonomous Operations Subscription 1Y Billing (5765-AO1)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-AO1 | Per Resource Unit 1Y | 0002 | C4QQ | V9DVBG |\n\nIBM Power Autonomous Operations Subscription 2Y Billing (5765-AO2)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-AO2 | Per Resource Unit 2Y | 0002 | C4QR | V9DWBG |\n\nIBM Power Autonomous Operations Subscription 3Y Billing (5765-AO3)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-AO3 | Per Resource Unit 3Y | 0002 | C4QT | V9DXBG |\n\nIBM Power Autonomous Operations Subscription 4Y Billing (5765-AO4)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-AO4 | Per Resource Unit 4Y | 0002 | C4QU | V9DYBG |\n\nIBM Power Autonomous Operations Subscription 5Y Billing (5765-AO5)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-AO5 | Per Resource Unit 5Y | 0002 | C4QV | V9DZBG |\n\nIBM Power Autonomous Operations Subscription 1Y Registration (5771-AOP)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5771-AOP | 1Y Registration Per Resource Unit | 0002 | A1PN | Z2KXJA |\n\nIBM Power Autonomous Operations Subscription 2Y Registration (5772-AOP)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5772-AOP | 2Y Registration Per Resource Unit | 0294 | 0294 | M0FMTA |\n\nIBM Power Autonomous Operations Subscription 3Y Registration (5773-AOP)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5773-AOP | 3Y Registration Per Resource Unit | 0002 | A1EB | U1Y0C5 |\n\nIBM Power Autonomous Operations Subscription 4Y Registration (5774-AOP)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5774-AOP | 4Y Registration Per Resource Unit | 0259 | 0259 | M4AVTB |\n\nIBM Power Autonomous Operations Subscription 5Y Registration (5775-AOP)\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5775-AOP | 5Y Registration Per Resource Unit | 0002 | A0WA | MAJ5TC |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "| Program identifier | License Information document title | License Information document number |\n|---|---|---|\n| 5765-AOP | IBM Power Autonomous Operations | L-YYGT-F38T6X |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical support",
+   "text": "Program technical support is based on the IBM Continuous Delivery Support Lifecycle Policy as detailed on the IBM Software Support Lifecycle Policies page. Additional details may be available on the Product lifecycle page.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Reference information",
+   "text": "For more information about Agentic Operations for IBM Power, see Software announcement AD26-0459, dated 14 July 2026.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "628f925a45825742d4094d40acc7bd92d01a84c3b45c904df9ea811d46d7719c",
+ "id": "AD26-0816",
+ "url": "https://www.ibm.com/docs/en/announcements/agentic-operations-power-change-in-feature-codes-power-autonomous-operations",
+ "scraped_at": "2026-11-30T14:18:23.362948",
+ "index": {
+  "title": "IBM Agentic Operations for IBM Power: change in feature codes for Power Autonomous Operations",
+  "year": "2026",
+  "quarter": "2026 3Q",
+  "month": "August"
+ }
+}

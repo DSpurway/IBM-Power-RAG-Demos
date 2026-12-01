@@ -1,0 +1,57 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following terms and conditions in addition to those of the International Program License Agreement.
+
+Program Name: V7R1M0 IBM Backup, Recovery and Media Services for i
+Program Number: 5770-BR1
+
+Program Name: V7R1M0 IBM DB2 Query Manager and SQL Development Kit for i
+Program Number: 5770-ST1
+
+Program Name: V7R1M0 IBM Performance Tools for i
+Program Number: 5770-PT1
+
+Program Name: V7R1M0 IBM Advanced Job Scheduler for i
+Program Number: 5770-JS1
+
+Program Name: V7R1M0 IBM DB2 Extenders Version 9.5 for i
+Program Number: 5770-DE1
+
+Program Name: V7R1M0 IBM Advanced Function Printing Utilities
+Program Number: 5770-AF1
+
+Program Name: V7R1M0 IBM i, Option 41, HA Switchable Resources
+Program Number: 5770-SS1
+
+Program Name: V7R1M0 IBM i, Option 42, HA Journal Performance
+Program Number: 5770-SS1
+
+Program-unique Terms
+
+These terms apply to the Program(s) and optionally installable part(s) ("Option(s)") of the Program(s) identified above. 
+
+IBM will make PoE(s) available to Licensee electronically at https://www.ibm.com/eserver/ess. Licensee may print a copy of PoE(s) for Licensee's records from that Web site. Licensee can also obtain a copy of PoE(s) by contacting the Software Key Center at kmsweb@dk.ibm.com or by calling IBM using the numbers provided for Licensee's country on https://www.ibm.com/eserver/ess.
+
+This Agreement may be modified by future amendment(s).
+
+SOFTWARE KEYS
+
+The Program may be used for internal evaluation, testing, or demonstration purposes for 70 days without a valid License Key. The terms of the "IBM International License Agreement for Evaluation of Programs" including this LI, apply during this time. After 70 days the Program will not operate without a valid License Key. If Licensee wants to continue to use the Program after 70 days Licensee must then obtain a valid License Key. The terms of the "IBM International Program License Agreement" including this LI, will then apply to Licensee's use of the Program.
+
+TRANSFER OF PROGRAM RIGHTS AND OBLIGATIONS
+
+Licensee may not transfer the Program to another party. Licensee may move the Program, subject to Licensee's PoE, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (such as a corporation) and the subsidiaries it owns by more than 50 percent. 
+
+UPGRADE
+
+If the Program is an upgrade, Licensee is authorized to use the Program only if Licensee is an authorized user of a previous version or release of the Program that qualifies Licensee for the upgrade (the "Qualifying Product"), and provided Licensee (i) either destroys the Qualifying Product or installs the new Program on the same machine as the Qualifying Product and (ii) does not transfer the Qualifying Product to any other person or use it on any other machine.
+
+CHARGES
+
+Charges for the Program are based on the processor group of the machine on which the Program is used. The processor group is specified in the PoE. If Licensee moves the Program to a machine which has a higher processor group or upgrade the machine on which the Program is used to a higher processor group, Licensee agrees to notify IBM or its reseller and agrees to pay a software upgrade charge. Licensee also agrees to destroy the PoE when Licensee receives the new PoE, if applicable.
+
+
+
+
+D/N:  GC52-0998-03
+P/N:  L-LHIH-7WFQUN 

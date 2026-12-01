@@ -1,0 +1,40 @@
+{
+ "page_title": "Software withdrawal: Select SUSE Linux Enterprise Server programs and features - replacements are available",
+ "published": "11 February 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "SUSE has retired SUSE Linux Enterprise Server (Power) for 1-2 socket or 1-2 LPARs. This offering is being replaced with SUSE Linux Enterprise Server (Power) with SUSE Multi-Linux Manager Lifecycle Management+ for 1-2 socket or 1-2 LPARs. This change does not impact SUSE Linux Enterprise Server for SAP applications.\n\nSUSE Linux Enterprise Server 12 for POWER (5639-12S) is being withdrawn. SUSE Linux Enterprise Server (SLES) can now be ordered through replacement program SUSE Linux Enterprise Server 15 for IBM Power Systems (5639-15S), regardless of the underlying SLES version number. This change does not impact SUSE Linux Enterprise Server for SAP applications, which is orderable through program 5639-SAP.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Withdrawal from marketing of select part numbers",
+   "text": "Effective on the dates shown, IBM will withdraw from marketing select part numbers from the following program as licensed under the applicable IBM agreement.\n\nOnly select part numbers are withdrawn. This program remains active and supported.\n\nSUSE Linux Enterprise Server 15 for IBM Power Systems (5639-15S)\n\nSome replacement part numbers are available. For more information about SUSE Linux Enterprise Server 15 for Power replacements see Software Announcement AD25-0070 dated 11 February 2025.\n\nSee your IBM representative or IBM Business Partner for replacement program details.\n\n| OTC Feature number | Feature description | Effective withdrawal date | US | CAN/JPN/AP | LA/EMEA |\n|---|---|---|---|---|---|\n| 0015 | F3HE | MDT5ZC | SLES15 1-2 Skts, 1-2 L w 1Y Pri Sub | 11 February 2025 |\n| 0018 | F3HF | MDT5ZE | SLES15 1-2 Skts, 1-2 L w 1Y Pri Sub/Spt | 11 February 2025 |\n| 0010 | F3HB | MDT5A2 | SLES15 1-2 Skts, 1-2 L w 1Y Std Sub | 11 February 2025 |\n| 0008 | F3HA | PDT5BC | SLES15 1-2 Skts, 1-2 L w 1Y Std Sub/Spt | 11 February 2025 |\n| 0021 | F3HH | MDT5ZA | SLES15 1-2 Skts, 1-2 L w 3Y Pri Sub | 11 February 2025 |\n| 0019 | F3HG | MDT5ZB | SLES15 1-2 Skts, 1-2 L w 3Y Pri Sub/Spt | 11 February 2025 |\n| 0013 | F3HD | NDT5B0 | SLES15 1-2 Skts, 1-2 L w 3Y Std Sub | 11 February 2025 |\n| 0011 | F3HC | QDT5A2 | SLES15 1-2 Skts, 1-2 L w 3Y Std Sub/Spt | 11 February 2025 |\n| 0024 | F3HJ | MDT5ZD | SLES15 1-2 Skts, 1-2 L w 5Y Pri Sub | 11 February 2025 |\n| 0027 | F3HL | CDT5BC | SLES15 1-2 Skts, 1-2 L w 5Y Pri Sub/Spt | 11 February 2025 |\n| 0025 | F3HK | TDT5QG | SLES15 1-2 Skts, 1-2 L w 5Y Std Sub | 11 February 2025 |\n| 0030 | F3HM | SDT5B8 | SLES15 1-2 Skts, 1-2 L w 5Y Std Sub/Spt | 11 February 2025 |\n\nNote: Note:\n\nOnly select part numbers are withdrawn. Program SUSE Linux Enterprise Server 15 for IBM Power Systems (5639-15S) remains active and supported.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Withdrawal from marketing of all part numbers",
+   "text": "Effective on the date shown, IBM will end marketing of the following programs as licensed under the applicable IBM agreement.\n\nFor the programs in the following table, all part numbers are withdrawn on the effective end of marketing date.\n\n| Program name and identifier | Effective date | Replacement program name and identifier |\n|---|---|---|\n| SUSE Linux Enterprise Server 12 for POWER (5639-12S) | 11 February 2025 | SUSE Linux Enterprise Server 15 for IBM Power Systems (5639-15S) |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical support",
+   "text": "Technical support continues to be available based on the announced lifecycle policy, as detailed on the IBM Support Product lifecycle page, until end of support date.",
+   "children": []
+  }
+ ],
+ "html_sha256": "009c01ae0dfec57ac41f6ff058a9e413dee23f18dd5b77802c459217856739c2",
+ "id": "AD25-0069",
+ "url": "https://www.ibm.com/docs/en/announcements/software-withdrawal-select-suse-linux-enterprise-server-features",
+ "scraped_at": "2026-11-30T14:52:29.100637",
+ "index": {
+  "title": "Software withdrawal: Select SUSE Linux Enterprise Server programs and features - replacements are available",
+  "year": "2025",
+  "quarter": "2025-1Q",
+  "month": "February"
+ }
+}

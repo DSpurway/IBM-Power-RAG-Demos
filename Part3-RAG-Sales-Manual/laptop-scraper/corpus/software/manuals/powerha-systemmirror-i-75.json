@@ -1,0 +1,127 @@
+{
+ "page_title": "5770-HAS IBM PowerHA SystemMirror for i 7.6",
+ "published": "22 October 2024",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5770-HAS | 07.06.00 | 2025-04-08 | 2025-04-18 | - | - |\n| 5770-HAS | 07.05.00 | 2022-05-03 | 2022-07-26 | - | - |\n| 5770-HAS | 07.04.00 | 2019-04-23 | 2019-06-21 | - | - |\n| 5770-HAS | 07.02.00 | 2014-04-28 | 2014-05-02 | 2023-04-28 | 2023-09-30 |\n| 5770-HAS | 07.01.00 | 2010-04-13 | 2010-04-23 | 2017-09-30 | 2018-04-30 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM PowerHA SystemMirror for i 7.6 (5770-HAS)\n- IBM PowerHA SystemMirror for i 7.5 (5770-HAS)\n- IBM PowerHA SystemMirror for i Standard Edition 1Yr SW Maintenance (5660-HAM)\n- IBM PowerHA SystemMirror for i Standard Edition 1Yr SW Maintenance After License (5661-HAM)\n- IBM PowerHA SystemMirror for i Standard Edition 3Yr SW Maintenance Registration (5662-HAM)\n- IBM PowerHA SystemMirror for i Standard Edition 3Yr SW Maintenance Renewal (5663-HAM)\n- IBM PowerHA SystemMirror for i Standard Edition 3Yr SW Maintenance After License (5664-HAM)\n- IBM PowerHA SystemMirror for i Enterprise Edition 1Yr SW Maintenance (5660-HAE)\n- IBM PowerHA SystemMirror for i Enterprise Edition 1Yr SW Maintenance After License (5661-HAE)\n- IBM PowerHA SystemMirror for i Enterprise Edition 3Yr SW Maintenance Registration (5662-HAE)\n- IBM PowerHA SystemMirror for i Enterprise Edition 3Yr SW Maintenance Renewal (5663-HAE)\n- IBM PowerHA SystemMirror for i Enterprise Edition 3Yr SW Maintenance After License (5664-HAE)\n- Remove Keys/ePoEs for Transferred Software (5733-NKY)\n- System i Temporary Software License (5733-ITL)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "PowerHA SystemMirror 7.2 for IBM i is the latest generation of clustering solutions for high availability and disaster recovery on IBM i. PowerHA V7 technology includes numerous enhancements over PowerHA V6 that make the product more usable, easier to install and supports many more IBM storage servers. PowerHA SystemMirror for i Express Edition is updated with PowerHA SystemMirror for i 7.2 Standard Edition.\n\nThe Express Edition is intended to be the foundation for a class of High Availability/Disaster Recovery (HA/DR) offerings that are based on restarting (IPL) the Logical Partition (LPAR) onto a backup system for HA operations. In the Express Edition family of options, the database is not placed into a Independent Auxiliary Storage Pool (IASP) separate from SYSBAS. With PowerHA 7.2 for i, the first stage of the Express Edition offering enables single-node, full-system HyperSwap with the DS8700 that provide customers with continuously available storage through either planned or unplanned storage outage events.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "**PowerHA SystemMirror for i Standard Edition**\n\nPowerHA SystemMirror for i Standard Edition is focused on HA for the data center and includes support for synchronous geographic mirroring. For DS6000 or DS8000 customers, LUN level switching can be used to reduce downtime, particularly for planned outages. FlashCopy may be used either standalone or in conjuction with replication technologies to provide a point in time copy of the data. The Standard Edition includes both GUI interfaces for management as well as command line interfaces.\n\n**PowerHA SystemMirror for i Enterprise Edition**\n\nPowerHA SystemMirror for i Enterprise Edition is focused on multi- site deployments where the capability to conduct role swap operations (planned or unplanned) over long distances is required. For clients using the DS8000 or DS6000, Metro Mirror may be used for local implementations and the asynchronous option is Global Mirroring. For customers with internal disk or other external storage solutions, PowerHA SystemMirror for i supports geographic mirroring asynchronous mode. The Enterprise Edition includes all of the Standard Edition capabilities plus the support for multi-site configurations based on geographic mirroring async mode, Metro Mirror or Global Mirror.\n\nAdditional PowerHA SystemMirror for i enhancements include:\n\n- Additional Cluster Administrative Domain monitored resources: authorization lists and printer device descriptions.\n- Centralized cluster configuration for easier set up and management of the PowerHA environment.\n- Cross IASP/SYSBASE commitment control transaction support.\n- Enhanced cluster wide failure detection via interaction with the HMC or IVM.\n- IPv6 enablement: PowerHA SystemMirror for I now supports configurations using pure IPv6 networks as well as network environments where IPv4 and IPv6 coexist.\n\n**PowerHA SystemMirror for i Express Edition**\n\nIBM introduces PowerHA SystemMirror Express edition 7.2 for IBM i 7.2, and delivers the next technology level for PowerHA SystemMirror Standard and Enterprise editions 7.2 for IBM i.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "Data in an IASP is available to the systems in a cluster via LUN-level switching or it is mirrored real time via either host-based mirroring over IP or via storage server-based mirroring. The host- based mirroring solution for IBM i is called geographic mirroring. The IBM storage server-based mirroring solutions are Metro Mirror and Global Mirror. Geographic mirroring is available in either synchronous or asynchronous mode with IBM i 7.1. In either case, data is paged from mainstore to disk in an IASP and then mirrored (or switched) between nodes in the cluster. The PowerHA SystemMirror for i solution is an extension of the IBM i storage management architecture.\n\nOnce your PowerHA SystemMirror for i solution is deployed, there's very little for you to do regarding the management and status of the resilient data between the primary and secondary nodes in the cluster. The data mirroring between systems in a cluster is a mechanism that is inherently self managing; similar in concept to disk-level mirroring within a disk subsystem. The practical benefit is that your IASP data is always ready to be switched to another system in the cluster. Not only is this a big savings in manpower, it is also peace of mind.\n\nAny shop with an HA or DR solution should conduct regular role swap operations. It needs to be an inherent part of your operations. If you're struggling with a solution that takes time and manpower to conduct role swap operations, you need to take a careful look at PowerHA SystemMirror for i.\n\n**IBM PowerHA SystemMirror for i Standard Edition**\n\nIBM PowerHA SystemMirror for i 7.1 is the next generation of PowerHA for IBM i 6.1 and is available in one of two packages; the IBM PowerHA SystemMirror for i Standard Edition, and the IBM PowerHA SystemMirror for i Enterprise Edition. This offering approach was developed to give more price/value granularity as well as to enable clients to choose between a solution with a data center focus or a more advanced solution capability that includes the Standard Edition function plus extensions that enable multiple-site deployments.\n\nThe IBM PowerHA SystemMirror for i Standard Edition helps you to protect your critical business applications from outages in the data center (single site solution), planned or unplanned. The Standard Edition provides reliable monitoring, failure detection and automated recovery of business application environments to backup resources, exploiting IBM's suite of disk storage solutions which provide the data resiliency foundation. IBM developers continuously invent, deploy, integrate and test to refine the usability and robustness of IBM PowerHA SystemMirror for i.\n\nIBM PowerHA SystemMirror for i provides the capability to monitor numerous soft and hard errors from various event sources such as HMC, system operations, application failure or utility power loss enabling either automated or operator initiated actions. With IBM PowerHA SystemMirror for i Standard Edition also supports LUN level switching and IPV6.\n\n**IBM PowerHA SystemMirror for i Enterprise Edition**\n\nThe IBM PowerHA SystemMirror for i Enterprise Edition includes all of the capabilities of the Standard Edition and more. The Enterprise Edition package enables you to extend your data center solution across two sites. IBM PowerHA SystemMirror for i Enterprise Edition includes support for DS8000 or DS6000 with either Metro Mirror or Global Mirror and with 7.1 of PowerHA SystemMirror for i, the Enterprise Edition also includes support for geographic mirroring asynchronous mode. Geographic mirroring synchronous mode support is included with the IBM PowerHA SystemMirror for i Standard Edition.\n\nGeographic mirroring is the IBM i host based mirroring over IP network solution that enables small/medium clients to set up a two node PowerHA SystemMirror cluster using either internal or external disk. The geographic mirroring solution can lower your total cost of ownership in comparison to software replication options in both cost of acquisition and operational management costs. The introduction of geographic mirroring asyncronous mode support with IBM PowerHA SystemMirror for i enables clients to extend the PowerHA SystemMirror cluster between sites with virtually unlimited distance.\n\nThe Enterprise Edition is essential for clients who must protect themselves from site-wide failures or large-scale disasters by mirroring business-critical data across two sites while enabling automated failover to the remote location. This applies to businesses of any size with multiple sites, regional operations or wherever decentralization of data is desired. The Enterprise Edition offers multiple technologies for achieving long distance data mirroring, failover and resynchronization.\n\n- The Enterprise Edition with the geographic mirroring component provides asynchronous data mirroring and failover to remote sites. Users deployed with the Standard Edition can readily expand capabilities with the Enterprise Edition to deploy a highly resilient geographically dispersed environment.\n- The Enterprise Edition supports Storage System DS6000/DS8000 Metro Mirror and Global Mirror, enabling automatic failover of disks that are Metro Mirror or Global Mirror pairs creating a powerful solution for clients using IBM storage subsystems. By automating the management of Metro Mirror or Global Mirror, recovery time is minimized after an outage, regardless of whether the clustered environment is local or geographically dispersed. The Enterprise Edition, in combination with Metro Mirror or Global Mirror, manages a clustered environment to allow mirroring of critical data to be maintained at all times.\n\nFor clients wishing to support more complex configurations such as a campus two node cluster with Metro Mirror in combination with a remote third node connected via Global Mirror; IBM offers the Advanced Copy Services for PowerHA option. This is a lab services offering that enables a customized configuration to support your DS8000 or DS6000 PowerHA solution environment. The Advanced Copy Services for PowerHA automates virtually all of your HA/DR operations including Flash Copy.\n\n**PowerHA SystemMirror for i Express Edition**\n\nThe PowerHA SystemMirror Express Edition for i is intended to be the foundation for a class of HA-DR offerings that are based on restarting the LPAR onto a backup server for HA operations. In the Express Edition family of options, the database is not placed into a IASP that is separate from SYSBAS. With PowerHA SystemMirror for i, the first stage of the Express Edition offering enables single-node, full-system HyperSwap with the DS8700 server. This provides continuously available storage through either planned or unplanned, storage outage events.\n\nIn addition to the Express Edition, PowerHA SystemMirror for i is available in Standard Edition for data center high availability and Enterprise Edition for multi-site, disaster recovery solutions with both, host-based, geographic mirroring and storage-based Metro Mirror and Global Mirror.\n\nPowerHA SystemMirror 7.2 for i provides the following enhancements:\n\n- Simplified, lower cost backup by allowing a single independent target LPAR to \"host\" FlashCopies from multiple clusters. The target partition no longer must be a member of a cluster. Instead of having a flash LPAR on each cluster in the enterprise, this enhancement enables a single flash LPAR for all of the clusters in an enterprise.\n- Reduced UID-GID processing time to speed up failover to the target LPAR node.\n- An increased limit in Admin Domain from 25000 objects to 45000 objects.\n- Automated synchronization of object authority and ownership between nodes in the cluster.\n\nPowerHA SystemMirror for i is the latest generation of clustering solutions for high availability and disaster recovery on the IBM i operating system. PowerHA SystemMirror V7 technology includes numerous enhancements to PowerHA V6 that make the product more usable, easier to install, and supporting more IBM storage servers. The key enhancements that were delivered with PowerHA SystemMirror 7.1 included:\n\n- A unified GUI that supports all PowerHA technology.\n- Admin Domain support for all IBM i strategic objects.\n- PowerHA support for SAN Volume Controller (SVC) and Storwize family of servers; V3700, V5000, and 7000.\n- PowerHA Standard Edition support for LUN (Logical Unit Number) level switching in the data center and Enterprise Edition support for multi-site implementations by using Metro Mirror or Global Mirror. In addition, the SVC and Storwize FlashCopy function is supported natively by PowerHA 7.\n- Support for the SVC stretch-cluster configuration that enables a PowerHA Standard Edition implementation to extend between two sites through two SVC servers that use SVC internal mirroring. To the PowerHA cluster it appears as a switchable LUN configuration.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Accessibility by people with disabilities",
+     "text": "A US Section 508 Voluntary Product Accessibility Template (VPAT) containing details on accessibility compliance can be requested at\n\n- http://www.ibm.com/able/product_accessibility/index.html",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Section 508 of the US Rehabilitation Act",
+     "text": "IBM PowerHA SystemMirror for i when used in accordance with associated IBM documentation, satisfy the applicable requirements of Section 508 of the Rehabilitation Act, provided that any assistive technology used with the product properly interoperates with it. A US Section 508 Voluntary Product Accessibility Template (VPAT) can be requested on the following website\n\n- http://www-3.ibm.com/able/product_accessibility/index.html",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "IBM i 7.1 is supported on the following IBM Power Systems models: 520, 550, 560, 570, 595, 750, 770, and 780\n\nIBM i is supported on the following BladeCenter models JS12, JS22, JS23, JS43, PS700, PS701, and PS702.\n\nIBM i is supported on the following System i models: 515, 520, 525, 550, 570, 595, and MMA.\n\nIBM systems that run IBM POWER6, or POWER7 technology-based processors",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "IBM i 7.1\n\nPowerHA SystemMirror V7 is supported on the IBM i 7.2 operating system.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "The customer is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communication facilities.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "No publications are shipped with this programs.\n\nThe IBM Publications Center portal is located at\n\n- http://www.ibm.com/shop/publications/order\n\nThe Publications Center is a worldwide central repository for IBM product publications and marketing material with a catalog of 70,000 items. Extensive search facilities are provided. Payment options for orders are via credit card (in the US) or customer number for 50 countries. A large number of publications are available online in various file formats, and they can all be downloaded by all countries, free of charge.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Security, auditability, and control",
+   "text": "IBM PowerHA SystemMirror for i uses the security and auditability features of IBM i.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "93ededdb89559ba5f51810c6de10153b881b8298b3f80605e5ba4340afd5c844",
+ "id": "powerha-systemmirror-i-75",
+ "url": "https://www.ibm.com/docs/en/announcements/powerha-systemmirror-i-75",
+ "scraped_at": "2026-11-30T17:55:58.281949",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5770-HAS",
+  "5660-HAE",
+  "5660-HAM",
+  "5661-HAE",
+  "5661-HAM",
+  "5662-HAE",
+  "5662-HAM",
+  "5663-HAE",
+  "5663-HAM",
+  "5664-HAE",
+  "5664-HAM"
+ ],
+ "product_key": "S5770HAS",
+ "last_updated": "2024-10-22",
+ "index_title": "5770-HAS IBM PowerHA SystemMirror for i 7.5"
+}

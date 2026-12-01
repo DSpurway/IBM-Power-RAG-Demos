@@ -1,0 +1,61 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following License Information terms and conditions in addition to the Program license terms previously agreed to by Client and IBM. If Client does not have previously agreed to license terms in effect for the Program, the International Program License Agreement (Z125-3301-14) applies.
+
+Program Name (Program Number):
+IBM Managed System Services for i V7.4 (5770-MG1)
+IBM Application Runtime Expert for i V1.1 (5733-ARE)
+IBM Facsimile Support for i V5.8 (5798-FAX)
+IBM CICS Transaction Server for i V7.2 (5770-DFH)
+
+The following standard terms apply to Licensee's use of the Program.
+
+Limited use right
+
+As described in the International Program License Agreement ("IPLA") and this License Information, IBM grants Licensee a limited right to use the Program. This right is limited to the level of Authorized Use, such as a Processor Value Unit ("PVU"), a Resource Value Unit ("RVU"), a Value Unit ("VU"), or other specified level of use, paid for by Licensee as evidenced in the Proof of Entitlement. Licensee's use may also be limited to a specified machine, or only as a Supporting Program, or subject to other restrictions. As Licensee has not paid for all of the economic value of the Program, no other use is permitted without the payment of additional fees. In addition, Licensee is not authorized to use the Program to provide commercial IT services to any third party, to provide commercial hosting or timesharing, or to sublicense, rent, or lease the Program unless expressly provided for in the applicable agreements under which Licensee obtains authorizations to use the Program. Additional rights may be available to Licensee subject to the payment of additional fees or under different or supplementary terms. IBM reserves the right to determine whether to make such additional rights available to Licensee.
+
+Specifications
+
+Program's specifications can be found in the collective Description and Technical Information sections of the Program's Announcement Letters.
+
+Prohibited Uses
+
+Licensee may not use or authorize others to use the Program if failure of the Program could lead to death, bodily injury, or property or environmental damage.
+
+Export and Import Restrictions
+
+This Program may contain cryptography. Transfer to, or use by, users of the Program may be prohibited or subject to export or import laws, regulations or policies, including those of the United States Export Administration Regulations. Licensee assumes all responsibility for complying with all applicable laws, regulations, and policies regarding the export, import, or use of this Program, including but not limited to, U.S. restrictions on exports or reexports. To obtain the export classification of this Program refer to: https://www.ibm.com/products/exporting/.
+
+In addition to the above, the following terms apply to Licensee's use of the Program.
+
+These terms apply to the Program(s) and optionally installable part(s) ("Option(s)") of the Program(s) unless the Option(s) have a separate LI. 
+
+Licensee is authorized to use the Program to the same extent as provided in the PoE(s) for IBM i (5770-SS1). 
+
+Transfer of Program Rights and Obligations
+
+The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement do not apply and are replaced with the following: 
+
+Licensee may not transfer the Program to another party separate from the transfer of the machine on which Licensee is entitled to operate the Program. When the machine and the Programs are transferred, Licensee must provide a printed copy of the Agreement and, if electronic licensing is used for the Program, take the necessary actions that will require electronic acceptance of the Agreement by the transferee prior to the first use of the Program. Licensee must also transfer all other documentation relating to the Program. Any transfer of Licensee's Program terminates Licensee's authorization to use the Program under the PoE. 
+
+Trade-up
+
+If the Program is a trade-up Program (per Section 3.1.1 of this Agreement), Licensee is authorized to continue to use the previous version or release of the Program ("Previous Program") only if Licensee is an authorized user of that Previous Program, and provided Licensee (i) installs the trade-up Program on the same machine as the Previous Program, and (ii) has acquired sufficient entitlements to cover both the Previous Program and the trade-up Program. 
+
+Commercial Hosting Services
+
+Notwithstanding anything to the contrary in this Agreement, IBM grants Licensee the limited right to use the Programs to provide Commercial Hosting Services for its clients ("End Users"). "Commercial Hosting Services", for purposes of this Agreement, are defined as processing, storage, networks, and other fundamental computing resources, provided to single or multiple End Users, up to Licensee's Authorized Use. 
+
+Licensee may allow its End Users to interact with the Programs and use their functions. Licensee may not allow the End User to read, display, copy, transfer, or transmit the actual code or documentation of any Program. Licensee is responsible for the End User's compliance with the terms of the Agreement. Licensee shall implement adequate controls on physical access, communications, and software access to prevent the End User from reading, displaying, copying or transmitting the actual code or documentation of the Programs. Licensee shall notify the End User that at no time is the license to the Program transferred to the End User. Licensee shall also notify End User that:
+
+a. "SUBJECT TO ANY STATUTORY WARRANTIES WHICH CAN NOT BE EXCLUDED, IBM MAKES NO WARRANTIES OR CONDITIONS, EITHER EXPRESS OR IMPLIED, WITH RESPECT TO THE USE OF THE PROGRAM, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES OR CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT"; and 
+
+b. IBM is not liable for any lost profits, lost savings, or any incidental or other economic consequential damages resulting from the End User's use of the Program, even if Licensee or IBM have been advised of the possibility of such damages.
+
+Except as expressly stated herein, Licensee is not otherwise authorized to use the Program to provide commercial IT services to any third party. Licensee is not authorized to timeshare, rent, lease or sublicense the Program. Additional rights may be available to Licensee subject to the payment of additional fees or under different or supplementary terms. IBM reserves the right to determine whether to make such additional rights available to Licensee.
+
+L/N:  L-LHIH-AXSDAJ
+D/N:  GC52-0889-08
+P/N:  L-LHIH-AXSDAJ
+
+

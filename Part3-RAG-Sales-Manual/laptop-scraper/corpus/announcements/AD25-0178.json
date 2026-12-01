@@ -1,0 +1,52 @@
+{
+ "page_title": "IBM Cloud Enterprise Savings Plan Support offers a 4-year option for IBM Storage Ceph as a Service",
+ "published": "4 March 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "7 March 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM Storage Ceph as a Service is a powerful software-defined enterprise storage platform that delivers a cloud-like experience on-premises with the convenience and flexibility of a pay-as-you-go model. Designed to provision storage in minutes, it enables self-provisioning of storage resources, allowing enterprises to quickly adapt to rapidly changing demands, breaking down the barriers of managing multiple dedicated storage systems. By eliminating over-provisioning and right-sizing your infrastructure, you ensure optimal resource utilization and cost-efficiency. Based on the benefits of IBM Storage Ceph, it breaks down the silos of dedicated, proprietary storage infrastructure and software, offering unified support for multiple protocols across a single platform. With a seamless, single point of management, it simplifies operations, giving you control over your entire storage environment from one interface.\n\nIBM is extending the capabilities of IBM Storage Ceph as a Service with the introduction of IBM Cloud Enterprise Savings Plan Support 4-year option to provide managed infrastructure as a service at the clients’ location, with fully metered consumption, and no upfront cost.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "IBM Cloud Enterprise Savings Plan Advanced Support introduces the following 4-year feature numbers\n\n| Program number | Description | OTC Feature number | US | CAN | EMEA |\n|---|---|---|---|---|---|\n| 5771-AC4 | Cloud Support for 1,000 of Platform commitment | 0005 | A1GB | H2FEDD |\n| 5771-AC4 | Cloud Support for 10,000 of Platform commitment | 0002 | A1FV | H2FBDD |\n| 5771-AC4 | Cloud Support for 100,000 of Platform commitment | 0004 | A1GA | H2FDDD |\n| 5771-AC4 | Cloud Support pricing for 1,000,000 of Platform commitment | 0006 | A1GC | H2FFDD |\n| 5771-AC4 | 4 Year IBM Cloud Enterprise Savings Plan Advanced Support | 0001 | A1FU | H2FADD |\n| 5771-AC4 | Cloud Support for 100 of Platform commitment | 0003 | A1FW | H2FCDD |\n\nIBM Cloud Enterprise Savings Plan Premium Support introduces the following 4-year feature numbers\n\n| Program number | Description | OTC Feature number | US | CAN | EMEA |\n|---|---|---|---|---|---|\n| 5771-PR4 | Cloud Support for 100 of Platform commitment | 0006 | A1FT | H2FMDD |\n| 5771-PR4 | Cloud Support for 1,000 of Platform commitment | 0003 | A1FP | H2FJDD |\n| 5771-PR4 | Cloud Support for 10,000 of Platform commitment | 0004 | A1FQ | H2FKDD |\n| 5771-PR4 | Cloud Support for 100,000 of Platform commitment | 0005 | A1FR | H2FLDD |\n| 5771-PR4 | Cloud Support pricing for 1,000,000 of Platform commitment | 0002 | A1FN | H2FHDD |\n| 5771-PR4 | 4 Year IBM Cloud Enterprise Savings Plan Premium Support | 0001 | A1FM | H2FGDD |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Reference information",
+   "text": "- For additional information about IBM Storage Ceph as a Service, see Software announcement AD24-0751 , dated 8 October 2024.\n\n- For additional information about IBM Cloud Enterprise Savings Plan Support for IBM Power Virtual Server Private Cloud Solution 1-year, 3-year, and 5-year options, see Software Announcement AD24-0420 , dated 21 May 2024.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "Europe:\n\nAustria, Belgium, Denmark, Germany, Luxembourg, Netherlands, Switzerland, and United Kingdom.\n\nCanada:\n\nCanada.\n\nUnited States:\n\nUnited States.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.\n- The export control status under U.S. export regulations is available for an offering in the IBM Software Classification Look-up Tool . Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "33f966181c51c574e2f5ec20aad112f3180d18c0f8a512e7554bd4b1d628e0fb",
+ "id": "AD25-0178",
+ "url": "https://www.ibm.com/docs/en/announcements/cloud-enterprise-savings-plan-support-offers-4-year-option-storage-ceph-as-service",
+ "scraped_at": "2026-11-30T14:50:48.788999",
+ "index": {
+  "title": "IBM Cloud Enterprise Savings Plan Support offers a 4-year option for IBM Storage Ceph as a Service",
+  "year": "2025",
+  "quarter": "2025-1Q",
+  "month": "March"
+ }
+}

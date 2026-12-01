@@ -1,0 +1,106 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following License Information terms and conditions in addition to the Program license terms previously agreed to by Client and IBM. If Client does not have previously agreed to license terms in effect for the Program, the International Program License Agreement (i125-3301-15) applies.
+
+Program Name (Program Number):
+IBM PowerVM Virtual I/O Server Linux Version 4.1.2.10 (5765-VL4)
+
+The following standard terms apply to Licensee's use of the Program.
+
+Supporting Programs
+
+Licensee is authorized to install and use the Supporting Programs identified below only to support Licensee's use of the Principal Program under this Agreement. The phrase "to support Licensee's use" would only include those uses that are necessary or otherwise directly related to a licensed use of the Principal Program or another Supporting Program. The Supporting Programs may not be used for any other purpose. A Supporting Program may be accompanied by license terms, and those terms, if any, apply to Licensee's use of that Supporting Program. In the event of conflict, the terms in this License Information document supersede the Supporting Program's terms. Licensee must obtain sufficient entitlements to the Program, as a whole, to cover Licensee's installation and use of all of the Supporting Programs, unless separate entitlements are provided within this License Information document. For example, if this Program were licensed on a VPC (Virtual Processor Core) basis and Licensee were to install the Principal Program or a Supporting Program on a 10 VPC machine and another Supporting Program on a second 10 VPC machine, Licensee would be required to obtain 20 VPC entitlements to the Program.
+
+Supporting Programs:
+IBM Electronic Service Agent V7.3
+IBM Security Verify Directory 10.0
+IBM PowerVM NovaLink 2.3
+
+Permitted Components
+
+Licensee is permitted to use only the following components or functions of the identified Bundled or Supporting Program:
+powerscStd.ice (of IBM PowerSC Standard Edition)
+
+
+Prohibited Components
+
+Licensee is not authorized to use any of the following components or functions of the Program:
+IBM Security Directory Server Proxy server (of IBM Security Directory Server) 
+Whitepages Application (of IBM Security Directory Server)
+
+
+Components Not Used for Establishing Required Entitlements
+
+Licensee may install and use the following Program components, under the license terms, but these components are not used to determine the number of entitlements required for the Program.
+IBM Electronic Service Agent V7.3
+IBM Security Verify Directory 10.0
+IBM PowerVM NovaLink 2.3
+
+Modifiable Third Party Code
+
+To the extent, if any, in the NOTICES file IBM identifies third party code as "Modifiable Third Party Code," IBM authorizes Licensee to 1) modify the Modifiable Third Party Code and 2) reverse engineer the Program modules that directly interface with the Modifiable Third Party Code provided that it is only for the purpose of debugging Licensee's modifications to such third party code. IBM's service and support obligations, if any, apply only to the unmodified Program.
+
+Separately Licensed Code
+
+Each of the components listed in the NON_IBM_LICENSE file is considered "Separately Licensed Code" licensed to Licensee under the terms of the applicable third party license agreement(s) set forth in the NON_IBM_LICENSE file(s) that accompanies the Program, and not this Agreement. Future Program updates or fixes may contain additional Separately Licensed Code. Such additional Separately Licensed Code and related licenses are listed in the applicable NON_IBM_LICENSE file that accompanies the Program update or fix. 
+
+Note: Notwithstanding any of the terms in the third party license agreement, the Agreement, or any other agreement Licensee may have with IBM, with respect to the Separately Licensed Code: 
+(a) IBM provides it to Licensee WITHOUT WARRANTIES OF ANY KIND AND DISCLAIMS ANY AND ALL EXPRESS AND IMPLIED WARRANTIES AND CONDITIONS INCLUDING, BUT NOT LIMITED TO, THE WARRANTY OF TITLE, NON-INFRINGEMENT OR NON-INTERFERENCE, AND THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE;
+(b) IBM is not liable for any direct, indirect, incidental, special, exemplary, punitive or consequential damages including, but not limited to, lost data, lost savings, and lost profits.
+
+The following units of measure may apply to Licensee's use of the Program.
+
+Processor Core
+
+Processor Core (or Processor) is a unit of measure by which the Program can be licensed. Processor Core (or Processor) is a functional unit within a computing device that interprets and executes instructions. A Processor Core consists of at least an instruction control unit and one or more arithmetic or logic units. With multi-core technology, each core is considered a Processor Core. Entitlements must be acquired for all activated Processor Cores available for use on the server.
+
+In addition to the entitlements required for the Program directly, Licensee must obtain entitlements for this Program sufficient to cover the Processor Cores managed by the Program.
+
+In addition to the above, the following terms apply to Licensee's use of the Program.
+
+1.0 Program Transfer
+ 
+The terms of Part 1- General Terms; section 7. Program Transfer of this Agreement are modified to include: Licensee may not transfer the Programs to another party separate from the transfer of the machine on which Licensee is entitled to operate the Programs. 
+
+2.0 Berkeley Software Distribution
+
+This software and documentation is based in part on the Fourth Berkeley Software Distribution under license from the Regents of the University of California. We acknowledge the following institutions for their role in its development: the Electrical Engineering and Computer Sciences Department at the Berkeley campus.
+
+The Fourth Berkeley Software Distribution is provided by the Regents and other contributors on an "AS-IS" basis. NEITHER THE REGENTS NOR THE OTHER CONTRIBUTORS MAKE ANY WARRANTIES, EITHER EXPRESS OR IMPLIED, AS TO ANY MATTER WHATSOEVER, INCLUDING WITHOUT LIMITATION, THE CONDITION OF THE FOURTH BERKELEY SOFTWARE DISTRIBUTION, ITS MERCHANTABILITY OR ITS FITNESS FOR ANY PARTICULAR PURPOSE, THAT THE OPERATION OF THE PROGRAM WILL BE UNINTERRUPTED OR ERROR-FREE, OR THAT THE USE OF THE PROGRAM WILL NOT INFRINGE ANY COPYRIGHT, TRADE SECRET, PATENT, OR OTHER PROPRIETARY OR CONTRACTUAL RIGHTS OF ANOTHER PARTY. THE LIMITATION OF LIABILITY SET FORTH IN THIS AGREEMENT IS APPLICABLE TO ANY CLAIM THAT FOURTH BERKELEY SOFTWARE DISTRIBUTION, OR ANY PORTION THEREOF, INFRINGES ANOTHER'S COPYRIGHT, TRADE SECRET, PATENT, OR OTHER PROPRIETARY OR CONTRACTUAL RIGHTS.
+
+The Regents and other contributors are under no obligation to provide either maintenance services, update services, notices of latent defects, or correction of defects for the Fourth Berkeley Software Distribution.
+
+Licensee agrees to indemnify, defend and hold harmless the Regents, its successors, agents, officers, and employees, either in their individual capacities or by reason of their relationship to the Regents, with respect to any expense, claim, liability, loss, or damages, including any direct, indirect, special, incidental, or consequential damages (including lost profits), whether incurred, made or suffered by licensee or any of its sublicensees or by third parties, in connection with or in any way arising out of the furnishing, sublicensing, performance or use of the Fourth Berkeley Software Distribution in connection with this Agreement. Licensee's obligations include, but are not limited to, its obligation to indemnify, defend, and hold the Regents, their agents, officers and employees harmless in the case of any claim of copyright, trade secret, patent, or any other type of proprietary or contractual rights infringement based in any manner in licensee's use of the Fourth Berkeley Software Distribution.
+
+THE REGENTS SHALL NOT BE LIABLE FOR ANY COSTS, DAMAGES, INCLUDING DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL (INCLUDING LOST PROFITS), FEES, INCLUDING, BUT NOT LIMITED TO, ATTORNEY'S FEES, OR OTHER LIABILITY WITH RESPECT TO ANY CLAIM BY LICENSEE OR ANY THIRD PARTY ON ACCOUNT OF OR ARISING FROM THIS AGREEMENT OR USE OF FOURTH BERKELEY SOFTWARE DISTRIBUTION.
+
+3.0 Special Terms for the Electronic Service Agent Component 
+
+Licensee agrees to allow International Business Machines Corporations and its subsidiaries to store and use Licensee's Support contact information collected during Electronic Service Agent activation process, including names, phone numbers, and e-mail addresses, anywhere they do business. Such information will be processed and used in connection with our business relationship, and may be provided to third parties under IBM direction, such as Support Center contractors, or assignees of International Business Machines Corporation and its subsidiaries. The information will be used consistent with their collective business activities, including communicating with Licensee (for example, for processing orders, for promotions, for problem determination and for market research).
+
+The Program performs system utilization, performance and capacity planning ("Service Information") and system failure logs and preventative maintenance event ("Hardware Problem Reporting") monitoring functions. In addition, Electronic Service Agent may also provide a mechanism for transmitting additional information for IBM offerings for which Licensee has contracted.
+
+Service Information may include collection and retention of system utilization, performance, and system failure logs, part feature codes, part number, part serial number, part locations, software inventory, operating system applications, PTFs, maintenance levels and configuration values. Service Information does not otherwise include the collection or transmission of Licensee's company's financial statistical or personnel data, nor Licensee's business plans.
+
+Licensee agrees that IBM may use and share Service Information within IBM including third parties such as Support Center subcontractors or assignees under IBM direction. The data gathered from these monitoring functions ("Licensee's Information") will be used for purposes of problem determination, assisting Licensee with performance and capacity planning, assisting IBM to enhance IBM products and services and notifying Licensee of Licensee's system status and solutions we have available.
+ 
+Licensee also agrees that Licensee's Information may be transferred to such entities in any country whether or not a member of the European Union.
+
+4.0 Commercial Hosting Services
+
+Notwithstanding anything to the contrary in this Agreement, Licensee may use the Program to provide Commercial Hosting Services to its end-user customers ("End Users"), up to Licensee's Authorized Use. Commercial Hosting Services, for purposes of this Agreement, are defined as processing, storage, networks, and other fundamental computing resources, provided to single or multiple End Users. Licensee may sublicense the Program to End Users solely for the purpose of utilizing Licensee's Commercial Hosting Services. The terms of any such sublicense shall be substantially similar to those of the IBM International Program License Agreement (IPLA), including third party notices; provided that, Licensee may not grant its End Users the right to transfer, sublicense, rent or lease the Program. Furthermore, (i) each End User's license must terminate upon any termination of IBM's license to Licensee, (ii) Licensee must include IBM as a third party beneficiary of Licensee's agreement with End User, and (iii) Licensee must indemnify and hold IBM, its suppliers and distributors harmless from and against any claim arising out of End User's use of Licensee's Commercial Hosting Services. 
+
+5.0 Supporting Program Details
+
+IBM Tivoli Directory Server 
+- Support: Nonsupported
+IBM Rational Application Developer Runtime Modules Version 
+- Support: Nonsupported
+
+"Nonsupported" means the Supporting Program is provided without obligation of support and "AS IS", WITH NO WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING THE WARRANTY OF TITLE, NON-INFRINGEMENT OR NON-INTERFERENCE AND THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
+
+
+L/N: L-GGZJ-6LQL9A
+D/N: LC27-8342-04
+P/N: L-GGZJ-6LQL9A
+

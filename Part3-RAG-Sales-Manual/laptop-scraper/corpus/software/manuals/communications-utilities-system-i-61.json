@@ -1,0 +1,116 @@
+{
+ "page_title": "5761-CM1 IBM Communications Utilities for System i, 6.1",
+ "published": "27 September 2022",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5761-CM1 | 06.01.00 | 2008-01-29 | 2008-03-21 | 2022-12-23 | 2023-09-30 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM Communications Utilities for System i, 6.1.0 (5761-CM1)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "The IBM Communications Utilities for System i provides a highly functional, easy-to-use method of exchanging mail or files and submitting or receiving jobs between connected systems through VM/MVS bridge and remote job entry (RJE) functions. Support is provided for the VM/MVS bridge and RJE to use either Systems Network Architecture (SNA) or binary synchronous communication (BSC) communications protocols. These capabilities complement communications support provided by the IBM i operating system.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "**VM/MVS Bridge**\n\n- Mail interchange between the IBM i and PROFS or OfficeVision/VM users\n- File interchange between the IBM i or and VM/RSCS users\n- File interchange between the IBM i or and MVS/JES users\n\n**Remote Job Entry (RJE)**\n\n- Allows an IBM i to function as an RJE workstation to a host\n- Supports MVS/JES, VM/RSCS, and VSE/POWER host subsystems\n- Routes output data using a forms control table (FCT)\n- Supports files with record lengths up to 255 bytes\n- Restarts the session automatically\n\n**Supported Protocols**\n\n- Systems Network Architecture (SNA) using synchronous data link control (SDLC), integrated services digital network (ISDN), X.25, IBM Token-Ring Network, Ethernet or Enterprise Extender (SNA over a TCP/IP network)\n- Binary synchronous communication (BSC)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "The IBM Communications Utilities for System i program is comprised of VM/MVS bridge and remote job entry (RJE) functions. These capabilities provide interchange of mail and files, and job submission between nodes connected to the IBM i.\n\n**VM/MVS Bridge**\n\nThe VM/MVS bridge, a function of Communications Utilities for System i, supports the movement of mail and files to and from a System/390 type host, using the binary synchronous communication (BSC) protocol or Systems Network Architecture (SNA) over synchronous data link control (SDLC) lines, integrated services digital network (ISDN), X.25, IBM Token-Ring Network, Ethernet or Enterprise Extender (SNA over a TCP/IP network). The SDLC and X.25 lines can connect through an X.21 interface. Other operating systems can be reached indirectly through the VM/RSCS or MVS/JES network including DOS/VSE (Disk Operating System/Virtual Storage Extended) using the VSE/POWER (Priority Output Writer Execution Reader) subsystem. Other IBM i, AS/400, System/36, and System/38 systems connected to a System i VM/MVS bridge system using SNA distribution services (SNADS) can also exchange mail and files with a System/390 type host. The VM/MVS bridge makes the IBM i appears as an NJE node to the host subsystem, and the host as a SNADS node to the IBM i.\n\nNote: Note:\n\nThe term 'VM' used in the VM/MVS bridge section refers to VM/SP (Virtual Machine/System Product), with or without the HPO (High Performance Option).\n\n**Mail interchange between IBM i and PROFS or OfficeVision/VM users**\n\nAn IBM i, with the VM/MVS bridge capability of Communications Utilities for System i, can act as a bridge between PROFS or OfficeVision/VM users and users of OfficeVision for IBM i, Personal Services/36, Personal Services/38, 5520, and Distributed Office Support System (DISOSS).\n\nUsers can exchange document content architecture final form text or document content architecture revisable form text documents, notes, messages, and personal computer files with PROFS or OfficeVision/VM users.\n\nThis program also supports the OV for IBM i mail sensitivity levels, based on OSI X.400 standards: Personal, Private, Company Confidential, and None. The mappings, when exchanging mail between OV for IBM i and OV/VM, are:\n\nDistributions coming from Distributions going from OV/VM into OV for IBM i OV for IBM i to OV/VM ------------------------------- ------------------------------ Addressee Only => Private Private => Addressee Only Confidential => Confidential Confidential => Confidential Personal => Personal Personal => Personal Human Resources => Confidential None => Unrestricted Unrestricted => None Unspecified => None\n\nNote: Note:\n\nThe OV/VM classifications of Human Resources and Unspecified are not maintained if a document is modified by OV for IBM i and subsequently returned to OV/VM. The new mail classifications are Confidential and Unrestricted, respectively.\n\n**File interchange between an IBM i and VM/MVS bridge users**\n\nThe VM/MVS bridge capability of Communications Utilities for System i enables the IBM i to exchange with VM/RSCS or MVS/JES (JES2 or JES3) any files, job streams, and messages generated by the object distribution facility (ODF) on IBM i, System/36, or System/38 systems.\n\nThe VM/MVS bridge supports the exchange with VM/RSCS or MVS/JES of Advanced Function Printer (AFP) data stream, 1403 line data, and mixed AFP data stream with 1403 line data files without loss of attributes.\n\nWhen an exchange of files and messages occurs only in a network of IBM i, System/36, and System/38 systems, the object distribution facility handles the distribution via SNADS and does not use the VM/MVS bridge.\n\nThis program supports customized modifications to the NJE units. Users can modify NJE job header, dataset header, job trailer, and nodal message records (NMR) prior to transmission to a VM/RSCS or MVS/JES host subsystem. The VM/MVS bridge provides a registered exit point in the registration facility for calling a user defined exit program to modify the NJE units. Separate exit programs can be called for each NJE unit and each type of distribution being sent from the IBM i. Support is also provided for a spooled file to be sent with a System/390 forms control buffer (FCB). The output queue description is enhanced to accept the FCB specification for a System/390 printer.\n\nRemote output queue support is also provided. The VM/MVS bridge allows a spooled file to be sent automatically from an output queue to a host printer or a remote printer.\n\n**Remote Job Entry (RJE)**\n\nThe remote job entry portion of the Communications Utilities for System i allows the IBM i to function as a remote job entry (RJE) workstation to a host. The primary purpose of RJE is to submit jobs to, and receive output from, a host subsystem. With RJE, you can use the processing power of a host subsystem, yet maintain your own local data and applications on the IBM i. RJE provides extensive file input and printer control, as well as multiple form types and console support.\n\nRJE supports binary synchronous communications (BSC) or Systems Network Architecture (SNA) over synchronous data link control (SDLC) lines, integrated services digital network (ISDN), X.25, IBM Token-Ring Network, Ethernet or Enterprise Extender (SNA over a TCP/IP network). The SDLC and X.25 lines can connect through an X.21 interface. Remote job entry (RJE) supports communications with host products such as:\n\n- MVS/SP JES2 subsystem (SNA and BSC)\n- MVS/SP JES3 subsystem (SNA and BSC)\n- VM/SP RSCS subsystem (BSC)\n- VSE/POWER subsystem (SNA)\n\nOutput received from a host subsystem can be directed to a printer file, diskette file, DDM file, physical-database file, or a user-supplied program. The user-supplied program can be used to control and manipulate records as they are received.\n\nAn IBM i user can run an RJE session with or without a forms control table (FCT). An FCT is used to route the output data to a variety of destinations with specific forms-control information, and can contain up to 9999 entries.\n\nAn RJE user can specify the record length used by RJE when re-blocking data received from a host subsystem. RJE can receive output files with record lengths up to 255 bytes.\n\nTo enhance unattended operation, an RJE session can be monitored to restart automatically after abnormal session termination occurs due to line failure or other error conditions.\n\nIn an SNA environment, RJE users can select an option to either separate host data sets, or keep them together in one file. This is compatible with the support provided by System/36 MSRJE.\n\nRJE control statements, IBM i commands, and host-subsystem commands can be issued on the RJE console of the IBM i to provide more control over the RJE session. RJE commands are easy to use. Only the applicable default parameters for the environment are displayed to the user.\n\nRJE supports the input and output of a file in a remote IBM i, System/36, or System/38 system with Distributed Data Management (DDM) file support.\n\nRJE supports transmission of data with reader record lengths of up to 255 bytes. The selectable input record length (SIRL) enhancement enables users to send data in other than 80 byte records from an IBM i to a compatible SNA host subsystem. Users can specify the upper limit for re-blocking reader data records in the range of 1 to 255. The traditional 80 byte re-blocking by RJE is also available. IBM communications subsystems that are compatible with this enhancement are MVS/JES2 and VSE/POWER. The maximum reader record length supported is 252 bytes for JES2 and 128 bytes for POWER. This enhancement may eliminate the user need to reprocess RJE data on the host to change its record format.\n\nAlso provided for both SNA and BSC RJE sessions, is the ability to retrieve the number of records read from files and sent to the host. RJE users can easily send commands to their attached host communications subsystem using a simple CL command. This allow further automation of the RJE sessions through program control.\n\n**SNA Support**\n\n- Multiple RJE sessions can run concurrently with other SNA sessions on the same line and with other IBM i program and device operations. For example, RJE functions can operate concurrently with 3270 device emulation and Advanced Program-to-Program Communications (APPC) programs.\n- Up to 15 readers, 15 printers, and 15 punches can operate concurrently. The maximum number of readers, printers, and punches is dictated by the host system.\n\nRJE communicates with the host system using SNA over a point-to-point or multipoint, switched or non-switched SDLC line, integrated services digital network (ISDN), X.25, IBM Token-Ring Network, Ethernet or Enterprise Extender (SNA over TCP/IP network). The SDLC and X.25 lines can connect through an X.21 interface. Host system RJE programming support should be generated specifying logical unit type 1 (LU type 1, 3770 with multiple logical attachment).\n\n**BSC Support**\n\n- Multileaving support concurrent with other IBM i program and device operations\n- For output directed to an IBM i spooled file in a BSC environment, RJE can name the spooled file using the host job name, or the name of the printer file\n- Console input and output\n- Up to seven readers operating concurrently\n- Up to seven printers operating concurrently\n- Up to seven punches operating concurrently\n\nThe maximum number of readers, printers, and punches is dictated by the host system. The total number of printers and punches operating concurrently cannot exceed eight in any combination.\n\nRJE communicates with the host system over a point-to-point (switched or non-switched) communications line via BSC. RJE emulates, and is defined as, a System/34, System/36, System/38 or System/360 workstation in BSC networks. The BSC implementation of IBM i RJE does not use 2780 or 3780 protocols. All host systems should specify console support. The MVS/SP JES2 host system programming support for RJE should be generated specifying \"System/36\" and \"MSG150\" parameters, if the user wants the host job name to be used as the spooled file name, with console support.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "A Power server running IBM i. The program requires at least 4 MB of auxiliary storage for installation.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "IBM i 6.1 (5761-SS1) or IBM i 7.1 (5770-SS1)\n\n**VM/MVS Bridge**\n\n- For mail interchange between an IBM i and PROFS or OfficeVision/VM users: The VM/MVS bridge function requires the IBM System/3X VM line Driver PRPQ (P84166 5799-DAE) to be installed on either RSCS 1.3 (5748-XP1) or 2.2 (5664-188) when using the BSC protocol. For mail interchange between an IBM i and PROFS or OfficeVision/VM users, the VM/MVS bridge requires each VM system in the network that wishes to interchange mail to have PROFS 2.2.2 or a later version installed.\n- For file/job-stream/message interchange between an IBM i and VM/RSCS users: The VM/MVS bridge function requires the IBM System/3X VM line Driver PRPQ (P84166 5799-DAE) to be installed on either RSCS 1.3 (5748-XP1) or 2.2 (5664-188) when using the BSC protocol.\n- For file/job-stream/message interchange between an IBM i and MVS/JES users: No special programming requirements.\n- For object distribution between IBM i, System/36, and System/38 systems: The IBM i system, System/36, and System/38 systems can interchange objects within an established SNADS network when the following products are installed:\n  - System/36:\n    - IBM System/36 Release 5 Modification Level 1 with object distribution facility (ODF)\n      - PRPQ 5799-CXF (for the 5360/5362 - P84153) or\n      - PRPQ 5799-CXG (for the 5363/5364 - P84154)\n  - System/38:\n    - IBM System/38 Control Program Facility (CPF) Release 8 (Program 5714-SS1)\n  - IBM i\n    - IBM i 6.1 or IBM i 7.1 (Program 5761-SS1 or 5770-SS1)\n\n**Remote Job Entry (RJE)**\n\n- In an SNA environment, host system RJE programming support should be generated specifying logical unit type 1 (LU type 1, 3770 with multiple logical attachment).\n- In a BSC environment, RJE emulates and is defined as a System/34, System/36, System/38, or System/360 workstation. The BSC implementation of IBM i RJE does not use 2780 or 3780 protocols. All host systems should specify console support. The MVS/SP JES2 host system programming support for RJE should be generated specifying \"System/36\" and \"MSG150\" parameters, if the user wants the host job name to be used as the spooled file name, with console support.\n- RJE supports communications with host products such as:\n  - MVS/SP JES2 subsystem (SNA and BSC)\n  - MVS/SP JES3 subsystem (SNA and BSC)\n  - VM/SP RSCS subsystem (BSC)\n  - VSE/POWER subsystem (SNA)\n\n**Migration**\n\nSee the \"System/36 Migration Planning\" (SC41-4152) and \"System/38 Migration Planning\" (SC41-4153) for details.\n\nRemote job entry users can also refer to \"Differences Between System/36 MSRJE or System/38 RJEF and AS/400 RJE\" in the RJE Guide (SC09-1903).",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "User management is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communication facilities.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Compatibility",
+     "text": "Users taking advantage of the function provided to compile and save objects on the current release and restore them on the previous release should be aware that it is the programmer's responsibility to ensure that only previous release functions are used and applications are thoroughly tested.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Performance considerations",
+     "text": "Performance depends upon a variety of factors, including processor speed, main storage size, number and types of auxiliary storage devices, and the amount and types of work occurring concurrently. For additional information pertaining to performance, contact the IBM Customer Center or your IBM representative.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "With the IBM Systems Information Center, users can use a single information center to access product documentation for IBM Systems hardware, operating systems, and server software. Through a consistent framework, users can efficiently find information and personalize their access to that information. The IBM Systems Information Center is at\n\n- http://publib.boulder.ibm.com/infocenter/systems",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Security, auditability, and control",
+   "text": "This program uses the security and auditability features of the IBM i operating system support. Usage of these facilities is optional. The security measures supplied by IBM i are designed to reduce, but not prevent the risk of users changing or destroying resources. The IBM i security features include the use of passwords, a security option to limit a user's ability to perform functions provided by customer-designed menus, and a security option to limit read/write access for files, libraries, and folders during normal operations. To achieve increased security, the IBM i controls should be combined with physical security and a division of duties.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "c4ecfc8456936d1d840fe945283b13fad2a8018e1b093944f4e7645ded4e2ecb",
+ "id": "communications-utilities-system-i-61",
+ "url": "https://www.ibm.com/docs/en/announcements/communications-utilities-system-i-61",
+ "scraped_at": "2026-11-30T17:51:00.962213",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5761-CM1"
+ ],
+ "product_key": "S5761CM1",
+ "last_updated": "2022-09-27",
+ "index_title": "5761-CM1 IBM Communications Utilities for System i, 6.1"
+}

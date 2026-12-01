@@ -1,0 +1,70 @@
+{
+ "page_title": "IBM Power Expert Care introduces new Premium Essentials tier for selected Power11 technology-based servers",
+ "published": "14 July 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "- 24 July 2026: All regions except South Africa for machine-type models 9242-21B and 9242-21T.\n- 11 December 2026: South Africa for machine-type models 9242-21B and 9242-21T.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "Managing your systems and devices should be straightforward, especially when acquiring essential services. Power Expert Care service tiers simplify this process, allowing you to seamlessly obtain IT services during the product purchase, avoiding extended procurement and contracting steps.\n\nBy choosing the Power Expert Care Premium Essentials tier, you can include Premium Essentials Adder elements, offering fixed pricing coverage for the services listed below:\n\n- Support availability: 24 hours-a-day, 7 days-a-week\n- Remote technical support for Severity. 1 and 2: 1-hour response time, Severity 3 and 4: 4-hour response time\n- Covered products: Hardware and System software\n- On-site Response: Same day\n- TLS Support Platform with AI\n- Proactive analysis and automated case creation\n- Access to system and microcode downloads\n- Support insights access including Security Advisory\n- Priority access to skilled support\n- Priority severity 1 case handling and automated case decoding\n- Annual support engagement process review and validation\n- Yearly operating system stability assessment\n- Incident focused Technical Account Manager (TAM) for Severity 1 and 2\n\n**Program information**\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "| Program number | V.R.M | Description |\n|---|---|---|\n| 5773-EAD | 1.0.0 | Power Expert Care Premium Essentials Adder 3Y |\n| 5774-EAD | 1.0.0 | Power Expert Care Premium Essentials Adder 4Y |\n| 5775-EAD | 1.0.0 | Power Expert Care Premium Essentials Adder 5Y |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "IBM Power Expert Care Premium Essential Elements introduce the following 3-year, 4-year, and 5-year support options\n\n| Program number | Description | One-time charge feature numbers | United States | Asia Pacific, Canada | Latin America, Europe, Middle East and Africa |\n|---|---|---|---|---|---|\n| 5773-EAD | Power Expert Care Premium Essentials Elements 3Y | 0001 | A1CE | P1XXDH |\n| 5774-EAD | Power Expert Care Premium Essentials Elements 4Y | 0226 | 0226 | H3ZVDD |\n| 5775-EAD | Power Expert Care Premium Essentials Elements 5Y | 0001 | A0UC | MAH12B |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical information",
+   "text": "Hardware requirements\n\n- An IBM Power S1112 (9242-21B)\n- An IBM Power S1112 (9242-21T)\n\nSoftware requirements\n\n- IBM SWMA for AIX (if AIX is present on the target server)\n- IBM SWMA for IBM i (if IBM i is present on the target server)\n- IBM SWMA for the AIX-related or IBM i, IBM Power license programs\n- Distributor Linux (Red Hat, SUSE, or Ubuntu)—Subscription and IBM Support Line for Linux\n- IBM Support Line for Linux",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Reference information",
+   "text": "For more information about the IBM Power S1112, see Hardware Announcement AD26-0122, dated 14 July 2026.\n\nFor more information about IBM Power Expert Care Premium Essentials tier, see Hardware Announcement AD26-0585, dated 14 July 2026.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical support",
+   "text": "Program technical support is based on the policy as detailed on the IBM Software Support Lifecycle Policies page. Additional details may be available on the Product lifecycle page.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional Availability",
+   "text": "North America\n\nCanada and United States\n\nEurope, Middle East and Africa\n\nAustria, Belgium, Bulgaria, Croatia, Czech Republic, Denmark, Finland, France, Germany, Greece, Hungary, Ireland, Israel, Italy, Liechtenstein, Luxembourg, Netherlands, Norway, Poland, Portugal, Spain, Sweden, Switzerland, Turkmenistan, United Kingdom, Angola, Egypt, Kenya, Morocco, Pakistan, Saudi Arabia, South Africa, Tunisia, and United Arab Emirates.\n\nAsia Pacific\n\nAustralia, New Zealand, Philippines, and Singapore.\n\nLatin America\n\nArgentina, Brazil, Chile, Colombia, Ecuador, Mexico, Peru, Uruguay, and Venezuela.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "d8044f6436b3655a9f993a88c2dab5477df2e4dd66babae9b70477c637a341d3",
+ "id": "AD26-0443",
+ "url": "https://www.ibm.com/docs/en/announcements/power-expert-care-premium-essential-adder-s1112",
+ "scraped_at": "2026-11-30T14:22:27.242575",
+ "index": {
+  "title": "IBM Power Expert Care introduces new Premium Essentials tier for selected Power11 technology-based servers",
+  "year": "2026",
+  "quarter": "2026 3Q",
+  "month": "July"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "page_title": "IBM i conversion pricing exception for new IBM Power systems at P05 tier",
+ "published": "18 August 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "25 August 2026",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "Normally, customers purchasing a new IBM Power system at the P05 tier can apply IBM i conversion pricing to IBM i Unlimited User entitlement and IBM i External Access entitlement, in countries which have those entitlements available, if the qualifications are met:\n\n- IBM i non-expiring entitlements on a donor machine, and\n- Active IBM i Software Maintenance (SWMA) on that donor machine.\n\n**What changes?**\n\nIn the countries where IBM i Unlimited User and External Access entitlement are available, for a limited time, IBM is waiving the requirement for active IBM i SWMA on the donor machine to take advantage of conversion pricing. Therefore, use conversion pricing even if IBM i SWMA is not active on the donor machine, provided the customer has IBM i non-expiring entitlement on the donor system.\n\n**When is this available?**\n\nStart date: 25 August 2026\n\nEnd date: 31 December 2026\n\n**Customer benefit**\n\nThis temporary exception enables customers with IBM i non-expiring licenses to:\n\n- Upgrade to a newer Power system\n- Take advantage of lower conversion pricing\n- Qualify regardless of their current SWMA status on the donor machine\n\n**Ordering notes**\n\n- Conversion pricing is available regardless of the IBM i user entitlement options on the donor. For more details, see the IBM i Subscription Transformation FAQ , “Appendix: Conversion Pricing”, “IBM i user entitlement for P05 tier target machine\"\n- Conversion pricing is applied in the System replacement path (also called “NEWSYS”) in the e-configurator for new purchase of the following P05 tier Power systems:\n  - Power S1112 (9242-21B) 4-core or 10-core processors (max 4 cores for IBM i)\n  - Power S1112 (9242-21T) 4-core processors\n  - Power S1012 (9028-21B) 1-core or 4-core processors\n  - Power S1014 (9105-41B) 4-core processors (in countries where available)\n- Conversion pricing requires ordering subscription terms of 3, 4, or 5 years.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "a607dcd918af189471f9e0f59e3960253b8a4a5bad8275769065785734982d13",
+ "id": "AD26-0814",
+ "url": "https://www.ibm.com/docs/en/announcements/i-conversion-pricing-exception-new-power-systems-p05-tier",
+ "scraped_at": "2026-11-30T14:19:20.026444",
+ "index": {
+  "title": "IBM i conversion pricing exception for new IBM Power systems at P05 tier",
+  "year": "2026",
+  "quarter": "2026 3Q",
+  "month": "August"
+ }
+}

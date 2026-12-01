@@ -1,0 +1,52 @@
+{
+ "page_title": "IBM Announces new 32GB and 64GB 2U DDIMM support on Power servers E1180 and E1150",
+ "published": "20 October 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "20 November 2026.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "To provide customers with greater flexibility amid global memory supply chain challenges, IBM is introducing new 2U Differential Dual In-line Memory Module (DDIMM) options featuring DDR5 technology for IBM Power11 scale-up systems.\n\nThe new 2U DDIMM offerings provide a more cost-effective memory alternative to existing 4U DDIMM options. While they offer a lower level of redundancy, they maintain the performance and enterprise-class RAS capabilities required for business-critical workloads. These new memory options help reduce overall system costs while enabling customers to scale applications efficiently without compromising functionality.\n\nNew 2U DDR5 DDIMM Memory Options:\n\n- For IBM Power E1180\n  - 128 GB (4x32GB) DDR5 Memory 2U DDIMM\n  - 256 GB (4x64GB) DDR5 Memory 2U DDIMM\n\n- For IBM Power E1150\n  - 64GB (2 x 32GB) DDIMM (2U) 4000MHZ 16GBIT DDR5\n  - 128GB (2x64GB) DDIMM (2U), 4000MHZ 16GBIT DDR5",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "The following are newly announced features for the IBM Power 9080-HEU:\n\n| Description | Machine type | Model | Feature |\n|---|---|---|---|\n| 128 GB (4x32GB) DDR5 Memory 2U DDIMM | 9080 | HEU | EM7A |\n| 256 GB (4x64GB) DDR5 Memory 2U DDIMM | 9080 | HEU | EM7D |\n\nThe following are newly announced features for the IBM Power 9043-MRU:\n\n| Description | Machine type | Model | Feature |\n|---|---|---|---|\n| 64GB (2 x 32GB) DDIMM (2U) 4000MHZ 16GBIT DDR5 | 9043 | MRU | EM7E |\n| 128GB (2x64GB) DDIMM (2U), 4000MHZ 16GBIT DDR5 | 9043 | MRU | EM7H |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "The following are newly announced features for the IBM Power 9080-HEU:\n\n| Description | Model | Feature code | Priced feature | Minimum Monthly Maint, charge | Initial/MES/Both/support | CSU | RP MES |\n|---|---|---|---|---|---|---|---|\n| 128 GB (4x32GB) DDR5 Memory 2U DDIMM | HEU | EM7A | Yes | No | Both | No | No |\n| 256 GB (4x64GB) DDR5 Memory 2U DDIMM | HEU | EM7D | Yes | No | Both | No | No |\n\nThe following are newly announced features for the IBM Power 9043-MRU:\n\n| Description | Model | Feature code | Priced feature | Minimum Monthly Maint, charge | Initial/MES/Both/support | CSU | RP MES |\n|---|---|---|---|---|---|---|---|\n| 64GB (2 x 32GB) DDIMM (2U) 4000MHZ 16GBIT DDR5 | MRU | EM7E | Yes | No | Both | No | No |\n| 128GB (2x64GB) DDIMM (2U), 4000MHZ 16GBIT DDR5 | MRU | EM7H | Yes | No | Both | No | No |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "Worldwide.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "Program Technical Support will be available on or before the general availability date on the IBM Support Product Lifecycle website.\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "a6bb1ee982736e8bb04853bf350d06a18a6973b448bbde206b7093f885fa001d",
+ "id": "AD26-0446",
+ "url": "https://www.ibm.com/docs/en/announcements/32gb-64gb-2u-ddimm-support-power-servers-e1180-e1150",
+ "scraped_at": "2026-11-30T13:18:29.325252",
+ "index": {
+  "title": "IBM Announces new 32GB and 64GB 2U DDIMM support on Power servers E1180 and E1150",
+  "year": "2026",
+  "quarter": "2026-4Q",
+  "month": "October"
+ }
+}

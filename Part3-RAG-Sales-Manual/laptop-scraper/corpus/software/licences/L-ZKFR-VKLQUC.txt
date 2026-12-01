@@ -1,0 +1,24 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following License Information terms and conditions in addition to the Program license terms previously agreed to by Client and IBM. If Client does not have previously agreed to license terms in effect for the Program, the International License Agreement for Non-Warranted Programs (i125-5589-06) applies.
+
+Program Name (Program Number):
+IBM Spyre Enablement Stack for Power 1.0  (5639-SPY)
+
+The following standard terms apply to Licensee's use of the Program.
+
+Modifiable Third Party Code
+
+To the extent, if any, in the NOTICES file IBM identifies third party code as "Modifiable Third Party Code," IBM authorizes Licensee to 1) modify the Modifiable Third Party Code and 2) reverse engineer the Program modules that directly interface with the Modifiable Third Party Code provided that it is only for the purpose of debugging Licensee's modifications to such third party code. IBM's service and support obligations, if any, apply only to the unmodified Program.
+
+In addition to the above, the following terms apply to Licensee's use of the Program.
+
+AI Use Restrictions: Licensee agrees not to, and not to direct or allow third parties, use the Program: (i) for mass surveillance, racial profiling, or any use that violates or encourages the violation of basic human rights or other applicable laws and regulations or any unethical use; (ii) to distribute false, misleading, disparaging or obscene information or content; (iii) to provide fully automated decision making in connection use cases involving critical processes or the risk of loss of life, property or impact on an individual's legal rights; (iv) in a manner that impersonates another for deceptive purposes or conceals the fact a user is interacting with AI; or (v) to distribute or intentionally generate malware or other harmful code. This Program may not be used in a high-risk context as defined under the EU AI Act or other applicable regulations. 
+Licensee is solely responsible for ensuring that systems and applications developed with the Program include adequate safety and design features.
+
+
+
+L/N: L-ZKFR-VKLQUC
+D/N: L-ZKFR-VKLQUC
+P/N: L-ZKFR-VKLQUC
+

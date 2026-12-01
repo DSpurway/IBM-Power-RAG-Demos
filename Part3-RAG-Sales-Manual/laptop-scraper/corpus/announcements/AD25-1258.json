@@ -1,0 +1,52 @@
+{
+ "page_title": "IBM Power E1150 Solution Edition for Healthcare and Enhancements for Select Scale-Out Servers",
+ "published": "12 August 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "22 August 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "Healthcare Solution Edition for 9043-MRU server\n\nIBM Power E1150 Solution Edition for Healthcare offers tailored, cost-effective system configuration options for healthcare ISV software; it is enhanced to provide a 120-core/512 GB base system configuration using the enhanced 3.0 GHz to 4.1 GHz Power11 processors along with IBM AIX Standard Edition, IBM PowerVM, and IBM PowerHA® SystemMirror Standard Edition software.\n\nThese E1150 Solution Edition configurations are designed to be customized with additional capacity and I/O options corresponding to ISV configuration guidelines and are designed to provide initial system infrastructure at an attractive price, with affordable and flexible options for growth and expansion.\n\nThe Power E1150 Solution Edition for Healthcare delivers customized, cost-effective system configurations for medium and large hospitals implementing approved healthcare ISV software.\n\nThe following features are now available:\n\n- #EHCD - 9043-MRU SOLUTION EDITION FOR HEALTHCARE 30-CORE 550W DCM\n- #EHCG - 1W PROCESSOR ACTIVATION FOR MRU (HEALTHCARE)\n- #ELMH - 512GB BASE DDR5 MEMORY ACTIVATION FOR STATIC/POOLS 2.0 HEALTHCARE\n- #EMGT - 64GB (2x32GB) DDIMM (4U), 4000MHZ 16GBIT DDR5 FOR FUJI FOR HEALTHCARE\n- #EHA3 - 3 YEAR, IBM POWER EXPERT CARE ADVANCED - HSE\n- #EHA4 - 4 YEAR, IBM POWER EXPERT CARE ADVANCED - HSE\n- #EHA5 - 5 YEAR, IBM POWER EXPERT CARE ADVANCED - HSE\n\n**Mixed DIMM memory for IBM Power S1124 and IBM Power L1124**\n\nThe Power S1124 and Power L1124 now offer a mixed DIMM memory specify feature (#EMCM) which enables the mixing of 128 GB and 256 GB DIMMs in a 50:50 ratio on a two-socket configuration (32-, or 48-, or 60- core offerings) or in a one-socket configuration (16-core offering).\n\nNote: Note:\n\nConfiguration requires all slot DDIMM’s to be populated per processor module.\n\n**Factory deconfiguration of one core for Power S1122 with 8-, 20- cores eSCM processor modules**\n\nThe feature (#2319) provides core override function to reduce the number of processor cores and can be available when is configured with 8-, or 20- cores eSCM processor modules, Factory deconfiguration of one core, is ordered with a new system.\n\nProduct information including system requirements, tech notes, training, and more will be available on or before general availability in IBM Documentation",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "The following are newly announced features for the specified model 9043-MRU:\n\n| Description | Machine type | Model | Feature |\n|---|---|---|---|\n| Solution Edition for healthcare, typical 3.0 to 4.1, 30 core processor module | 9043 | MRU | EHCD |\n| 1 core processor activation for Heathcare | 9043 | MRU | EHCG |\n| 512GB DDR5 memory activations for MRU - Healthcare | 9043 | MRU | ELMH |\n| 64GB (2 x 32GB)DDIMM (4U), 4000MHZ 16GBIT DDR5 for Healthcare | 9043 | MRU | EMGT |\n| 3 year, IBM Power Expert Care Advanced HealthCare Solution Edition | 9043 | MRU | EHA3 |\n| 4 year, IBM Power Expert Care Advanced HealthCare Solution Edition | 9043 | MRU | EHA4 |\n| 5 year, IBM Power Expert Care Advanced HealthCare Solution Edition | 9043 | MRU | EHA5 |\n\nThe following are newly announced features on the specified model of the 9824 machine-type:\n\n| Description | Machine type | Model | Feature code |\n|---|---|---|---|\n| Factory Deconfiguration of 1-core | 9824 | 22A | 2319 |\n| Mixed DIMM Memory Specify | 9824 | 42A | EMCM |\n\nThe following are newly announced features on the specified model of the 9856 machine-type:\n\n| Description | Machine Type | Model | Feature code |\n|---|---|---|---|\n| Mixed DIMM Memory Specify | 9856 | 42H | EMCM |\n\nNote: Note:\n\nThe Healthcare Solution Edition based for 9043-MRU server and all related features are only available in the United States and Canada.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Key requirements",
+   "text": "An IBM Power system E1150 (9043-MRU) server.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "| Description | Model | Feature | Priced feature | Maintenance price | Oder code | CSU | Return parts |\n|---|---|---|---|---|---|---|---|\n| Solution Edition for healthcare, typical 3.0 to 4.1, 30 core processor module | MRU | EHCD | Yes | Yes | Both | No | No |\n| 1 core processor activation for Heathcare | MRU | EHCG | Yes | Yes | Both | Yes | No |\n| 512GB DDR5 memory activations for MRU - Healthcare | MRU | ELMH | Yes | Yes | Both | Yes | Does not apply |\n| 64GB (2 x 32GB)DDIMM (4U), 4000MHZ 16GBIT DDR5 for Healthcare | MRU | EMGT | Yes | Yes | Both | No | No |\n| 3 year, IBM Power Expert Care Advanced HealthCare Solution Edition | MRU | EHA3 | No | Yes | Initial | Yes | No |\n| 4 year, IBM Power Expert Care Advanced HealthCare Solution Edition | MRU | EHA4 | No | Yes | Initial | Yes | No |\n| 5 year, IBM Power Expert Care Advanced HealthCare Solution Edition | MRU | EHA5 | No | Yes | Initial | Yes | No |\n\n| Descripion | Model | Feature | Priced feature | Maintenance price | Order code | CSU | Return parts |\n|---|---|---|---|---|---|---|---|\n| Factory Deconfiguration of 1-core | 22A | 2319 | Yes | No | Initial | Not applicable | Does not apply |\n| Mixed DIMM Memory Specify | 42A | EMCM | Yes | No | Both | Yes | No |\n\n| Descripion | Model | Feature | Priced feature | Maintenance price | Order code | CSU | Return parts |\n|---|---|---|---|---|---|---|---|\n| Mixed DIMM Memory Specify | 42H | EMCM | Yes | No | Both | Yes | No |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "Program Technical Support will be available on or before the general availability date on the IBM Support Product Lifecycle website.\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "f1cc3b12f8348eddfeee7e78de1ef1793c38f885a5ef959494e9f5e9f50f78bf",
+ "id": "AD25-1258",
+ "url": "https://www.ibm.com/docs/en/announcements/healthcare-solution-edition-based-9043-mru-server",
+ "scraped_at": "2026-11-30T14:31:57.742693",
+ "index": {
+  "title": "IBM Power E1150 Solution Edition for Healthcare and Enhancements for Select Scale-Out Servers",
+  "year": "2025",
+  "quarter": "2025-3Q",
+  "month": "August"
+ }
+}

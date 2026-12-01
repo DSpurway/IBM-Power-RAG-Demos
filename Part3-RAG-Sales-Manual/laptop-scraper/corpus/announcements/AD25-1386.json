@@ -1,0 +1,109 @@
+{
+ "page_title": "IBM Spyre Accelerator for Power: Enterprise-Ready Gen AI Integration",
+ "published": "7 October 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "12 December 2025\n\nNote: Note:\n\nFor ordering using e-config: 14 October 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "At a glance",
+   "text": "IBM Spyre Accelerator for Power helps to transform enterprise processes with Gen AI use case integrations while delivering speed, security, and scalability.\n\nIBM is excited to incorporate the IBM Spyre accelerator in future IBM Power offerings to provide additional AI compute capabilities. Working together, IBM Power processors and IBM Spyre accelerators will enable the next generation infrastructure to scale demanding AI workloads for businesses. IBM Spyre for Power, generative AI becomes a seamless extension of your enterprise. Spyre delivers hardened, enterprise-ready generative AI capabilities that integrate easily with IBM i and AIX environments. From accelerating ERP processes to unlocking new use cases in days, Spyre simplifies AI deployment with standardized APIs, automated updates, and acceleration cards that deliver significant accuracy and performance gains. These features allow you to seamlessly move from cloud-based experimentation to production while your data stays on-premises, under your control, ensuring privacy and compliance without compromise.\n\n- Fast Deployment – Move from pilot to production in minutes.\n- Seamless Integration – Plug into existing ERP and IT systems.\n- Data Sovereignty – On-prem AI ensures compliance and control.\n- High Performance – Accelerated AI with scalable infrastructure.\n- Simplified Adoption – Pre-built models and toolkits reduce complexity.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM Spyre accelerator for Power architecture is far more efficient for AI tasks than industry-standard CPUs. In traditional computing structures, instructions and data for calculations are constantly transferred between the processor unit and memory. But as most AI calculations involve matrix and vector multiplication, the Spyre Accelerator for Power has been designed to send data directly from one compute engine to the next, leading to energy savings to make running an AI model more energy efficient and far less memory intensive.\n\nThe Spyre Accelerator for Power leads to exciting potential new use cases for IBM Power. Beyond simply detecting fraud in transactions, IBM servers equipped with a Spyre Accelerator adapters could leverage much more complex AI models to identify intricate fraud patterns that a less sophisticated model might have missed.\n\nSeamless integration of Gen AI capabilities, delivered as optimized full-stack solution.\n\nBusiness values:Drive business growth & enhanced productivity through deep integration of Gen AI capabilities into mission-critical enterprise processes.\n\nData & AI sovereignty:Ensure data privacy by keeping data where it resides. Protect personally identifiable information and meet regulations through integrated capabilities for privacy compliance.\n\nOff-the-shelf capabilities:Leverage Gen AI capabilities such as entity extraction & RAG-based digital assistants, hardened & optimized for the enterprise. Unlock custom Gen AI capabilities with a catalog for optimized, production-ready models.\n\nSimplicity by design:Integrate & manage AI easily with standardized APIs, optimized AI runtimes, and automated deployments & updates. Scale with significant accuracy & performance gains versus on-chip acceleration.\n\nDesigned to handle generative AI use cases the IBM Spyre Accelerator for Power supports:\n\n- Up to 8 adapters in the PCIe Gen4 I/O Expansion Drawer (ENZ0).\n- Up to 1 TB of memory with 8 adapters installed in the expansion drawer.\n- 1.6 TB per second aggregate memory bandwidth with full expansion drawer.\n- IBM E1180 server supports up to two PCIe Gen4 I/O Expansion Drawers (ENZ0) with AI Accelerator function.\n- IBM E1150 server with up to one PCIe Gen4 I/O Expansion Drawer (ENZ0) with accelerator function.\n- IBM S1124, S1122, L1122, and L1124 servers with up to one PCIe Gen4 I/O Expansion Drawer (ENZ0) with accelerator function.\n\nProduct information including system requirements, tech notes, training, and more will be available on or before general availability in IBM Documentation",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Key requirements",
+   "text": "Execution of the contract Attachment IBM Spyre Accelerator for IBM Power.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "The following are newly announced features on the specific models of the IBM Power 9080, 9043, 9824, and 9856 machine types:\n\nPlanned Availability Date 12 December 2025\n\n| Description | Machine Type | Model | Feature |\n|---|---|---|---|\n| IBM Spyre Accelerator for Power | 9080 | HEU | ECSE |\n| IBM Spyre Accelerator for Power | 9043 | MRU | ECSE |\n| IBM Spyre Accelerator for Power | 9824 | 42A | ECSE |\n| IBM Spyre Accelerator for Power | 9824 | 22A | ECSE |\n| IBM Spyre Accelerator for Power | 9856 | 42H | ECSE |\n| IBM Spyre Accelerator for Power | 9856 | 22H | ECSE |\n| PCIe4 fanout model for #ENZ0 accelerator drawer | 9080 | HEU | ENZA |\n| PCIe4 fanout model for #ENZ0 accelerator drawer | 9043 | MRU | ENZA |\n| PCIe4 fanout model for #ENZ0 accelerator drawer | 9824 | 42A | ENZA |\n| PCIe4 fanout model for #ENZ0 accelerator drawer | 9824 | 22A | ENZA |\n| PCIe4 fanout model for #ENZ0 accelerator drawer | 9856 | 42H | ENZA |\n| PCIe4 fanout model for #ENZ0 accelerator drawer | 9856 | 22H | ENZA |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical information",
+   "text": "PCIe Gen4 I/O Expansion Drawer (ENZ0) can be configured as a \"Standard\" Config or as an \"AI Accelerator\" Configurations:\n\n- ENZ0 Standard Config selected by uses of ENZF Standard Fanout Modules with select IO adapters FCs.\n- ENZ0 Accelerator Config selected by uses ENZA Accelerator Fanout Modules with IBM Spyre Accelerator for Power ECSE only.\n\nLimitations:\n\n- PCIe4 FOM feature ENZA cannot be mixed with feature ENZF in the expansion drawer feature ENZ0.\n- PCIe4 FOM feature ENZA must be on the order to allow IBM Spyre Accelerator for Power feature ECSE to be included\n- PCIe4 FOM feature ENZA only supports IBM Spyre Accelerator for Power feature ECSE, no other IO Adapters are supported.\n- PCIe4 FOM feature ENZA can supports four IBM Spyre Accelerator for Power feature ECSE.\n- Expansion drawer feature ENZ0 is identified in manufacturing with different CCIN when it is used for this accelerator function.\n- Cable Card attachment for IBM Spyre Accelerator for Power feature ECSE in the expansion drawer feature ENZ0 requires to be in system x16 slots.\n- Upgrades are not allowed for the expansion drawer feature ENZ0 to accelerator function in the field.\n- ENZ0 Accelerator Config is not supported with eSCMs processor modules that are 4 or 10 core offered on the S1122 server.\n- ENZ0 Accelerator Config is not supported on a single 16-core processor module populated offered on the S1124 server.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "- IBM Power11 processor-based server\n- Minimum memory required: 512 GB",
+     "children": [
+      {
+       "level": 4,
+       "title": "Software requirements",
+       "text": "- Red Hat Enterprise Linux 9 for Power LE version 9.6, or later\n- Spyre Enablement Stack (5639-SPY)\n- IBM Spyre for Power Entitlement (5639-SPA)\n- Red Hat AI Inference Server (5639-RIS)",
+       "children": []
+      },
+      {
+       "level": 4,
+       "title": "Reference information",
+       "text": "For more information about the IBM Spyre for Power, see Software Announcement: AD25-1365, dated 7 October 2025.",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Services",
+   "text": "**IBM Systems Lab Services**\n\nSystems Lab Services offers infrastructure services to help build hybrid cloud and enterprise IT solutions. From servers to storage systems and software, Systems Lab Services can help deploy the building blocks of a next-generation IT infrastructure to empower a client's business. Systems Lab Services consultants can perform infrastructure services for clients online or onsite, offering deep technical expertise, valuable tools, and successful methodologies. Systems Lab Services is designed to help clients solve business challenges, gain new skills, and apply best practices. Systems Lab Services offers a wide range of infrastructure services for IBM Power servers, IBM Storage systems, IBM Z, and IBM LinuxONE. Systems Lab Services has a global presence and can deploy experienced consultants online or onsite around the world. For assistance, contact Systems Lab Services at ibmsls@us.ibm.com. To learn more, see the IBM Systems Lab Services website.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Additional information",
+     "text": "Hardware component in this announcement are covered by Expert Care for the full period initially purchased, for renewal purposes contact your TLS sales representative.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Security, auditability, and control",
+   "text": "This product uses the security and auditability features of host hardware, host software, and application software to which it is attached.\n\nThe client is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communications facilities.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "**MES discount applicable**\n\nNo\n\n**Field-installable feature**\n\nYes\n\n**Warranty period**\n\nTo obtain copies of the IBM Statement of Limited Warranty, contact your reseller or IBM. An IBM part or feature installed during the initial installation of an IBM machine is subject to the full warranty period specified by IBM. An IBM part or feature that replaces a previously installed part or feature assumes the remainder of the warranty period for the replaced part or feature. An IBM part or feature added to a machine without replacing a previously installed part or feature is subject to a full warranty. Unless specified otherwise, the warranty period, type of warranty service, and service level of a part or feature are the same as those for the machine in which it is installed.\n\n**Client setup**\n\nYes\n\n**Machine code**\n\nSame license terms and conditions as base machine.\n\nProgram Technical Support will be available on or before the general availability date on the IBM Support Product Lifecycle website.\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "For additional information and current prices, contact your local IBM representative or IBM Business Partner.\n\nThe following are newly announced features on the specific models of the IBM Power 9080, 9043, 9824, and 9856 machine type:\n\n| Description | Model | Feature | Priced feature | Order code | CSU | Return part |\n|---|---|---|---|---|---|---|\n| IBM Spyre Accelerator for Power | HEU | ECSE | Yes | Both | Yes | No |\n| IBM Spyre Accelerator for Power | MRU | ECSE | Yes | Both | Yes | No |\n| IBM Spyre Accelerator for Power | 42A | ECSE | Yes | Both | Yes | No |\n| IBM Spyre Accelerator for Power | 22A | ECSE | Yes | Both | Yes | No |\n| IBM Spyre Accelerator for Power | 42H | ECSE | Yes | Both | Yes | No |\n| IBM Spyre Accelerator for Power | 22H | ECSE | Yes | Both | Yes | No |\n| PCIe4 fanout model for #ENZ0 accelerator drawer | HEU | ENZA | Yes | Both | Yes | No |\n| PCIe4 fanout model for #ENZ0 accelerator drawer | MRU | ENZA | Yes | Both | Yes | No |\n| PCIe4 fanout model for #ENZ0 accelerator drawer | 42A | ENZA | Yes | Both | Yes | No |\n| PCIe4 fanout model for #ENZ0 accelerator drawer | 22A | ENZA | Yes | Both | Yes | No |\n| PCIe4 fanout model for #ENZ0 accelerator drawer | 42H | ENZA | Yes | Both | Yes | No |\n| PCIe4 fanout model for #ENZ0 accelerator drawer | 22H | ENZA | Yes | Both | Yes | No |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "Worldwide\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "012f2b65aa6cc16ff96cd526668131d7c204e2528b45260f146379626a16afbb",
+ "id": "AD25-1386",
+ "url": "https://www.ibm.com/docs/en/announcements/power-enhancements-spyre-accelerator-power",
+ "scraped_at": "2026-11-30T14:28:17.280921",
+ "index": {
+  "title": "IBM Spyre Accelerator for Power: Enterprise-Ready Gen AI Integration",
+  "year": "2025",
+  "quarter": "2025-4Q",
+  "month": "October"
+ }
+}

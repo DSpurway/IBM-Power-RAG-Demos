@@ -1,0 +1,71 @@
+{
+ "page_title": "IBM Expert Labs enhanced ordering process for standard services offerings for IBM Power",
+ "published": "25 August 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "25 August 2026",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM Expert Labs is announcing a simplified ordering process for Expert Labs Standard Offerings for IBM Infrastructure under a new Machine Type 6999. Expert Labs Standard Offerings with Machine Type 6999 that are in a configuration, price, and quote will now be ordered seamlessly, including billing, as part of the hardware order process. Prior to this enhancement, ordering Expert Labs Standard Offerings services was not fully integrated in the hardware order process and required steps outside of the e-config hardware order tool to separately quote, contract, and order.\n\nThe Expert Labs Standard Offerings under 6999 Machine Type have a standard services scope and price, and will allow faster quoting, pricing, contracting, and ordering, making the end-to-end order process easier and simpler for IBM Sales, IBM Distributors, and IBM Business Partners.\n\nEach offering is associated with a fixed description of service as defined on the IBM Terms website.\n\nThe new selection of Expert Labs Standard Offerings using Machine Type 6999 replace previous versions of the Expert Labs Standard Offerings using Machine Type 6911, which have been removed from e-config.\n\nIBM Expert Labs is a professional services organization powered by an experienced team of product experts. This knowledgeable team brings deep technical expertise across software and infrastructure, including IBM Data and AI, Automation, Sustainability, Security, Software Defined Networking, IBM Power, IBM Storage, IBM Z and LinuxONE, IBM GDPS and IBM Cloud. We use proven methodologies, practices and patterns to help our clients and partners develop complex solutions, achieve better business outcomes and drive client adoption of IBM software, servers and storage.\n\nFor additional Expert Labs services information, see the Infrastructure Expert Labs website.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "IBM Expert Labs is announcing an enhanced ordering process for Expert Labs Standard Offerings for IBM Infrastructure under a new Machine Type 6999. Expert Labs Standard Offerings with Machine Type 6999 that are in a configuration, price, and quote will now seamlessly order the services, including billing, as part of the hardware order process.\n\nAll prior Expert Labs Standard Offerings using Machine Type 6911 have been removed from e-config.\n\nThe Expert Labs Standard Offerings (6999) have a standard services scope and price.\n\nThe Expert Labs Standard Offerings can be added to an e-config configuration as either standalone services or services designated with a hardware host.\n\n- For services with a designated hardware host: Add the hardware as normal in the e-config catalog, and then expand that hardware on the Configuration List and select ‘Edit’ on the ‘Software/Expert Labs Products’ configuration menu. Select ‘IBM Expert Labs - Services Offerings' and then select the desired services offering(s).\n- For standalone services: Select ‘Add Product’->’Software/Expert Labs’->’Software/Expert Labs Only’ in the e-config catalog, and then on the next panel for the Server Model field select ‘Software/Expert Labs Only’ (or any server) and Finish. Expand the ‘Software/Expert Labs Only’ item on the Configuration List and select ‘Edit’ on the ‘Software/Expert Labs Products’ configuration menu. Select ‘IBM Expert Labs - Services Offerings' and then select the desired services offering(s).\n\nOnce configured, the Expert Labs Standard Offerings Machine Type 6999 services will be priced and quoted and, upon client acceptance, will be ordered and billed via the hardware order process. This integration removes the need for separate authorization agreements that were previously required to place an order.\n\n**Program information**\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering Information",
+   "text": "| Program identifier | Program identifier description |\n|---|---|\n| 6999-301 | Expert Labs: IBM Expert Labs Project Unit for IBM Power |\n| 6999-3FB | Expert Labs: Flex Unit for Build - IBM Power |\n| 6999-3FA | Expert Labs: Flex Unit for Architect - IBM Power |\n| 6999-324 | Expert Labs: Expertise Connect for SAP HANA on IBM Power |\n| 6999-323 | Expert Labs: Expertise Connect for IBM i on IBM Power |\n| 6999-321 | Expert Labs: Expertise Connect for Hybrid Cloud on IBM Power |\n| 6999-322 | Expert Labs: Expertise Connect for AIX on IBM Power |\n\n| Program identifier | Program Identifier Description | Feature Code Description | US Feature | AP/Can/JPN Feature | LA/EMEA Feature |\n|---|---|---|---|---|---|\n| 6999-301 | Expert Labs: IBM Expert Labs Project Unit for IBM Power | Expert Labs - 1 On-site Project Unit for IBM Power | 0020 | 0020 | P0AEDA |\n| Expert Labs - 1 Remote Project Unit for IBM Power | 0021 | 0021 | P0AMDA |\n| 6999-321 | Expert Labs: Expertise Connect for Hybrid Cloud on IBM Power | Expert Labs - 1 Year Remote Expertise Connect | 0013 | 0013 | P0AUDA |\n| 6999-322 | Expert Labs: Expertise Connect for AIX on IBM Power | Expert Labs - 1 Year Remote Expertise Connect | 0014 | 0014 | P0AWDA |\n| 6999-323 | Expert Labs: Expertise Connect for IBM i on IBM Power | Expert Labs - 1 Year Remote Expertise Connect | 0022 | 0022 | P0ASDA |\n| 6999-324 | Expert Labs: Expertise Connect for SAP HANA on IBM Power | Expert Labs - 1 Year Remote Expertise Connect | 0015 | 0015 | P0ARDA |\n| 6999-3FA | Expert Labs: Flex Unit for Architect - IBM Power | Expert Labs - 1 On-site Flexible Unit for IBM Power | 0016 | 0016 | P0AKDA |\n| Expert Labs - 1 Remote Flexible Unit for IBM Power | 0017 | 0017 | P0ALDA |\n| 6999-3FB | Expert Labs: Flex Unit for Build - IBM Power | Expert Labs - 1 On-site Flexible Unit for IBM Power | 0018 | 0018 | P0ACDA |\n| Expert Labs - 1 Remote Flexible Unit for IBM Power | 0019 | 0019 | P0ADDA |\n\nFor the complete list and availability for 6999 MT, go to the Expert Labs brand-specific offerings list in Infrastructure Expert Labs Offerings website.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "These Expert Labs Standard Offerings have fixed local list prices as detailed in the configuration.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Country availability",
+   "text": "The offerings in this announcement might not be available for purchase in all countries or regions. See here for availability for a specific country availability.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "For a list and service description links for the Expert Labs Standard Offerings, clients can go to the Expert Labs brand-specific offerings list in Infrastructure Expert Labs Offerings website",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. See here for availability for a specific country .\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Accessibility by people with disabilities",
+     "text": "Accessibility Compliance Reports (previously known as a VPAT) containing details on accessibility compliance to standards, including the Worldwide Consortium Web Content Accessibility Guidelines, European Standard EN 301 349, and US Section 508, can be found on the Product Accessibility Reports website.",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "983d5d68015ba02fd65218e74998190eede15390b26e9d3383fba78e53299674",
+ "id": "AD26-0742",
+ "url": "https://www.ibm.com/docs/en/announcements/services-from-expert-labs-new-orderable-standard-offerings",
+ "scraped_at": "2026-11-30T14:19:48.412875",
+ "index": {
+  "title": "IBM Expert Labs enhanced ordering process for standard services offerings for IBM Power",
+  "year": "2026",
+  "quarter": "2026 3Q",
+  "month": "August"
+ }
+}

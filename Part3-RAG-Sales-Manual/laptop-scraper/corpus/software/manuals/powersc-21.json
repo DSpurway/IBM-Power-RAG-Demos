@@ -1,0 +1,98 @@
+{
+ "page_title": "5765-SC2 IBM PowerSC 2.2",
+ "published": "8 July 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5765-SC2 | 02.03.00 | 2025-07-08 | 2025-07-25 | - | - |\n| 5765-SC2 | 02.02.00 | 2023-10-10 | 2023-11-10 | 2025-07-25 | 2026-09-30 |\n| 5765-SC2 | 02.01.00 | 2022-05-03 | 2022-05-20 | 2024-01-12 | 2025-04-30 |\n| 5765-SC2 | 02.00.00 | 2021-09-08 | 2021-09-10 | 2024-03-15 | 2025-04-30 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM PowerSC 2.2.0 (5765-SC2)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "**IBM PowerSC 2.2**\n\nIBM PowerSC 2.2, the security and compliance solution optimized for virtualized environments on IBM Power servers running IBM AIX, IBM i, or Linux, contains the following enhancements:\n\n- Compliance profile additions and updates include:\n  - New Center for Internet Security (CIS) profile for IBM i (V7R4 Benchmark).\n  - Significant CIS Red Hat Enterprise Linux 8 Benchmark v2.0.0 profile updates.\n- IBM Portable Application Solutions Environment (PASE) support for the PowerSC Multi-Factor Authentication (PMFA) server enables IBM i clients to run PMFA fully within the IBM i environment.\n- Improvements in configuration management profiles show custom profile versions on each endpoint, with an option to automatically push updates or deletions.\n- Performance enhancements for reports and events will improve CPU utilization and page loading time for large volumes.\n- Discrete mode option allows invisible or greyed-out options for unmanaged endpoints.\n- The IBM PowerSC Multifactor Authentication user factor reset will improve time-based one-time password (TOTP) reset behavior.\n- Trusted Network Connect (TNC) Patch Management enhancements for security advisory updates.\n- User interface (UI) enhancements will handle version differences between the PowerSC server and endpoint agents.\n\n**IBM PowerSC 2.1**\n\nIBM PowerSC 2.1, the security and compliance solution optimized for virtualized environments on IBM Power servers running IBM AIX, IBM i, or Linux, contains the following enhancements:\n\n- Blocklisting antivirus feature to allow selective, on-demand hash searches across endpoints managed through PowerSC\n- Linux on Intel support for PowerSC endpoints, including Multi-Factor Authentication on Power (MFA)\n- Single sign-on ( SSO) support\n  - Users can log in to PowerSC through SSO with their OpenID Connect (OIDC) Enterprise identity provider and MFA, enabling integration with any application user interface (UI).\n- MFA support for RSA web API\n  - User MFA now includes RSA through the web API and no longer employs the outdated access control entry (ACE) protocol.\n- User-defined alt-disk for technology level (TL) and service pack (SP) updates\n  - Users can specify alt-disk through Trusted Network Connect (TNC) for TL and SP updates on AIX endpoints.\n\n**IBM PowerSC 2.0**\n\nIBM PowerSC 2.0 strengthens and simplifies system security management by combining the capabilities of IBM PowerSC Standard Edition 1.3 and IBM PowerSC MFA 1.3 and adding a major new feature:\n\n- Endpoint detection and response (EDR) capability, which includes the following:\n  - Host-based intrusion detection system (HIDS) . HIDS analyzes the traffic to and from a specific computer for signs of possible intrusion incidents, violations, or imminent threats. HIDS can also monitor key system files and any attempt to overwrite these files, a function that works in conjunction with file integrity monitoring (FIM). HIDS can do log-based intrusion detection, which overlaps with log inspection functionality, and includes time-based alerting and active response.\n  - Log inspection and analysis. PowerSC 2.0 can identify important security events buried in the OS and application logs and ignore relatively unimportant events.\n  - Event context and filtering . Events are sorted, prioritized, filtered, categorized, and put in context to help identify anomalous activity.\n  - Incident response . This methodology, used to respond to and manage a cyberattack, aims to reduce the damage and help recover as quickly as possible.\n  - Response triggers . Delivers criteria for an alert that users can quickly act upon.\n\nNote: Note:\n\nClients who purchased PowerSC MFA will find an upgrade path to PowerSC 2.0 in e-Config.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "Not applicable.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "Not applicable.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "Any IBM system that includes a POWER8, or later, technology-based processor",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "- One of the following operating systems:\n  - IBM AIX 7.1 or 7.2\n  - Red Hat Enterprise Linux Server 7.4\n  - SUSE Linux Enterprise Server 12 SP3\n  - IBM i 7.3 or 7.4",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "Not applicable.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "None",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "8c856a549a1017049718caa35d8fb1dffab7b2556416d540bbb08ef5538159e4",
+ "id": "powersc-21",
+ "url": "https://www.ibm.com/docs/en/announcements/powersc-21",
+ "scraped_at": "2026-11-30T17:54:33.126687",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5765-SC2"
+ ],
+ "product_key": "S5765SC2",
+ "last_updated": "2025-07-08",
+ "index_title": "5765-SC2 IBM PowerSC 2.1"
+}

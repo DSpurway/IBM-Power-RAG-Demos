@@ -1,0 +1,64 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following License Information terms and conditions in addition to the Program license terms previously agreed to by Client and IBM. If Client does not have previously agreed to license terms in effect for the Program, the International Program License Agreement (i125-3301-15) applies.
+
+Program Name (Program Number):
+IBM Rational Developer for i RPG & COBOL Tools 9.9 (5733-RDW)
+IBM Rational Developer for i RPG & COBOL Tools 9.9 (5724-Y99)
+
+The following standard terms apply to Licensee's use of the Program.
+
+Multi-Product Install Image
+
+The Program is provided as part of a multi-product install image. Licensee is authorized to install and use only the Program (and its Bundled or Supporting Programs, if any) for which a valid entitlement is obtained and may not install or use any of the other software included in the image unless Licensee has acquired separate entitlements for that other software.
+
+Supporting Programs
+
+Licensee is authorized to install and use the Supporting Programs identified below only to support Licensee's use of the Principal Program under this Agreement. The phrase "to support Licensee's use" would only include those uses that are necessary or otherwise directly related to a licensed use of the Principal Program or another Supporting Program. The Supporting Programs may not be used for any other purpose. A Supporting Program may be accompanied by license terms, and those terms, if any, apply to Licensee's use of that Supporting Program. In the event of conflict, the terms in this License Information document supersede the Supporting Program's terms. Licensee must obtain sufficient entitlements to the Program, as a whole, to cover Licensee's installation and use of all of the Supporting Programs, unless separate entitlements are provided within this License Information document. For example, if this Program were licensed on a VPC (Virtual Processor Core) basis and Licensee were to install the Principal Program or a Supporting Program on a 10 VPC machine and another Supporting Program on a second 10 VPC machine, Licensee would be required to obtain 20 VPC entitlements to the Program.
+
+Supporting Programs:
+IBM SDK Java Technology Edition V11
+IBM Rational License Key Server V8.1
+
+Modifiable Third Party Code
+
+To the extent, if any, in the NOTICES file IBM identifies third party code as "Modifiable Third Party Code," IBM authorizes Licensee to 1) modify the Modifiable Third Party Code and 2) reverse engineer the Program modules that directly interface with the Modifiable Third Party Code provided that it is only for the purpose of debugging Licensee's modifications to such third party code. IBM's service and support obligations, if any, apply only to the unmodified Program.
+
+Source Components and Sample Materials
+
+The Program includes components in source code form ("Source Components"), or other materials identified as Sample Materials or both. Licensee may copy and modify Source Components and Sample Materials for internal use only within the limits of the license rights under this Agreement; provided, however, that Licensee may not alter or delete any copyright information or notices contained in the Source Components or Sample Materials. IBM provides the Source Components and Sample Materials without obligation of support and "AS IS", WITH NO WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING THE WARRANTY OF TITLE, NON-INFRINGEMENT OR NON-INTERFERENCE AND THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
+
+Program Keys
+
+For Programs which require keys to operate, Licensee may not have more keys to the Program in Licensee's Enterprise than Licensee has entitlements.
+
+The following units of measure may apply to Licensee's use of the Program.
+
+Authorized User
+
+Authorized User is a unit of measure by which the Program can be licensed. An Authorized User is a unique person who is given access to the Program. The Program may be installed on any number of computers or servers and each Authorized User may have simultaneous access to any number of instances of the Program at one time. Licensee must obtain separate, dedicated entitlements for each Authorized User given access to the Program in any manner directly or indirectly (for example: via a multiplexing program, device, or application server) through any means. An entitlement for an Authorized User is unique to that Authorized User and may not be shared, nor may it be reassigned other than for the permanent transfer of the Authorized User entitlement to another person.
+
+Floating User Single Install
+
+Floating User Single Install is a unit of measure by which the Program can be licensed. A Floating User is a person who is accessing the Program at any particular point in time. An Install is an installed copy of the Program on a physical or virtual disk made available to be executed on a computer. The Program may be installed on any number of computers or servers, but if the Floating User simultaneously accesses more than one Install of the Program, the Floating User requires a separate entitlement for each such Install. Licensee must obtain separate entitlements for each Floating User simultaneously accessing the Program on each Install in any manner directly or indirectly (for example: via a multiplexing program, device, or application server) through any means.
+
+In addition to the above, the following terms apply to Licensee's use of the Program.
+
+MULTI PRODUCT BUNDLES 
+
+The following applies only if Licensee's entitlements are under the Authorized User metric:
+
+The Program may be licensed as part of a multi-program offering (for example, a "suite", "bundle", or "workbench"). If Licensee acquires the Program as part of such a multi-program offering, the entitlement is for the whole offering as a unit and does not provide separate entitlements or usage rights for the individual programs included in the multi-program offering. For example, for a multi-program offering licensed by user, different users may not use the individual programs of the multi-program offering.
+
+TRANSFER OF PROGRAM RIGHTS AND OBLIGATIONS
+
+Licensee may not transfer the Program to another party. Licensee may move the Program, subject to Licensee's entitlement, to another machine within Licensee's Enterprise. An Enterprise is any legal entity (including, without limitation, an individual, a partnership or a corporation) and its Subsidiaries. A Subsidiary is any legal entity, during the time that more than 50% of its voting stock, or if no voting stock, decision-making power, is owned or controlled, directly or indirectly, by the Enterprise.
+
+If the Program is moved to another machine within Licensee's Enterprise, use of the Program shall remain governed by this Agreement. In the event Licensee wishes to use the Program on a different machine within Licensee's Enterprise with a greater entitlement than the original machine, then Licensee must obtain proper entitlement from IBM or its authorized reseller and must update Licensee's entitlement to any software maintenance and support for such Program. The transfer of the Program to another machine within Licensee's enterprise terminates Licensee's authorization to use the Program on the machine from which the Program has been transferred.
+
+
+
+L/N: L-EUVD-QF9V8D
+D/N: GC52-1394-08
+P/N: L-EUVD-QF9V8D
+

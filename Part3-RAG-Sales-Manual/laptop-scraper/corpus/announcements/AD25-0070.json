@@ -1,0 +1,52 @@
+{
+ "page_title": "SUSE Linux Enterprise Server 15 for Power, and SUSE Linux Enterprise Server for SAP Applications for Power have updated features",
+ "published": "11 February 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "11 February 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "SUSE Linux Enterprise Server is a highly reliable, scalable, and secure server operating system available for IBM Power System. It is built to power mission-critical workloads in physical, virtual, and cloud environments.\n\nSUSE Multi-Linux Manager provides automated patching, content lifecycle management, and real-time monitoring to keep mixed Linux environments secure and compliant at any scale – from 10 to over 100,000 clients – from a single console.\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- SUSE Linux Enterprise Server 15 for IBM Power Systems 15.0.0 (5639-15S)\n- SUSE Linux Enterprise Server for SAP Applications for Power 11.0.0 (5639-SAP)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "New features in program SUSE Linux Enterprise Server 15 for IBM Power Systems (5639-15S) allow ordering of SUSE Linux Enterprise Server and SUSE Multi-Linux Manager Lifecycle Management+ together in the same subscription. These subscriptions are for 1 or 2 sockets, or 1 or 2 LPARs, and are stackable.\n\nNew features in program SUSE Linux Enterprise Server for SAP Applications for Power (5639-SAP) allow ordering of SUSE Linux Enterprise Server and Live Patching together in the same stackable subscription for 1 or 2 sockets, or 1 or 2 LPARs. Previously, this bundle was only available for subscriptions for 1 or 2 sockets with unlimited LPARs.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "IBM Configurator for e-business (e-config)\n\nThe following abbreviations are used:\n\n- Sub = subscription\n- Spt = support\n- Pri = priority\n- Skt = socket\n- L = LPAR (Virtual Machine)\n- Unl = Unlimited Virtual Machines\n- SLES = SUSE Linux Enterprise Server\n- MLM+ = Multi-Linux Manager Lifecycle Management+\n- MM = Multi-Linux Manager Monitoring\n- StrP = Starter Pack\n\n**New feature numbers**\n\nSUSE Linux Enterprise Server 15 for IBM Power Systems introduces the following feature numbers:\n\n| Program description | OTC Feature number | US | CAN/AP/JPN | LA/EMEA |\n|---|---|---|---|---|\n| SLES w MLM+ 1-2 Skts, 1-2 L w 1Y Std Sub | 0044 | F5RK | MENKA2 |\n| SLES w MLM+ 1-2 Skts, 1-2 L w 1Y Std Sub/Spt | 0043 | F5RJ | PENKBC |\n| SLES w MLM+ 1-2 Skts, 1-2 L w 1Y Pri Sub | 0047 | F5RN | MENKZC |\n| SLES w MLM+ 1-2 Skts, 1-2 L w 1Y Pri Sub/Spt | 0048 | F5RP | MENKZE |\n| SLES w MLM+ 1-2 Skts, 1-2 L w 3Y Std Sub | 0046 | F5RM | NENKB0 |\n| SLES w MLM+ 1-2 Skts, 1-2 L w 3Y Std Sub/Spt | 0045 | F5RL | QENKA2 |\n| SLES w MLM+ 1-2 Skts, 1-2 L w 3Y Pri Sub | 0050 | F5RR | MENKZA |\n| SLES w MLM+ 1-2 Skts, 1-2 L w 3Y Pri Sub/Spt | 0049 | F5RQ | MENKZB |\n| SLES w MLM+ 1-2 Skts, 1-2 L w 5Y Std Sub | 0052 | F5RU | TENKQG |\n| SLES w MLM+ 1-2 Skts, 1-2 L w 5Y Std Sub/Spt | 0054 | F5RW | SENKB8 |\n| SLES w MLM+ 1-2 Skts, 1-2 L w 5Y Pri Sub | 0051 | F5RT | MENKZD |\n| SLES w MLM+ 1-2 Skts, 1-2 L w 5Y Pri Sub/Spt | 0053 | F5RV | CENKBC |\n\nSUSE Linux Enterprise Server for SAP Applications for Power introduces the following feature numbers:\n\n| Program description | OTC Feature number | US | CAN/AP/JPN | LA/EMEA |\n|---|---|---|---|---|\n| SLES SAP w LP 1-2 Skts, 1-2 L w 1Y Pri Sub | 0013 | F5TA | MENJZC |\n| SLES SAP w LP 1-2 Skts, 1-2 L w 1Y Pri Sub/Spt | 0014 | F5TB | MENJZE |\n| SLES SAP w LP 1-2 Skts, 1-2 L w 3Y Pri Sub | 0016 | F5TD | MENJZA |\n| SLES SAP w LP 1-2 Skts, 1-2 L w 3Y Pri Sub/Spt | 0015 | F5TC | MENJZB |\n| SLES SAP w LP 1-2 Skts, 1-2 L w 5Y Pri Sub | 0027 | F5TE | MENJZD |\n| SLES SAP w LP 1-2 Skts, 1-2 L w 5Y Pri Sub/Spt | 0028 | F5TF | CENJBC |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "e9c58f24a2a7225fe57f673a3b9768911db5ef7b42c439b41eb9b65910e0140f",
+ "id": "AD25-0070",
+ "url": "https://www.ibm.com/docs/en/announcements/new-suse-linux-enterprise-server-features",
+ "scraped_at": "2026-11-30T14:53:00.545939",
+ "index": {
+  "title": "SUSE Linux Enterprise Server 15 for Power, and SUSE Linux Enterprise Server for SAP Applications for Power have updated features",
+  "year": "2025",
+  "quarter": "2025-1Q",
+  "month": "February"
+ }
+}

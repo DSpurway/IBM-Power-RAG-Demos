@@ -1,0 +1,52 @@
+{
+ "page_title": "SUSE Multi-Linux Manager entitlements are now available from IBM Power",
+ "published": "8 April 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "18 April 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "Built for Linux, SUSE Multi-Linux Manager delivers best-in-class systems management capabilities that enable enterprises to comprehensively manage and Red Hat Enterprise Linux and SUSE Linux Enterprise systems with a single centralized solution across physical, virtual and cloud environments.\n\nIt helps enterprises DevOps and IT Operations teams:\n\n- Reduce complexity and regain control of IT assets\n- Optimize operations while reducing costs\n- Ensure compliance with internal security policies and external regulations\n\nSUSE Multi-Linux Manager provides automated patching, content lifecycle management, and real-time monitoring to keep mixed Linux environments secure and compliant at any scale – from 10 to over 100,000 clients – from a single console.\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "Entitlements for SUSE Multi-Linux Manager are now available for ordering through IBM Power. A SUSE Multi-Linux Manager installation consists of:\n\n- SUSE Manager Server (mandatory)\n- SUSE Manager Lifecycle Management entitlement for each managed system that has an active SUSE Linux Enterprise subscription (mandatory)\n- SUSE Manager Monitoring entitlements may be added for each managed system to provide additional functionality (optional)\n- SUSE Manager Proxy Servers can also be deployed on an as-needed basis to scale in large or distributed environments (optional)\n\nEntitlements are stackable. For instance, a managed system with four (4) sockets and unlimited VMs requires:\n\n- two (2) entitlements “SUSE Manager Lifecycle Management+, POWER, 1-2 Sockets with Unlimited Virtual Machines”\n- and optionally two (2) entitlements “SUSE Manager Monitoring, POWER, 1-2 Sockets with Unlimited Virtual Machines” for additional functionality.\n\nThe SUSE Manager Lifecycle Management+ Starter Pack (10) includes the same number of entitlements as ten (10) SUSE Manager Lifecycle Management+ entitlements.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- SUSE Manager Lifecycle Management+ (5639-MLM)\n- SUSE Manager Monitoring (5639-SMM)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "SUSE Manager Lifecycle Management+ (5639-MLM) can be ordered for any Power Server in market (including Software-Only Server) as initial order or MES, regardless of the operating systems configured on the server.\n\n1-year, 3-year, and 5-year parts are mutually exclusive in the same order.\n\n| Description | Feature number | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|\n| SUSE MLM+ StrP 1-2 Skts, Unl L w 1Y Pri Sub | 0001 | F5TG | MENRZC |\n| SUSE MLM+ StrP 1-2 Skts, Unl L w 1Y Pri Sub/Spt | 0002 | F5TH | MENRZE |\n| SUSE MLM+ StrP 1-2 Skts, Unl L w 3Y Pri Sub/Spt | 0003 | F5TJ | MENRZB |\n| SUSE MLM+ StrP 1-2 Skts, Unl L w 3Y Pri Sub | 0004 | F5TK | MENRZA |\n| SUSE MLM+ StrP 1-2 Skts, Unl L w 5Y Pri Sub | 0005 | F5TL | MENRZD |\n| SUSE MLM+ StrP 1-2 Skts, Unl L w 5Y Pri Sub/Spt | 0006 | F5TM | CENRBC |\n| SUSE MLM+ StrP 1-2 Skts, 1-2 L w 1Y Pri Sub | 0007 | F5TN | MENPZC |\n| SUSE MLM+ StrP 1-2 Skts, 1-2 L w 1Y Pri Sub/Spt | 0008 | F5TP | MENPZE |\n| SUSE MLM+ StrP 1-2 Skts, 1-2 L w 3Y Pri Sub/Spt | 0009 | F5TQ | MENPZB |\n| SUSE MLM+ StrP 1-2 Skts, 1-2 L w 3Y Pri Sub | 0010 | F5TR | MENPZA |\n| SUSE MLM+ StrP 1-2 Skts, 1-2 L w 5Y Pri Sub | 0011 | F5TT | MENPZD |\n| SUSE MLM+ StrP 1-2 Skts, 1-2 L w 5Y Pri Sub/Spt | 0012 | F5TU | CENPBC |\n| SUSE MLM+ 1-2 Skts, Unl L w 1Y Pri Sub | 0013 | F5TV | MENNZC |\n| SUSE MLM+ 1-2 Skts, Unl L w 1Y Pri Sub/Spt | 0014 | F5TW | MENNZE |\n| SUSE MLM+ 1-2 Skts, Unl L w 3Y Pri Sub/Spt | 0015 | F5UA | MENNZB |\n| SUSE MLM+ 1-2 Skts, Unl L w 3Y Pri Sub | 0016 | F5UB | MENNZA |\n| SUSE MLM+ 1-2 Skts, Unl L w 5Y Pri Sub | 0017 | F5UC | MENNZD |\n| SUSE MLM+ 1-2 Skts, Unl L w 5Y Pri Sub/Spt | 0018 | F5UD | CENNBC |\n| SUSE MLM+ 1-2 Skts, 1-2 L w 1Y Pri Sub | 0019 | F5UE | MENMZC |\n| SUSE MLM+ 1-2 Skts, 1-2 L w 1Y Pri Sub/Spt | 0020 | F5UF | MENMZE |\n| SUSE MLM+ 1-2 Skts, 1-2 L w 3Y Pri Sub/Spt | 0021 | F5UG | MENMZB |\n| SUSE MLM+ 1-2 Skts, 1-2 L w 3Y Pri Sub | 0022 | F5UH | MENMZA |\n| SUSE MLM+ 1-2 Skts, 1-2 L w 5Y Pri Sub | 0023 | F5UJ | MENMZD |\n| SUSE MLM+ 1-2 Skts, 1-2 L w 5Y Pri Sub/Spt | 0024 | F5UK | CENMBC |\n\nSUSE Manager Monitoring (5639-SMM) can be ordered for any Power Server in market (including Software-Only Server) as initial order or MES, regardless of the operating systems configured on the server.\n\n1-year, 3-year, and 5-year parts are mutually exclusive in the same order.\n\n| Description | Feature number | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|\n| SUSE MM 1-2 Skts, Unl L w 1Y Pri Sub | 0001 | F5UL | MENTZC |\n| SUSE MM 1-2 Skts, Unl L w 1Y Pri Sub/Spt | 0002 | F5UM | MENTZE |\n| SUSE MM 1-2 Skts, Unl L w 3Y Pri Sub/Spt | 0003 | F5UN | MENTZB |\n| SUSE MM 1-2 Skts, Unl L w 3Y Pri Sub | 0004 | F5UP | MENTZA |\n| SUSE MM 1-2 Skts, Unl L w 5Y Pri Sub | 0005 | F5UQ | MENTZD |\n| SUSE MM 1-2 Skts, Unl L w 5Y Pri Sub/Spt | 0006 | F5UR | CENTBC |\n| SUSE MM 1-2 Skts, 1-2 L w 1Y Pri Sub | 0007 | F5UT | MENSZC |\n| SUSE MM 1-2 Skts, 1-2 L w 1Y Pri Sub/Spt | 0008 | F5UU | MENSZE |\n| SUSE MM 1-2 Skts, 1-2 L w 3Y Pri Sub/Spt | 0009 | F5UV | MENSZB |\n| SUSE MM 1-2 Skts, 1-2 L w 3Y Pri Sub | 0010 | F5UW | MENSZA |\n| SUSE MM 1-2 Skts, 1-2 L w 5Y Pri Sub | 0011 | F5VA | MENSZD |\n| SUSE MM 1-2 Skts, 1-2 L w 5Y Pri Sub/Spt | 0012 | F5VB | CENSBC |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "fbe6eea0d4245e2e199e1f1d3adecd04e08d9aeff7538cdd60ae2b9098f16a1c",
+ "id": "AD25-0102",
+ "url": "https://www.ibm.com/docs/en/announcements/suse-multi-linux-manager",
+ "scraped_at": "2026-11-30T14:48:35.595635",
+ "index": {
+  "title": "SUSE Multi-Linux Manager entitlements are now available from IBM Power",
+  "year": "2025",
+  "quarter": "2025-2Q",
+  "month": "April"
+ }
+}

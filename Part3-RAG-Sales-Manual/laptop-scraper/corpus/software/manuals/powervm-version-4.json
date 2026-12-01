@@ -1,0 +1,80 @@
+{
+ "page_title": "IBM PowerVM Version 4",
+ "published": "10 October 2023",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5765-VE4 | 04.01.01 | 2024-10-08 | 2024-12-12 |  |  |\n| 5765-VE4 | 04.01.00 | 2023-10-10 | 2023-11-10 | - | - |\n| 5765-VL4 | 04.01.01 | 2024-10-08 | 2024-12-12 |  |  |\n| 5765-VL4 | 04.01.00 | 2023-10-10 | 2023-11-10 | - | - |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM PowerVM 4.1.0 (5765-VE4)\n- IBM PowerVM for Linux 4.1.0 (5765-VL4)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "IBM PowerVM 4.1.0 and IBM PowerVM for Linux 4.1.0 introduce enhanced functionality, including improved security, performance, automation readiness, and reliability in Virtual I/O Server (VIOS) 4.1, alongside updates like runtime processor diagnostics, memory management improvements, and IPv6 support in Power Hypervisor FW1050, as well as added capabilities for IBM i partitions and Dynamic Platform Optimizer (DPO) operations in Novalink 2.2.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "An updated version of VIOS is included with PowerVM.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "**IBM PowerVM 4.1.0 and IBM PowerVM for Linux 4.1.0**\n\nPowerVM 4.1.0 and PowerVM for Linux 4.1.0 deliver increased functionality, including:\n\nVirtual I/O Server (VIOS) 4.1\n\n- Security enhancements including VIOS Trusted Update and Secure By Default\n- I/O scaling and performance enhancements\n- Ready for Automation (Python included in base VIOS)\n- Reliability, Availability, and Serviceability (RAS) enhancements including improved dynamic logical partitioning (DLPAR) times (CPU and memory)\n- Updated to be based on the latest AIX Operating System (AIX 7.3)\n\nPower Hypervisor FW1050\n\n- Runtime processor diagnostics\n- Support for larger logical memory block (LMB) sizes on IBM Power10 to improve management of large memory logical partitions (LPARs)\n- IPv6 support on Service interfaces for Power10 scale-out and mid-range systems\n\nNovalink 2.2\n\n- Ability to perform Network and Internet Small Computer System Interface (iSCSI) install for IBM i partitions\n- Ability to perform Dynamic Platform Optimizer (DPO) operations from Novalink\n- Support for additional memory regions sizes",
+   "children": [
+    {
+     "level": 3,
+     "title": "Accessibility by people with disabilities",
+     "text": "Accessibility Compliance Reports (previously known as a VPAT) containing details on accessibility compliance to standards, including the Worldwide Consortium Web Content Accessibility Guidelines, European Standard EN 301 349, and US Section 508, can be found on the IBM Accessibility Conformance Report Request website.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "- A Power8, Power9, or Power10 technology-based server.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms of use",
+   "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+   "children": []
+  }
+ ],
+ "html_sha256": "b24a6abe3665adca2acbe6306ab077c1994e86cbac0f55992551a8ec34802bf9",
+ "id": "powervm-version-4",
+ "url": "https://www.ibm.com/docs/en/announcements/powervm-version-4",
+ "scraped_at": "2026-11-30T17:55:01.369058",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5765-VE4",
+  "5765-VL4"
+ ],
+ "product_key": "S5765VE4",
+ "last_updated": "2023-10-10",
+ "index_title": "IBM PowerVM Version 4"
+}

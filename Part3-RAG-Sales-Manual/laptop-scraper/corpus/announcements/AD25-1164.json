@@ -1,0 +1,46 @@
+{
+ "page_title": "Revised Availability: IBM Cloud Enterprise Savings Plan Advance, IBM Cloud Enterprise Savings Plan Premium, and IBM Cloud Pay As You Go are now available in France and Spain",
+ "published": "8 July 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability",
+   "text": "23 September 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "The previously announced regional availability for the following programs and all their related features has been updated, now these programs are also available for ordering in Spain and Frace\n\n- IBM Cloud Enterprise Savings Plan Advanced Support 1-year (5771-AC1)\n- IBM Cloud Enterprise Savings Plan Advanced Support 3-year (5771-AC3)\n- IBM Cloud Enterprise Savings Plan Advanced Support 4-year (5771-AD4)\n- IBM Cloud Enterprise Savings Plan Advanced Support 5-year (5771-AC5)\n- IBM Cloud Enterprise Savings Plan Premium Support 1-year(5771-PR1)\n- IBM Cloud Enterprise Savings Plan Premium Support 3-year (5771-PR3)\n- IBM Cloud Enterprise Savings Plan Premium Support 4-year (5771-PD4)\n- IBM Cloud Enterprise Savings Plan Premium Support 5-year (5771-PR5)\n- IBM Cloud Pay As You Go (5771-PYG)\n\n**Program information**\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "Spain, and France.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Reference information",
+   "text": "For more information about IBM Cloud Enterprise Savings Plan options, see Software Announcement AD24-0421, dated 21 May 2024, and Software Announcement AD25-0893, dated 21 May 2024.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "0ed05ad683ea8c4af94784307d658af11405f97155c49b4ed2dc30e547463d54",
+ "id": "AD25-1164",
+ "url": "https://www.ibm.com/docs/en/announcements/revised-availability-stratos-pids-all-their-features-into-france-spain",
+ "scraped_at": "2026-11-30T14:42:45.282373",
+ "index": {
+  "title": "Revised Availability: IBM Cloud Enterprise Savings Plan Advance, IBM Cloud Enterprise Savings Plan Premium, and IBM Cloud Pay As You Go are now available in France and Spain",
+  "year": "2025",
+  "quarter": "2025-3Q",
+  "month": "July"
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "page_title": "5733-CY3 IBM Cryptographic Device Manager for i 7.5",
+ "published": "27 September 2022",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5733-CY3 | 07.05.00 | 2022-05-03 | 2022-05-10 | - | - |\n| 5733-CY3 | 07.04.00 | 2019-04-23 | 2019-06-21 | - | - |\n| 5733-CY3 | 07.03.00 | 2016-04-12 | 2016-04-15 | 2023-04-28 | 2023-09-30 |\n| 5733-CY3 | 07.01.00 | 2010-04-13 | 2010-04-23 | 2017-09-30 | 2018-04-30 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM Cryptographic Device Manager for i 7.5.0 (5733-CY3)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "Device support is offered on feature #4764 IBM PCI-X Cryptographic Coprocessor.\n\nNote: Note:\n\n#4764 is the same as feature #4708 on earlier system models.\n\nWhen you purchase this coprocessor, the device support supplied by IBM i Cryptographic Device Manager (5733-CY3) will be added to your order (if you are using the configurator).",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "- Device support for the IBM PCI-X Cryptographic Coprocessor feature #4764.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "The Cryptographic Device Manager (5733-CY3) is a prerequisite for the IBM PCI-X Cryptographic Coprocessor hardware feature #4764 and must be installed before using the coprocessor.\n\nNote: Note:\n\neConfig automatically includes the Cryptographic Device Manager when you order feature #4764.\n\n**IBM System i Cryptographic Device Manager (5733-CY2) and IBM Cryptographic Device Manager for i (5733-CY3)**\n\nThe PCIe Crypto Coprocessor No BSC 4765-001 (#4807), PCIe Crypto Coprocessor Gen3 BSC 4765-001 (#4808), and PCIe Crypto Coprocessor Gen4 BSC 4765-001 (#4809) features contain Elliptical Curve Cryptography (ECC) functionality. The Elliptical Curve Cryptography Digital Signature Algorithm is an emerging public-key algorithm to eventually replace RSA cryptography in many applications. ECC is capable of providing digital signature functions and key agreement functions. The new CCA functions provide ECC key generation and key management and provide digital signature generation and verification functions compliance with the ECDSA method described in ANSI X9.62 \"Public Key Cryptography for the Financial Services Industry: The Elliptical Curve Digital Signature Algorithm (ECDSA).\" ECC uses keys that are shorter than RSA keys for equivalent strength-per-key-bit.\n\nBecause RSA is impractical at key lengths with strength-per-key-bit equivalent to AES-192 and AES-256, the strength-per-key-bit is substantially greater in an algorithm that uses elliptic curves.\n\nThe ECC function is enabled in the following product PTFs:\n\n- For 6.1 IBM i: PTF SI42038 for 6.1 IBM System i Cryptographic Device Manager (5733-CY2)\n- For 7.1 IBM i: PTF SI42037 for 7.1 IBM Cryptographic Device Manager for i (5733-CY3)\n\nWhen ordering the Crypto Coprocessor features, for IBM i 6.1 customers, 5733-CY2 is automatically added to the order, and for IBM i 7.1 customers, 5733-CY3 is automatically added to the order. Therefore, customers do not need to place a separate order for 5733-CY2 or 5733-CY3; however, customers must acquire and apply the above PTFs to enable the ECC function.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "IBM POWER5 system and IBM PCI-X Cryptographic Coprocessor feature #4806, IBM POWER6 system and IBM PCI-X Cryptographic Coprocessor feature 4764, or IBM POWER7 system and IBM PCI-X Cryptographic Coprocessor feature #4764.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "IBM i 7.1 Option 35 CCA Cryptographic Service Provider.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "The customer is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communication facilities.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "No publications are shipped with this program.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "4c82a14f1206e24d01175d223d98efba8fab61aad8d1a876c27d4b86a4acd577",
+ "id": "cryptographic-device-manager-i-75",
+ "url": "https://www.ibm.com/docs/en/announcements/cryptographic-device-manager-i-75",
+ "scraped_at": "2026-11-30T17:49:51.286096",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5733-CY3"
+ ],
+ "product_key": "S5733CY3",
+ "last_updated": "2022-09-27",
+ "index_title": "5733-CY3 IBM Cryptographic Device Manager for i 7.5"
+}

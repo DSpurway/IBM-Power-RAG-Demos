@@ -1,0 +1,50 @@
+{
+ "note": "Fallback when a Program's own licence file has no clause on the question (transfer, warranty, verification, term, support and so on). The full text of order 1 is stored; fetch_default_terms.py rebuilds it. Quote the document id and section in every answer that uses it.",
+ "chain": [
+  {
+   "order": 1,
+   "id": "Z126-6556",
+   "title": "Product Attachment for Programs",
+   "doctype": "CRAATTACHMENT",
+   "version": "09 (08-2026)",
+   "effective_date": "2026-08-17",
+   "doc_id": "da21c8ecb9983b94d7309a712ed21dd8",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=Z126-6556&lc=en",
+   "pdf_file": "default_terms/Z126-6556.pdf",
+   "text_file": "default_terms/Z126-6556.txt",
+   "applies_to": "Programs (software), as part of the Client Relationship Agreement Z126-6548",
+   "sections": "1 Program Licenses (1.b transfer), 2 Warranties, 3 Charges/Verification, 4 Termination, 5 Offerings and Metrics (5.1 non-expiring, 5.2 term-based), 6 Program Support, 7 Country Required Terms",
+   "transfer_section": "1.b",
+   "transfer_clause": "Programs are for use within Client's Enterprise only. Client may not sublicense, assign, or transfer the license for any Program (except to the extent assignment or transfer may not be legally restricted or as is expressly permitted in a TD or as otherwise agreed by IBM in writing). Additional rights may be available for additional fees or under different terms.",
+   "transfer_class": "not_transferable_unless_licence_says_so"
+  },
+  {
+   "order": 2,
+   "id": "i125-3301",
+   "title": "International Program License Agreement (IPLA)",
+   "doctype": "PLA",
+   "version": "15 (10-2021)",
+   "effective_date": "2025-01-07",
+   "doc_id": "7198d8c72ccc1b19ab023b144654294a",
+   "url": "https://ibm.com/terms/?id=i125-3301",
+   "pdf_file": "default_terms/i125-3301.pdf",
+   "text_file": "default_terms/i125-3301.txt",
+   "applies_to": "All Programs (Z126-6556 section 1), and any Program whose licence file says the IPLA applies when no other terms were agreed",
+   "sections": "Part 1 General Terms: 1 Program License, 2 Warranties, 3 Charges/Taxes/Payment/Verification, 4 Liability and IP Protection, 5 Termination, 6 Governing Laws, 7 General (7.h transfer); Part 2 Country Required Terms: Americas, Asia Pacific, EMEA",
+   "transfer_section": "Part 1, 7.h",
+   "transfer_clause": "Licensee may not sublicense, assign, or transfer the license for any Program (except to the extent assignment or transfer may not be legally restricted or as is expressly permitted in a TD or as otherwise agreed by IBM).",
+   "transfer_class": "not_transferable_unless_licence_says_so",
+   "note": "General base terms; Z126-6556 supplements them, and a Program's own licence file (a TD) prevails over both. Part 2 is long and country specific (about 3/4 of the text): index it with its country as metadata, or leave it out of general retrieval."
+  },
+  {
+   "order": 3,
+   "id": "Z126-6548",
+   "title": "Client Relationship Agreement (CRA)",
+   "doctype": "CRA",
+   "effective_date": "2026-08-17",
+   "doc_id": "78422b9edb58963ba29dc908e14ab8cd",
+   "url": "https://www.ibm.com/support/customer/csol/terms/?id=Z126-6548&cc=uk&lc=en",
+   "note": "Parent agreement that links to the Product Attachments. Not stored."
+  }
+ ]
+}

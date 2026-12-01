@@ -1,0 +1,64 @@
+{
+ "page_title": "IBM Power Security new enhancements and capabilities",
+ "published": "8 July 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "25 July 2025, for electronic delivery\n\n29 July 2025, for physical delivery",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "PowerSC 2.3, the security and compliance solution optimized for virtualized environments on IBM Power servers running IBM AIX, IBM i, Linux, or Linux on X86, offers the following enhancements:\n\n**Linux CISv3-**\n\n- Needed to meet benchmark from 9/2024.\n\n**Intrusion Detection and Prevention (IDP) for IBM i**\n\n- Extending the IDP capabilities that are currently available for AIX and Linux to IBM i.\n\n**Quantum Inventory**\n\n- Expanding the quantum inventory scanning of cyphers, certificates, and keys for Linux, and IBM i users. CLIC library ciphers.\n\n**IBM Defender/FlashCore Module 4 (FCM4) integration**\n\n- Cyber Resiliency integration for storage alerts.\n\n**Package level(code) signing**\n\n- Binary level code signing for hardened security.\n\n**PowerSC Multi-Factor Authentication (PMFA)**\n\n- Adding a script or UI mechanism to change and verify signed certificates on the PSC MFA server.\n\n**Improved HA story**\n\n- Fail-over capabilities to extend upon the existing functions (not PowerHA integration).\n\n**Enhancements to RTC with increased inode support for 128k**\n\n- There is a limit in RTC code with the number of files that can be monitored. Currently it can monitor up to 64k. Enhancement to monitor more than 100k files.\n\n**TNC improvements from PowerSC UI Policy Management page**\n\n- For more information see IBM Documentation .\n\n**IBM Power Cyber Vault**\n\n- Threats to enterprise applications and data are increasing through cyber attacks, ransomware and insider attacks. At the same time, emerging regulations like the EU Digital Operational Resilience Act (DORA) are aiming to ensure that financial institutions can withstand, respond to, and recover from disruptions caused by cyberattacks or failures. Deployment of comprehensive defenses against cyberattacks, while absolutely necessary, is not sufficient to achieve cyber resilience.\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Key requirements",
+   "text": "IBM Power Cyber Vault\n\n**Hardware Requirements**\n\n- IBM Power11 (E1180, E1150, S1122, S1124, L1122, L1124)\n- IBM Storage FlashSystem with FCM4 modules\n- IBM Storage DS8000 with FCM4 modules\n\n**Software Requirements**\n\n- IBM Storage Insights Pro",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "- IBM PowerSC 2.3 (5765-SC2)\n- IBM PowerSC Subscription 2.3 (5765-S2S)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Language support",
+   "text": "To align with IBM’s Globalization standard, IBM PowerSC software will be translated to the following 9 baseline languages:\n\n- Chinese (Simplified)\n- Chinese (Traditional)\n- French\n- German\n- Italian\n- Japanese\n- Korean\n- Portuguese (Brazilian)\n- Spanish",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "| Program identifier | License Information document title | License Information document number |\n|---|---|---|\n| 5765-SC25765-S2S | IBM PowerSC 2.3IBM PowerSC Subscription 2.3 | L-ZNFS-GGQ4Z5 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical support",
+   "text": "Program technical support will be available based on the policy as detailed on the IBM Support lifecycle page. Additional details may be available on the Product lifecycle page.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "f7c30b453b28dfb088592f2e2c77a5dbe073b6a30df96a6cb32aff2e9fafc189",
+ "id": "AD25-0861",
+ "url": "https://www.ibm.com/docs/en/announcements/power-security-new-enhancements-capabilities",
+ "scraped_at": "2026-11-30T14:38:32.971699",
+ "index": {
+  "title": "IBM Power Security new enhancements and capabilities",
+  "year": "2025",
+  "quarter": "2025-3Q",
+  "month": "July"
+ }
+}

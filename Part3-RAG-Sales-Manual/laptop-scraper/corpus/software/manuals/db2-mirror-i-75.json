@@ -1,0 +1,104 @@
+{
+ "page_title": "5770-DBM IBM Db2 Mirror for i 7.5",
+ "published": "22 October 2024",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5770-DBM | 07.06.00 | 2025-04-08 | 2025-04-18 | - | - |\n| 5770-DBM | 07.05.00 | 2022-05-03 | 2022-05-03 | - | - |\n| 5770-DBM | 07.04.00 | 2019-04-23 | 2019-06-21 | 2026-04-30 | 2026-09-30 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM Db2 Mirror for i 7.5 (5770-DBM)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "In conjunction with the announcement of IBM i 7.4, IBM offers a new Licensed Program Product (LPP) for the IBM i Portfolio: IBM Db2 Mirror for i. This new offering, available for IBM i 7.4 clients, enables near-continuous availability through an IBM i exclusive Db2 active-active two-system configuration.\n\nDb2 Mirror for i is designed to address environments that require a continuous application availability recovery time objective (RTO) of zero and a recovery point objective (RPO) of zero. The foundational technology is based on integrated IBM i operating system function that enables two copies of the IBM i integrated Db2 database to synchronously replicate inserts, updates, and deletes across two systems in a tightly coupled active-active configuration at the database level. At the application level, applications can be deployed in an active-active configuration or in an active-passive configuration. Both options will enable a near-zero RTO.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "Not applicable.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "The Db2 Mirror offering is designed to provide continuous application availability through IBM i operating system technology that mirrors database updates to two nodes synchronously, using Remote Direct Memory Access (RDMA) over Converged Ethernet (RoCE) network. Applications can be deployed in an active-active manner whereby each application server has simultaneous access to the database on both systems in the two-node active-active complex. If one of the database servers goes down, the application servers continue performing I/O operations to the other system in the mirrored pair. This configuration has the additional benefit of enabling workload balancing.\n\nApplications can also be deployed in an active-passive manner whereby application servers will conduct write operations to one of the two systems in the two-system complex and, in the event that the primary goes away, the application groups will be switched to the secondary system. The active-active case will necessitate that the application servers be hosted separately from the database servers and be connected through a client/server construct such as JDBC. Note that IBM i JDBC drivers now contain alternate server fail-over support to automatically transition the JDBC request between systems when one connection is no longer available. For many IBM i application workloads, deployment is through the traditional 5250 emulation screen and contained in the same LPAR as the operating system and database. In this case, if the primary goes down, the database has been continuously replicated to the secondary system synchronously and is immediately available. The application will need to be restarted on the secondary system prior to the resumption of the workload processing.\n\nWhen one of the systems in the Db2 Mirror configuration is not available, Db2 Mirror will track all update, change, and delete operations to the database table and all other mirror-eligible objects, and when the pair is reconnected, all changes are synchronized between the systems. This includes databases that reside either in an IASP or as part of the base system storage. To emphasize this point, Db2 Mirror is completely compatible with IASPs and, in fact, exploits IASPs for IFS support within the Db2 Mirror configuration. For non IFS objects, IASPs can be used but are not required. Additionally, Db2 Mirror supports applications using either traditional record-level access or SQL-based database access. Support for IFS and IFS journals is accomplished through deployment into an IASP, which can be configured as a switchable LUN or in a mirrored pair of IASPs through storage replication.\n\nIBM i Option 48, Db2 Data Mirroring, is required for Db2 Mirror for i, so entitlement for Option 48 is automatically included with Db2 Mirror for i orders. Be sure that IBM i Option 48 is installed and a key is applied along with the Db2 Mirror for i Licensed Program Product.\n\nDisaster Recovery can be achieved with various options, such as the PowerHA SystemMirror for i Enterprise Edition, full system replication, or logical replication.\n\n**IBM Db2 Mirror for i (5770-DBM)**\n\nDb2 Mirror for i (Db2 Mirror) is enhanced to take advantage of the NVIDIA Mellanox ConnectX-6 Dx adapter (feature EC77 and feature EC78). The adapter provides Internet Protocol Security (IPSec) encryption offload and RDMA over Converged Ethernet (RoCE) 2.0 capabilities, which enables Db2 Mirror traffic to be secured with minimal impact to the system processor usage. The RoCE 2.0 capability enables the Db2 Mirror traffic to now support routing on the network. This gives more flexibility to the types of configurations and distances that Db2 Mirror can support. The adapter can be supported on both Power9 and Power10 configurations. Additionally, the ObjectConnect function has been enhanced to run on RoCE and take advantage of the increased performance on Db2 Mirror configurations. The support is enabled with the Db2 Mirror Group PTF SF99668 level 15.\n\nFor more information, see Db2 Mirror in IBM Knowledge Center.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "IBM i 7.4, or later.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "Not applicable.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Compatibility",
+     "text": "Not applicable.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Limitations",
+     "text": "Additional information can be found on the License Information documents page on the IBM Software License Agreement website.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "No publications are shipped with these programs.\n\nWith the IBM Systems Information Center, users can use a single information center to access product documentation for IBM Systems hardware, operating systems, and server software. Through a consistent framework, users can efficiently find information and personalize their access to that information. For more information, review the IBM Publications Center portal.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "d4abeacc797883a7af059ecdd0b25ecf24a566245b8a24caad5c459fd485ae4b",
+ "id": "db2-mirror-i-75",
+ "url": "https://www.ibm.com/docs/en/announcements/db2-mirror-i-75",
+ "scraped_at": "2026-11-30T17:36:18.969180",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5770-DBM"
+ ],
+ "product_key": "S5770DBM",
+ "last_updated": "2024-10-22",
+ "index_title": "5770-DBM IBM Db2 Mirror for i 7.5"
+}

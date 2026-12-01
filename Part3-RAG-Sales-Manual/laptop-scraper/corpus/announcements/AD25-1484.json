@@ -1,0 +1,34 @@
+{
+ "page_title": "Withdrawal from marketing and service: IBM i Modernization Engine for Lifecycle Integration (Merlin) 2.0.0",
+ "published": "7 October 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "We are simplifying our portfolio to adapt to market dynamics and focus on where we deliver the most value for our clients. As the market and our community focus on Visual Studio Code for its accessibility, integration, and open extension ecosystem, including tools specifically for IBM i, we are sharpening our focus on investing in enterprise code assistants for IBM i and open-source offerings that seamlessly integrate in that environment. ARCAD Observer for IBM i and ARCAD Converter for IBM i, which were available as components in Merlin, will continue to be available to purchase separately. Existing Merlin customers can contact their IBM or Business Partner representative regarding support options.\n\nARCAD Software remains a strategic partner in Application Development tools and DevOps in the IBM i space, and we will continue to work closely with them and other Application Development partners to deliver value to our clients.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program withdrawal from marketing and service",
+   "text": "**Fulfillment system: Passport Advantage (PPA)**\n\nEffective immediately, IBM will withdraw from marketing and service all versions of the following product as licensed under the applicable IBM agreement.\n\n| Program number | Program name | VRM | Effective date |\n|---|---|---|---|\n| 5900-AN9 | IBM i Modernization Engine for Lifecycle Integration (Merlin) | 2.0.0 | 7 October 2025 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program withdrawal from marketing of part numbers",
+   "text": "Effective on the dates shown, IBM will withdraw from marketing and service the selected part numbers from the following programs as licensed under the applicable IBM agreement.\n\nThere are no direct replacements for the withdrawn part numbers. For information, contact your IBM representative or IBM Business Partner.\n\n**IBM i Modernization Engine for Lifecycle Integration (5900-AN9)**\n\n| Part number | Part description | Effective date |\n|---|---|---|\n| D0DK9ZX | IBM i Modernization Engine for Lifecycle Integration Virtual Processor Core Subscription License | 7 October 2025 |",
+   "children": []
+  }
+ ],
+ "html_sha256": "7c5747525f49b5c9f73f9b8fc1cf086339aadd0da7bb1c79403848b462949192",
+ "id": "AD25-1484",
+ "url": "https://www.ibm.com/docs/en/announcements/withdrawal-from-marketing-service-i-modernization-engine-lifecycle-integration-merlin-200",
+ "scraped_at": "2026-11-30T14:29:13.064524",
+ "index": {
+  "title": "Withdrawal from marketing and service: IBM i Modernization Engine for Lifecycle Integration (Merlin) 2.0.0",
+  "year": "2025",
+  "quarter": "2025-4Q",
+  "month": "October"
+ }
+}

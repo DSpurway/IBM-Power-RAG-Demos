@@ -62,6 +62,14 @@ COPY ibm_docs_tree.py .
 COPY chunk_tree.py .
 COPY software_levels.py .
 COPY manual_refresh.py .
+COPY software_product_lookup.py .
+COPY software_lifecycle_service.py .
+COPY software_programs.json .
+COPY software_manuals_index.json .
+COPY software_licence_service.py .
+COPY software_licences.json .
+COPY answer_guard.py .
+
 
 # Create PDF directory and copy sample PDFs
 RUN mkdir -p /app/pdfs
@@ -107,6 +115,14 @@ COPY --from=builder /app/ibm_docs_tree.py .
 COPY --from=builder /app/chunk_tree.py .
 COPY --from=builder /app/software_levels.py .
 COPY --from=builder /app/manual_refresh.py .
+COPY --from=builder /app/software_product_lookup.py .
+COPY --from=builder /app/software_lifecycle_service.py .
+COPY --from=builder /app/software_programs.json .
+COPY --from=builder /app/software_manuals_index.json .
+COPY --from=builder /app/software_licence_service.py .
+COPY --from=builder /app/software_licences.json .
+COPY --from=builder /app/answer_guard.py .
+
 COPY --from=builder /app/pdfs /app/pdfs
 
 # Environment variables with defaults

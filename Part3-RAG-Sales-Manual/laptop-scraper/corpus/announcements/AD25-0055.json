@@ -1,0 +1,52 @@
+{
+ "page_title": "Revised availability: IBM Power Virtual Server Private Cloud for Australia",
+ "published": "14 January 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "27 June 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "The previously announced availability date for IBM Power Virtual Server Private Cloud machine type models and all their related features, as announced in Hardware Announcement AD24-0420, dated 21 May 2024, has been changed to 27 June, 2025, in Australia only.\n\nProduct information including system requirements, tech notes, training, and more will be available on or before general availability in IBM Documentation",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "| Description | Machine type | Model |\n|---|---|---|\n| PowerVS PC Small POD - 1 Yr renewal | 5838 | S51 |\n| PowerVS PC Small POD - 3 Yrs | 5838 | S53 |\n| PowerVS PC Small POD - 5 Yrs | 5838 | S55 |\n| PowerVS PC Medium POD - 1 Yr renewal | 5838 | S71 |\n| PowerVS PC Medium POD - 3 yrs | 5838 | S73 |\n| PowerVS PC Medium POD - 5 yrs | 5838 | S75 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Reference information",
+   "text": "For complete product information about IBM Power Virtual Server Private Cloud, see Hardware Announcement AD24-0420, dated 21 May 2024.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "Australia.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "Program Technical Support will be available on or before the general availability date on the IBM Support Product Lifecycle website.\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "fb0641227711f9289b38428f7ef62337013dfc0c08f06aeb8fcad3e5f0ccd8f9",
+ "id": "AD25-0055",
+ "url": "https://www.ibm.com/docs/en/announcements/revised-availability-power-virtual-server-private-cloud-australia",
+ "scraped_at": "2026-11-30T14:53:33.181405",
+ "index": {
+  "title": "Revised availability: IBM Power Virtual Server Private Cloud for Australia",
+  "year": "2025",
+  "quarter": "2025-1Q",
+  "month": "January"
+ }
+}

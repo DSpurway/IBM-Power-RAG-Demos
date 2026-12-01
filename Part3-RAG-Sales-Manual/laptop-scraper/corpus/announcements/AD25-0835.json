@@ -1,0 +1,76 @@
+{
+ "page_title": "IBM Power Enterprise Pools mobile activations are available for IBM Power E1050 server in Latin America",
+ "published": "25 March 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "- Power Enterprise Pools provide a level of flexibility and value for systems that operate together as a pool of resources. Power Enterprise Pools mobile activations are available for use on the Power E1050 systems in Latin America.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "At a glance",
+   "text": "The following are newly announced features on the specific models of the IBM Power Systems 9043 machine type:\n\n- #EDPM - 1 core mobile Processor Activation for 9043-MRX\n- #EDPT - 512 GB DDR4 Mobile Memory Activations 9043-MRX\n- #EDPU - 100 GB DDR4 mobile Memory Activations for 9043-MRX\n- #EDPV - 100 GB mobile Memory Activation for MRX\n- #EME0 - 100GB Static to Mobile Memory Auto Conversion\n- #EPE0 - Static to Mobile Processor Auto Conversion\n- #EDQB - 100 GB mobile DDR5 Memory Activation for MRX\n- #EDQC - 500 GB mobile DDR5 Memory Activation for MRX",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Key requirements",
+   "text": "- One or more Power E1050 systems with AIX, or Linux operating system.\n- HMC level of 10.1.1021.0 , or later",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "25 March 2025.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product structure",
+   "text": "The following are newly announced features on the specific model of the IBM Power 9043 machine type:\n\n| Feature code | Description |\n|---|---|\n| EDPM | 1 core mobile Processor Activation for 9043-MRX |\n| EDPT | 512 GB DDR4 Mobile Memory Activations 9043-MRX |\n| EDPU | 100 GB DDR4 mobile Memory Activations for 9043-MRX |\n| EDPV | 100 GB mobile Memory Activation for MRX |\n| EDQB | 100 GB mobile DDR5 Memory Activation for MRX |\n| EDQC | 500 GB mobile DDR5 Memory Activation for MRX |\n| EME0 | 100GB Static to Mobile Memory Auto Conversion |\n| EPE0 | Static to Mobile Processor Auto Conversion |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Feature conversions",
+   "text": "Feature conversions for 9043-MRX processor features:\n\n| From feature code: | To feature code: |\n|---|---|\n| #EPUR - 1 core Processor Activation for #EPEU | #EDPT - 1 core mobile Processor Activation for MRX |\n| #EPUS - 1 core Processor Activation for #EPEV | #EDPT - 1 core mobile Processor Activation for MRX |\n| #EPYT - 1 core Processor Activation for #EPGW | #EDPT - 1 core mobile Processor Activation for MRX |\n| #EDPT - 1 core mobile Processor Activation for MRX | #EPRS - 1 core Base Processor Activation (Pools 2.0) for EPEU - Any OS |\n| #EDPT - 1 core mobile Processor Activation for MRX | #EPRT - 1 core Base Processor Activation (Pools 2.0) for EPEV - Any Os |\n| #EDPT - 1 core mobile Processor Activation for MRX | #EPRV - 1 core Base Processor Activation (Pools 2.0) for EPGW - Any OS |\n\nFeature conversions for 9043-MRX memory features:\n\n| From feature code: | To feature code: |\n|---|---|\n| #EMCQ - 100GB Memory Activations for MRX | #EDPV - 100 GB mobile Memory Activation for MRX |\n| #EDPU - 500 GB mobile Memory Activation for MRX | #EPSY - 500 GB Base Memory Activation (Pools 2.0) from Mobile |\n| #EDPV - 100 GB mobile Memory Activation for MRX | #EDPX - 100GB Base Memory activation Pools 2.0 (From Mobile) |\n| #EDQB - 100 GB mobile DDR5 Memory Activation for MRX | #EDPW - 100 GB Base DDR5 Memory activation Pools 2.0 (From Mobile) |\n| #EDQC - 500 GB mobile DDR5 Memory Activation for MRX | #EPZY - 500 GB Base DDR5 Memory Activation (Pools 2.0) from Mobile |\n| #EMCB - 100 GB of #EMCA 1GB DDR5 Memory Activations for MRX | #EDQB - 100 GB mobile DDR5 Memory Activation for MRX |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical information",
+   "text": "**Specified operating environments**\n\n**Hardware requirements**\n\nEnterprise POOLS 1.0 offering is available to use for the following IBM Power Server:\n\n- IBM Power Midrange Server 9043-MRX\n- HMC level of 10.1.1021.0 , or later\n- IBM Cloud Management Console\n\n**Software requirements**\n\nIf installing the AIX operating system LPAR with any I/O configuration (one of these):\n\n- AIX Version 7.3 with the 7300-00 Technology Level and Service Pack 7300-00-02-2220, or later\n- AIX Version 7.2 with the 7200-05 Technology Level and Service Pack 7200-05-04-2220, or later\n- AIX Version 7.2 with the 7200-04 Technology Level and Service Pack 7200-04-06-2220, or later\n\nIf installing the AIX operating system Virtual I/O only LPAR (one of these):\n\n- AIX Version 7.3 with the 7300-00 Technology Level and service pack 7300-00-01-2148, or later\n- AIX Version 7.2 with the 7200-05 Technology Level and service pack 7200-05-01-2038, or later\n- AIX Version 7.2 with the 7200-04 Technology Level and Service Pack 7200-04-02-2016, or later\n- AIX Version 7.1 with the 7100-05 Technology Level and Service Pack 7100-05-06-2016, or later\n\nIf installing the Linux operating system (one of these):\n\n- Red Hat Enterprise Linux 8.4, for Power LE, or later\n- Red Hat Enterprise Linux 9.0, for Power LE, or later\n- SUSE Linux Enterprise Server 15 Service Pack 3, or later\n- SUSE Linux Enterprise Server for SAP with SUSE Linux Enterprise Server 15 Service Pack 3, or later\n- Red Hat Enterprise Linux for SAP with Red Hat Enterprise Linux 8.4 for Power LE, or later\n- Red Hat OpenShift Container Platform 4.9, or later\n\nPlease review the Linux alert page for any known Linux issues or limitations.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "The following are newly announced features on the specific models of the IBM Power Systems 9043 machine type:\n\n| Description | Model number | Feature number | Initial/MES/Both/Support | CSU | RP MES |\n|---|---|---|---|---|---|\n| Mobile Pool Specify | MRX | EDPM | Both | Yes | No |\n| 1 core mobile act | MRX | EDPT | Both | Yes | No |\n| 500GB mem mobile act | MRX | EDPU | Both | Yes | No |\n| 100GB mem mobile act | MRX | EDPV | Both | Yes | No |\n| 100GB Stat to Mob Mem Auto | MRX | EME0 | MES | Yes | No |\n| Static to Mobile Processor Aut | MRX | EPE0 | MES | Yes | No |\n\nFeature Conversions\n\nFeature conversions for 9043-MRX processor features:\n\n| From feature code: | To feature code | Parts return |\n|---|---|---|\n| EPUR - 1 core Processor Activation for #EPEU | EDPT - 1 core mobile Processor Activation for MRX | No |\n| EPUS - 1 core Processor Activation for #EPEV | EDPT - 1 core mobile Processor Activation for MRX | No |\n| EPYT - 1 core Processor Activation for #EPGW | EDPT - 1 core mobile Processor Activation for MRX | No |\n\nFeature conversions for 9043-MRX memory features:\n\n| From Feature Code: | To Feature Code | Parts Return |\n|---|---|---|\n| EMCQ - 100GB Memory Activations for MRX | EDPV - 100 GB mobile Memory Activation for MRX | No |\n| EDPU - 500 GB mobile Memory Activation for MRX | EPSY - 500 GB Base Memory Activation (Pools 2.0) from Mobile | No |\n| EDPV - 100GB Mobile Memory Activation for MRX | EDPX -100GB Base Memory activation Pools 2.0 (From Mobile) | No |\n| EDQB - 100 GB mobile DDR5 Memory Activation for MRX | EDPW - 100 GB Base DDR5 Memory activation Pools 2.0 (From Mobile) | No |\n| EDQC - 500 GB mobile DDR5 Memory Activation for MRX | EPZY - 500 GB Base DDR5 Memory Activation (Pools 2.0) from Mobile | No |\n| EMCB - 100 GB of #EMCA 1GB DDR5 Memory Activations for MRX | EDQB - 100 GB mobile DDR5 Memory Activation for MRX | No |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional Availability",
+   "text": "All Latin America countries, except Cuba.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "Note: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "21a85b4987bbf85621f24f2438c28cb3bada5cf82dbb54d8ae533c5ac4292b53",
+ "id": "AD25-0835",
+ "url": "https://www.ibm.com/docs/en/announcements/pep10-support-e1050-9043-mrx-in-latin-america",
+ "scraped_at": "2026-11-30T14:49:07.985639",
+ "index": {
+  "title": "IBM Power Enterprise Pools mobile activations are available for IBM Power E1050 server in Latin America",
+  "year": "2025",
+  "quarter": "2025-1Q",
+  "month": "March"
+ }
+}

@@ -1,0 +1,74 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following License Information terms and conditions in addition to the Program license terms previously agreed to by Client and IBM. If Client does not have previously agreed to license terms in effect for the Program, the International Program License Agreement (Z125-3301-14) applies.
+
+Program Name: IBM Web Enablement for i, V1.1
+Program Number: 5733-WE3
+
+Program Name: IBM Web Enablement for i, V5
+Program Number: 5722-WE2
+
+As described in the International Program License Agreement ("IPLA") and this License Information, IBM grants Licensee a limited right to use the Program. This right is limited to the level of Authorized Use, such as a Processor Value Unit ("PVU"), a Resource Value Unit ("RVU"), a Value Unit ("VU"), or other specified level of use, paid for by Licensee as evidenced in the Proof of Entitlement. Licensee's use may also be limited to a specified machine, or only as a Supporting Program, or subject to other restrictions. As Licensee has not paid for all of the economic value of the Program, no other use is permitted without the payment of additional fees. In addition, Licensee is not authorized to use the Program to provide commercial IT services to any third party, to provide commercial hosting or timesharing, or to sublicense, rent, or lease the Program unless expressly provided for in the applicable agreements under which Licensee obtains authorizations to use the Program. Additional rights may be available to Licensee subject to the payment of additional fees or under different or supplementary terms. IBM reserves the right to determine whether to make such additional rights available to Licensee.
+
+Program's specifications can be found in the collective Description and Technical Information sections of the Program's Announcement Letters.
+
+Supporting Programs
+
+The Program is licensed as a multi-product package and includes the Supporting Programs identified below. Licensee is authorized to install and use such Supporting Programs only to support Licensee's use of the Principal Program under this Agreement and within the limits of the Proofs of Entitlement for the Program (unless broader rights are provided elsewhere in this License Information document). The phrase "to support Licensee's use" would include only those uses that are necessary or otherwise directly related to a licensed use of the Principal Program or another Supporting Program. The Supporting Programs may not be used for any other purpose. Licensee is not authorized to transfer or remarket the Supporting Programs separate from the Principal Program. A Supporting Program may be accompanied by license terms, and those terms, if any, apply to Licensee's use of that Supporting Program. In the event of conflict, the terms in this License Information document supersede the Supporting Program's terms. When Licensee's right to use the Program expires or terminates, Licensee must discontinue use, destroy or promptly return all copies of the Supporting Programs to the party from whom Licensee acquired the Program. If Licensee downloaded the Supporting Programs, Licensee should contact the party from whom Licensee acquired the Program. If Licensee wishes to license the Supporting Programs for any use beyond the limits set forth above, please contact an IBM Sales Representative or the party from whom Licensee acquired the Program to obtain the appropriate license.
+
+The following are Supporting Programs licensed with the Program:
+IBM WebSphere Application Server, V9
+IBM WebSphere Application Server, V8.5.5
+
+Prohibited Components
+
+Notwithstanding any provision in the Agreement, Licensee is not authorized to use any of the following components or functions of the Program:
+IBM API Connect Essentials (of WebSphere Application Server)
+IBM DB2 Workgroup Server (of WebSphere Application Server)
+IBM HTTP Server for WebSphere Application Server (of WebSphere Application Server)
+IBM Packaging Utility (of WebSphere Application Server)
+IBM Security Directory Server (of WebSphere Application Server)
+IBM Security Directory Suite Limited Edition (of WebSphere Application Server)
+IBM WebSphere eXtreme Scale (of WebSphere Application Server)
+Mozilla Firefox for AIX (of WebSphere Application Server)
+WebSphere Customization Toolbox (of WebSphere Application Server)
+
+Benchmarking
+
+Licensee may disclose the results of any benchmark test of the Program or its subcomponents to any third party provided that Licensee (A) publicly discloses the complete methodology used in the benchmark test (for example, hardware and software setup, installation procedure and configuration files), (B) performs Licensee's benchmark testing running the Program in its Specified Operating Environment using the latest applicable updates, patches and fixes available for the Program from IBM or third parties that provide IBM products ("Third Parties"), and (C) follows any and all performance tuning and "best practices" guidance available in the Program's documentation and on IBM's support web sites for the Program. If Licensee publishes the results of any benchmark tests for the Program, then notwithstanding anything to the contrary in any agreement between Licensee and IBM or Third Parties, IBM and Third Parties will have the right to publish the results of benchmark tests with respect to Licensee's products provided IBM or Third Parties complies with the requirements of (A), (B) and (C) above in its testing of Licensee's products.
+
+Notwithstanding the foregoing, under no circumstances may Licensee publish the results of benchmark tests run on Oracle Outside In Technology without prior written permission.
+
+The above benchmarking terms apply to the following Programs or subcomponents:
+IBM Web Enablement for i
+IBM WebSphere Application Server, V9
+IBM WebSphere Application Server, V8.5.5
+
+Export and Import Restrictions
+
+This Program may contain cryptography. Transfer to, or use by, users of the Program may be prohibited or subject to export or import laws, regulations or policies, including those of the United States Export Administration Regulations. Licensee assumes all responsibility for complying with all applicable laws, regulations, and policies regarding the export, import, or use of this Program, including but not limited to, U.S. restrictions on exports or reexports. To obtain the export classification of this Program refer to: https://www.ibm.com/products/exporting/.
+
+Program-unique Terms
+
+1. Authorized Use 
+
+The Program is accompanied by multiple copies of WebSphere Application Server.
+
+Licensee is authorized to use these copies of WebSphere Application Server only on the same machine for which Licensee acquired the IBM i operating system.
+
+2. Other IBM Application Server Solutions 
+
+Licensee is authorized to use the Job Manager and Collective Controller components of WebSphere Application Server Network Deployment to manage the Program. Licensee is not authorized to use any other components of WebSphere Application Server Network Deployment to manage the Program.
+
+3. HTTP Load Balancing and Failover 
+
+Licensee is entitled to use the Web server plug-ins to improve security by having an HTTP server run on a separate machine from the Program. 
+
+Licensee is authorized to configure the Web server plug-ins for an unlimited number of Profiles of the Program for the purposes of simple load balancing and failover, and is limited to HTTP/HTTPS requests only. A Profile of the Program is defined as an individual WebSphere Application Server runtime environment and includes all the files that the server processes in the runtime environment and that a Licensee can change.
+
+
+L/N:  L-LHIH-A8Z27B
+D/N:  GC52-1313-04
+P/N:  L-LHIH-A8Z27B
+
+

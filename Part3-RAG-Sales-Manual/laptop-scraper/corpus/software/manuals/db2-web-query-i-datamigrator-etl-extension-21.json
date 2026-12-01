@@ -1,0 +1,104 @@
+{
+ "page_title": "5733-WQM IBM DB2 Web Query for i DataMigrator ETL Extension 2.1",
+ "published": "10 October 2023",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product Life Cycle Dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5733-WQM | 02.01.01 | 2015-06-09 | 2015-06-09 | 2023-10-10 | - |\n| 5733-WQM | 02.01.00 | 2015-02-24 | 2015-03-27 | 2015-12-28 | - |\n| 5733-NKY | 05.02.00 | 2015-02-24 | 2015-03-27 | - | - |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM DB2 Web Query for i DataMigrator ETL Extension 2.1.1 (5733-WQM)\n- Remove Keys/ePoE 5.2.0 (5733-NKY)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "IBM DB2 Web Query for i DataMigrator ETL Extension (DataMigrator for i) is a product that supports the creation, population, and maintenance of database tables from one or more data sources. DataMigrator for i is a separately ordered extension of IBM DB2 Web Query for i that provides an extract, transform, and load (ETL) solution which runs completely in IBM i. It is useful for any DB2 Web Query client interested in consolidating data for reporting and analytics, or for creating an optimal reporting environment that is isolated from an existing production environment. With this product, clients can now organize and consolidate data into a single environment that is optimized for query reporting, business intelligence (BI), and analytics.\n\nDataMigrator for i is supported on all IBM i operating system releases supported by DB2 Web Query for i, 2.1.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "**IBM DB2 Web Query for i, 2.1.1:**\n\nIBM DB2 Web Query for i Express Edition and Standard Edition, and IBM DB2 Web Query for i DataMigrator ETL Extension deliver modification level 2.1.1.\n\nThe modification of Web Query provides:\n\n- An official (base) modification level for offering the DataMigrator extension product. The feature associated with it is now properly core based and easier to understand\n- Repackages the Web Query product to simplify installs and upgrades\n\n**IBM DB2 Web Query for i, 2.1.0:**\n\nIBM DB2 Web Query for i DataMigrator ETL Extension (5733-WQM):\n\n- Provides an extract, transform, and load (ETL) solution\n- Provides the ability to perform both bulk loads and incremental updates of data, making it ideal for maintaining a reporting database\n- Retrieves data from IBM i and DB2/Linux, UNIX, and Windows (LUW) and DB2/z Systems platforms",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "**IBM DB2 Web Query for i (5733-WQE, 5733-WQS, 5733-WQM) 2.1.1**\n\nModification level IBM DB2 Web Query for i, 2.1.1 (5733-WQE and 5733-WQS) is available beginning June 12, 2015, as well as IBM DB2 Web Query for i DataMigrator ETL Extension, 2.1.1 (5733-WQM). Existing DB2 Web Query for i, 2.1.0 clients can upgrade to the 2.1.1 modification level by ordering IBM DB2 Web Query for i with the additional features. Find the latest DB2 Web Query for i information on\n\n- http://www.ibm.com/systems/power/software/i/db2/webquery/\n\n**IBM DB2 Web Query for i (5733-WQE, 5733-WQS, 5733-WQM) 2.1.0**\n\nIBM DB2 Web Query for i DataMigrator ETL Extension (DataMigrator for i) provides the ability to perform both bulk loads and incremental updates of data, making it ideal for maintaining a reporting database such as a data mart or data warehouse. Defining the ETL process is done through the creation of a data flow. A data flow defines where the data comes from, how it should be transformed, and into what files the resulting data should be loaded. After it is defined, a data flow can be run immediately or scheduled to run once or on a recurring basis. As many data flows can be created as necessary to support an environment. Multiple data flows can optionally be controlled by one or more process flows, which orchestrate when and how the data flows run.\n\nData sources can be any data available to DB2 Web Query for i. In fact, existing synonyms (metadata) defined for DB2 Web Query for i can be used by DataMigrator for i. Database files/tables, the most common data source, can be from the same system on which DataMigrator for i is installed, from one or more remote systems, or both. DataMigrator for i can also retrieve data from DB2/LUW and DB2/z Systems. Flat files in the Integrated File System (IFS) can also be used as a source of data, including using a file listener capability to help automate the process. As a unique integration point, DataMigrator for i can also read from journals, including remote journals, as a data source. Journals are particularly useful for incremental maintenance flows where data changes to files/tables can be captured in a very low overhead manner.\n\nWhen DataMigrator for i is used with DB2 Web Query Standard Edition, a Microsoft SQL Server can also be used as a data source for the ETL process. For Oracle JD Edwards World and EnterpriseOne customers, the JDE adapter can be added to DB2 Web Query Standard Edition and subsequently used as a data source for DataMigrator for i.\n\nDataMigrator for i is purchased through the IBM Configurator for e-business (e-config) by ordering product 5733-WQM. DataMigrator for i is a separately charged product associated with DB2 Web Query for i and is purchased per processor.\n\nDataMigrator for i is available to order as an add-on product for either the IBM DB2 Web Query for i Express Edition 2.1 (5733-WQE) or the IBM DB2 Web Query for i Standard Edition 2.1 (5733-WQS).\n\nThe DataMigrator for i code can only be obtained through PTF installation. The product is not available on the IBM i media set or as a download on the Entitled Software Support (ESS) website.\n\nThe DataMigrator for i capability can be enabled by first loading and installing the appropriate PTFs for DB2 Web Query for i (5733-WQX) and then installing 5733-WQX Option 8 (#5108). The appropriate PTFs can be found on the DB2 Web Query for i web page at\n\n- http://www.ibm.com/developerworks/spaces/DB2WebQuery\n\nNote: Note:\n\nDataMigrator for i uses a previously reserved Option 8 (#5108) of DB2 Web Query for i (5733-WQX). If the feature's name on your system does not change after the PTFs are installed, do not be alarmed; adding Option 8 (#5108) and the PTFs will still enable DataMigrator for i.\n\nAfter the PTFs are applied and Option 8 (#5108) is installed, DB2 Web Query must be restarted by using the ENDWEBQRY/STRWEBQRY or WRKWEBQRY CL commands. After this restart, DataMigrator for i is available for evaluation for 70 days. At the end of the 70-day evaluation period, DataMigrator for i is disabled unless you order the DataMigrator for i product (5733-WQM) and receive and install the software license key. When 5733-WQM is ordered, the resulting software license key is for 5733-WQX Option 8 (#5108).\n\nThe main interface for working with DataMigrator for i is through the Data Management Console, a component within DB2 Web Query Developer Workbench. To begin using DataMigrator for i with the Data Management Console, download to your PC and run the latest Developer Workbench client .exe files from the Web Query server. Launch the Data Management Console. From this console you can start creating data flows and synonyms to define processes for extracting, transforming, and loading data.\n\nNote: Note:\n\nThe 70-day evaluation period begins when DataMigrator for i is first accessed from the Data Management Console.\n\nSummary of how to acquire DataMigrator for i:\n\n- Install the code:\n  - Install and apply the DataMigrator for i PTFs. PTF numbers are specified on The PTFs are installed and applied for product ID 5733-WQX. After the PTFs are applied, the code is installed as 5733-WQX Option 8 (#5108).\n    - http://www.ibm.com/developerworks/spaces/DB2WebQuery\n- After the code is installed through PTFs:\n  - If you want to start the 70-day evaluation:\n    - Access DataMigrator for i from the Data Management Console.\n  - If you want to purchase entitlement for DataMigrator for i and acquire and install the permanent software license key:\n    - Place the order for 5733-WQM DataMigrator for i.\n    - After the order is fulfilled, the software license key will be available on the ESS website and is installed on your server for 5733-WQX Option 8 (#5108).\n\nFor more information on using DataMigrator for i, see the DataMigrator for i documentation available on the DB2 Web Query for i wiki at\n\n- http://www.ibm.com/developerworks/spaces/DB2WebQuery\n\nNote: Note:\n\nA Developer Workbench user license is required to use the Data Management Console.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "Refer to\n\n- http://www.ibm.com/developerworks/spaces/DB2WebQuery",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "- IBM DB2 Web Query for i, 2.1.0, Standard or Express Edition\n- IBM DB2 Web Query for i DataMigrator ETL Extension, 2.1.0\n\nSee the DB2 for i Technology Updates wiki on developerWorks to learn more\n\n- http://www.ibm.com/developerworks/ibmi/techupdates/db2\n\nFor more details on software requirements, see\n\n- http://www.ibm.com/developerworks/ibmi/techupdates",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "The customer is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communication facilities.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "No publications are shipped with these programs.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Security, auditability, and control",
+   "text": "These programs use the security and auditability features of the host hardware or software.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.\n\nWindows is a trademark of Microsoft Corporation.\n\nUNIX is a registered trademark in the United States and other countries licensed exclusively through X/Open Company Limited.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "6aef0bf0046d190e653c59bae966f7e29fda1f16c2eb5fc2231f86a4b345399e",
+ "id": "db2-web-query-i-datamigrator-etl-extension-21",
+ "url": "https://www.ibm.com/docs/en/announcements/db2-web-query-i-datamigrator-etl-extension-21",
+ "scraped_at": "2026-11-30T17:50:05.246505",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5733-WQM"
+ ],
+ "product_key": "S5733WQM",
+ "last_updated": "2023-10-10",
+ "index_title": "5733-WQM IBM DB2 Web Query for i DataMigrator ETL Extension 2.1"
+}

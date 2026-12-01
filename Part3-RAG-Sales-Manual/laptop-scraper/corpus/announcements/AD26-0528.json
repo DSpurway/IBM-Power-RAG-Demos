@@ -1,0 +1,58 @@
+{
+ "page_title": "IBM Power Virtual Server Private Cloud offer additional compute and storage options",
+ "published": "21 July 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "- 31 July 2026 for all features except the following: EB76, EB77, EB78, EB79, EB81–EB88, EC44–EC49\n- 28 August 2026 for the following features: EB76, EB77, EB78, EB79, EB81–EB88, EC44–EC49",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM Power Virtual Server Private Cloud introduces a set of enhancements designed to expand the flexibility, scalability, and performance of the existing offering.\n\nThese updates provide clients with additional configuration choices and improved alignment to evolving workload requirements:\n\n- Additional Compute Rack Options\n- Expanded Logical Partition Mobility (LPM) server option\n- New IBM FlashSystem options\n- Expanded Storage options\n\nProduct information including system requirements, tech notes, training, and more will be available on or before general availability in IBM Documentation",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "Effective 31 July 2026, the following features will be available:\n\n| Description | Machine-type | Model | Feature |\n|---|---|---|---|\n| Additional Compute Rack | 5838 | S71 | EA54 |\n| Additional Compute Rack | 5838 | S73 | EA55 |\n| Additional Compute Rack | 5838 | S75 | EA56 |\n| Additional LPM Server (S1122-2TB) | 5838 | S71 | EB94 |\n| Additional LPM Server (S1122-2TB) | 5838 | S73 | EB95 |\n| Additional LPM Server (S1122-2TB) | 5838 | S75 | EB96 |\n| Additional LPM Server (S1122-2TB) | 5838 | S51 | EB97 |\n| Additional LPM Server (S1122-2TB) | 5838 | S53 | EB98 |\n| Additional LPM Server (S1122-2TB) | 5838 | S55 | EB99 |\n| Additional LPM Server (S1122-4TB) | 5838 | S71 | EC13 |\n| Additional LPM Server (S1122-4TB) | 5838 | S73 | EC14 |\n| Additional LPM Server (S1122-4TB) | 5838 | S75 | EC15 |\n| Additional LPM Server (S1122-4TB) | 5838 | S51 | EC16 |\n| Additional LPM Server (S1122-4TB) | 5838 | S53 | EC17 |\n| Additional LPM Server (S1122-4TB) | 5838 | S55 | EC18 |\n| Additional LPM Server (E1150-4TB) | 5838 | S71 | EC22 |\n| Additional LPM Server (E1150-4TB) | 5838 | S73 | EC23 |\n| Additional LPM Server (E1150-4TB) | 5838 | S75 | EC24 |\n| Additional LPM Server (E1150-4TB) | 5838 | S51 | EC25 |\n| Additional LPM Server (E1150-4TB) | 5838 | S53 | EC26 |\n| Additional LPM Server (E1150-4TB) | 5838 | S55 | EC27 |\n| Additional LPM Server (E1180-8TB) | 5838 | S71 | EC28 |\n| Additional LPM Server (E1180-8TB) | 5838 | S73 | EC29 |\n| Additional LPM Server (E1180-8TB) | 5838 | S75 | EC31 |\n| Additional LPM Server (E1180-16TB) | 5838 | S71 | EC32 |\n| Additional LPM Server (E1180-16TB) | 5838 | S73 | EC33 |\n| Additional LPM Server (E1180-16TB) | 5838 | S75 | EC34 |\n| Additional LPM Server (E1180-32TB) | 5838 | S71 | EC35 |\n| Additional LPM Server (E1180-32TB) | 5838 | S73 | EC36 |\n| Additional LPM Server (E1180-32TB) | 5838 | S75 | EC37 |\n| Additional E1180 Compute Rack | 5838 | S71 | EC38 |\n| Additional E1180 Compute Rack | 5838 | S73 | EC39 |\n| Additional E1180 Compute Rack | 5838 | S75 | EC41 |\n\nEffective 28 August 2026, the following features will be available:\n\n| Description | Machine-type | Model | Feature |\n|---|---|---|---|\n| IBM FlashSystem 210TB (Non-GRS) | 5838 | S51 | EB76 |\n| IBM FlashSystem 316TB (Non-GRS) | 5838 | S51 | EB77 |\n| IBM FlashSystem 210TB (Non-GRS) | 5838 | S53 | EB78 |\n| IBM FlashSystem 316TB (Non-GRS) | 5838 | S53 | EB79 |\n| IBM FlashSystem 210TB (Non-GRS) | 5838 | S55 | EB81 |\n| IBM FlashSystem 316TB (Non-GRS) | 5838 | S55 | EB82 |\n| IBM FlashSystem 422TB (Non-GRS) | 5838 | S71 | EB83 |\n| IBM FlashSystem 844TB (Non-GRS) | 5838 | S71 | EB84 |\n| IBM FlashSystem 422TB (Non-GRS) | 5838 | S73 | EB85 |\n| IBM FlashSystem 844TB (Non-GRS) | 5838 | S73 | EB86 |\n| IBM FlashSystem 422TB (Non-GRS) | 5838 | S75 | EB87 |\n| IBM FlashSystem 844TB (Non-GRS) | 5838 | S75 | EB88 |\n| Storage Expansion, 210TB to 316TB (Non-GRS) | 5838 | S51 | EC44 |\n| Storage Expansion, 210TB to 316TB (Non-GRS) | 5838 | S53 | EC45 |\n| Storage Expansion, 210TB to 316TB (Non-GRS) | 5838 | S55 | EC46 |\n| Storage Expansion, 422TB to 844TB (Non-GRS) | 5838 | S71 | EC47 |\n| Storage Expansion, 422TB to 844TB (Non-GRS) | 5838 | S73 | EC48 |\n| Storage Expansion, 422TB to 844TB (Non-GRS) | 5838 | S75 | EC49 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Limitations",
+   "text": "- PWCK, EB76, and EB77 are mutually exclusive; exactly one feature must be selected.\n- PC47, EB78, EB79 are mutually exclusive; exactly one feature must be selected.\n- PC47, EB78, EB79 are mutually exclusive; exactly one feature must be selected.\n- PC67, PC68, EB83, EB84 are mutually exclusive; exactly one feature must be selected.\n- PC11, PC12, EB85, EB86 are mutually exclusive; exactly one feature must be selected.\n- PCBP, PCBR, EB87, EB88 are mutually exclusive; exactly one feature must be selected.\n- ES51 is not compatible with: EB76, EB77\n- ES53 is not compatible with: EB78, EB79\n- ES55 is not compatible with: EB81, EB82\n- ES71 is not compatible with: EB83, EB84\n- ES73 is not compatible with: EB85, EB86\n- ES75 is not compatible with: EB87, EB88",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "IBM standard agreements, transaction documents and other related documents supporting IBM offerings are available on the IBM Terms website.\n\n**MES discount applicable**\n\nNo\n\n**Field installable feature**\n\nYes\n\n**Model conversions**\n\nNo\n\n**Machine installation**\n\nThe PowerVS PC PoDs will come pre-installed with the FCIP switches and the installation will be performed by IBM.\n\nIBM will install the PoDs in accordance with the IBM installation procedures and the FCIPs switches will be connected to the client’s network.\n\nIn the United States, contact IBM at 1-800-IBM-SERV (426-7378). In other countries, contact the local IBM office.\n\n**Warranty period**\n\nNot applicable\n\n**Maintenance service offerings**\n\nThese systems are supported with lifecycle management services for the entire duration of the contract.\n\n**Client setup**\n\nNo\n\n**Machine code**\n\nSame license terms and conditions as base machine",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "| Description | Model | Feature | Price feature | Order code | Customer Setup |\n|---|---|---|---|---|---|\n| IBM FlashSystem 210TB (Non-GRS) | 5838-S51 | EB76 | Yes | Both | No |\n| IBM FlashSystem 316TB (Non-GRS) | 5838-S51 | EB77 | Yes | Both | No |\n| IBM FlashSystem 210TB (Non-GRS) | 5838-S53 | EB78 | Yes | Both | No |\n| IBM FlashSystem 316TB (Non-GRS) | 5838-S53 | EB79 | Yes | Both | No |\n| IBM FlashSystem 210TB (Non-GRS) | 5838-S55 | EB81 | Yes | Both | No |\n| IBM FlashSystem 316TB (Non-GRS) | 5838-S55 | EB82 | Yes | Both | No |\n| IBM FlashSystem 422TB (Non-GRS) | 5838-S71 | EB83 | Yes | Both | No |\n| IBM FlashSystem 844TB (Non-GRS) | 5838-S71 | EB84 | Yes | Both | No |\n| IBM FlashSystem 422TB (Non-GRS) | 5838-S73 | EB85 | Yes | Both | No |\n| IBM FlashSystem 844TB (Non-GRS) | 5838-S73 | EB86 | Yes | Both | No |\n| IBM FlashSystem 422TB (Non-GRS) | 5838-S75 | EB87 | Yes | Both | No |\n| IBM FlashSystem 844TB (Non-GRS) | 5838-S75 | EB88 | Yes | Both | No |\n| Additional LPM Server (S1122-2TB) | 5838-S71 | EB94 | Yes | Both | No |\n| Additional LPM Server (S1122-2TB) | 5838-S73 | EB95 | Yes | Both | No |\n| Additional LPM Server (S1122-2TB) | 5838-S75 | EB96 | Yes | Both | No |\n| Additional LPM Server (S1122-2TB) | 5838-S51 | EB97 | Yes | Both | No |\n| Additional LPM Server (S1122-2TB) | 5838-S53 | EB98 | Yes | Both | No |\n| Additional LPM Server (S1122-2TB) | 5838-S55 | EB99 | Yes | Both | No |\n| Additional LPM Server (S1122-4TB) | 5838-S71 | EC13 | Yes | Both | No |\n| Additional LPM Server (S1122-4TB) | 5838-S73 | EC14 | Yes | Both | No |\n| Additional LPM Server (S1122-4TB) | 5838-S75 | EC15 | Yes | Both | No |\n| Additional LPM Server (S1122-4TB) | 5838-S51 | EC16 | Yes | Both | No |\n| Additional LPM Server (S1122-4TB) | 5838-S53 | EC17 | Yes | Both | No |\n| Additional LPM Server (S1122-4TB) | 5838-S55 | EC18 | Yes | Both | No |\n| Additional LPM Server (E1150-4TB) | 5838-S71 | EC22 | Yes | Both | No |\n| Additional LPM Server (E1150-4TB) | 5838-S73 | EC23 | Yes | Both | No |\n| Additional LPM Server (E1150-4TB) | 5838-S75 | EC24 | Yes | Both | No |\n| Additional LPM Server (E1150-4TB) | 5838-S51 | EC25 | Yes | Both | No |\n| Additional LPM Server (E1150-4TB) | 5838-S53 | EC26 | Yes | Both | No |\n| Additional LPM Server (E1150-4TB) | 5838-S55 | EC27 | Yes | Both | No |\n| Additional LPM Server (E1180-8TB) | 5838-S71 | EC28 | Yes | Both | No |\n| Additional LPM Server (E1180-8TB) | 5838-S73 | EC29 | Yes | Both | No |\n| Additional LPM Server (E1180-8TB) | 5838-S75 | EC31 | Yes | Both | No |\n| Additional LPM Server (E1180-16TB) | 5838-S71 | EC32 | Yes | Both | No |\n| Additional LPM Server (E1180-16TB) | 5838-S73 | EC33 | Yes | Both | No |\n| Additional LPM Server (E1180-16TB) | 5838-S75 | EC34 | Yes | Both | No |\n| Additional LPM Server (E1180-32TB) | 5838-S71 | EC35 | Yes | Both | No |\n| Additional LPM Server (E1180-32TB) | 5838-S73 | EC36 | Yes | Both | No |\n| Additional LPM Server (E1180-32TB) | 5838-S75 | EC37 | Yes | Both | No |\n| Additional E1180 Compute Rack | 5838-S71 | EC38 | Yes | Both | No |\n| Additional E1180 Compute Rack | 5838-S73 | EC39 | Yes | Both | No |\n| Additional E1180 Compute Rack | 5838-S75 | EC41 | Yes | Both | No |\n| Additional Compute Rack | 5838-S71 | EA54 | Yes | Both | No |\n| Additional Compute Rack | 5838-S73 | EA55 | Yes | Both | No |\n| Additional Compute Rack | 5838-S75 | EA56 | Yes | Both | No |\n| Storage Expansion, 210TB to 316TB (Non-GRS) | 5838-S51 | EC44 | Yes | MES | No |\n| Storage Expansion, 210TB to 316TB (Non-GRS) | 5838-S53 | EC45 | Yes | MES | No |\n| Storage Expansion, 210TB to 316TB (Non-GRS) | 5838-S55 | EC46 | Yes | MES | No |\n| Storage Expansion, 422TB to 844TB (Non-GRS) | 5838-S71 | EC47 | Yes | MES | No |\n| Storage Expansion, 422TB to 844TB (Non-GRS) | 5838-S73 | EC48 | Yes | MES | No |\n| Storage Expansion, 422TB to 844TB (Non-GRS) | 5838-S75 | EC49 | Yes | MES | No |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "Asia Pacific:\n\nNew Zealand\n\nJapan:\n\nJapan\n\nEurope:\n\nAustria, Belgium, Denmark, France, Germany, Luxembourg, Netherlands, Spain, Sweden, Switzerland, and United Kingdom\n\nUnited States:\n\nUnited States only\n\nCanada:\n\nCanada only\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "977392800d691dabcfc89e4f2fd3f82d5a0ef67c1fd0780e2c87c065018f747c",
+ "id": "AD26-0528",
+ "url": "https://www.ibm.com/docs/en/announcements/power-virtual-server-private-cloud-enhancements",
+ "scraped_at": "2026-11-30T14:20:16.878645",
+ "index": {
+  "title": "IBM Power Virtual Server Private Cloud offer additional compute and storage options",
+  "year": "2026",
+  "quarter": "2026 3Q",
+  "month": "July"
+ }
+}

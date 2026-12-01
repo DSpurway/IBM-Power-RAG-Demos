@@ -1,4 +1,4 @@
-"""
+﻿"""
 Announcement letter -> chunks, sliced per Sales Manual family.
 
 Letters are not like Sales Manuals: no fixed sections, and machine types appear as table columns
@@ -29,7 +29,7 @@ from server_mtm_mapper import MTM_FAMILY_MAP, MTM_SERVER_MAP, SERVER_MTM_MAP  # 
 from ibm_docs_tree import walk  # noqa: E402
 
 CORPUS = HERE / "corpus" / "announcements"
-VERSION = "1.0.0"
+VERSION = "1.2.0"
 MAX_CHARS = 1500
 
 MTM_RE = re.compile(r"\b(\d{4}-[A-Z0-9]{3})\b")
@@ -180,7 +180,60 @@ def letter_families(letter: dict) -> dict:
 
 def product_ids(letter: dict) -> list:
     text = "\n".join(n["text"] for _, n in walk(letter["tree"]))
-    return [p for p in dict.fromkeys(PID_RE.findall(text)) if p not in MTM_FAMILY_MAP]
+    machine_types = set(letter_mtms(letter)["unmapped"])  # 5838-S51 (a drawer in a Machine Type | Model table), not a program
+    return [p for p in dict.fromkeys(PID_RE.findall(text))
+            if p not in MTM_FAMILY_MAP and p not in machine_types]
+
+
+# ---------------------------------------------------------------- software: one collection per Product ID
+def software_collection(pid: str) -> str:
+    return "rag_software_" + pid.lower().replace("-", "_")
+
+
+_CATALOGUE = None
+
+
+def _catalogue() -> dict:
+    global _CATALOGUE
+    if _CATALOGUE is None:
+        f = HERE / "corpus" / "software" / "software_programs.json"
+        _CATALOGUE = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    return _CATALOGUE
+
+
+def pid_names(letter: dict) -> dict:
+    """{pid: program name}: the IBM Terms catalogue name if known, else the 'Program name' cell of the letter's tables."""
+    names = {}
+    for _, _, units in _sections(letter):
+        for u in units:
+            if u["t"] != "table":
+                continue
+            c_name = _find(u["header"], r"program name.*")
+            if c_name is None:
+                continue
+            for cells, _ in u["rows"]:
+                m = PID_RE.search(" ".join(cells))
+                if m and c_name < len(cells) and cells[c_name].strip():
+                    names.setdefault(m.group(1), cells[c_name].strip())
+    for pid, rec in _catalogue().items():
+        if rec.get("name"):
+            names[pid] = rec["name"].strip()
+    return names
+
+
+def _text_for_pid(text: str, pid: str) -> bool:
+    """Prose goes to a Product ID if it names it, or names no Product ID at all (shared prose)."""
+    return pid in text or not PID_RE.search(text)
+
+
+def _pid_rows(u: dict, pid: str, section_mentions: bool) -> list:
+    hits = [c for c, _ in u["rows"] if pid in " ".join(c)]
+    if hits:
+        return hits
+    if any(PID_RE.search(" ".join(c)) for c, _ in u["rows"]):
+        return []  # a program table with no row for this program
+    # a table with no Product IDs at all (feature numbers): only if the section or its lead-in names this program
+    return [c for c, _ in u["rows"]] if (section_mentions or pid in (u["lead"] or "")) else []
 
 
 # ---------------------------------------------------------------- chunking
@@ -224,8 +277,9 @@ def _pack(pieces, cap):
     return chunks
 
 
-def chunk_letter(letter: dict, family=None, cap: int = MAX_CHARS) -> list:
-    """Chunks for one (letter, family). family=None keeps every row (a letter with no MTM)."""
+def chunk_letter(letter: dict, family=None, cap: int = MAX_CHARS, pid=None) -> list:
+    """Chunks for one (letter, family), or for one (letter, Product ID) when pid is given.
+    family=None and pid=None keeps every row."""
     mtms = _family_mtms(family) if family else None
     ad, title, published = letter["id"], letter["page_title"], letter.get("published") or ""
     sections = _sections(letter)
@@ -233,17 +287,36 @@ def chunk_letter(letter: dict, family=None, cap: int = MAX_CHARS) -> list:
              for path, key, units in sections if (label := HEADER_FACTS.get(path[-1].lower()))]
     head = f"Announcement {ad} ({published}) - {title}"
     fam_mtms = sorted(mtms & set(letter_mtms(letter)["mapped"])) if mtms else []
+    # Letters say "9824 | 42A", not "S1124": name the server so a question about it matches (and the LLM links them)
+    if fam_mtms:
+        facts.append("Applies to: " + ", ".join(f"{MTM_SERVER_MAP[m]} ({m})" if m in MTM_SERVER_MAP else m
+                                                 for m in fam_mtms))
+    pname = pid_names(letter).get(pid, "") if pid else ""
+    if pid:
+        facts.append(f"Applies to: {pname} ({pid})" if pname else f"Applies to: {pid}")
     content_hash = hashlib.sha256(json.dumps(letter["tree"], sort_keys=True).encode()).hexdigest()
     out = []
     for path, key, units in sections:
         if key:
             continue
+        section_mentions = bool(pid) and any(pid in u["text"] for u in units if u["t"] == "text")
+        if pid:
+            # A section built around program tables (withdrawal dates ...) says nothing about this program unless
+            # one of its rows or sentences names it; its shared prose alone would suggest the program is affected.
+            prog_rows = [c for u in units if u["t"] == "table" for c, _ in u["rows"] if PID_RE.search(" ".join(c))]
+            if prog_rows and not (section_mentions or any(pid in " ".join(c) for c in prog_rows)):
+                continue
         pieces = []
         for u in units:
             if u["t"] == "text":
+                if pid and not _text_for_pid(u["text"], pid):
+                    continue
                 pieces += _text_pieces(_with_iso(u["text"]), cap - 300)
             else:
-                rows = [c for c, m in u["rows"] if mtms is None or not u["machine"] or m in mtms]
+                if pid:
+                    rows = _pid_rows(u, pid, section_mentions)
+                else:
+                    rows = [c for c, m in u["rows"] if mtms is None or not u["machine"] or m in mtms]
                 if rows:
                     pieces += _table_pieces(_with_iso(u["lead"]) if u["lead"] else None, u["header"], rows, cap - 300)
         if not pieces:  # e.g. a table-only section with no row for this family
@@ -256,6 +329,7 @@ def chunk_letter(letter: dict, family=None, cap: int = MAX_CHARS) -> list:
                 "section_type": "content_section", "section_title": f"{ad} {path[-1]}",
                 "section_path": " > ".join(path), "server_name": title,
                 "mtm": fam_mtms[0] if fam_mtms else None, "mtms": fam_mtms, "family": family,
+                **({"product_id": pid, "product_name": pname, "collection": software_collection(pid)} if pid else {}),
                 "source": letter["url"], "priority": "medium", "query_type": "full_rag",
                 "chunk_strategy": "announcement_slice", "doc_type": "announcement", "announcement_id": ad,
                 "published": published, "announcement_month": " ".join(
@@ -279,18 +353,29 @@ def _summary(letter: dict) -> str:
 def main():
     args = sys.argv[1:]
     if not args or args == ["--all"]:
-        for f in sorted(CORPUS.glob("*.json")):
+        for f in sorted(CORPUS.glob("AD*.json")):
             print(_summary(load(f.stem)))
         return
     letter = load(args[0])
     print(_summary(letter))
     print("product IDs:", product_ids(letter))
     fams = letter_families(letter)
+    if not fams and "--software" in args:
+        # no Sales Manual family: one slice per Product ID  (python announcement_letter.py AD26-0420 --software [PID])
+        only = [a for a in args[2:] if PID_RE.fullmatch(a)]
+        for pid in only or product_ids(letter):
+            chunks = chunk_letter(letter, pid=pid)
+            print(f"\n##### {software_collection(pid)}: {len(chunks)} chunks, {sum(len(c['text']) for c in chunks)} chars")
+            if only:
+                for c in chunks[:6]:
+                    print("-" * 80)
+                    print(c["text"])
+        return
     for fam in (fams or {None: []}):
         chunks = chunk_letter(letter, fam)
         print(f"\n##### family={fam} mtms={fams.get(fam)}: {len(chunks)} chunks, "
               f"{sum(len(c['text']) for c in chunks)} chars")
-        for c in chunks[: int(args[1]) if len(args) > 1 else 3]:
+        for c in chunks[: int(args[1]) if len(args) > 1 and args[1].isdigit() else 3]:
             print("-" * 80)
             print(c["text"])
 

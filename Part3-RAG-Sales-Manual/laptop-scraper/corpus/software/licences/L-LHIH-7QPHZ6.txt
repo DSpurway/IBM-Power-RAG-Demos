@@ -1,0 +1,92 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following terms and conditions in addition to those of the International Program License Agreement.
+
+Program Name: Amendment for Temporary License of Qualified Programs for IBM i
+Program Number: 5733-ITL
+Authorization for Use on Home/Portable Computer:  You may not copy and use this Program on another computer without paying additional license fees.
+
+Limited Use Rights for Other IBM Programs
+
+If You acquired this Program as part of another IBM Program ("Principal Program") that lists this Program under "Other IBM Programs", You received this Program only in support of the Principal Program and Your rights to use this Program will be limited by the license of the Principal Program. Please contact Your IBM Sales Representative if You wish to acquire a separate license to this Program not limited by the Principal Program's license terms.
+
+Specified Operating Environment
+
+The Program's specifications and specified operating environment information may be found in documentation accompanying the Program, if available, such as a read-me file, or other information published by IBM, such as an announcement letter. You agree that such documentation and other Program content may be supplied only in the English language.
+
+Program-unique Terms
+
+International Program License Agreement 
+International License Agreement for Non-warranted Programs 
+
+Amendment for Temporary License of Qualified Programs for IBM i
+
+These terms modify or are in addition to the IBM International Program License Agreement ("IPLA") and the International License Agreement for Non-warranted Programs ("ILAN"), as applicable. Either the IPLA or the ILAN may be referred to as the "Agreement" in this Amendment. The term "Agreement" also includes the License Information ("LI") applicable to the specific Qualified Program. 
+Subject to the terms of this amendment, IBM grants You a temporary license that authorizes You to continue to store and use a temporary authorized copy of a Qualified Program for a period not to exceed the duration of the temporary license. Other than duration, the terms that govern Your use of a temporary authorized copy are the same as those of the Qualified Program's applicable Agreement.
+
+You accept the terms of this amendment by storing or using a temporary authorized copy.
+
+Capitalized terms not defined in this amendment have the same meaning as given to them in the Agreement.
+
+Qualified Programs
+
+"Qualified Program" means a Program (1) for which You have a valid non-expiring license and (2) that is listed in the "Eligible products list" at http://www.ibm.com/systems/i/software/subscription/index3.html, unless specifically indicated to be "excluded".
+
+Temporary License
+
+15-day No Charge Temporary License
+
+When you order a new IBM i You may indicate your intent to transfer your Qualified Programs from an installed system to that new system. You may continue to store and use a temporary authorized copy of each such Program on the installed system without charge for up to 15-days after You have transferred the Qualified Programs to the new IBM i.
+
+Temporary License for a Term Not To Exceed 12 Months in Chargeable Contiguous Increments of One Month.
+
+When IBM accepts your order for a temporary license for a temporary authorized copy (program number 5733-ITL), depending on the number of monthly increments that you order, You may continue to store and use that temporary authorized copy.
+
+Chargeable temporary licenses are not eligible for full or partial refunds or credits, accrue no credits against One-Time Charges ("OTC"), and may not be combined with volume pricing discounts.
+At the termination of a temporary license, You must either (1) discontinue use of and immediately remove the temporary authorized copy; (2) obtain additional months of temporary use authorization (5733-ITL), not to exceed 12 months in total; or (3) obtain a non-expiring license to replace the temporary authorized copy.
+
+Compliance Verification
+
+For purposes of this section, "Agreement Program Terms" means the Agreement and applicable amendments (including this one) and transaction documents, if any. Upon reasonable notice, IBM may verify Your compliance with Agreement Program Terms at all site(s) and for all environments in which You use or install Agreement Programs for any purpose. Such verification will be conducted during Your normal business hours and in a manner that minimizes disruption to Your business. IBM may use an independent auditor to assist with such verification, provided IBM has a written confidentiality agreement in place with such auditor.
+
+You agree to create, retain, and provide to IBM and its auditors written records, system tool outputs, and other system information sufficient to provide auditable verification to IBM that Your installation and use of IBM Programs is in compliance with the Agreement Program Terms, including, without limitation, all of IBM's applicable licensing and pricing qualification terms.
+
+IBM will notify You in writing if any such verification indicates that You are not in compliance with the Agreement Program Terms. You agree to promptly pay any additional charges and other liabilities You become obligated to pay determined as a result of such verification.
+
+The rights and obligations set forth in this section remain in effect during the period that this amendment remains in effect and for two years thereafter.
+
+Termination
+
+Either of us may terminate this amendment if the other does not comply with any of its terms, provided the one who is not complying is given written notice and reasonable time, not to exceed 30 days, to comply.
+
+You may terminate this amendment on one month's written notice to IBM.
+
+Upon termination of this amendment, You must either discontinue the use of all Programs subject to this amendment or immediately pay to IBM or Your reseller, as applicable, the standard OTC for each Program You wish to retain.
+
+If You terminate, You are not eligible for a refund or credit for any temporary license for which You have paid but which has not expired. If IBM terminates without cause, You will be eligible for a refund or credit.
+
+General Terms
+
+Both of us agree that:
+
+temporary licenses acquired under this amendment are not eligible for IBM's money-back guarantee;
+
+each of us may communicate with the other by electronic means and such communication is acceptable as a signed writing. An identification code (called a "user ID") contained in an electronic document is legally sufficient to verify the sender's identity and the document's authenticity;
+
+You may not, without IBM's prior written consent, transfer a Program subject to a temporary license;
+
+any terms of this amendment which by their nature extend beyond the amendment termination remain in effect until fulfilled, and apply to both of our respective successors and assignees;
+
+You may not assign this amendment, in whole or in part, without the prior written consent of IBM, which will not be unreasonably withheld. Any attempt to do so is void. However, the assignment of this amendment within the enterprise of which either of us is a part or to a successor organization by merger or acquisition does not require the consent of the other; and 
+if there is a conflict between the terms of this amendment and those of the Agreement, those of this amendment prevail;
+
+the complete agreement between concerning us the temporary license of Qualified Programs for IBM i consists of this amendment and the Agreement and replaces any prior oral or written communications between us; 
+
+in entering into this amendment, neither party is relying on any representation that is not specified in the Agreement or this amendment, including without limitation any representations concerning the experiences or recommendations of other parties or results or savings You may achieve; and 
+
+additional or different terms in any written communication from You (such as a purchase order) are void.
+
+
+
+D/N:  Z125-7467-01
+P/N:  L-LHIH-7QPHZ6 

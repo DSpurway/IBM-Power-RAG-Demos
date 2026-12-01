@@ -1,0 +1,112 @@
+{
+ "page_title": "5765-J20 IBM Open XL C/C++ for Linux on Power 17.1",
+ "published": "12 July 2022",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5765-J20 | 17.01.01 | 2022-07-12 | 2022-07-29 | - | - |\n| 5725-C73 | 17.01.01 | 2022-07-12 | 2022-07-29 | - | - |\n| 5765-J22 | 17.01.01 | 2022-07-12 | 2022-07-29 | - | - |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM Open XL C/C++ for Linux on Power - AAS 17.1.1 (5765-J20)\n- IBM Open XL C/C++ for Linux on Power - PA 17.1.1 (5725-C73)\n- IBM Open XL C/C++ for Linux on Power - AAS 17.1.1 (5765-J22)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "IBM Open XL C/C++ for Linux on Power is a standards-based, high- performance compiler that facilitates creating and maintaining applications written in C and C++ for IBM Power solutions. It generates code that can take advantage of the capabilities of the latest Power10 architecture and optimize your hardware utilization.\n\nOver the course of multiple releases, the family of Open XL C/C++ for Linux on Power compilers has offered new and enhanced functions that can provide the necessary tools to modernize and maintain applications to meet clients' critical business needs. Open XL C/C++ for Linux on Power 17.1.1 includes the following new features:\n\n- Support for the latest Power10 architecture\n- Adoption of the LLVM compiler infrastructure from the open source community into the XL family of compilers, beginning with this compiler\n- Support for C11, C17, C++11, C++14, and C++17 programming language standards\n- Upgrade of the MASS libraries to exploit the Power10 architecture\n- Addition of a monthly pricing charge unit to give you more flexibility, especially when using the compiler in the cloud\n- Enterprise-level service and support to provide you with the benefits of the IBM enhanced lifecycle model that give you a minimum of five full years of standard support from the date of the product release with the option to extend support for at least an additional three years following the program's end of service date for an extra charge\n\nOpen XL C/C++ for Linux on Power 17.1.1 is part of the same family of compilers that includes XL C/C++ for Linux 16.1 and XL C/C++ for Linux 13.1.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product positioning",
+   "text": "**LLVM compiler infrastructure from the Open Community**\n\nOpen XL C/C++ for Linux on Power replaces the current front-end and back-end components with the LLVM compiler infrastructure from the open source community.\n\nIBM is a recognized leader in supporting open source software, with thousands of IBMers participating in open source projects to expand technologies and strengthen communities. IBM supports the belief that open source is the bedrock of modern computing.\n\nFrom IBM's work with Linux, Apache, and Eclipse in the early years of open source to the current work across all layers of the cloud stack, application development, blockchain, artificial intelligence, quantum computing, and machine learning, IBM has delivered a broad portfolio of open source offerings while helping to build sustainable thriving communities and ecosystems around open source projects that matter to its clients. The introduction of the LLVM compiler infrastructure within Open XL C/C++ for Linux on Power is another step in IBM's sustained commitment to open source innovation.\n\nAs an active sponsor and strong supporter of the LLVM open source project, the IBM compiler technology team is committed to bringing the benefits and innovations from the LLVM community to its enterprise clients. The compiler team is contributing code for Power Systems and IBM Z in the areas of code generation and exploitation, portability, usability enhancements, and toolchain support. Recently, the IBM compiler team increased participation in the LLVM project by adding IBM AIX support and enhancing loop optimizations. The team believes that its participation and leadership in open source is a differentiating value for clients and will work to ensure that its open source contributions benefit the ecosystem as a whole. The compiler team is pushing their innovation upstream.\n\n**XL stands for exceptional**\n\nOriginally coined in 1990 in the first edition of the compiler user guide, XL was described as a short form for exceptional. The original text, reproduced below, continues to apply today.\n\n**The exceptional (XL) family of compilers provide consistency and high performance across multiple programming languages by sharing the same code optimization technology.**\n\nWith the introduction of the LLVM compiler infrastructure from the open community, the brand of the XL family of compilers is now extended to be Open XL .\n\n**Infrastructure that matters**\n\nThe Open XL family of compilers continues to serve the Power Systems community. This makes the high-performance Open XL C/C++ for Linux on Power compiler an optimal fit for the requirements of big data and data analytics.\n\nOne of the most discussed topics in the IT world is the migration of applications to a cloud environment. With an infrastructure that includes the Power10 and support for some of the latest Linux distributions, implementing a cloud environment is easier than ever before.\n\nOrganizations that look to invest in open standards and open source-based architectures should consider the Open XL C/C++ for Linux on Power compiler.\n\nMake Open XL C/C++ the backbone of your IT application development environment to drive competitive differentiation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "IBM Open XL C/C++ for Linux on Power is a standards-based, high- performance C/C++ compiler that delivers the following features and benefits:\n\n- Support for IBM Power7, IBM Power8, IBM Power9, and IBM Power10 processor-based servers\n- Use of the LLVM compiler infrastructure from the open source community\n- Support for C and C++ programming language standards, including C++17, that can provide increased functionality and easier portability for your source code\n- Inclusion of the optimized IBM Mathematical Acceleration Subsystem (MASS) libraries that give you frequently used mathematical procedures\n- Addition of the monthly pricing metric for more flexibility, especially when using the compiler in the cloud\n- Enterprise-level IBM service and support over the extended lifecycle of the offering",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "Open XL C/C++ for Linux on Power 17.1.1 utilizes the Power10 architecture, supports the C11, C17, C++11, C++14, and C++17 programming standards, and implements the LLVM compiler infrastructure.\n\n**New architecture compiler options for Power10 technology**\n\nThe new -mcpu compiler option specifies the processor architecture for which code is generated and automatically tuned. There is no separate tune option in this release. With this version of Open XL C/C++ for Linux on Power 17.1.1, a new architecture option is available to specify code generation explicitly for the Power10 architecture.\n\n- The new compiler option -mcpu=pwr10 instructs the compiler to produce code that can exploit the Power10 architecture. This compiler option also automatically tunes the optimizations for the Power10 architecture.\n\nCompiling your applications with the -mcpu=pwr10 compiler option enables you to automatically utilize and tune for the capabilities in the Power10 architecture without having to rewrite your code.\n\nAlso available are the following new -mcpu options that generate code for previous Power processor architectures:\n\n- The -mcpu=pwr8 generates code that executes on both the Power8 and Power9 architectures.\n- The -mcpu=pwr9 generates code that executes on the Power9 architecture.\n\n**Built-in compiler functions for Power10 technology**\n\nSeveral new built-in functions are delivered in this release to unlock Power10 architecture instructions. They enable direct access to Power10 features at the application level. For example, the matrix multiply accelerator (MMA) built-in functions can be used to directly take advantage of the new MMA in the Power10 processor. MMA is embedded into the Power10 processor and is designed to achieve faster artificial intelligence (AI) inference for FP32, BFloat16, and INT8 calculations, which can improve performance for enterprise AI inference workloads. Coupled with the broad IBM portfolio of AI software, Power10 can enable you to glean more impactful insights from data associated with your enterprise applications.\n\n**Additional functions for Power10 MMA**\n\nTwo new built-in types are introduced to support the Power10 MMA technology: The _vector_pair supports the 32-byte vector type, and the _vector_quad vector supports the 64-byte vector type. In addition, several new instructions are introduced to support the MMA built-in types. For example, MMA_LXVP is introduced to perform paired vector load, and MMA_STXVP is introduced to perform paired vector store.\n\n**Adoption of a new compiler infrastructure with implementation of the LLVM within Open XL C/C++ for Linux on Power**\n\nThe Open XL C/C++ Linux on Power 17.1.1 compiler replaces the existing IBM XL C/C++ compiler infrastructure with the LLVM infrastructure from the open source compiler and toolchain project. LLVM is an open source compilation technology framework that is actively maintained by a large development community and that supports multiple architectures and programming languages. Included in LLVM is the Clang (C language) component, which provides the C and C++ language family front end in the latest language standards for LLVM.\n\nIBM XL C/C++ has a rich tradition of providing enterprise-level offerings with advanced optimization technology. In the more recent versions of the IBM C/C++ offerings, IBM has integrated parts of the Clang subproject to provide C11, C17, C++11, C++14, and C++17 support on the Linux on Power platform.\n\nThe benefits of implementing the Open XL C/C++ compiler with the LLVM compiler infrastructure include the following:\n\n- Can simplify cross-platform development for applications containing new C and C++ language features, including C11, C17, C++11, C++14, and C++17\n- Can accelerate support for emerging C and C++ language standards that are planned to be made available in IBM offerings more promptly\n- Can optimize return on investment with full hardware exploitation on your Linux on Power platform, which can result in optimal application performance delivered through advanced optimization technology\n- The capability to build higher-quality code and reduce development time with access to Clang and LLVM diagnostic and reporting capabilities\n- Integration with various LLVM open source tools and utilities to help with developers' productivity\n- Greater support through the LLVM community\n- Enterprise-level service and support from IBM for Open XL C/C++ for Linux on Power and Open XL Fortran for Linux on Power\n\n**C11, C17, C++11, C++14, and C++17 standards support**\n\nAdopting the LLVM technology within the compiler enables support of the C11 and C17 programming language standards in the C compiler component of Open XL C/C++ for Linux on Power and the C++11, C++14, and C++17 programming language standards, as well as the C++11, C++14, and C++17 standard libraries, in the C++ compiler component of Open XL C/C++ for Linux on Power. With Open XL C/C++, you have the flexibility to compile your source code with a choice of the following two compiler invocations:\n\n- ibm-clang or ibm-clang_r, to invoke the new LLVM-based XL C compiler that supports the C11 and C17 standards\n- ibm-clang++ or ibm-clang++_r, to invoke the new LLVM-based XL C++ compiler that supports the C++11, C++14, and C++17 standards\n\nSupport of programming language standards provides you with significant functionality and facilitates optimal portability of your source code among a variety of compiler implementations.\n\n**MASS libraries**\n\nMASS libraries are an accelerated set of frequently used mathematical functions that can provide improved performance over the default system math library. This release includes MASS scalar, single instruction, multiple data (SIMD), and vector libraries optimized for Power7, Power8, Power9, and Power10 processors.\n\nAlso in this release, the MASS scalar and SIMD libraries are automatically used by the compiler.\n\nTo automatically use the MASS scalar library, enable fast math through compiler option:\n\n-Ofast or -fapprox-func\n\nTo automatically use the MASS SIMD library, specify compiler option:\n\n-mllvm -vectorlibrary=MASSV.\n\n**Supports IBM Advance Toolchain for Linux on Power 15.0**\n\nOpen XL C/C++ for Linux on Power 17.1.1 supports the IBM Advance Toolchain for Linux on Power 15.0, a set of open source development tools and runtime libraries. With IBM Advance Toolchain for Linux on Power, you can take advantage of the latest Power hardware features on Linux, especially the tuned libraries.\n\n**Supports additional Linux distributions**\n\nOpen XL C/C++ for Linux on Power 17.1.1 now also runs on RHEL 9 and Ubuntu 20.04 and 22.04.\n\n**Monthly pricing metric**\n\nThe IBM Open XL C/C++ for Linux on Power 17.1.1 compiler is available with a new monthly pricing option to provide more flexibility for cloud-based use cases, whether for the compilers running on the IBM Cloud, your private cloud, or on other cloud service provider environments. The pricing options enable organizations to accrue the following benefits:\n\n- Take advantage of new cloud use cases with an ongoing and flexible low-cost approach for using the compilers in the cloud.\n- Pay for what you need on a term or subscription basis, with IBM Software Subscription and Support included.\n\nOrganizations across all industries are investing in cloud technologies for innovation, growth, and efficiency. Many of these organizations are seeking a blend of public cloud, private cloud, and traditional IT platforms. IBM solutions can help organizations achieve this hybrid cloud integration.\n\nThe drive to cloud-based use cases creates a need for a simplified monthly subscription type licensing. To satisfy this need, Virtual Processor Core is a simplified metric that is available for a monthly license charge and offered for IBM Open XL C/C++ for Linux on Power.\n\nOpen XL C/C++ for Linux on Power 17.1.1 is available with monthly pricing metrics for billing and payments. All technical capabilities are available in the Open XL C/C++ for Linux on Power 17.1.1 monthly offering that are available in the existing one-time license charge version of this compiler.\n\nThe benefits of the monthly term offering include:\n\n- Flexibility to license the compilers for short-term needs\n- Acquisition of new software to test a proof of concept, especially in a cloud environment, can lead to a long-term software investment\n- Can be used in production upgrades and migration projects, especially when moving to the cloud\n- Flexibility to use your operating expense budget rather than your capital expense budget where you might be able to avoid lengthy approval cycles common with capital expenditure approvals\n- Inclusion of IBM Service and Support with each license\n- The capability to use the traditional term charge metric of the cloud so that you can pay as you go\n\n**IBM service and support**\n\nThis offering follows the enhanced IBM software support lifecycle model that brings with it enterprise-level service and support from IBM on the Open XL C/C++ for Linux on Power 17.1.1 compiler, containing open source code from the LLVM project. The IBM Service and Support organization is made up of teams of individuals who work together to provide you with the responsive platform and cross- platform software support that you require. For complex or code- related problems, IBM has specialized skilled service teams with access to the specialists in the development laboratories, as required. This means you have access to the right level of IBM expertise when you need it, regardless of where they are located. The aim of IBM Service and Support is to achieve a level of support excellence that exceeds client expectations and differentiates IBM in the marketplace.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "- Power servers that support the following Linux Distros:\n  - RHEL 8.4, 8.6, or 9.0\n  - Ubuntu 20.04 or 22.04\n  - SLES 15 SP3\n- Disk space of at least 720 MB",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "For Open XL C/C++ for Linux on Power 17.1.1\n\n- Supported operating systems:\n  - RHEL 8.4, 8.6, or 9.0\n  - Ubuntu 20.04 or 22.04\n  - SLES 15 SP3\n\n- Instance of GNU Compiler Collection (GCC) and Perl\n  - See the XL C/C++ for Linux Installation Guide for required packages.\n\n- Required software for documentation:\n  - A graphical desktop environment, such as K Desktop Environment or GNOME, that supports web browsers and PDF viewers\n  - A frames-capable HTML browser to access help and other web pages\n  - PDF viewer to access PDF documentation",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "The client is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communication facilities.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "Links to PDF manuals and HTML-based production documentation are available on the IBM Open XL C/C++ for Linux on Power IBM Documentation website.\n\nEffective July 29, 2022, softcopy publications for IBM Open XL C/C++ for Linux on Power 17.1.1 will be available on the IBM Documentation website.\n\nNo hardcopy publications are shipped with these programs.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Security, auditability, and control",
+   "text": "Open XL C/C++ for Linux on Power 17.1.1 uses the security and auditability features of the host hardware or software.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "6ada332fa29dca35418e38b14889d0876762152e15e79edf204e2744489a8e57",
+ "id": "open-xl-cc-linux-power-171",
+ "url": "https://www.ibm.com/docs/en/announcements/open-xl-cc-linux-power-171",
+ "scraped_at": "2026-11-30T17:53:36.371878",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5765-J20",
+  "5725-C73",
+  "5765-J22"
+ ],
+ "product_key": "S5765J20",
+ "last_updated": "2022-07-12",
+ "index_title": "5765-J20 IBM Open XL C/C++ for Linux on Power 17.1"
+}

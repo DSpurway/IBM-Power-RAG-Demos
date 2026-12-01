@@ -1,0 +1,116 @@
+{
+ "page_title": "5770-PT1 IBM Performance Tools for i 7.4",
+ "published": "27 September 2022",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5770-PT1 | 07.04.00 | 2019-04-23 | 2019-06-21 | - | - |\n| 5770-PT1 | 07.03.00 | 2016-04-12 | 2016-04-15 | 2023-04-28 | 2023-09-30 |\n| 5770-PT1 | 07.01.00 | 2010-04-13 | 2010-04-23 | 2017-09-30 | 2018-04-30 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM Performance Tools for i 7.4.0 (5770-PT1)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "The IBM Performance Tools for i licensed program provides a set of reporting, analysis, and modeling functions to assist the user in managing the performance of the IBM i system. It provides printed and on-line reports portraying the performance and utilization of IBM i systems and applications. The Performance Advisor function assists the user in analyzing system performance, diagnosing performance problems, pinpointing performance bottlenecks, and providing recommendations to eliminate those bottlenecks. Also provided is the BEST/1** for the IBM i capacity planner to analyze performance data, manage workloads, and project probable system performance before changes are made.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product positioning",
+   "text": "The Performance Tools product can assist a user or support person in a variety of performance management and analysis activities, including: the identification and resolution of system and application performance problems, trend analysis, system performance tuning workload scheduling, and capacity planning.\n\nPerformance management continues to be increasingly important as businesses grow and technologies advance. Users require additional levels of performance from existing and new resources; thus the need to monitor changing system workloads and plan for future system requirements. The Performance Tools provide a set of easy to use tools that can assist with these tasks.\n\nPerformance Tools process performance data collected via the easy-to- use, integrated, and reliable Management Central to better understand:\n\n- How the system is performing\n- How changes affect the ability to conduct daily business as well as longer-term growth requirements\n- Ability to spot problem areas that may need further analysis.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "- Is packaged into a Base product plus features. The Manager Feature provides the complete offering of Performance Tools functionality while the Agent Feature, on the other hand, provides a subset or 'starter-set' of functionality which may be all that is needed for smaller or distributed networked systems.\n- Improves systems and performance management by providing performance reports, performance analysis function, and a capacity planner tool which are useful in understanding and managing system performance, and planning for future growth.\n- Improves the productivity of users who manage system performance by providing graphic presentations of performance data, system analysis of performance problems, and a capacity planner to predict future system resource requirements.\n- Enables future growth by providing the capability to do system tuning and performance analysis as well as optimizing system and application performance; possibly giving the current system configuration the capability to handle a larger workload",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "i 7.1 Enhancements: In 7.1, the Performance Tools Manager feature was enhanced to contain Performance Explorer perspectives for use within the Performance Data Investigator for i. These perspectives support viewing data collected via PEX profile collections\n\n**Performance Data Collection**\n\nThe Performance Tools provide reporting and analysis function using data collected by Collection Services Information on overall system performance is provided. Throughput, internal response times, main storage and auxiliary storage usage, plus communication statistics can be reported.\n\n**Menu Interface**\n\nAn easy to use menu interface is provided by the Performance Tools which can be used to control performance data collection, help manage the collected data, and access the other functions provided by the Performance Tools.\n\nFrom this menu, the user can initiate requests for performance reports and initiate performance utilities which help with the performance analysis of IBM i applications.\n\n**Performance Advisor**\n\nThe Performance Advisor assists users with analyzing performance data collected on an IBM i system. The Performance Advisor will also implement tuning recommendations if specified by the user.\n\nThe Performance Advisor may also recommend additional analysis or to change application run procedures (run batch job during a period when system is not as busy, etc.).\n\nThe Performance Advisor also provides detailed explanations of its analysis, giving the user information leading to their better understanding of the conditions which impact system performance.\n\n**Performance Reports**\n\nThe Performance Reports aid in systems tuning, diagnosing performance problems, and planning for growth. Performance reports are generated by analyzing the performance data collected by Collection Services. Group of users or specific time periods can be specified to further customize these reports.\n\nThe Performance Reports are designed to provide a high-level view of system performance as well as subsequent degrees of detail to match an individual user's needs and skill. Performance reports can be generated at the system, job, and transaction level, for example.\n\nUtilizing the Performance reports, users can maintain a performance history for the workloads being executed. This history can then be studied to provide early warnings regarding growth trends that may impact performance objectives.\n\nThe user has the option to print reports or view the data interactively\n\n**Performance Utilities**\n\nA set of performance utilities is provided within the Performance Tools to enable application level performance analysis. This level of detail allows skilled programmers to easily identify potential performance problems and assists them in making the application changes necessary to eliminate those problems.\n\nIn particular, the Performance Explorer is the primary detailed performance analysis tool for PowerPC systems. The Performance Explorer is provided with a native interface to assist the user with defining the type of performance data to collect, to execute the actual collection, and also analyze the collected data via a series of predefined as well as user modifiable reports.\n\nSupport is also provided for running, managing, and printing system performance traces as well as job traces.\n\n**Productivity**\n\nThe Performance Data Investigator for i perspectives supporting Disk Watcher, Job Watcher and Performance Explorer data simplifies analysis by allowing graphical presentations of that data.\n\nCL commands support automation for users who would like to routinely create, analyze and prepare reports on system performance.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "Any IBM i model.\n\nPerformance Tools for i is designed to work with a 1920-character display terminal.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "i 7.1 of the IBM i operating system (5770-SS1).\n\nThe program uses integrated collection functions in the IBM i operating system.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "The customer is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communication facilities.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Performance considerations",
+     "text": "Performance depends upon a variety of factors, including processor speed, main storage size, number and types of auxiliary storage devices, and the amount and types of work occurring concurrently. For additional information pertaining to performance, contact the IBM Customer Center or your IBM representative.\n\nActivating various data collection facilities, will add some system overhead that is dependent on the specific collector, magnitude of data collected, and other variable mentioned above.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "With the IBM Systems Information Center, users can use a single information center to access product documentation for IBM Systems hardware, operating systems, and server software. Through a consistent framework, users can efficiently find information and personalize their access to that information. The IBM Systems Information Center is at\n\n- http://publib.boulder.ibm.com/infocenter/systems",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Security, auditability, and control",
+   "text": "This program uses the security and auditability features of the IBM i operating system.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "c67c762af35fddfefa0a4d291b3d3a1b2163d2a29c33c17f1749430d205705b6",
+ "id": "performance-tools-i-74",
+ "url": "https://www.ibm.com/docs/en/announcements/performance-tools-i-74",
+ "scraped_at": "2026-11-30T17:56:21.465742",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5770-PT1"
+ ],
+ "product_key": "S5770PT1",
+ "last_updated": "2022-09-27",
+ "index_title": "5770-PT1 IBM Performance Tools for i 7.4"
+}

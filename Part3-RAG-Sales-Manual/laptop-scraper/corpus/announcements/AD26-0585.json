@@ -1,0 +1,58 @@
+{
+ "page_title": "IBM Power Expert Care introducing Premium Essentials tier",
+ "published": "14 July 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "- 24 July 2026: Applies to all regions except South Africa\n- 11 December 2026: Applies to South Africa",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM is introducing Premium Essentials Expert Care bundle available only for the smallest scale out machines, including 24 hours-a-day, seven days-a-week response times on repair and maintenance cases.\n\nMachines in scope include:\n\n- IBM Power S1112 - Rack-mounted (9242-21B)\n- IBM Power S1112 - Deskside-mounted (9242-21T)\n\nThe key components of the Premium Essentials bundle include:\n\n- Support availability: 24 hours-a-day, 7 days-a-week\n- Remote technical support:\n  - Severity 1 and 2: 1-hour response time\n  - Severity 3 and 4: 4-hour response time\n- Covered products: Hardware and System software\n- On-site Response: Same day\n- TLS Support Platform with AI\n- Proactive analysis and automated case creation\n- Access to system and microcode downloads\n- Support insights access including Security Advisory\n- Priority access to skilled support\n- Priority severity 1 case handling and automated case decoding\n- Annual support engagement process review and validation\n- Yearly operating system stability assessment\n- Incident focused Technical Account Manager (TAM) for Severity 1 and 2\n\nProduct information including system requirements, tech notes, training, and more will be available on or before general availability in IBM Documentation",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "| Description | Machine-type | Model | Feature |\n|---|---|---|---|\n| 3 Year, IBM Power Expert Care Premium Essentials, 24 HR Committed Fix | 9242 | 21B | EX26 |\n| 3 Year, IBM Power Expert Care Premium Essentials, 24 HR Committed Fix | 9242 | 21T | EX26 |\n| 4 Year, IBM Power Expert Care Premium Essentials, 24 HR Committed Fix | 9242 | 21B | EX27 |\n| 4 Year, IBM Power Expert Care Premium Essentials, 24 HR Committed Fix | 9242 | 21T | EX27 |\n| 5 Year, IBM Power Expert Care Premium Essentials, 24 HR Committed Fix | 9242 | 21B | EX28 |\n| 5 Year, IBM Power Expert Care Premium Essentials, 24 HR Committed Fix | 9242 | 21T | EX28 |\n| 3 Year, IBM Power Expert Care Premium Essentials | 9242 | 21B | EX2A |\n| 3 Year, IBM Power Expert Care Premium Essentials | 9242 | 21T | EX2A |\n| 4 Year, IBM Power Expert Care Premium Essentials | 9242 | 21B | EX2B |\n| 4 Year, IBM Power Expert Care Premium Essentials | 9242 | 21T | EX2B |\n| 5 Year, IBM Power Expert Care Premium Essentials | 9242 | 21B | EX2C |\n| 5 Year, IBM Power Expert Care Premium Essentials | 9242 | 21T | EX2C |\n| 3 Year, IBM Power Expert Care Premium Essentials, 12 HR Committed Fix | 9242 | 21B | EX2D |\n| 3 Year, IBM Power Expert Care Premium Essentials, 12 HR Committed Fix | 9242 | 21T | EX2D |\n| 4 Year, IBM Power Expert Care Premium Essentials, 12 HR Committed Fix | 9242 | 21B | EX2E |\n| 4 Year, IBM Power Expert Care Premium Essentials, 12 HR Committed Fix | 9242 | 21T | EX2E |\n| 5 Year, IBM Power Expert Care Premium Essentials, 12 HR Committed Fix | 9242 | 21B | EX2F |\n| 5 Year, IBM Power Expert Care Premium Essentials, 12 HR Committed Fix | 9242 | 21T | EX2F |\n| 3 Year, IBM Power Expert Care Premium Essentials, 6 HR Committed Fix | 9242 | 21B | EX2G |\n| 3 Year, IBM Power Expert Care Premium Essentials, 6 HR Committed Fix | 9242 | 21T | EX2G |\n| 4 Year, IBM Power Expert Care Premium Essentials, 6 HR Committed Fix | 9242 | 21B | EX2H |\n| 4 Year, IBM Power Expert Care Premium Essentials, 6 HR Committed Fix | 9242 | 21T | EX2H |\n| 5 Year, IBM Power Expert Care Premium Essentials, 6 HR Committed Fix | 9242 | 21B | EX2J |\n| 5 Year, IBM Power Expert Care Premium Essentials, 6 HR Committed Fix | 9242 | 21T | EX2J |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "Program Technical Support will be available on or before the general availability date on the IBM Support Product Lifecycle website.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Reference information",
+   "text": "For more information about IBM Power S1112, see Hardware Announcement AD26-0122, dated 14 July 2026.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "For additional information and current prices, contact your local IBM representative or IBM Business Partner.\n\n| Description | Model | Feature | Price feature | Order code | Customer Setup |\n|---|---|---|---|---|---|\n| 3 Year, IBM Power Expert Care Premium Essentials, 24 HR Committed Fix | 9242-21B | EX26 | No | Initial | No |\n| 3 Year, IBM Power Expert Care Premium Essentials, 24 HR Committed Fix | 9242-21T | EX26 | No | Initial | No |\n| 4 Year, IBM Power Expert Care Premium Essentials, 24 HR Committed Fix | 9242-21B | EX27 | No | Initial | No |\n| 4 Year, IBM Power Expert Care Premium Essentials, 24 HR Committed Fix | 9242-21T | EX27 | No | Initial | No |\n| 5 Year, IBM Power Expert Care Premium Essentials, 24 HR Committed Fix | 9242-21B | EX28 | No | Initial | No |\n| 5 Year, IBM Power Expert Care Premium Essentials, 24 HR Committed Fix | 9242-21T | EX28 | No | Initial | No |\n| 3 Year, IBM Power Expert Care Premium Essentials | 9242-21B | EX2A | No | Initial | No |\n| 3 Year, IBM Power Expert Care Premium Essentials | 9242-21T | EX2A | No | Initial | No |\n| 4 Year, IBM Power Expert Care Premium Essentials | 9242-21B | EX2B | No | Initial | No |\n| 4 Year, IBM Power Expert Care Premium Essentials | 9242-21T | EX2B | No | Initial | No |\n| 5 Year, IBM Power Expert Care Premium Essentials | 9242-21B | EX2C | No | Initial | No |\n| 5 Year, IBM Power Expert Care Premium Essentials | 9242-21T | EX2C | No | Initial | No |\n| 3 Year, IBM Power Expert Care Premium Essentials, 12 HR Committed Fix | 9242-21B | EX2D | No | Initial | No |\n| 3 Year, IBM Power Expert Care Premium Essentials, 12 HR Committed Fix | 9242-21T | EX2D | No | Initial | No |\n| 4 Year, IBM Power Expert Care Premium Essentials, 12 HR Committed Fix | 9242-21B | EX2E | No | Initial | No |\n| 4 Year, IBM Power Expert Care Premium Essentials, 12 HR Committed Fix | 9242-21T | EX2E | No | Initial | No |\n| 5 Year, IBM Power Expert Care Premium Essentials, 12 HR Committed Fix | 9242-21B | EX2F | No | Initial | No |\n| 5 Year, IBM Power Expert Care Premium Essentials, 12 HR Committed Fix | 9242-21T | EX2F | No | Initial | No |\n| 3 Year, IBM Power Expert Care Premium Essentials, 6 HR Committed Fix | 9242-21B | EX2G | No | Initial | No |\n| 3 Year, IBM Power Expert Care Premium Essentials, 6 HR Committed Fix | 9242-21T | EX2G | No | Initial | No |\n| 4 Year, IBM Power Expert Care Premium Essentials, 6 HR Committed Fix | 9242-21B | EX2H | No | Initial | No |\n| 4 Year, IBM Power Expert Care Premium Essentials, 6 HR Committed Fix | 9242-21T | EX2H | No | Initial | No |\n| 5 Year, IBM Power Expert Care Premium Essentials, 6 HR Committed Fix | 9242-21B | EX2J | No | Initial | No |\n| 5 Year, IBM Power Expert Care Premium Essentials, 6 HR Committed Fix | 9242-21T | EX2J | No | Initial | No |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "Europe, Middle East and Africa\n\nAustria, Belgium, Bulgaria, Croatia, Czech Republic, Denmark, Finland, France, Germany, Greece, Hungary, Ireland, Israel, Italy, Liechtenstein, Luxembourg, Netherlands, Norway, Poland, Portugal, Spain, Sweden, Switzerland, Turkmenistan, United Kingdom, Angola, Egypt, Kenya, Morocco, Pakistan, Saudi Arabia, South Africa, Tunisia, and United Arab Emirates.\n\nAsia Pacific\n\nAustralia, New Zealand, Philippines, and Singapore.\n\nLatin America\n\nArgentina, Brazil, Chile, Colombia, Ecuador, Mexico, Peru, Uruguay, and Venezuela.\n\nNorth America:\n\nCanada and United States.\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "e81fab5bf56ce3d1d455457903231154f138392ca8e7595401e03a11b75de93b",
+ "id": "AD26-0585",
+ "url": "https://www.ibm.com/docs/en/announcements/power-expert-care-introducing-essentials-tier",
+ "scraped_at": "2026-11-30T14:22:56.026330",
+ "index": {
+  "title": "IBM Power Expert Care introducing Premium Essentials tier",
+  "year": "2026",
+  "quarter": "2026 3Q",
+  "month": "July"
+ }
+}

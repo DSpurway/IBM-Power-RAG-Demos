@@ -1,0 +1,78 @@
+{
+ "page_title": "5771 Cloud Enterprise Savings Plan Support for IBM Power Virtual Server Private Cloud Solution",
+ "published": "9 June 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced (Ready-to-order) | Available (Ready-to-ship) | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5771-AC1 | 1.0.0 | 21 May 2024 | 28 June 2024 | - | - |\n| 5771-AC3 | 1.0.0 | 21 May 2024 | 28 June 2024 | - | - |\n| 5771-AC5 | 1.0.0 | 21 May 2024 | 28 June 2024 | - | - |\n| 5771-PR1 | 1.0.0 | 21 May 2024 | 28 June 2024 | - | - |\n| 5771-PR3 | 1.0.0 | 21 May 2024 | 28 June 2024 | - | - |\n| 5771-PR5 | 1.0.0 | 21 May 2024 | 28 June 2024 | - | - |\n| 5771-PYG | 1.0.0 | 21 May 2024 | 28 June 2024 | - | - |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM Cloud Enterprise Savings Plan Advanced Support 1-year (5771-AC1)\n- IBM Cloud Enterprise Savings Plan Advanced Support 3-year (5771-AC3)\n- IBM Cloud Enterprise Savings Plan Advanced Support 5-year (5771-AC5)\n- IBM Cloud Enterprise Savings Plan Premium Support 1-year (5771-PR1)\n- IBM Cloud Enterprise Savings Plan Premium Support 3-year (5771-PR3)\n- IBM Cloud Enterprise Savings Plan Premium Support 5-year (5771-PR5)\n- IBM Cloud Pay As You Go (5771-PYG)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "IBM is extending the capabilities of our IBM Power Virtual Server with the introduction of IBM Power Virtual Server Private Cloud to provide managed infrastructure as a service at the clients’ location, with fully metered consumption, and no upfront cost. With IBM Power Virtual Server Private Cloud, clients can feel comfortable as their sensitive/regulated data and workloads remains on their premises, while receiving the advantages of no upfront investment required and managed infrastructure, allowing the focus on business outcomes.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "IBM Power Virtual Server Private Cloud is an integrated as-a-service offering delivered deployment-ready for enterprise workloads. It comes with configurable compute, storage, and network infrastructure residing in your data center, and managed using IBM Cloud. With multiple IBM Cloud regions, the Power Virtual Server Private Cloud control plane software can meet your geographic regulatory needs, as all other Power Virtual services do today. You access the same control console through the IBM Power Virtual Server on IBM Cloud and deploy and manage your on-premises and cloud-based resources from the same single pane of glass.\n\n- Private and secure – The flexibility of as-a-service and cloud in terms of consumption and management capabilities, while maintaining security and data sovereignty benefits of having your data on-premises in your data center, meeting the needs for regional compliance and governance. Examples include GDPR or other governmental data security objectives.\n- Hybrid cloud enabled – The same integrated user experience as available in Power Virtual Server and on IBM Cloud.\n- Metered usage-based pricing with flexible consumption and acquisition – Compute, memory, storage and operating system licenses are fully metered; allowing clients to pay for what they use each month with no upfront payment.\n- Streamlined IT operations and accelerated client Time to Value – IBM provides the expertise, maintaining and operating the infrastructure platform up to Virtual Machine allowing Clients to focus on their business outcomes.\n\n**Solution availability with IBM Business Partners:**\n\nIBM Power Virtual Server Private Cloud is also available from registered Business Partners, who can assist with the solution. To locate a partner, visit\n\nIBM’s partner directory\n\nwebsite.\n\n.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "Clients can select the Point of Delivery (Pod) hardware configuration which best matches their needs. Pods contain optimized rack(s), servers, storage, networking switches, and software integrated, which connect to the IBM Cloud delivering the same as-a-Service experience as hosted Power VS offerings do today.\n\nClients can use the cost estimator to customize a plan for the products that fit their business needs. See the IBM Cloud estimator website.\n\nThe Service is an infrastructure as a service (IaaS) offering where the operating system, middleware and application software is licensed and managed by client, and the hardware is owned and maintained by IBM. The service infrastructure is installed in client’s designated datacenter.\n\nFor information about IBM Power Virtual Server Private Cloud offering, see the Hardware Announcement:\n\n- IBM Power Virtual Server Private Cloud, AD24-0420 , dated 21 May 2024",
+   "children": [
+    {
+     "level": 3,
+     "title": "Product number",
+     "text": "IBM Cloud Enterprise Savings Plan Advanced Support introduces the following 1-year feature numbers\n\n| Program number | Description | OTC Feature\nnumber | US | CAN | EMEA |\n|---|---|---|---|---|---|\n| 5771-AC1 | 1 Year IBM Cloud Enterprise Savings Plan Advanced Support | 0001 | A1DM | P2D7DA |\n| 5771-AC1 | Cloud Support for 100 of Platform Commitment | 0005 | A1EE | P2EFDA |\n| 5771-AC1 | Cloud Support for 1,000 of Platform Commitment | 0003 | A1EC | P2EDDA |\n| 5771-AC1 | Cloud Support for 10,000 of Platform Commitment | 0004 | A1ED | P2EEDA |\n| 5771-AC1 | Cloud Support for 100,000 of Platform Commitment | 0006 | A1EF | P2EGDA |\n| 5771-AC1 | Cloud Support for 1,000,000 of Platform Commitment | 0002 | A1EB | P2EHDA |\n\nIBM Cloud Enterprise Savings Plan Advanced Support introduces the following 3-year feature numbers\n\n| Program number | Description | OTC Feature\nnumber | US | CAN | EMEA |\n|---|---|---|---|---|---|\n| 5771-AC3 | 3 Year IBM Cloud Enterprise Savings Plan Advanced Support | 0001 | A1DR | P2D8DH |\n| 5771-AC3 | Cloud Support for 100 of Platform Commitment | 0004 | A1EV | P2ELDH |\n| 5771-AC3 | Cloud Support for 1,000 of Platform Commitment | 0002 | A1ET | P2EJDH |\n| 5771-AC3 | Cloud Support for 10,000 of Platform Commitment | 0003 | A1EU | P2EKDH |\n| 5771-AC3 | Cloud Support for 100,000 of Platform Commitment | 0005 | A1EW | P2EMDH |\n| 5771-AC3 | Cloud Support for 1,000,000 of Platform Commitment | 0006 | A1FA | P2ENDH |\n\nIBM Cloud Enterprise Savings Plan Advanced Support the following 5-year feature numbers\n\n| Program number | Description | OTC Feature\nnumber | US | CAN | EMEA |\n|---|---|---|---|---|---|\n| 5771-AC5 | 5 Year IBM Cloud Enterprise Savings Plan Advanced Support | 0001 | A1DQ | M2D92B |\n| 5771-AC5 | Cloud Support for 100 of Platform Commitment | 0004 | A1FD | M2ES2B |\n| 5771-AC5 | Cloud Support for 1,000 of Platform Commitment | 0002 | A1FB | M2EP2B |\n| 5771-AC5 | Cloud Support for 10,000 of Platform Commitment | 0003 | A1FC | M2ER2B |\n| 5771-AC5 | Cloud Support for 100,000 of Platform Commitment | 0005 | A1FE | M2ET2B |\n| 5771-AC5 | Cloud Support for 1,000,000 of Platform Commitment | 0006 | A1FF | M2EU2B |\n\nIBM Cloud Enterprise Savings Plan Premium Support introduces the following 1-year feature numbers\n\n| Program number | Description | OTC Feature\nnumber | US | CAN | EMEA |\n|---|---|---|---|---|---|\n| 5771-PR1 | 1 Year IBM Cloud Enterprise Savings Plan Premium Support | 0001 | A1DU | P2EADA |\n| 5771-PR1 | Cloud Support for 100 of Platform Commitment | 0006 | A1FL | P2EZDA |\n| 5771-PR1 | Cloud Support for 1,000 of Platform Commitment | 0003 | A1FH | P2EWDA |\n| 5771-PR1 | Cloud Support for 10,000 of Platform Commitment | 0004 | A1FJ | P2EXDA |\n| 5771-PR1 | Cloud Support for 100,000 of Platform Commitment | 0005 | A1FK | P2EYDA |\n| 5771-PR1 | Cloud Support for 1,000,000 of Platform Commitment | 0002 | A1FG | P2EVDA |\n\nIBM Cloud Enterprise Savings Plan Premium Support introduces the following 3-year feature numbers\n\n| Program number | Description | OTC Feature\nnumber | US | CAN | EMEA |\n|---|---|---|---|---|---|\n| 5771-PR3 | 3 Year IBM Cloud Enterprise Savings Plan Premium Support | 0001 | A1DV | P2EBDH |\n| 5771-PR3 | Cloud Support for 100 of Platform Commitment | 0006 | A1ER | P2E4DH |\n| 5771-PR3 | Cloud Support for 1,000 of Platform Commitment | 0003 | A1EN | P2E1DH |\n| 5771-PR3 | Cloud Support for 100,000 of Platform Commitment | 0005 | A1EQ | P2E3DH |\n| 5771-PR3 | Cloud Support for 10,000 of Platform Commitment | 0004 | A1EP | P2E2DH |\n| 5771-PR3 | Cloud Support for 1,000,000 of Platform Commitment | 0002 | A1EM | P2E0DH |\n\nIBM Cloud Enterprise Savings Plan Premium Support introduces the following 5-year feature numbers\n\n| Program number | Description | OTC Feature\nnumber | US | CAN | EMEA |\n|---|---|---|---|---|---|\n| 5771-PR5 | 5 Year IBM Cloud Enterprise Savings Plan Premium Support | 0001 | A1DW | M2EC2B |\n| 5771-PR5 | Cloud Support for 100 of Platform Commitment | 0006 | A1EL | M2E92B |\n| 5771-PR5 | Cloud Support for 1,000 of Platform Commitment | 0003 | A1EH | M2E62B |\n| 5771-PR5 | Cloud Support for 100,000 of Platform Commitment | 0005 | A1EK | M2E82B |\n| 5771-PR5 | Cloud Support for 10,000 of Platform Commitment | 0004 | A1EJ | M2E72B |\n| 5771-PR5 | Cloud Support for 1,000,000 of Platform Commitment | 0002 | A1EG | M2E52B |\n\nIBM Cloud Pay As You Go introduces the following feature numbers\n\n| rogram number | Description | OTC Feature\nnumber | US | CAN | EMEA |\n|---|---|---|---|---|---|\n| 5771-PYG | IBM Cloud Pay As You Go | 0001 | A1EA | V2D6BG |",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Accessibility by people with disabilities",
+     "text": "Accessibility Compliance Reports (previously known as a VPAT) containing details on accessibility compliance to standards, including the Worldwide Consortium Web Content Accessibility Guidelines, European Standard EN 301 349, and US Section 508, can be found on the IBM Accessibility Conformance Report Request website.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms of use",
+   "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+   "children": []
+  }
+ ],
+ "html_sha256": "db812e48c60ae6251e242b87badbfc5c2b030b488f82cdb939a217d46564dc27",
+ "id": "5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution",
+ "url": "https://www.ibm.com/docs/en/announcements/5771-cloud-enterprise-savings-plan-support-power-virtual-server-private-cloud-solution",
+ "scraped_at": "2026-11-30T17:57:51.261409",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5771-AC1",
+  "5771-AC3",
+  "5771-AC5",
+  "5771-PR1",
+  "5771-PR3",
+  "5771-PR5",
+  "5771-PYG"
+ ],
+ "product_key": "S5771AC1",
+ "last_updated": "2025-11-11",
+ "index_title": "5771 Cloud Enterprise Savings Plan Support for IBM Power Virtual Server Private Cloud Solution"
+}

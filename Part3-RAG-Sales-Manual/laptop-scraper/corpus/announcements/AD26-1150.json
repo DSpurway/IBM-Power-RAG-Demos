@@ -1,0 +1,34 @@
+{
+ "page_title": "Hardware withdrawal: 4th Quarter 2026 Select IBM Power features",
+ "published": "24 November 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "Effective 27 November 2026, 11 December 2026, 14 February 2027, and 23 February 2027 the following are being withdrawn:\n\n- Selected disks\n- Selected adapters\n- Selected specify codes\n- Selected drives\n- Selected adapters\n- Selected PCIe4 NVMe U.2 module",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Withdrawn products",
+   "text": "Effective 27 November 2026, IBM will withdraw from marketing the following features:\n\n| Description | Machine Type | Model | Feature code |\n|---|---|---|---|\n| 15.3 TB Mainstream NVMe U.2 SSD 4k for AIX/Linux | 9043 | MRU | ECT9 |\n| 15.3 TB Mainstream NVMe U.2 SSD 4k for AIX/Linux | 9080 | HEU | ECT9 |\n| 15.3 TB Mainstream NVMe U.2 SSD 4k for AIX/Linux | 9824 | 22A | ECT9 |\n| 15.3 TB Mainstream NVMe U.2 SSD 4k for AIX/Linux | 9824 | 42A | ECT9 |\n| 15.3 TB Mainstream NVMe U.2 SSD 4k for AIX/Linux | 9856 | 22H | ECT9 |\n| 15.3 TB Mainstream NVMe U.2 SSD 4k for AIX/Linux | 9856 | 42H | ECT9 |\n| 15.3 TB Mainstream NVMe U.2 SSD 4k for IBM i | 9080 | HEU | ECTB |\n| 15.3 TB Mainstream NVMe U.2 SSD 4k for IBM i | 9824 | 22A | ECTB |\n| 15.3 TB Mainstream NVMe U.2 SSD 4k for IBM i | 9824 | 42A | ECTB |\n| 15.3 TB Mainstream NVMe U.2 SSD 4k for IBM i | 9856 | 42H | ECTB |\n| PCIe4 32Gb 4-port Optical Fibre Channel Adapter | 9043 | MRX | EN2L |\n| PCIe4 32Gb 4-port Optical Fibre Channel Adapter | 9080 | HEX | EN2L |\n| PCIe4 LPX 32Gb 4-port Optical Fibre Channel Adapter | 9080 | HEX | EN2M |\n| PCIe4 64Gb 2-port Optical Fibre Channel Adapter | 9043 | MRX | EN2N |\n| PCIe4 64Gb 2-port Optical Fibre Channel Adapter | 9080 | HEX | EN2N |\n| PCIe3 16Gb 2-port Fibre Channel Adapter | 9824 | 42A | EN2A |\n| PCIe3 16Gb 2-port Fibre Channel Adapter | 9856 | 42H | EN2A |\n| Rear Door IBM Acoustic for S42 Rack | 7965 | S42 | ECRB |\n\nEffective 11 December 2026, IBM will withdraw from marketing the following features:\n\n| Description | Machine Type | Model | Feature code |\n|---|---|---|---|\n| PCIe3 LP 16Gb 2-port Fibre Channel Adapter | 9242 | 21B | EN2B |\n| PCIe3 LP 16Gb 2-port Fibre Channel Adapter | 9242 | 21T | EN2B |\n| PCIe3 LP 16Gb 2-port Fibre Channel Adapter | 9824 | 22A | EN2B |\n| PCIe3 LP 16Gb 2-port Fibre Channel Adapter | 9856 | 22H | EN2B |\n\nEffective 14 February 2027, IBM will withdraw from marketing the following features:\n\n| Description | Machine Type | Model | Feature code |\n|---|---|---|---|\n| PCIe4 LPX 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9080 | HEU | EN24 |\n| PCIe4 LPX 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9080 | HEX | EN24 |\n| PCIe4 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9043 | MRU | EN26 |\n| PCIe4 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9043 | MRX | EN26 |\n| PCIe4 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9080 | HEU | EN26 |\n| PCIe4 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9080 | HEX | EN26 |\n| PCIe4 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9105 | 42A | EN26 |\n| PCIe4 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9824 | 22A | EN26 |\n| PCIe4 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9824 | 42A | EN26 |\n| PCIe4 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9856 | 22H | EN26 |\n| PCIe4 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9856 | 42H | EN26 |\n\nEffective 23 February 2027, IBM will withdraw from marketing the following features:\n\n| Description | Machine Type | Model | Feature code |\n|---|---|---|---|\n| Enterprise 1.6 TB SSD PCIe4 NVMe U.2 module for AIX/Linux | 9242 | 21B | ES4B |\n| Enterprise 1.6 TB SSD PCIe4 NVMe U.2 module for AIX/Linux | 9242 | 21T | ES4B |\n| Enterprise 1.6 TB SSD PCIe4 NVMe U.2 module for IBM i | 9080 | HEU | ES5D |\n| Enterprise 1.6 TB SSD PCIe4 NVMe U.2 module for IBM i | 9242 | 21B | ES5D |\n| Enterprise 1.6 TB SSD PCIe4 NVMe U.2 module for IBM i | 9242 | 21T | ES5D |\n| Enterprise 1.6 TB SSD PCIe4 NVMe U.2 module for IBM i | 9824 | 22A | ES5D |\n| Enterprise 1.6 TB SSD PCIe4 NVMe U.2 module for IBM i | 9824 | 42A | ES5D |\n| Enterprise 1.6 TB SSD PCIe4 NVMe U.2 module for IBM i | 9856 | 42H | ES5D |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this announcement at any time without notice. This announcement is provided for your information only. Additional terms of use are located at Terms of use.\n\nFor the most current information regarding IBM products, consult your IBM representative or reseller, or go to the IBM worldwide contacts page IBM United States.",
+   "children": []
+  }
+ ],
+ "html_sha256": "55a6b7a0076665eee1309f6e8680cb2ddb12fd2c78b6d53d8c2991f0df8bcabd",
+ "id": "AD26-1150",
+ "url": "https://www.ibm.com/docs/en/announcements/hardware-withdrawal-4th-quarter-2026-select-power-features",
+ "scraped_at": "2026-11-30T13:17:45.959557",
+ "index": {
+  "title": "Hardware withdrawal: 4th Quarter 2026 Select IBM Power features",
+  "year": "2026",
+  "quarter": "2026-4Q",
+  "month": "November"
+ }
+}

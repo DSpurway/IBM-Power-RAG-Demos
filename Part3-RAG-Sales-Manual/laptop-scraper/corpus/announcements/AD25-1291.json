@@ -1,0 +1,34 @@
+{
+ "page_title": "Hardware Withdrawal: Miscellaneous features",
+ "published": "22 July 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "Effective\n\n25 July 2025\n\n, IBM will withdraw from marketing the following feature:\n\n- PCIe4 4-Port 25/10/1 GbE RoCE SFP28 Adapter\n\nThis adapter is being withdrawn in Algeria, Bangladesh, Bahrain, Republic of Djibouti, Comoros, Tunisia, Iraq, Kuwait, Lebanon, Libya, Malaysia, Oman, Pakistan, Qatar, Saudi Arabia , Somalia, Yemen, Syria Arab Republic, and Turkey",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Withdrawn product",
+   "text": "Effective 25 July 2025, the following features are being withdrawn:\n\n| Description | Machine type | Model | Feature |\n|---|---|---|---|\n| PCIe4 LPX 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9080 | HEU | EN24 |\n| PCIe4 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9043 | MRU | EN26 |\n| PCIe4 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9080 | HEU | EN26 |\n| PCIe4 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9824 | 22A | EN26 |\n| PCIe4 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9824 | 42A | EN26 |\n| PCIe4 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9856 | 22H | EN26 |\n| PCIe4 4-Port 25/10/1 GbE RoCE SFP28 Adapter | 9856 | 42H | EN26 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Country list",
+   "text": "Algeria, Bangladesh, Bahrain, Republic of Djibouti, Comoros, Tunisia, Iraq, Kuwait, Lebanon, Libya, Malaysia, Oman, Pakistan, Qatar, Saudi Arabia , Somalia, Yemen, Syria Arab Republic, and Turkey",
+   "children": []
+  }
+ ],
+ "html_sha256": "872e885e5eb71ab2b9e6539adb0ec818addc6ba55d07e4533e66264cdb09bc43",
+ "id": "AD25-1291",
+ "url": "https://www.ibm.com/docs/en/announcements/hardware-withdrawal-miscellaneous-features-2025-07-22",
+ "scraped_at": "2026-11-30T14:32:57.780930",
+ "index": {
+  "title": "Hardware Withdrawal: Miscellaneous features",
+  "year": "2025",
+  "quarter": "2025-3Q",
+  "month": "July"
+ }
+}

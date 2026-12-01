@@ -1,0 +1,116 @@
+{
+ "page_title": "5639-12S SUSE Linux Enterprise Server 12 for POWER 12.0",
+ "published": "19 October 2021",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product Life Cycle Dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5639-12S | 12.00.00 | 2014-10-06 | 2014-10-27 | - | - |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- SUSE Linux Enterprise Server 12 for POWER 12.0.0 (5639-12S)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "IBM and SUSE collaborate to enable you to order SUSE Linux Enterprise Server (SLES) 12 for POWER directly from IBM. SLES 12 ushers in a new era on IBM POWER8 technology with a release of SLES which runs exclusively in little endian mode on the POWER8 architecture. This helps accelerate innovation and expand the Power Systems ecosystem by removing a portability barrier for software application vendors. SLES is a proven enterprise Linux distribution which now uses the POWER8 scale-out family of Linux-only servers with PowerKVM open virtualization. These technologies help maximize system resources and deliver the quality of service you expect as a Power Systems client.\n\nSLES 12 also supports IBM Power9 processor-based systems, and IBM Power10-processor based systems running in Power9 compatibility mode.\n\nWith the SLES socket-based offering structure, you can deploy virtual and cloud environments without license restrictions on the number of guest instances to help maximize server usage.\n\nFor the latest details about SLES 12, go to the SUSE website.\n\nFor more information about Linux and IBM, go to the IBM Linux server website.\n\n**Program delivery**\n\nIBM and SUSE are making a new pricing structure available for SUSE Linux Enterprise Server 12 (SLES 12). With the new structure, subscriptions are offered in 1-2 socket increments, consistent with SUSE's current offerings for the product. Both a 1-2 virtual guest and an unlimited guest option are available. In addition, new 5-year subscription with support options are available.\n\n**Support Requirement**\n\nIf you purchase or renew SUSE subscriptions, you can also purchase support, directly from IBM or from SUSE. Selecting IBM Support allows for a unified support strategy for all Power Systems products. Linux operating system support can be purchased in the following ways:\n\n- Clients who want IBM Support should select the IBM Operational Support Services - SupportLine for Linux on Power Systems servers (5771-LNX or 5773-LNX). Clients who select IBM SupportLine should not select the SUSE combined \"Subscription and Support\" features that IBM offers.\n- Clients who want IBM Support should select the IBM Operational Support Services - SupportLine for Linux on Power Systems servers (5771-LNX). Clients requiring 3-year support should select one of the SUSE 3-year subscriptions with SUSE support offerings available with this announcement. Clients who select IBM SupportLine should not select the SUSE combined \"Subscription and Support\" features that IBM offers.\n- Clients who want SUSE support should select one of the SUSE combined Subscription and Support features that IBM offers.\n- Five-year options are offered only with Subscription and Support from SUSE.\n\nEvery SUSE subscription-only offering includes IBM Support access to SUSE technical resources in the event that IBM needs SUSE's assistance in problem determination and resolution. In order to ensure that SUSE resources are available to assist IBM throughout the hours of support, IBM is providing clients with the appropriate subscription-only offering. If clients are purchasing IBM Support with IBM support coverage 24 hours a day, 7 days a week, they must purchase a SUSE Priority Subscription offering. Clients who are purchasing IBM Support without 24-hour access to IBM may purchase a SUSE Standard Subscription offering.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product positioning",
+   "text": "SLES is an enterprise Linux distribution enabled for the cloud, which also has a strong presence on the IBM System z platform.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "SUSE and IBM are collaborating to bring you the next generation of the Linux operating system (OS) for IBM hardware. As a longstanding partner, SUSE worked together with IBM to bring its System z business into a new area, offering Linux to System z. Now SUSE Linux Enterprise Server 12 (SLES 12) will usher in a new era on IBM POWER8. With the release of SLES 12, Linux will run in little endian mode on the POWER8 architecture. Using little endian mode will remove a portability barrier for software application vendors that started out on the x86 and x86-64 platforms. With great tools such as the Open Build Service, SUSE provides an environment that supports partners, enabling them to bring their latest innovations to the dynamic Linux market.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "SUSE Linux Enterprise Server 12 exploits the IBM POWER8 scale-out family of Linux-only servers with PowerKVM open virtualization.\n\nSUSE Linux Enterprise Server 12 for Power delivers mission-critical support to help improve service, reduce cost, and manage risk on POWER8 servers.\n\n**IBM PowerKVM**\n\nPowerKVM delivers server virtualization based on open source Kernel-based Virtual Machine (KVM) Linux technology. PowerKVM virtualization technology enables you to share real compute, memory, and I/O resources through server virtualization. These virtual resources are used by virtual machines running on the PowerKVM virtualized server. SLES 12 is a supported PowerKVM virtual guest type.\n\nPower Systems for Linux\n\nSLES 12 is enabled to exploit POWER8, including the following functions:\n\n- Simultaneous Multi-Threading\n- Static Micro-Threading\n- Transactional memory\n- Performance counters\n\nSLES 12 also provides leading reliability, availability, and serviceability (RAS) capabilities for Power Systems.\n\nIBM, along with our longstanding Linux Partners, continue to expand the offerings available for Power Systems.\n\n- SUSE Live Patching for IBM Power Systems which lets customers apply Linux kernel fixes on the fly without interrupting service in IBM POWER environments. Live Patching keeps business-critical applications like in-memory database using SAP HANA running in the event of critical kernel updates. Driven by customer demand, SUSE recently extended Live Patching to IBM Power Systems and this Announcement makes the feature available from IBM.\n\nFor more details about SUSE Linux Enterprise Live Patching, see the SUSE website.\n\nFor more information about Linux and IBM, see the IBM Linux Servers website.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "SLES 12 for Power supports Power Systems servers that use Power8, Power9, or Power10 processors in Power9 compatibility mode.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "- IBM PowerKVM 2.1.1\n\nThe program's specifications and specified operating environment information may be found in documentation accompanying the program, if available, such as a readme file, or other information published by IBM, such as an announcement letter. Documentation and other program content may be supplied only in the English language.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "For the latest update information on SUSE Linux Enterprise Server 12 for POWER, go to the Server Platform Product Support Lifecycle Policies and Definitions page at the SUSE website.\n\nThe customer is responsible for evaluation, selection, and implementation of security features, administrative procedures, and appropriate controls in application systems and communication facilities.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Limitations",
+     "text": "Orders for these licensed programs require the purchase of a qualified IBM hardware offering.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "No publications are shipped with this program.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Security, auditability, and control",
+   "text": "SLES 12 for IBM POWER uses the security and auditability features of the operating system.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "8d3527f68bbbe40d290c10f5fc09ffca122069b541113cd899054810e3703fbf",
+ "id": "suse-linux-enterprise-server-12-power-120",
+ "url": "https://www.ibm.com/docs/en/announcements/suse-linux-enterprise-server-12-power-120",
+ "scraped_at": "2026-11-30T17:47:15.232840",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5639-12S"
+ ],
+ "product_key": "S563912S",
+ "last_updated": "2021-10-19",
+ "index_title": "5639-12S SUSE Linux Enterprise Server 12 for POWER 12.0"
+}

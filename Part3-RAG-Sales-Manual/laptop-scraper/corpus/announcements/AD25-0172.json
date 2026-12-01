@@ -1,0 +1,52 @@
+{
+ "page_title": "IBM Transformation Suite for SAP Applications",
+ "published": "17 March 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "24 March 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "The IBM Transformation Suite for SAP Applications is a set of software and services from IBM and industry-leading suppliers, including SNP, to accelerate the migration of existing SAP ECC environments to SAP S/4HANA® and RISE with SAP.\n\nIt includes best-of-breed tools for data assessment, data migration, code analysis, and automated testing.\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "SNP Kyano Foundation is software from SNP that includes advanced data analysis tools for existing SAP environments. It also includes third-party plugins from other suppliers such as smartShift for code analysis.\n\nSAP Kyano Move is software from SNP to perform data migration from existing SAP environments to target SAP S/4HANA environments on-premises or in the Cloud. It is orderable as a Project License based on the amount of data in the source databases. There is a mandatory feature and an optional feature for near-zero downtime optimization.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM Transformation Suite for SAP Applications KYA (5639-KYA)\n\nNote: Note:\n\nThis program will be available in the Power configurator on 24 March 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "IBM Transformation Suite for SAP Applications KYA (5639-KYA) introduces the following features numbers\n\nIBM Transformation Suite for SAP Applications KYA, software Kyano Foundation for analysis of existing SAP environments is available as a one-time charge (OTC) for a Yearly Subscription, per Analyzed System and per SAP ID. Optional packaged services Kyano Foundation Assessment are available as a one-time charge (OTC) for a Yearly Subscription, per Analyzed System.\n\nIBM Transformation Suite for SAP Applications KYA, migration software Kyano Move is available as a one-time charge for a Project License based on the total number of terabytes in the source databases. Optional software Kyano Move Downtime Optimization is available as a one-time charge for a Project License based on the total number of terabytes in the source databases.\n\n| Description | One-time charge feature numbers |  | United States | Asia Pacific/Canada/Japan | Latin America/Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| Kyano Foundation, 1 Sys/SID, 1 Yr | 0001 | F5WF | MEPKV8 |\n| Kyano Foundation Assessment, 1 Sys, 1 Yr | 0002 | F5WG | MEPLV8 |\n| Kyano Move Downtime Opt, 21-35TB Tier, 1 TB | 0003 | F5WH | VEPMBG |\n| Kyano Move Downtime Opt, 36-50TB Tier, 1 TB | 0004 | F5WJ | VEPNBG |\n| Kyano Move Downtime Opt, 6-20TB Tier, 1 TB | 0005 | F5WK | VEPPBG |\n| Kyano Move Downtime Opt, 51+TB Tier, 1 TB | 0006 | F5WL | VEPRBG |\n| Kyano Move Downtime Opt, 1-5TB Tier, 1 TB | 0007 | F5WM | VEPSBG |\n| Kyano Move, 1-5TB Tier, 1 TB | 0008 | F5WN | VEPTBG |\n| Kyano Move, 21-35TB Tier, 1 TB | 0009 | F5WP | VEPUBG |\n| Kyano Move, 36-50TB Tier, 1 TB | 0010 | F5WQ | VEPVBG |\n| Kyano Move, 51+TB Tier, 1 TB | 0011 | F5WR | VEPWBG |\n| Kyano Move, 6-20TB Tier, 1 TB | 0012 | F5WT | VEPXBG |\n\n| Program number | Description | Process option feature number (No charge) |\n|---|---|---|\n| 5639-KYA | Subscription Term Registration | 3439 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "dea7dac86e799a549b4751ec92a0cc1827276299ecc1ef96fd8cd3da5e2fda55",
+ "id": "AD25-0172",
+ "url": "https://www.ibm.com/docs/en/announcements/transformation-suite-sap-applications",
+ "scraped_at": "2026-11-30T14:50:15.404507",
+ "index": {
+  "title": "IBM Transformation Suite for SAP Applications",
+  "year": "2025",
+  "quarter": "2025-1Q",
+  "month": "March"
+ }
+}

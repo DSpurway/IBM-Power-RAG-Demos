@@ -1,0 +1,58 @@
+{
+ "page_title": "IBM Extends hardware capabilities with the new IBM Rack-Mounted Flat-Panel Console Kit with Keyboard",
+ "published": "8 July 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "25 July 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "At a glance",
+   "text": "Hardware enhancements are available for the IBM Power Systems Hardware Management Console (HMC), and the IBM Enterprise Slim Rack (7965-S42) including:\n\n- IBM Rack-Mounted Flat-Panel Console Kit with Keyboard (#ETF6) which offers:\n  - An 18.5-inch high-quality TFT LCD HD color monitor\n  - Low-profile keyboard with integrated numeric keypad and touchpad\n  - Language-specific keyboard options via specify codes\n  - Toolless rails for quick and easy rack installation\n  - Video resolutions from 640 × 480 up to 1680 × 1050\n  - Maximum resolution: 1680 × 1050\n- Rack Content Specify Feature for 7965-S42 for TF6",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "**IBM 7063-CR2 HMC Rack-Mounted Flat-Panel Console (feature ETF6)**\n\nThe IBM 7063-CR2 HMC Rack-Mounted Flat-Panel Console (feature ETF6) serves as the integrated keyboard and monitor for the Hardware Management Console (HMC).\n\n**Key Features**\n\nThe ETF6 is a space-efficient, rack-mountable console kit that includes:\n\n- An 18.5-inch high-quality TFT LCD HD color monitor\n- An integrated keyboard with touchpad and language support\n- A compact 1U (1.75 in.) form factor for standard 19-inch racks\n\nDesigned for environments with limited space, the ETF6 allows the tray to be pulled forward with the monitor folded up, enabling full viewing and input functionality for HMC operators. The display supports resolutions from 640 × 480 to 1680 × 1050.\n\nConfiguration Requirements\n\n- A language-specific keyboard (specify code) is required; only one can be selected per unit.\n- A power cord feature is also mandatory for each ETF6 unit.\n\nProduct information including system requirements, tech notes, training, and more will be available on or before general availability in IBM Documentation",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "The following are newly announced features under the specify machine-type model\n\n| Description | Machine type | Model | Feature |\n|---|---|---|---|\n| Integrated Keyboard Specify Chinese for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | EK6C |\n| Integrated Keyboard Specify France for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | EK6E |\n| Integrated Keyboard Specify Germany for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | EK6F |\n| Integrated Keyboard Specify International for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | EK6G |\n| Integrated Keyboard Specify Italy for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | EK6H |\n| Integrated Keyboard Specify Japan for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | EK6J |\n| Integrated Keyboard Specify Korea for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | EK6K |\n| Integrated Keyboard Specify Spanish for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | EK6L |\n| Integrated Keyboard Specify TAA for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | EK6U |\n| Integrated Keyboard Specify US for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | EK6W |\n| Power Cord 1.83m (6-ft), Drawer to IBM PDU (200-240V/2.5A) India for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | ENDY |\n| Power Cord 1.83m (6-ft), Drawer to IBM PDU (250/2.5A) India for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | ENDZ |\n| Rack Content Specify TF6 - 1EIA | 7965 | S42 | ER0L |\n| IBM Rack-Mounted Flat-Panel Console Kit with Keyboard | 7063 | CR2 | ETF6 |\n| Power Cord 1.83m (6-ft), Drawer to IBM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | ETP0 |\n| Power Cord 1.83m (6-ft), Drawer to IBM PDU (250/2.5A) for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | ETP1 |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (100-127V/2.5A) for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | ETP2 |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | ETP3 |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | ETP4 |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | ETP5 |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | ETP6 |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | ETP7 |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | ETP8 |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | ETP9 |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | ETPA |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | 7063 | CR2 | ETPB |\n| Rack Content Specify: 9155-S01/S05, 5149-S05 - 1EIA | 7965 | S42 | AHJY |\n| Rack Content Specify: 9155-S02/S04, 5149-S54 - 1EIA | 7965 | S42 | AHJZ |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "Field-installable feature Yes.\n\n**Warranty period**\n\nTo obtain copies of the IBM Statement of Limited Warranty, contact your reseller or IBM. An IBM part or feature installed during the initial installation of an IBM machine is subject to the full warranty period specified by IBM. An IBM part or feature that replaces a previously installed part or feature assumes the remainder of the warranty period for the replaced part or feature. An IBM part or feature added to a machine without replacing a previously installed part or feature is subject to a full warranty. Unless specified otherwise, the warranty period, type of warranty service, and service level of a part or feature are the same as those for the machine in which it is installed.\n\n**Client setup**\n\nYes.\n\n**Machine code**\n\nSame license terms and conditions as base machine.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "The following are newly announced features of the IBM Power 7063 machine type:\n\n| Description | Model | Feature | Price feature | Maintenance price | Order code | Customer Setup | Returned parts |\n|---|---|---|---|---|---|---|---|\n| IBM Rack-Mounted Flat-Panel Console Kit with Keyboard | CR2 | ETF6 | Yes | Yes | Both | Yes | No |\n| Integrated Keyboard Specify Chinese for Thin-Flat Panel Display (ETF6) | CR2 | EK6C | Yes | No | Both | Yes | No |\n| Integrated Keyboard Specify France for Thin-Flat Panel Display (ETF6) | CR2 | EK6E | Yes | No | Both | Yes | No |\n| Integrated Keyboard Specify Germany for Thin-Flat Panel Display (ETF6) | CR2 | EK6F | Yes | No | Both | Yes | No |\n| Integrated Keyboard Specify International for Thin-Flat Panel Display (ETF6) | CR2 | EK6G | Yes | No | Both | Yes | No |\n| Integrated Keyboard Specify Italy for Thin-Flat Panel Display (ETF6) | CR2 | EK6H | Yes | No | Both | Yes | No |\n| Integrated Keyboard Specify Japan for Thin-Flat Panel Display (ETF6) | CR2 | EK6J | Yes | No | Both | Yes | No |\n| Integrated Keyboard Specify Korea for Thin-Flat Panel Display (ETF6) | CR2 | EK6K | Yes | No | Both | Yes | No |\n| Integrated Keyboard Specify Spanish for Thin-Flat Panel Display (ETF6) | CR2 | EK6L | Yes | No | Both | Yes | No |\n| Integrated Keyboard Specify TAA for Thin-Flat Panel Display (ETF6) | CR2 | EK6U | Yes | No | Both | Yes | No |\n| Integrated Keyboard Specify US for Thin-Flat Panel Display (ETF6) | CR2 | EK6W | Yes | No | Both | Yes | No |\n| Power Cord 1.83m (6-ft), Drawer to IBM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | CR2 | ETP0 | Yes | No | Both | Yes | No |\n| Power Cord 1.83m (6-ft), Drawer to IBM PDU (250/2.5A) for Thin-Flat Panel Display (ETF6) | CR2 | ETP1 | Yes | No | Both | Yes | No |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (100-127V/2.5A) for Thin-Flat Panel Display (ETF6) | CR2 | ETP2 | Yes | No | Both | Yes | No |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | CR2 | ETP3 | Yes | No | Both | Yes | No |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | CR2 | ETP4 | Yes | No | Both | Yes | No |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | CR2 | ETP5 | Yes | No | Both | Yes | No |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | CR2 | ETP6 | Yes | No | Both | Yes | No |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | CR2 | ETP7 | Yes | No | Both | Yes | No |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | CR2 | ETP8 | Yes | No | Both | Yes | No |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | CR2 | ETP9 | Yes | No | Both | Yes | No |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | CR2 | ETPA | Yes | No | Both | Yes | No |\n| Power Cord 1.83m (6-ft), Drawer to OEM PDU (200-240V/2.5A) for Thin-Flat Panel Display (ETF6) | CR2 | ETPB | Yes | No | Both | Yes | No |\n| Power Cord 1.83m (6-ft), Drawer to IBM PDU (250/2.5A) India for Thin-Flat Panel Display (ETF6) | CR2 | ENDZ | Yes | No | Both | Yes | No |\n| Power Cord 1.83m (6-ft), Drawer to IBM PDU (200-240V/2.5A) India for Thin-Flat Panel Display (ETF6) | CR2 | ENDY | Yes | No | Both | Yes | No |\n\nThe following are newly announced features of the IBM Power 7965 machine type:\n\n| Description | Model | Feature | Price feature | Maintenance price | Order code | Customer Setup | Returned parts |\n|---|---|---|---|---|---|---|---|\n| Rack Content Specify TF6 - 1EIA | S42 | ER0L | Yes | No | Initial | Not applicable | No |\n| Rack Content Specify: 9155-S01/S05, 5149-S05 - 1EIA | S42 | AHJY | Yes | No | Initial | Not applicable | No |\n| Rack Content Specify: 9155-S02/S04, 5149-S54 - 1EIA | S42 | AHJZ | Yes | No | Initial | Not applicable | No |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "Worldwide.\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "2b5a7e1f00a7034ec8e590e19c02c13f07c094a734ad173fdf79dc1c9dd90638",
+ "id": "AD25-0125",
+ "url": "https://www.ibm.com/docs/en/announcements/miscellaneous-hardware-enhancement-2025-q3",
+ "scraped_at": "2026-11-30T14:37:31.009732",
+ "index": {
+  "title": "IBM Extends hardware capabilities with the new IBM Rack-Mounted Flat-Panel Console Kit with Keyboard",
+  "year": "2025",
+  "quarter": "2025-3Q",
+  "month": "July"
+ }
+}

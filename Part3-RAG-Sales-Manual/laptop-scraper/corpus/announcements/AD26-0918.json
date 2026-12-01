@@ -1,0 +1,101 @@
+{
+ "page_title": "IBM Power Virtualization and Platform Enhancements 4Q 2026",
+ "published": "27 October 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "- 4 December 2026",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM offers the following IBM Power Virtualization and Platform Enhancements:\n\n- IBM PowerVC for Private Cloud 3.0\n- IBM PowerVM Novalink 3.0\n- IBM Virtual I/O Server (VIOS) 4.1.3\n- IBM Power HMC 11.2.1121 and vHMC 11.2.1121\n\nIBM PowerVC\n\nIBM PowerVC is the virtualization and cloud management solution purpose-built for IBM Power, compatible with IBM AIX, IBM i, and Linux operating systems. Built on OpenStack technology, PowerVC enables modern infrastructure management by simplifying virtualization, optimizing resources, and enabling rapid, policy-driven workload deployments.\n\nIBM PowerVM\n\nIBM PowerVM is the foundation for server virtualization on IBM Power servers. It delivers industrial-strength enterprise virtualization for IBM AIX, IBM i, and Linux environments on Power. Primary components include the PowerVM Hypervisor, PowerVM Virtual I/O Server (VIOS), and PowerVM NovaLink.\n\nIBM Virtual I/O Server (VIOS)\n\nVIOS is a software appliance that resides in a logical partition. It facilitates the sharing of physical input/output (I/O) resources by client logical partitions within the server.\n\nHardware Management Console (HMC)\n\nThe Hardware Management Console (HMC) is an appliance used to configure and manage one or more Power systems. It facilitates Power server hardware management, Power hypervisor and virtualization management, service and update management, monitoring, and integration with other Power solutions. HMC product options include the HMC hardware appliance (HMC) and the virtual HMC (vHMC) software appliance.\n\n**Program information**\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "IBM PowerVC for Private Cloud 3.0",
+     "text": "IBM PowerVC for Private Cloud 3.0 delivers new capabilities simplifying virtualization management, strengthening resiliency, and accelerating automation across IBM Power environments.\n\n- PowerVC software appliance supports x86 platforms for greater deployment flexibility.\n- Image node as a software appliance to accelerate installation and time-to-value.\n- Support for changing Virtual IP address (VIP) and node IP addresses to simplify network and infrastructure management.\n- Dynamic configuration updates that increase agility while reducing operational disruption, includes settings for processor capped or uncapped and Simplified Remote Restart\n- Enhanced notifications and alerting for improved visibility and faster issue resolution.\n- Configuration management tools that simplify PowerVC deployment and ongoing administration.\n- New Ansible modules for PowerVC to enable infrastructure-as-code and enterprise-scale automation.\n\nTogether, these enhancements make IBM PowerVC for Privare Cloud 3.0 an even more powerful solution for managing virtualized IBM Power infrastructure, helping organizations improve operational efficiency, increase availability, and accelerate their hybrid cloud and automation initiatives.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "IBM Virtual I/O Server (VIOS) 4.1.3",
+     "text": "IBM Virtual I/O Server (VIOS) 4.1.3 introduces new capabilities designed to improve performance, availability, and operational flexibility.\n\n- Enhanced Shared Ethernet Adapter (SEA) networking enables virtual Ethernet adapters and VLANs to be added dynamically to a SEA, reducing operational disruption and increasing network agility.\n- Multi-queue Virtual Ethernet Trunk Adapter increases packet-processing parallelism and enhances network performance.\n- Virtual Fibre Channel (NPIV) Quality of Service (QoS) enables administrators to better align virtualized storage performance with application Service Level Agreements (SLAs), delivering more consistent and predictable workload outcomes.\n- Higher NPIV IOPS for small-block workloads, delivering improved storage performance and greater efficiency.\n- Balanced LPAR placement for NPIV adapters during LPM operations optimizes virtual adapter distribution across FC HBA resources, improving scalability, resiliency, and overall infrastructure utilization.\n- Improved Live Partition Mobility (LPM) validation strengthens pre-migration network verification between Mobility Service Partitions (MSPs), helping improve migration reliability and reduce the risk of unexpected issues.\n\nTogether, these enhancements strengthen the PowerVM virtualization foundation by delivering greater performance consistency, more resilient mobility operations, and simplified infrastructure management, helping clients run mission-critical IBM Power workloads with increased confidence and efficiency.",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "IBM Power HMC 11.2.1121 and vHMC 11.2.1121",
+     "text": "IBM Power Hardware Management Console (HMC) 11.2.1121 and IBM Power Virtual Hardware Management Console (vHMC) 11.2.1121 deliver enhancements that improve availability, workload mobility, and operational simplicity for IBM Power environments.\n\n- Non-disruptive network updates enable dynamic addition of vENT and VLANs to Shared Ethernet Adapters (SEA) without impacting running workloads.\n- Migratable SR-IOV RoCE logical ports support IBM Db2 Mirror for i environments, enabling workload mobility and increasing flexibility for high-availability deployments.\n- Fibre Channel port validation bypass during Live Partition Mobility (LPM) provides added flexibility and storage support.\n\nTogether these enhancements strengthen HMC and vHMC as the hardware management solutions for IBM Power systems, helping clients increase availability, simplify operations, and support mission-critical workloads with greater agility.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "| Program number | Program name | V.R.M. |\n|---|---|---|\n| 5765-VC3 | IBM PowerVC for Private Cloud V3 | 3.0.0 |\n| 5765-3VC | IBM PowerVC for Private Cloud Subscription V3 | 3.0.0 |\n| 5765-VE4 | IBM PowerVM V4 | 4.1.3 |\n| 5765-VL4 | IBM Power VM for Linux V4 | 4.1.3 |\n| 5765-HMD | IBM Power HMC Virtual Appliance for Power V11 | 11.2.1121 |\n| 5765-HMU | IBM Power HMC Virtual Appliance for x86 V11 | 11.2.1121 |\n| 5765-HPD | IBM Power HMC Virtual Appliance for Power Subscription V11 | 11.2.1121 |\n| 5765-HXU | IBM Power HMC Virtual Appliance for x86 Subscription V11 | 11.2.1121 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Key requirements",
+   "text": "- An IBM Power9, Power10 or Power11 technology-based server is required.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "IBM PowerVC for Private Cloud Subscription V3 introduces the following feature codes\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-3VC | Per Proc Core Med Ser Subs | 0001 | C4RC | V9D4BG |\n| 5765-3VC | Per Proc Core Small Ser Subs | 0002 | C4RD | V9D3BG |\n\n| Program number | Feature description | Process option information (No charge) | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-3VC | Subscription Term Registration | 3439 | 3439 | 3439 |\n| 5765-3VC | Subscription Entitlement Per proc Small | 6000 | 6000 | 6000 |\n| 5765-3VC | Subscription Entitlement Per proc Medium | 6100 | 6100 | 6100 |\n| 5765-3VC | Electronic Delivery Only | 3453 | - | - |\n\nIBM PowerVC for Privare Cloud V3 introduces the following feature codes\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-VC3 | Per Proc Core Medium Ser w 1Y SWMA | 0001 | C4QW | U9D2C1 |\n| 5765-VC3 | Upg from Small to Medium Server | 0002 | C4RA | XIW7C1 |\n| 5765-VC3 | Per Proc Core Small Ser w 1Y SWMA | 0003 | C4RB | U9D1C1 |\n| 5765-VC3 | Trade-up from 5765-VS2 with 1Y SWMA Med | 0004 | C4RE | XIW9C1 |\n| 5765-VC3 | Trade-up from 5765-VS2 with 1Y SWMA Small | 0005 | C4RF | XIXAC1 |\n\n| Program number | Feature description | Process option information (No charge) | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-VC3 | Electronic Delivery Only | 3453 | - | - |\n\nSystem Program Order (SPO) (5692-A6P)\n\n| Program number | Feature description | Supply feature (No charge) |\n|---|---|---|\n| 5692-A6P | PowerVC Appliance V3 | 2357 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Prices",
+   "text": "IBM PowerVC for Private Cloud Subscription V3 introduces the following feature codes\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-3VC | Per Proc Core Med Ser Subs | 0001 | C4RC | V9D4BG |\n| 5765-3VC | Per Proc Core Small Ser Subs | 0002 | C4RD | V9D3BG |\n\nIBM PowerVC for Private Cloud V3 introduces the following feature codes\n\n| Program number | Feature description | Billing feature code | United States | Canada, Asia Pacific, Japan | Latin America, Europe Middle East and Africa |\n|---|---|---|---|---|---|\n| 5765-VC3 | Per Proc Core Medium Ser w 1Y SWMA | 0001 | C4QW | U9D2C1 |\n| 5765-VC3 | Upg from Small to Medium Server | 0002 | C4RA | XIW7C1 |\n| 5765-VC3 | Per Proc Core Small Ser w 1Y SWMA | 0003 | C4RB | U9D1C1 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "| Program identifier | License Information document title | License Information document number |\n|---|---|---|\n| 5765-VC3 | IBM PowerVC for Private Cloud V3 | L-GQZQ-DKL3HP |\n| 5765-3VC | IBM PowerVC for Private Cloud Subscription V3 | L-GQZQ-DKL3HP |\n| 5765-VE4 | IBM PowerVM 4.1.3 | L-BVZJ-8TQXSY |\n| 5765-VL4 | IBM PowerVM for Linux 4.1.3 | L-NMKL-N8UYCS |\n| 5765-HMD | IBM Power HMC Virtual Appliance for Power 11.2.1121 | L-MEVG-HH6Z3B |\n| 5765-HMU | IBM Power HMC Virtual Appliance for x86 11.2.1121 | L-MEVG-HH6Z3B |\n| 5765-HPD | IBM Power HMC Virtual Appliance for Power Subscription 11.2.1121 | L-MEVG-HH6Z3B |\n| 5765-HXU | IBM Power HMC Virtual Appliance for x86 Subscription 11.2.1121 | L-MEVG-HH6Z3B |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical support",
+   "text": "Program technical support is based on the policy as detailed on the IBM Software Support Lifecycle Policies page.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "- Worldwide",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "e8bcf534eda56df79533b8b6ebcd040166e847dc6802639196665bf7ed5a1d00",
+ "id": "AD26-0918",
+ "url": "https://www.ibm.com/docs/en/announcements/power-virtualization-platform-enhancements-4q-2026-powervm-413-powervc-3-hmcvhmc-1121121",
+ "scraped_at": "2026-11-30T13:18:57.571169",
+ "index": {
+  "title": "IBM Power Virtualization and Platform Enhancements 4Q 2026",
+  "year": "2026",
+  "quarter": "2026-4Q",
+  "month": "October"
+ }
+}

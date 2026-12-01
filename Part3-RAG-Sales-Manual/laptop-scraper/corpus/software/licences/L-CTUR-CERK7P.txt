@@ -1,0 +1,51 @@
+LICENSE INFORMATION
+
+The Programs listed below are licensed under the following License Information terms and conditions in addition to the Program license terms previously agreed to by Client and IBM. If Client does not have previously agreed to license terms in effect for the Program, the International Program License Agreement (i125-3301-15) applies.
+
+Program Name (Program Number):
+IBM Web Enablement for i V1.1 (5733-WE3)
+
+The following standard terms apply to Licensee's use of the Program.
+
+Modifiable Third Party Code
+
+To the extent, if any, in the NOTICES file IBM identifies third party code as "Modifiable Third Party Code," IBM authorizes Licensee to 1) modify the Modifiable Third Party Code and 2) reverse engineer the Program modules that directly interface with the Modifiable Third Party Code provided that it is only for the purpose of debugging Licensee's modifications to such third party code. IBM's service and support obligations, if any, apply only to the unmodified Program.
+
+Separately Licensed Code
+
+Each of the components listed in the NON_IBM_LICENSE file is considered "Separately Licensed Code" licensed to Licensee under the terms of the applicable third party license agreement(s) set forth in the NON_IBM_LICENSE file(s) that accompanies the Program, and not this Agreement. Future Program updates or fixes may contain additional Separately Licensed Code. Such additional Separately Licensed Code and related licenses are listed in the applicable NON_IBM_LICENSE file that accompanies the Program update or fix. 
+
+Note: Notwithstanding any of the terms in the third party license agreement, the Agreement, or any other agreement Licensee may have with IBM, with respect to the Separately Licensed Code: 
+(a) IBM provides it to Licensee WITHOUT WARRANTIES OF ANY KIND AND DISCLAIMS ANY AND ALL EXPRESS AND IMPLIED WARRANTIES AND CONDITIONS INCLUDING, BUT NOT LIMITED TO, THE WARRANTY OF TITLE, NON-INFRINGEMENT OR NON-INTERFERENCE, AND THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE;
+(b) IBM is not liable for any direct, indirect, incidental, special, exemplary, punitive or consequential damages including, but not limited to, lost data, lost savings, and lost profits.
+
+Benchmarking
+
+Licensee may disclose the results of any benchmark test of the Program or its subcomponents to any third party provided that Licensee (A) publicly discloses the complete methodology used in the benchmark test (for example, hardware and software setup, installation procedure and configuration files), and (B) performs testing running the Program in its Specified Operating Environment using the latest applicable updates, patches, fixes, performance tuning, and best practices guidance available for the Program,. If Licensee publishes the results of any benchmark tests for the Program, then IBM (including third parties providing IBM products "Third Parties") will have the right to publish the results of benchmark tests with respect to Licensee's products provided IBM or Third Parties complies with the requirements of (A), and (B) above in its testing of Licensee's products.
+
+Notwithstanding the foregoing, under no circumstances may Licensee publish the results of benchmark tests run on Oracle Outside In Technology without prior written permission.
+
+The above benchmarking terms apply to the following Programs or subcomponents:
+IBM Web Enablement for i
+
+In addition to the above, the following terms apply to Licensee's use of the Program.
+
+1. Authorized Use 
+
+Licensee is authorized to use this copy of IBM Web Enablement for i only on the same machine for which Licensee acquired the IBM i operating system.
+
+2. Other IBM Application Server Solutions 
+
+Licensee is authorized to use the Job Manager and Collective Controller components of WebSphere Application Server Network Deployment to manage the Program. Licensee is not authorized to use any other components of WebSphere Application Server Network Deployment to manage the Program.
+
+3. HTTP Load Balancing and Failover 
+
+Licensee is entitled to use the Web server plug-ins to improve security by having an HTTP server run on a separate machine from the Program. 
+
+Licensee is authorized to configure the Web server plug-ins for an unlimited number of Profiles of the Program for the purposes of simple load balancing and failover, and is limited to HTTP/HTTPS requests only. A Profile of the Program is defined as an individual WebSphere Application Server runtime environment and includes all the files that the server processes in the runtime environment and that a Licensee can change.
+
+L/N:  L-CTUR-CERK7P
+D/N:  L-CTUR-CERK7P
+P/N:  L-CTUR-CERK7P
+
+

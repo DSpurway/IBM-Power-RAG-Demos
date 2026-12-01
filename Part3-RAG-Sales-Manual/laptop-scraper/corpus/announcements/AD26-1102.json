@@ -1,0 +1,28 @@
+{
+ "page_title": "Revise information: Effective withdrawal date has been changed for selected Power features",
+ "published": "13 October 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "Effective withdrawal date mentioned in AD26-0873 has been changed from 27 February 2027 to 13 October 2026 for selected feature codes.\n\n| Description | Machine type | Model | Feature code |\n|---|---|---|---|\n| PCIe4 32Gb 4-port Optical Fibre Channel Adapter | 9043 | MRU | EN2L |\n| PCIe4 32Gb 4-port Optical Fibre Channel Adapter | 9080 | HEU | EN2L |\n| PCIe4 32Gb 4-port Optical Fibre Channel Adapter | 9824 | 22A | EN2L |\n| PCIe4 32Gb 4-port Optical Fibre Channel Adapter | 9824 | 42A | EN2L |\n| PCIe4 32Gb 4-port Optical Fibre Channel Adapter | 9856 | 22H | EN2L |\n| PCIe4 32Gb 4-port Optical Fibre Channel Adapter | 9856 | 42H | EN2L |\n| PCIe4 LPX 32Gb 4-port Optical Fibre Channel Adapter | 9080 | HEU | EN2M |\n| PCIe4 64Gb 2-port Optical Fibre Channel Adapter | 9043 | MRU | EN2N |\n| PCIe4 64Gb 2-port Optical Fibre Channel Adapter | 9080 | HEU | EN2N |\n| PCIe4 64Gb 2-port Optical Fibre Channel Adapter | 9824 | 22A | EN2N |\n| PCIe4 64Gb 2-port Optical Fibre Channel Adapter | 9824 | 42A | EN2N |\n| PCIe4 64Gb 2-port Optical Fibre Channel Adapter | 9856 | 22H | EN2N |\n| PCIe4 64Gb 2-port Optical Fibre Channel Adapter | 9856 | 42H | EN2N |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Withdrawn products",
+   "text": "Effective 13 October 2026, IBM® will withdraw from marketing the following features:\n\n| Description | Machine type | Model | Feature code |\n|---|---|---|---|\n| PCIe4 LP 64Gb 2-port Optical Fibre Channel Adapter | 9080 | HEU | EN2P |\n| PCIe4 LP 64Gb 2-port Optical Fibre Channel Adapter | 9080 | HEX | EN2P |\n| PCIe4 LP 64Gb 2-port Optical Fibre Channel Adapter | 9824 | 22A | EN2P |\n| PCIe4 LP 64Gb 2-port Optical Fibre Channel Adapter | 9856 | 22H | EN2P |",
+   "children": []
+  }
+ ],
+ "html_sha256": "daffadae643b8f60e9f5ccc1f6420584fdccdb8478ecd902db96879bb2608447",
+ "id": "AD26-1102",
+ "url": "https://www.ibm.com/docs/en/announcements/tc-withdrawal-date-update-selected-feature-codes",
+ "scraped_at": "2026-11-30T14:16:14.001688",
+ "index": {
+  "title": "Revise information: Effective withdrawal date has been changed for selected Power features",
+  "year": "2026",
+  "quarter": "2026-4Q",
+  "month": "October"
+ }
+}

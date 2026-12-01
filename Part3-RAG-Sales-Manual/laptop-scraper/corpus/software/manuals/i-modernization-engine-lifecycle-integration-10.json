@@ -1,0 +1,98 @@
+{
+ "page_title": "5900-AN9 IBM i Modernization Engine for Lifecycle Integration 1.0",
+ "published": "14 February 2023",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Product life cycle dates",
+   "text": "| Program Number | VRM | Announced | Available | Marketing Withdrawn | Service Discontinued |\n|---|---|---|---|---|---|\n| 5900-AN9 | 01.00.00 | 2022-05-03 | 2022-05-20 | - | 30 September 20241 |\n\nNote: Note:\n\n1\n\nContact your IBM representative or IBM Business Partner regarding support options for Merlin 1.0.0 customers who cannot upgrade to 2.0.0 prior to 30 September 2024.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM i Modernization Engine for Lifecycle Integration 1.0.0 (5900-AN9)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Abstract",
+   "text": "In today's IBM i ecosystem, clients are being challenged to use cloud technology, to adopt DevOps and CICD processes, and to incorporate concepts such as the Internet of Things (IoT) and artificial intelligence (AI). These challenges have made modernization a mandatory step into the future for IBM i clients.\n\nAt the same time, IBM and the industry are touting containers as one of the key technologies for the future of solution development. Additionally, most IBM clients have hybrid cloud as part of their strategy. With the creation of IBM i Merlin, IBM delivers a set of containerized applications that will act as a set of guides, or patterns, to help IBM i software developers more easily take on the task of moving into a DevOps, modular, services-oriented world. The IBM i Merlin tools will make it easier for clients to use a combination of on-premises IT infrastructure and one or more clouds.\n\n**IBM i Merlin Subscription**\n\nIBM i Modernization Engine for Lifecycle Integration is available with a new subscription licensing option that enables you to acquire the IBM i Merlin operating system on a term basis. This subscription option provides all the same technical capabilities as the existing IBM i Merlin license offering.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Highlights",
+   "text": "IBM i Merlin delivers several benefits:\n\n- Provides a unified, integrated framework from which you can select tools to build up your solutions.\n- Offers an easy-to-use graphical user interface (GUI) to help you manage different tools. Though IBM i Merlin tools run in an OpenShift environment, the details of managing containers are transparent to users who have been working on IBM i for years.\n- Makes it faster to deploy tools to assist IBM i operation and development work.\n- Aims to provide a complete tool set to facilitate IBM i modernization work. You can have one-stop shopping to get software bundles to modernize IBM i. Such modernization covers programming tools, CICD, exposing existing programs as APIs, and more.\n- Primarily supports Red Hat OpenShift (OCP) on Power, which protects your investment on Power systems.\n- Delivers an enterprise-level solution for IBM i clients that also includes third-party software to provide better experience and functionalities.\n\nIBM i Merlin use cases include:\n\n- Clients who want to respond more quickly to changing business requirements by developing software using DevOps and CICD tools and methods\n- Clients who need to manage their source code in a modern source control management ecosystem, such as Git\n- Businesses that want a development platform more easily adoptable for recent IT technologists\n- Businesses with existing applications that need to participate in a hybrid cloud landscape\n- Clients who have critical data and processes implemented in IBM Db2 for i and existing ILE-based applications, who need to expose those assets as REST APIs\n- Businesses that are incorporating container-based applications in their IT landscape",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "N/A",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Operating environment",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Hardware requirements",
+     "text": "An IBM Power server",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "Software requirements",
+     "text": "- IBM i 7.3, or later\n- IBM i with Rational Development Studio (5770-WDS)\n- Red Hat OpenShift Platform",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Planning information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "Customer responsibilities",
+     "text": "Not applicable.",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Publications",
+   "text": "None",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Trademarks",
+   "text": "(R), (TM), * Trademark or registered trademark of International Business Machines Corporation.\n\n** Company, product, or service name may be a trademark or service mark of others.",
+   "children": [
+    {
+     "level": 3,
+     "title": "Terms of use",
+     "text": "IBM products and services which are announced and available in your country can be ordered under the applicable standard agreements, terms, conditions, and prices in effect at the time. IBM reserves the right to modify or withdraw this Sales Manual at any time without notice. This Sales Manual is provided for your information only. Additional terms of use are located at\n\nTerms of use",
+     "children": []
+    }
+   ]
+  }
+ ],
+ "html_sha256": "6686b8c1317e7b9d2c69e75b23d75dd5349fe970bb279344720bbc81b51b7373",
+ "id": "i-modernization-engine-lifecycle-integration-10",
+ "url": "https://www.ibm.com/docs/en/announcements/i-modernization-engine-lifecycle-integration-10",
+ "scraped_at": "2026-11-30T17:59:16.453111",
+ "doc_type": "software_sales_manual",
+ "pids": [
+  "5900-AN9"
+ ],
+ "product_key": "S5900AN9",
+ "last_updated": "2023-02-14",
+ "index_title": "5900-AN9 IBM i Modernization Engine for Lifecycle Integration 1.0"
+}

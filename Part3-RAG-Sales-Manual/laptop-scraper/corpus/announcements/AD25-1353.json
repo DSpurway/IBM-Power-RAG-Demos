@@ -1,0 +1,52 @@
+{
+ "page_title": "Revised availability: IBM Power S1124, S1122, L1124, and L1122 for South Korea",
+ "published": "25 July 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "25 July 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "The previously announced availability date for IBM Power S1124, S1122, L1124, and L1122 machine type models 9824-42A, 9824-22A, 9856-42H, and 9856-22H and all their related features, as announced in Hardware Announcements AD25-0036, AD25-0038, AD25-0035, AD25-0037 dated 8 July 2025, has been changed to 25 July, 2025, in South Korea only.\n\nProduct information including system requirements, tech notes, training, and more will be available on or before general availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "| Description | Machine type | Model |\n|---|---|---|\n| IBM Power S1124 | 9824 | 42A |\n| IBM Power S1122 | 9824 | 22A |\n| IBM Power L1124 | 9856 | 42H |\n| IBM Power L1122 | 9856 | 22H |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Reference information",
+   "text": "For complete product information about IBM Power Scale-out servers, see Hardware Announcements AD25-0036, AD25-0038, AD25-0035, and AD25-0037 .",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "South Korea.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "Program Technical Support will be available on or before the general availability date on the IBM Support Product Lifecycle website.\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "8b205d230add26fa6af41fa8854112f0f1fab6636427cae9d3e38b8ac6350ffe",
+ "id": "AD25-1353",
+ "url": "https://www.ibm.com/docs/en/announcements/revised-availability-power-s1124-s1122-l1124-l1122-south-korea",
+ "scraped_at": "2026-11-30T14:32:35.463932",
+ "index": {
+  "title": "Revised availability: IBM Power S1124, S1122, L1124, and L1122 for South Korea",
+  "year": "2025",
+  "quarter": "2025-3Q",
+  "month": "July"
+ }
+}

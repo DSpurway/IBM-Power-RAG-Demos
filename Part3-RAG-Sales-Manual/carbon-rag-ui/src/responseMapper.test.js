@@ -128,3 +128,27 @@ test('earlier clarification choices are re-sent with the next one', () => {
   );
 });
 
+test('software product pick list sends the Program Number as product_id', () => {
+  const items = mapResponse(
+    {
+      query_type: 'pid_clarification_needed',
+      content: 'Which product?',
+      clarification_options: [
+        { value: '5765-H39', label: 'IBM PowerHA SystemMirror for AIX Standard Edition 7.2.10 (5765-H39)' },
+      ],
+      resolved: {},
+    },
+    'Can I move PowerHA to another server?',
+  );
+  const { prompt, param, resolved } = items[1].user_defined;
+  assert.equal(param, 'product_id');
+  assert.deepEqual(
+    buildRequestBody('PowerHA', { prompt, param, value: '5765-H39', resolved }),
+    {
+      collection_name: 'sales_manuals',
+      prompt: 'Can I move PowerHA to another server?',
+      top_k: 3,
+      product_id: '5765-H39',
+    },
+  );
+});

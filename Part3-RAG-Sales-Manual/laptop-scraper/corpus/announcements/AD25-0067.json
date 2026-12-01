@@ -1,0 +1,58 @@
+{
+ "page_title": "AIX enhancements 3Q 2025",
+ "published": "8 July 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "25 July 2025, for electronic delivery\n\n29 July 2025, for physical delivery",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "The IBM AIX operating system is an open standards-based UNIX operating system that has been the foundation of mission-critical workloads and databases for tens of thousands of customers for over 35 years. AIX provides an enterprise-class IT infrastructure that delivers the reliability, availability, performance, and security that is required for organizations to be successful in a global economy.Now, IBM offers the following updates and enhancements to the AIX operating system and products that include AIX:\n\n**IBM AIX 7 Enterprise Edition 1.13**\n\nIBM has updated the AIX 7 Enterprise Edition and its corresponding subscription offering to version 1.13. The bundled software components offered with AIX 7 Enterprise Edition 1.13 (5765-CD3 and 5765-2E1) now include:\n\n- IBM AIX 7.3 TL3 or IBM AIX 7.2 TL5\n- IBM PowerSC® 2.3\n- IBM PowerVC for Private Cloud® 2.3.1\n- IBM VM Recovery Manager® HA 1.9\n- IBM Tivoli® Monitoring 6.3\n\nThe bundle components are updated as follows:\n\n- AIX 7.3 TL3 has been updated with service pack 1\n- AIX 7.2 TL5 has been updated with service pack 10\n- IBM PowerSC® 2.3 has been updated from 2.2 to 2.3\n- IBM PowerVC for Private Cloud has been updated from 2.3.0 to 2.3.1\n- IBM VM Recovery Manager® HA has been updated from 1.8 to 1.9\n\nAdditional information\n\n- Clients with active Software Maintenance (SWMA) or subscriptions for earlier versions of AIX Standard Edition or AIX Enterprise Edition are entitled to upgrade at no charge. To update, download, or install, see the IBM Entitled Systems Support website.\n- Clients can choose either AIX 7.3 TL3 or AIX 7.2 TL5.\n- Clients selecting AIX 7.2 TL5 can later upgrade to AIX 7.3 TL3 at any time, provided SWMA or subscription is current.\n- Clients with AIX Enterprise Edition can trade up to IBM Private Cloud Edition with AIX.\n\n**IBM Private Cloud Edition 1.13**\n\nIBM has updated the Private Cloud Edition and its corresponding subscription offering to version 1.13. The bundled software components offered with Private Cloud Edition 1.13 (5765-ECB and 5765-6C1) now include:\n\n- IBM PowerSC 2.3\n- IBM PowerVC for Private Cloud 2.3.1\n- IBM VM Recovery Manager DR 1.9\n- IBM Tivoli Monitoring 6.3\n\nThe bundle components are updated as follows:\n\n- IBM PowerSC® 2.3 has been updated from 2.2 to 2.3\n- IBM PowerVC for Private Cloud has been updated from 2.3.0 to 2.3.1\n- IBM VM Recovery Manager® DR has been updated from 1.8 to 1.9\n- Cloud Management Console (CMC) has been updated from 1.22 to 1.23.\n\n**IBM Private Cloud Edition with AIX 1.13**\n\nIBM has updated Private Cloud Edition with AIX and its corresponding subscription offering to version 1.13. The bundled software components offered with Private Cloud Edition with AIX 1.13 (5765-CBA and 5765-2C1) now include:\n\n- IBM AIX 7.3 TL3 or IBM AIX 7.2 TL5\n- IBM PowerSC 2.3\n- IBM PowerVC for Private Cloud 2.3.1\n- IBM VM Recovery Manager DR 1.9\n- IBM Tivoli Monitoring 6.3\n\nThe bundle components are updated as follows:\n\n- AIX 7.3 TL3 has been updated with service pack 1\n- AIX 7.2 TL5 has been updated with service pack 10\n- IBM PowerSC® 2.3 has been updated from 2.2 to 2.3\n- IBM PowerVC for Private Cloud has been updated from 2.3.0 to 2.3.1\n- IBM VM Recovery Manager® DR has been updated from 1.8 to 1.9\n- Cloud Management Console (CMC) has been updated from 1.22 to 1.23.\n\n**Additional information for IBM Private Cloud Edition**\n\nPrivate Cloud Edition 1.13 and Private Cloud Edition 1.13 with AIX 7 include an entitlement for subscription to IBM Cloud® Management Console (5765-CMT) for the same term as their SWMA.\n\nClients with active SWMA or subscriptions for earlier versions of Private Cloud Edition or Private Cloud with AIX are entitled to upgrade at no charge. To update, download, or install, see the IBM Entitled Systems Support website.\n\nClients can choose either AIX 7.3 TL3 or AIX 7.2 TL5.\n\nClients selecting AIX 7.2 TL5 can later upgrade to AIX 7.3 TL3 at any time, provided SWMA or subscription is current.\n\nClients with AIX Enterprise Edition can trade up to Private Cloud Edition with AIX.\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.\n\n**VM Recovery Manager 1.9**\n\nVM Recovery Manager provides automated VM management in the data center and disaster recovery management between sites. In IBM Power Virtual Server public the the product is called DR Automation. DR Automation provides automated disaster recover management between geographically dispersed Power Virtual Server data centers.\n\n- Work group support for HA-DR-HA\n- Failover rehearsal for IBM Power Virtual Server",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Key requirements",
+   "text": "An IBM Power8, Power9, Power10, Power11 technology-based server is required.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "| Program number | VRM | Program name |\n|---|---|---|\n| 5765-CD3 | 1.13.0 | IBM AIX 7 Enterprise Edition |\n| 5765-2E1 | 1.13.0 | IBM AIX 7 Enterprise Edition Subscription |\n| 5765-ECB | 1.13.0 | IBM Private Cloud Edition |\n| 5765-6C1 | 1.13.0 | IBM Private Cloud Edition Subscription |\n| 5765-CBA | 1.13.0 | IBM Private Cloud Edition with AIX 7 |\n| 5765-2C1 | 1.13.0 | IBM Private Cloud Edition with AIX 7 Subscription |\n| 5765-VRM | 1.9.0 | IBM VM Recovery Manager® HA |\n| 5765-RH2 | 1.9.0 | IBM VM Recovery Manager® HA Subscription |\n| 5765-DRG | 1.9.0 | IBM VM Recovery Manager® DR |\n| 5765-RD2 | 1.9.0 | IBM VM Recovery Manager® DR Subscription |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "| Program identifier | License Information document title | License Information document number |\n|---|---|---|\n| 5765-CD35765-2E1 | IBM AIX 7.2 Enterprise Edition V1.13IBM AIX 7.2 Enterprise Edition Subscription | L-MJQA-VDFFXM |\n| 5765-CD35765-2E1 | IBM AIX 7.3 Enterprise Edition V1.13IBM AIX 7.3 Enterprise Edition Subscription | L-KXJH-RB93Z4 |\n| 5765-ECB5765-6C1 | IBM Private Cloud Edition V1.13IBM Private Cloud Edition Subscription V1.13 | L-CPLC-7VUAT8 |\n| 5765-CBA5765-2C1 | IBM Private Cloud Edition with AIX 7.2 V1.13IBM Private Cloud Edition with AIX 7.2 Subscription V1.13 | L-XNMM-ZEX4R2 |\n| 5765-CBA5765-2C1 | IBM Private Cloud Edition with AIX 7.3 V1.13IBM Private Cloud Edition with AIX 7.3 Subscription V1.13 | L-ESPT-URCYQW |\n| 5765-VRM5765-RH2 | IBM VM Recovery Manager® HA V1.9IBM VM Recovery Manager® HA Subscription V1.9 | L-NKDQ-QSQV82 |\n| 5765-DRG5765-RD2 | IBM VM Recovery Manager® DR V1.9IBM VM Recovery Manager® DR Subscription V1.9 | L-KULX-DUYQGP |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical support",
+   "text": "Program technical support will be available based on the\n\nIBM Support lifecycle\n\npage. Additional details may be available on the\n\nProduct lifecycle\n\npages:\n\n- IBM AIX 7 Enterprise Edition (5765-CD3)\n- IBM AIX 7 Enterprise Edition Subscription (5765-2E1)\n- IBM Private Cloud Edition (5765-ECB)\n- IBM Private Cloud Edition Subscription (5765-6C1)\n- IBM Private Cloud Edition with AIX 7 (5765-CBA)\n- IBM Private Cloud Edition with AIX 7 Subscription (5765-2C1)\n- IBM VM Recovery Manager® HA (5765-VRM)\n- IBM VM Recovery Manager® HA Subscription (5765-RH2)\n- IBM VM Recovery Manager® DR (5765-DRG)\n- IBM VM Recovery Manager® DR Subscription (5765-RD2)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "8485cdfa02e2df8122f33cfb32765aa0056f266d387cfa118f95fbd5f23cd919",
+ "id": "AD25-0067",
+ "url": "https://www.ibm.com/docs/en/announcements/aix-enhancements-3q2025",
+ "scraped_at": "2026-11-30T14:36:43.351715",
+ "index": {
+  "title": "AIX enhancements 3Q 2025",
+  "year": "2025",
+  "quarter": "2025-3Q",
+  "month": "July"
+ }
+}

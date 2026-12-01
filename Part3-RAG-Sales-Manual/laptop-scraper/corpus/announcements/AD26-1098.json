@@ -1,0 +1,40 @@
+{
+ "page_title": "IBM Reinstates miscellaneous feature codes in selected Power servers",
+ "published": "13 October 2026",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "13 October 2026",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "Effective 13 October 2026, IBM has reinstated selected miscellaneous features for selected systems. These features had previously been scheduled for withdrawal under the following IBM Hardware Withdrawal Announcement:\n\n- AD26-0873 , dated 22 September 2026",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Product number",
+   "text": "| Description | Machine type | Model | Feature |\n|---|---|---|---|\n| PCIe4 32Gb 4-port Optical Fibre Channel Adapter | 9043 | MRU | EN1L |\n| PCIe4 32Gb 4-port Optical Fibre Channel Adapter | 9080 | HEU | EN1L |\n| PCIe4 32Gb 4-port Optical Fibre Channel Adapter | 9824 | 22A | EN1L |\n| PCIe4 32Gb 4-port Optical Fibre Channel Adapter | 9824 | 42A | EN1L |\n| PCIe4 32Gb 4-port Optical Fibre Channel Adapter | 9856 | 22H | EN1L |\n| PCIe4 32Gb 4-port Optical Fibre Channel Adapter | 9856 | 42H | EN1L |\n| PCIe4 64Gb 2-port Optical Fibre Channel Adapter | 9043 | MRU | EN1N |\n| PCIe4 64Gb 2-port Optical Fibre Channel Adapter | 9080 | HEU | EN1N |\n| PCIe4 64Gb 2-port Optical Fibre Channel Adapter | 9824 | 22A | EN1N |\n| PCIe4 64Gb 2-port Optical Fibre Channel Adapter | 9824 | 42A | EN1N |\n| PCIe4 64Gb 2-port Optical Fibre Channel Adapter | 9856 | 22H | EN1N |\n| PCIe4 64Gb 2-port Optical Fibre Channel Adapter | 9856 | 42H | EN1N |\n| OM3 Cable LC/LC 5m | 9043 | MRU | 5835 |\n| OM3 Cable LC/LC 5m | 9080 | HEU | 5835 |\n| OM3 Cable LC/LC 5m | 9824 | 22A | 5835 |\n| OM3 Cable LC/LC 5m | 9856 | 22H | 5835 |\n| Standard Shipping and Handling Indicator | 5838 | PS1 | PWCJ |\n| Standard Shipping and Handling Indicator | 5838 | PS5 | PWCJ |\n| Standard Shipping and Handling Indicator | 5838 | S51 | PWCJ |\n| Standard Shipping and Handling Indicator | 5838 | S53 | PWCJ |\n| Standard Shipping and Handling Indicator | 5838 | S55 | PWCJ |\n| Standard Shipping and Handling Indicator | 5838 | S71 | PWCJ |\n| Standard Shipping and Handling Indicator | 5838 | S73 | PWCJ |\n| Standard Shipping and Handling Indicator | 5838 | S75 | PWCJ |\n| Standard Shipping and Handling Indicator | 5838 | XS1 | PWCJ |\n| Standard Shipping and Handling Indicator | 5838 | XS5 | PWCJ |\n| Standard Shipping and Handling No/Charge – Exception | 5838 | PS1 | PWCL |\n| Standard Shipping and Handling No/Charge – Exception | 5838 | PS5 | PWCL |\n| Standard Shipping and Handling No/Charge – Exception | 5838 | S51 | PWCL |\n| Standard Shipping and Handling No/Charge – Exception | 5838 | S53 | PWCL |\n| Standard Shipping and Handling No/Charge – Exception | 5838 | S55 | PWCL |\n| Standard Shipping and Handling No/Charge – Exception | 5838 | S71 | PWCL |\n| Standard Shipping and Handling No/Charge – Exception | 5838 | S73 | PWCL |\n| Standard Shipping and Handling No/Charge – Exception | 5838 | S75 | PWCL |\n| Standard Shipping and Handling No/Charge – Exception | 5838 | XS1 | PWCL |\n| Standard Shipping and Handling No/Charge – Exception | 5838 | XS5 | PWCL |\n| 4.3m (14-Ft) 3PH/16A Power Cord Indicator | 5838 | PS1 | PWCS |\n| 4.3m (14-Ft) 3PH/16A Power Cord Indicator | 5838 | PS5 | PWCS |\n| 4.3m (14-Ft) 3PH/16A Power Cord Indicator | 5838 | S51 | PWCS |\n| 4.3m (14-Ft) 3PH/16A Power Cord Indicator | 5838 | S53 | PWCS |\n| 4.3m (14-Ft) 3PH/16A Power Cord Indicator | 5838 | S55 | PWCS |\n| 4.3m (14-Ft) 3PH/16A Power Cord Indicator | 5838 | S71 | PWCS |\n| 4.3m (14-Ft) 3PH/16A Power Cord Indicator | 5838 | S73 | PWCS |\n| 4.3m (14-Ft) 3PH/16A Power Cord Indicator | 5838 | S75 | PWCS |\n| 4.3m (14-Ft) 3PH/16A Power Cord Indicator | 5838 | XS1 | PWCS |\n| 4.3m (14-Ft) 3PH/16A Power Cord Indicator | 5838 | XS5 | PWCS |\n| Rack Content Specify: 8703-073 - 1EIA | 7965 | S42 | RC73 |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and conditions",
+   "text": "Program Technical Support will be available on or before the general availability date on the IBM Support Product Lifecycle website.\n\nNote: Note:\n\nThe offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Consult with your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "96846e113784c8dd25237b96404a545024d66e232770258c2ee3f18134bfe364",
+ "id": "AD26-1098",
+ "url": "https://www.ibm.com/docs/en/announcements/reinstates-miscellaneous-feature-codes-in-selected-power-servers",
+ "scraped_at": "2026-11-30T14:15:59.673747",
+ "index": {
+  "title": "IBM Reinstates miscellaneous feature codes in selected Power servers",
+  "year": "2026",
+  "quarter": "2026-4Q",
+  "month": "October"
+ }
+}

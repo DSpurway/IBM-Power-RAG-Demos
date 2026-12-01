@@ -1,0 +1,70 @@
+{
+ "page_title": "IBM Power Expert Care for Power11 systems",
+ "published": "8 July 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "25 July 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "Managing your systems and devices should be straightforward, especially when acquiring essential services. Power Expert Care service tiers simplify this process, allowing you to seamlessly obtain IT services during the product purchase, avoiding extended procurement and contracting steps. By choosing the Power Expert Care Premium tier, you can include Premium Adder elements, offering fixed pricing coverage for the services listed below:\n\nEnhanced response time available\n\nEnhanced response time (support response time) is the elapsed time between a case opened and the IBM technical support team acknowledging the case submission. When you purchase Power Expert Care Premium, you are entitled to an enhanced support response time which prioritizes and shortens IBM's technical support team engagement to 30 minutes on Severity one and Severity two cases. Prioritized technical support engagement through Expert Care Premium provides the quickest way of getting the best level of support that exists in the Power systems industry.\n\nAccess to Technical Account Manager (TAM)\n\nIBM provides a TAM to serve as your key interface for in-scope software and hardware, delivering partnership and consultancy as well as direct engagement on high-priority support cases.\n\n**Firmware and microcode compatibility analysis:**\n\nIBM Technical Account Manager (TAM) will provide code compatibility analysis services that examine the interaction between a system, and dependencies among hardware, microcode, and device drivers. The devices may include disks, Hardware Management Console, and adapters.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "Technical Account Manager (TAM) is a critical product-based support role that will serve as the key Client interface for in scope hardware and software, delivering partnership and consultancy, as well as direct engagement on high priority support cases. TAM support is offered in English and only during client’s business hours. Upon request and mutual agreement by the parties, TAM support in other languages may be arranged, if available.\n\nKey tasks fulfilled by the TAM include:\n\n- Assists in Call Home enablement essential for proactive IBM engagement against error reporting, autonomous error resolution (AER), and zero planned down-time (ZPD); AER & ZPD are available on Power11\n- Assists in Support Insights enablement for predictive support capabilities and TAM monthly reports\n- Provides System firmware and microcode compatibility analysis recommendations and report (Limited to P11 Premium tier clients only)\n- Provides software roadmap and life cycle information\n- Provides high impact pervasive (HIPER) information for Client impact avoidance\n- Provides best practices documentation\n- Provides Priority handling of Severity 1 and Severity 2 problems\n- Leads direct engagement on support cases, drives case trajectory, and complex issue resolution\n- Delivers relationship management including welcome calls, support plan, monthly reporting, and quarterly meetings\n- Engages resources on Client’s behalf for Remote Code Load on P10 Premium Expert Care\n- Engages resources on Client’s behalf for Remote Code Load and/or On-site code load when applicable on P11 Premium Expert Care. On-site Code load services are not included as part of Premium Expert Care and need to be purchased separately\n- Facilitates change management by communicating planned events to appropriate support team\n\nFor when in case Power10 or Power11 is SAP HANA configured machine, Key tasks fulfilled by the TAM includes the above points in addition to the below:\n\n- TAM will assist and supports SAP HANA environment best practices\n- Troubleshooting and coordination of resources to achieve technical resolution of client's reported problem for the SW/HW stack hosting HANA workload\n- Technical recommendations that include but not limited to (identifying errors/potential issues/ known defect, environment optimization recommendations) related to SAP HANA environment\n\nOptional: Hardware/Hardware Management Console (HMC), Operating systems (AIX/IBMi), Power HA, Power VM health checks (available for attachment).",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Key requirements",
+   "text": "SWMA coverage is a prerequisite and must be aligned with the same number of years selected for the Power Expert Care Advanced tier, or Power Expert Care Premium tier.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "| Program number | VRM | Program name |\n|---|---|---|\n| 5771-PAD | 1.0.0 | Expert Care Premium Adder 1Y |\n| 5772-PAD | 1.0.0 | Expert Care Premium Adder 2Y |\n| 5773-PAD | 1.0.0 | Expert Care Premium Adder 3Y |\n| 5774-PAD | 1.0.0 | Expert Care Premium Adder 4Y |\n| 5775-PAD | 1.0.0 | Expert Care Premium Adder 5Y |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "Expert Care Premium Adder 1Y 1.0.0 introduces the following feature numbers:\n\n| Program number | Feature description | OTC Feature numbers | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|---|\n| 5771-PAD | Power Expert Care Premium Elements 1Y H | 0002 | A1HN | P2GCDA |\n| 5771-PAD | Power Expert Care Premium Elements HANA 1Y H | 0001 | A1HM | P2GBDA |\n\nExpert Care Premium Adder 2Y 1.0.0 introduces the following feature numbers:\n\n| Program number | Feature description | OTC Feature numbers | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|---|\n| 5772-PAD | Power Expert Care Premium Elements 2Y H | 0255 | 0255 | P0EHC6 |\n| 5772-PAD | Power Expert Care Premium Elements HANA 2Y H | 0254 | 0254 | P0EGC6 |\n\nExpert Care Premium Adder 3Y 1.0.0 introduces the following feature numbers:\n\n| Program number | Feature description | OTC Feature numbers | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|---|\n| 5773-PAD | Power Expert Care Premium Elements 3Y H | 0004 | A0WU | P1WLDH |\n| 5773-PAD | Power Expert Care Premium Elements 3Y M | 0005 | A0WV | P1WMDH |\n| 5773-PAD | Power Expert Care Premium Elements 3Y L | 0006 | A0WW | P1WNDH |\n| 5773-PAD | Power Expert Care Premium Elements Hana 3Y H | 0001 | A0WQ | P1WHDH |\n| 5773-PAD | Power Expert Care Premium Elements Hana 3Y M | 0002 | A0WR | P1WJDH |\n| 5773-PAD | Power Expert Care Premium Elements Hana 3Y L | 0003 | A0WT | P1WKDH |\n\nExpert Care Premium Adder 4Y 1.0.0 introduces the following feature numbers:\n\n| Program number | Feature description | OTC Feature numbers | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|---|\n| 5774-PAD | Power Expert Care Premium Elements 4Y H | 0208 | 0208 | H3ZCDD |\n| 5774-PAD | Power Expert Care Premium Elements 4Y M | 0209 | 0209 | H3ZDDD |\n| 5774-PAD | Power Expert Care Premium Elements 4Y L | 0210 | 0210 | H3ZEDD |\n| 5774-PAD | Power Expert Care Premium Elements Hana 4Y H | 0211 | 0211 | H3ZFDD |\n| 5774-PAD | Power Expert Care Premium Elements Hana 4Y M | 0212 | 0212 | H3ZGDD |\n| 5774-PAD | Power Expert Care Premium Elements Hana 4Y L | 0213 | 0213 | H3ZHDD |\n\nExpert Care Premium Adder 5Y 1.0.0 introduces the following feature numbers:\n\n| Program number | Feature description | OTC Feature numbers | United States | Asia Pacific/Canada/Japan | Europe Middle East and Africa /Latin America |\n|---|---|---|---|---|---|\n| 5775-PAD | Power Expert Care Premium Elements 5Y H | 0001 | A0QP | MAGN2B |\n| 5775-PAD | Power Expert Care Premium Elements 5Y M | 0002 | A0QQ | MAGP2B |\n| 5775-PAD | Power Expert Care Premium Elements 5Y L | 0003 | A0QR | MAGR2B |\n| 5775-PAD | Power Expert Care Premium Elements Hana 5Y H | 0004 | A0QT | MAGS2B |\n| 5775-PAD | Power Expert Care Premium Elements Hana 5Y M | 0005 | A0QU | MAGT2B |\n| 5775-PAD | Power Expert Care Premium Elements Hana 5Y L | 0006 | A0QV | MAGU2B |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical information",
+   "text": "Hardware requirements\n\n- Power E1180 (9080-HEU)\n- Power E1150 (9043-MRU)\n- Power S1122 (9824-22A)\n- Power S1124 (9824-42A)\n- Power L1122 (9856-22H)\n- Power L1124 (9856-42H)\n\nSoftware requirements\n\nTechnical Account Manager for AIX® or IBM i\n\n- IBM SWMA for AIX (if AIX is present on the target server)\n- IBM SWMA for IBM i (if IBM i is present on the target server)\n- IBM SWMA for the AIX-related or IBM-related IBM Power license programs\n\nTechnical Account Manager for Linux or SAP HANA\n\n- Distributor Linux (Red Hat, SUSE, or Ubuntu) -- Subscription and IBM Support Line for Linux\n- IBM Support Line for Linux",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Regional availability",
+   "text": "Announced and supported for the following regions and countries:\n\n- North America: United States, Canada (including Aruba, Bahamas, Barbados, Bermuda, Cayman Islands, Curacao, Guyana, Jamaica, Saint Lucia, Suriname, and Trinidad and Tobago)\n- Europe: Aland Islands, Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Holy See (Vatican City State), Hungary, Ireland, Israel, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Ukraine, and United Kingdom\n- Middle East and Africa: Egypt, Ghana, Kenya, Morocco, Nigeria, Pakistan, Saudi Arabia, South Africa, Tunisia, Turkey, and United Arab Emirates\n- Asia Pacific: Hong Kong, Macao, Sri Lanka, Republic of Korea, Australia, Brunei Darussalam, India, Indonesia, Malaysia, New Zealand, Philippines, Singapore, Thailand, Taiwan, Japan\n- Latin America: Argentina, Brazil, Chile, Colombia, Ecuador, Peru, Mexico, Uruguay",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "e1b1aab8365c0bb3e6067cf2fa59d8c3aaaa72e6834f1d420e4f13ddee386d25",
+ "id": "AD25-0970",
+ "url": "https://www.ibm.com/docs/en/announcements/power-expert-care-power11-systems",
+ "scraped_at": "2026-11-30T14:39:29.012733",
+ "index": {
+  "title": "IBM Power Expert Care for Power11 systems",
+  "year": "2025",
+  "quarter": "2025-3Q",
+  "month": "July"
+ }
+}

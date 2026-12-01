@@ -1,0 +1,89 @@
+{
+ "page_title": "IBM introduces IBM Concert Subscription for Power",
+ "published": "11 November 2025",
+ "tree": [
+  {
+   "level": 2,
+   "title": "Planned availability date",
+   "text": "21 November 2025",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Overview",
+   "text": "IBM Concert Subscription for Power makes the Power specific subset of IBM Concert capabilities for Power Infrastructure Vulnerability Management available to Power customers as a stand-alone product offering orderable through IBM Power sales channels under a subscription license. IBM Concert Subscription for Power enables automated discovery assessment and remediation of vulnerabilities across your IBM Power environment.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Description",
+   "text": "IBM Concert, announced at IBM Think 2024, provides generative AI driven insights for your applications and puts site reliability engineers (SREs) and developers in control, enabling them to simplify and optimize their operations across any environment.\n\nIBM Concert Subscription for Power makes the Power specific subset of IBM Concert capabilities (dimensions) providing Power Vulnerability Management available to Power customers as a stand-alone product offering orderable through IBM Power sales channels. IBM Concert Subscription for Power enables automated discovery assessment and remediation of vulnerabilities across your IBM Power environment.\n\nWith IBM Concert Subscription for Power you can:\n\n- Collect IBM Power inventory from connected Power HMCs using discovery workflows\n- Ingest and assess IBM vulnerability advisories for Power\n- Prioritize and schedule remediation actions\n- Review, approve, and track maintenance progress\n\nThe vulnerability management capability supports a subset of IBM Power components, including Hardware Management Console (HMC), systems, firmware, and IO adapters.\n\nKey Capabilities\n\n- Inventory collection : Discovery workflows connect to one or more HMCs to collect detailed IBM Power system inventory.\n- Advisory analysis : Concert ingests IBM security bulletins and uses watsonx.ai to recommend the best fix versions.\n- Assessment : The system regularly checks your environment for exposure to known vulnerabilities based on scheduled workflows.\n- Remediation : Patch HMCs, VIOS (including IO adapters), and system firmware through automated, approval-driven workflows.\n\nBenefits\n\n- Improved security with proactive vulnerability detection and timely remediation\n- Increased automation with minimal manual effort using prebuilt workflows\n- Faster decision-making through CVE severity insights and AI-recommended fix versions\n- Centralized view of impacted components, actions, and their remediation status\n\n**Program information**\n\nProgram information, including system requirements, tech notes, training, support, and more, will be available on or before planned availability in IBM Documentation.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Key requirements",
+   "text": "- IBM Concert Subscription for Power can be deployed on Power using Red Hat OpenShift Container Platform, or on X86 platform.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Program number",
+   "text": "- IBM Concert Subscription for Power (5765-CON)\n- IBM Concert Subscription for Power 1Y (5765-CN1)\n- IBM Concert Subscription for Power 2Y (5765-CN2)\n- IBM Concert Subscription for Power 3Y (5765-CN3)\n- IBM Concert Subscription for Power 4Y (5765-CN4)\n- IBM Concert Subscription for Power 5Y (5765-CN5)\n- IBM Concert Subscription for Power 1Y Registration (5771-CON)\n- IBM Concert Subscription for Power 2Y Registration (5772-CON)\n- IBM Concert Subscription for Power 3Y Registration (5773-CON)\n- IBM Concert Subscription for Power 4Y Registration (5774-CON)\n- IBM Concert Subscription for Power 5Y Registration (5775-CON)",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Terms and Conditions",
+   "text": "| Program identifier | License Information document title | License Information document title |\n|---|---|---|\n| 5765-CON | IBM Concert Subscription for Power | L-TFSX-Z2G5FV |",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Technical support",
+   "text": "Program Technical Support will be available based on the SC-2 (5765-CON) policy as detailed on the IBM Software Support Lifecycle Policies page. Additional details may be available on the Product lifecycle page.",
+   "children": []
+  },
+  {
+   "level": 2,
+   "title": "Ordering information",
+   "text": "",
+   "children": [
+    {
+     "level": 3,
+     "title": "IBM Concert Subscription for Power introduces the following feature numbers",
+     "text": "| Description | US feature | Asia Pacific, Canada, Japan feature | Latin America, Europe Middle East and Africa feature |\n|---|---|---|---|\n| Concert Subs for Power | 0001 | C4EK | V8YPBG |\n\n| Description | Supply features (No charge) | US feature | Asia Pacific, Canada, Japan feature | Latin America, Europe Middle East and Africa feature |\n|---|---|---|---|---|\n| Concert Subs for Power | 5809 | 5809 | 5809 |\n\n| Program number | Description | Process option features (No charge) | US feature | Asia Pacific, Canada, Japan feature | Latin America, Europe Middle East and Africa feature |\n|---|---|---|---|---|---|\n| 5765-CON | Subscription Term Registration | 3439 | 3439 | 3439 |\n| 5765-CON | Subscription Entitlement | 6000 | 6000 | 6000 |",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "IBM Concert Subscription for Power introduces the following feature numbers",
+     "text": "| Program number | Description | Billing information | US feature | Asia Pacific, Canada, Japan feature | Latin America, Europe Middle East and Africa feature |\n|---|---|---|---|---|---|\n| 5765-CN1 | Concert Subs for Power 1Y | 0001 | C4EL | V8YHBG |\n| 5765-CN2 | Concert Subs for Power 2Y | 0001 | C4EM | V8YJBG |\n| 5765-CN3 | Concert Subs for Power 3Y | 0001 | C4EN | V8YKBG |\n| 5765-CN4 | Concert Subs for Power 4Y | 0001 | C4EP | V8YLBG |\n| 5765-CN5 | Concert Subs for Power 5Y | 0001 | C4EQ | V8YNBG |",
+     "children": []
+    },
+    {
+     "level": 3,
+     "title": "IBM Concert Subscription for Power Registration introduces the following feature numbers",
+     "text": "| Program number | Description | Billing information | US feature | Asia Pacific, Canada, Japan feature | Latin America, Europe Middle East and Africa feature |\n|---|---|---|---|---|---|\n| 5771-CON | Concert Subs Power 1Y Reg | 0001 | A1KT | Z2HNJA |\n| 5772-CON | Concert Subs Power 2Y Reg | 0260 | 0260 | M0ENTA |\n| 5773-CON | Concert Subs Power 3Y Reg | 0001 | A1AF | U1WVC5 |\n| 5774-CON | Concert Subs Power 4Y Reg | 0218 | 0218 | M3ZNTB |\n| 5775-CON | Concert Subs Power 5Y Reg | 0001 | A0RE | MAG0TC |\n\n| Program number | Description | Process option information (No-Charge) | US feature | Asia Pacific, Canada, Japan feature | Latin America, Europe Middle East and Africa feature |\n|---|---|---|---|---|---|\n| 5771CON | 1 Year Registration | 6000 | 6000 | 6000 |\n| 5772CON | 2 Year Registration | 6000 | 6000 | 6000 |\n| 5773CON | 3 Year Registration | 6000 | 6000 | 6000 |\n| 5774CON | 4 Year Registration | 6000 | 6000 | 6000 |\n| 5775CON | 5 Year Registration | 6000 | 6000 | 6000 |",
+     "children": []
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "title": "Additional information",
+   "text": "- The offerings in this announcement might not be available for purchase in all countries or regions. Purchase availability can be affected by multiple factors that include support availability, service availability, and government regulations. Contact your IBM representative or IBM Business Partner for availability information.\n- The export control status under US export regulations is available for an offering in the IBM Software Classification Look-up Tool . Contact your IBM representative or IBM Business Partner for availability information.",
+   "children": []
+  }
+ ],
+ "html_sha256": "ab0ab08b32d9257cb272fe275845e04fb9d1c043917696cf76e9974eb744997d",
+ "id": "AD25-1423",
+ "url": "https://www.ibm.com/docs/en/announcements/concert-subscription-power",
+ "scraped_at": "2026-11-30T14:24:10.027393",
+ "index": {
+  "title": "IBM introduces IBM Concert Subscription for Power",
+  "year": "2025",
+  "quarter": "2025-4Q",
+  "month": "November"
+ }
+}
