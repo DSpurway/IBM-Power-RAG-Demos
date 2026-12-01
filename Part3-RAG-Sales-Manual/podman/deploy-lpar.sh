@@ -31,6 +31,7 @@ C_BE=sa-rag-backend
 C_UI=sa-ui
 V_OS=sa-opensearch-data
 V_HF=sa-hf-cache
+V_DATA=sa-data                      # usage counters + feedback (SQLite), see rag-backend/usage_metrics.py
 IMG_BE=localhost/sa-rag-backend:latest
 IMG_UI=localhost/sa-ui:latest
 IMG_OS=icr.io/ppc64le-oss/opensearch-ppc64le:3.3.0
@@ -87,6 +88,7 @@ up() {
     podman network exists "${NET}" || podman network create "${NET}" >/dev/null
     podman volume exists "${V_OS}" || podman volume create "${V_OS}" >/dev/null
     podman volume exists "${V_HF}" || podman volume create "${V_HF}" >/dev/null
+    podman volume exists "${V_DATA}" || podman volume create "${V_DATA}" >/dev/null
 
     for c in "${C_UI}" "${C_BE}" "${C_OS}"; do podman rm -f "${c}" >/dev/null 2>&1 || true; done
 
@@ -115,6 +117,7 @@ up() {
         -e CORS_ORIGIN='*' \
         -e HF_HOME=/hf-cache \
         -v "${V_HF}:/hf-cache" \
+        -e SA_DATA_DIR=/data -v "${V_DATA}:/data" \
         "${IMG_BE}" >/dev/null
 
     say "Starting UI on 0.0.0.0:${UI_PORT}"
@@ -145,7 +148,7 @@ logs() {
 
 down() {
     for c in "${C_UI}" "${C_BE}" "${C_OS}"; do podman rm -f "${c}" >/dev/null 2>&1 || true; done
-    say "Containers removed. Volumes ${V_OS} and ${V_HF} kept."
+    say "Containers removed. Volumes ${V_OS}, ${V_HF} and ${V_DATA} kept."
 }
 
 # Daily check of the Sales Manuals: the backend asks the Code Engine scraper for each page, compares the content

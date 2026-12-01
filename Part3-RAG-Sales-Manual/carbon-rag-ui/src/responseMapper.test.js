@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
+  buildFeedbackPayload,
   buildRequestBody,
   escapeHtml,
   mapResponse,
@@ -142,6 +143,7 @@ test('software product pick list sends the Program Number as product_id', () => 
   );
   const { prompt, param, resolved } = items[1].user_defined;
   assert.equal(param, 'product_id');
+
   assert.deepEqual(
     buildRequestBody('PowerHA', { prompt, param, value: '5765-H39', resolved }),
     {
@@ -151,4 +153,39 @@ test('software product pick list sends the Program Number as product_id', () => 
       product_id: '5765-H39',
     },
   );
+});
+
+test('answers carry a feedback id; clarification questions do not', () => {
+  const [text] = mapResponse({ content: 'answer' }, 'q');
+  assert.equal(text.message_item_options.feedback.is_on, true);
+  const clar = mapResponse(
+    { query_type: 'pid_clarification_needed', clarification_options: [{ value: 'x', label: 'x' }] },
+    'q',
+  );
+  assert.equal(clar[0].message_item_options, undefined);
+});
+
+test('a submitted thumbs-down carries the question and answer; a thumbs-up carries the flag', () => {
+  const [text] = mapResponse(
+    { content: 'Two versions', query_type: 'rag', processing_method: 'full_rag_generation' },
+    'What versions of PowerSC are there?',
+  );
+  const event = {
+    interactionType: 'submitted',
+    isPositive: false,
+    text: 'missed 2.1',
+    categories: ['Wrong answer'],
+    messageItem: text,
+  };
+  assert.deepEqual(buildFeedbackPayload(event), {
+    positive: false,
+    text: 'missed 2.1',
+    categories: ['Wrong answer'],
+    question: 'What versions of PowerSC are there?',
+    answer: 'Two versions',
+    query_type: 'rag',
+    method: 'full_rag_generation',
+  });
+  assert.equal(buildFeedbackPayload({ ...event, interactionType: 'detailsOpened' }), null);
+  assert.equal(buildFeedbackPayload({ ...event, isPositive: true }).positive, true);
 });

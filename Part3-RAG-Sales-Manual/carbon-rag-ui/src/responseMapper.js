@@ -31,6 +31,45 @@ function userDefined(type, data) {
   };
 }
 
+// Thumbs up/down on an answer. The question and answer are remembered under the feedback id so that a
+// thumbs-down can be sent with the context needed to investigate it (the backend keeps nothing otherwise).
+const FEEDBACK_NEGATIVE_CATEGORIES = [
+  'Wrong answer',
+  'Wrong product or server',
+  'Missing information',
+  'Not what I asked',
+];
+const feedbackContexts = new Map();
+let feedbackCounter = 0;
+
+function withFeedback(item, context) {
+  const id = `fb-${Date.now()}-${++feedbackCounter}`;
+  feedbackContexts.set(id, context);
+  return {
+    ...item,
+    message_item_options: {
+      feedback: {
+        is_on: true,
+        id,
+        show_positive_details: false,
+        categories: { positive: [], negative: FEEDBACK_NEGATIVE_CATEGORIES },
+      },
+    },
+  };
+}
+
+// Body for POST /api/feedback from a Carbon AI Chat FEEDBACK event; null until the user submits.
+export function buildFeedbackPayload(event) {
+  if (event?.interactionType !== 'submitted') return null;
+  const id = event.messageItem?.message_item_options?.feedback?.id;
+  return {
+    positive: Boolean(event.isPositive),
+    text: event.text || undefined,
+    categories: event.categories || [],
+    ...feedbackContexts.get(id),
+  };
+}
+
 export function buildRequestBody(prompt, pending) {
   const body = {
     collection_name: COLLECTION_NAME,
@@ -119,5 +158,11 @@ export function mapResponse(data, prompt) {
     );
   }
 
+  generic[0] = withFeedback(generic[0], {
+    question: prompt,
+    answer,
+    query_type: queryType,
+    method: data.processing_method,
+  });
   return generic;
 }

@@ -48,6 +48,10 @@ else:
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
+# Daily usage counts (no question text) and thumbs up/down feedback: /api/metrics, /api/feedback
+import usage_metrics
+usage_metrics.init_app(app)
+
 # Optional web scraping support
 try:
     from web_scraper import IBMDocsScraper, create_langchain_documents, IBMDocsScraperError

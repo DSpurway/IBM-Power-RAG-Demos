@@ -479,3 +479,19 @@ Detail in `ANNOUNCEMENTS_AND_LICENCES_PLAN.md` ("Progress 2026-11-30 (late)"). S
 - **Garbage guard:** `rag-backend/answer_guard.py` (`degenerate_reason`) rejects LLM answers with replacement characters, non-Latin letters not in the context, or quoted passages not found in the context. Software RAG path retries once at temperature 0, then shows the top passage with a note. Prompt now asks for 5 sentences max and no verbatim quotes. Tests: `test_answer_guard.py`.
 - **Deployed** with `.lpar/deploy_be.py` + `.lpar/rebuild-be.sh` (git-ignored). Live: PowerHA 5765-H37 -> "Yes, within your Enterprise" quoting L-KWJB-XKEU5M; IBM i 5770-SS1 and BRMS -> licence + Z126-6556; 5639-SPY -> standard terms; lifecycle and hardware questions unchanged.
 - **Not done:** `needs_review` (1) and the 20 `no_clause` licences were only spot-checked; non-move licence questions (sub-capacity etc.) still go to RAG; the PowerHA pick list still shows 3 Program Numbers that share one licence; the model-serving fault itself (Spyre/vLLM fp8) is not fixed, only guarded for the software path (the hardware RAG path has no guard yet).
+
+
+## UPDATE 2026-12-01 (evening) - usage counts and feedback, version-list questions, vocabulary-based product search
+
+**Deployed on the LPAR and pushed.**
+- **`search_by_name` (software_product_lookup.py):** the 131-word ignore list is gone. Only words that appear in a product name count (vocabulary built from `software_programs.json` + the manuals index on each call), whole-word matching with a plural fold, words in more than half the names dropped, plus `_WORDING_COLLISIONS` (19 words that are real name words but ordinary question wording, e.g. `was` = WAS, `lifecycle` = MERLIN). A new product whose name contains an everyday word may need adding there.
+- **"What versions of X are there?"** now goes to the lifecycle table (`is_software_lifecycle_query`, `_VERSION_LIST_RE`); requirement questions ("which versions need AIX 7.3") stay on RAG.
+- **Usage counts and feedback (`rag-backend/usage_metrics.py`, new):** SQLite in the new `sa-data` volume (`SA_DATA_DIR=/data`; `podman/deploy-lpar.sh` creates and mounts it). Counts only, per day: outcome (answered / clarification / error), query_type, processing method, total ms. **No question text is stored.** A clarification pick is counted as a follow-up, not a new question.
+  - `GET /api/metrics?days=31` daily + monthly: asked, answered, clarifications, errors, avg answer ms, thumbs up/down, answered by method.
+  - `POST /api/feedback`, `GET /api/feedback?negative=1&limit=50`. Thumbs-down keeps question, answer, categories and comment; thumbs-up keeps only the flag and any comment.
+  - UI: thumbs up/down under every answer (not clarifications); four negative categories; `buildFeedbackPayload` in `responseMapper.js`; the question and answer are kept in the browser under the feedback id and sent only on submit. Verified end to end in Chrome on the LPAR; test rows were deleted afterwards.
+  - Anyone who can reach the UI port can read `/api/metrics` and `/api/feedback` (same nginx proxy). Fine behind the firewall; add a token if the audience widens.
+  - To read: `curl http://spyre.aixncc.uk.ibm.com:8400/api/metrics` and `.../api/feedback?negative=1`. Reset: `.lpar/clear_usage.sh`.
+- Not done (optional): Slack webhook on thumbs-down; a metrics page in the UI.
+- Known: `detect_lifecycle_field` still matches by substring (`ga`, `eos` inside other words).
+- Python for backend tests that import Flask: `py -3.10` (default Python 3.14 has no Flask).

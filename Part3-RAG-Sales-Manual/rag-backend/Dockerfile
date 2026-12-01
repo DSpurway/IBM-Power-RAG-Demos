@@ -69,6 +69,7 @@ COPY software_manuals_index.json .
 COPY software_licence_service.py .
 COPY software_licences.json .
 COPY answer_guard.py .
+COPY usage_metrics.py .
 
 
 # Create PDF directory and copy sample PDFs
@@ -122,6 +123,7 @@ COPY --from=builder /app/software_manuals_index.json .
 COPY --from=builder /app/software_licence_service.py .
 COPY --from=builder /app/software_licences.json .
 COPY --from=builder /app/answer_guard.py .
+COPY --from=builder /app/usage_metrics.py .
 
 COPY --from=builder /app/pdfs /app/pdfs
 

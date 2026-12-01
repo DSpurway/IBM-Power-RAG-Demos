@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { BusEventType, ChatCustomElement, CornersType, UserType } from '@carbon/ai-chat';
 import './App.scss';
 import { Column, Content, Grid, Theme } from '@carbon/react';
+import { buildFeedbackPayload } from '../responseMapper.js';
 import { customSendMessage } from './customSendMessage.jsx';
 import HeaderNav from './HeaderNav.jsx';
 import { renderUserDefinedResponse } from './renderUserDefinedResponse.jsx';
@@ -26,8 +27,19 @@ const layout = { corners: CornersType.SQUARE, hasContentMaxWidth: false };
 const header = { title: 'Ask about IBM Power servers', hideMinimizeButton: true };
 const messaging = { customSendMessage };
 
+// Thumbs up/down: send once the user submits. A failure here must never disturb the chat.
+function onFeedback(event) {
+  const payload = buildFeedbackPayload(event);
+  if (!payload) return;
+  fetch('/api/feedback', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload),
+  }).catch(() => {});
+}
+
 function onAfterRender(instance) {
-  instance.on({ type: BusEventType.FEEDBACK, handler: () => {} });
+  instance.on({ type: BusEventType.FEEDBACK, handler: onFeedback });
   instance.messaging.addMessage({
     output: {
       generic: [
