@@ -1,4 +1,5 @@
 """Tests for usage_metrics.py (counts and feedback, no question text in the usage counters)."""
+from unittest import mock
 import os
 import sqlite3
 import sys
@@ -96,6 +97,54 @@ class UsageMetricsTest(unittest.TestCase):
         r = self.client.post('/api/generate', json={'prompt': 'E980 withdrawn'})
         self.assertEqual(r.status_code, 200)
         self.assertEqual(r.get_json()['query_type'], 'table_lookup')
+
+
+class _InlineThread:
+    """Runs the target at start() so the test does not wait on a real thread."""
+    def __init__(self, target, args=(), daemon=None):
+        self.target, self.args = target, args
+
+    def start(self):
+        self.target(*self.args)
+
+
+class SlackTest(unittest.TestCase):
+    NEGATIVE = {'positive': False, 'question': 'What <versions>?', 'answer': 'Two', 'text': 'missed 2.1',
+                'categories': ['Wrong answer'], 'method': 'full_rag_generation'}
+
+    def setUp(self):
+        self.env = mock.patch.dict(os.environ, {'SLACK_WEBHOOK_URL': 'https://hooks.example/x',
+                                                'SA_PUBLIC_URL': 'http://host:8400/'})
+        self.env.start()
+        self.thread = mock.patch.object(usage_metrics.threading, 'Thread', _InlineThread)
+        self.thread.start()
+
+    def tearDown(self):
+        self.thread.stop()
+        self.env.stop()
+
+    def test_thumbs_down_is_posted_with_context_and_link(self):
+        with mock.patch.object(usage_metrics.requests, 'post') as post:
+            post.return_value.status_code = 200
+            usage_metrics.notify_slack(self.NEGATIVE)
+        url = post.call_args.args[0]
+        text = post.call_args.kwargs['json']['text']
+        self.assertEqual(url, 'https://hooks.example/x')
+        self.assertIn('What &lt;versions&gt;?', text)      # Slack markup is escaped
+        self.assertIn('Wrong answer', text)
+        self.assertIn('missed 2.1', text)
+        self.assertIn('<http://host:8400/#/feedback|Open the Feedback page>', text)
+
+    def test_thumbs_up_and_missing_webhook_post_nothing(self):
+        with mock.patch.object(usage_metrics.requests, 'post') as post:
+            usage_metrics.notify_slack({'positive': True})
+            with mock.patch.dict(os.environ, {'SLACK_WEBHOOK_URL': ''}):
+                usage_metrics.notify_slack(self.NEGATIVE)
+        post.assert_not_called()
+
+    def test_slack_failure_is_swallowed(self):
+        with mock.patch.object(usage_metrics.requests, 'post', side_effect=OSError('no route')):
+            usage_metrics.notify_slack(self.NEGATIVE)  # must not raise
 
 
 if __name__ == '__main__':

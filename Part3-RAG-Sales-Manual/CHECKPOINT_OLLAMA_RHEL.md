@@ -495,3 +495,21 @@ Detail in `ANNOUNCEMENTS_AND_LICENCES_PLAN.md` ("Progress 2026-11-30 (late)"). S
 - Not done (optional): Slack webhook on thumbs-down; a metrics page in the UI.
 - Known: `detect_lifecycle_field` still matches by substring (`ga`, `eos` inside other words).
 - Python for backend tests that import Flask: `py -3.10` (default Python 3.14 has no Flask).
+
+
+### DEPLOYED 2026-12-02: Feedback page + Slack notification (Slack webhook not yet configured)
+Status: backend tests (9), UI tests (11), lint and build all pass. Deployed to the LPAR and checked in Chrome: `#/feedback` shows the monthly/daily tables and an expandable thumbs-down row (answer shown, reason tag, comment, method). Test data cleared with `.lpar/clear_usage.sh`.
+Slack: from the LPAR, `curl https://hooks.slack.com` fails with "Connection reset by peer" (firewall/proxy). So the notification cannot work from the LPAR until outbound access to hooks.slack.com is opened or a proxy is used. Feedback itself is unaffected. No `SLACK_WEBHOOK_URL` is set in `~/sales-assistant/.env`.
+Files (committed):
+- `carbon-rag-ui/src/components/FeedbackPage.jsx` (new): "Feedback" tab showing monthly and daily counts from `GET /api/metrics`, and thumbs-down rows (question, reason, comment, method; expand a row to see the answer shown) from `GET /api/feedback?negative=1&limit=100`.
+- `carbon-rag-ui/src/components/App.jsx` (route `#/feedback`, `VIEWS` map), `HeaderNav.jsx` (Feedback menu item), `App.scss` (`.feedback-section`).
+- `rag-backend/usage_metrics.py`: `notify_slack()` posts each thumbs-down in a background thread to `SLACK_WEBHOOK_URL` (optional; link uses `SA_PUBLIC_URL`); failures are only logged. `import requests` added.
+- `rag-backend/test_usage_metrics.py`: new `SlackTest` (3 tests, `requests.post` mocked, threads run inline).
+- `podman/deploy-lpar.sh`: passes `SLACK_WEBHOOK_URL` (from `~/sales-assistant/.env`, default empty) and `SA_PUBLIC_URL` (default `http://$(hostname -f):${UI_PORT}`) to the backend container.
+
+Next steps:
+1. Slack (optional): get an incoming-webhook URL from the user and ask the network team to allow outbound HTTPS to hooks.slack.com from the LPAR (or route via a proxy). Then put `SLACK_WEBHOOK_URL=...` in `~/sales-assistant/.env` on the LPAR (not in git), run `deploy-lpar.sh up`, and re-test with a thumbs-down.
+2. Known: `detect_lifecycle_field` still matches by substring (`ga`, `eos` inside other words).
+
+### Starting a new task
+> Continue the IBM Power Sales Manual Assistant. Read `Part3-RAG-Sales-Manual/CHECKPOINT_OLLAMA_RHEL.md`, section "DEPLOYED 2026-12-02". The Feedback page is live; only the Slack notification is outstanding (the LPAR cannot reach hooks.slack.com). LPAR password is not stored; ask me for it (env var `SPW`, helper `.lpar/lpar.py`). Backend tests: `py -3.10`. PowerShell (no `&&`).

@@ -10,6 +10,9 @@ Deliberately small:
 Data lives in a small SQLite file under SA_DATA_DIR (default /data, a persistent volume on the LPAR).
 If the file cannot be written, the failure is logged and the assistant carries on answering questions.
 
+Optional: set SLACK_WEBHOOK_URL (a Slack incoming webhook) and every thumbs-down is also posted there, with
+a link to the Feedback page if SA_PUBLIC_URL is set. A Slack failure is logged and never affects the user.
+
 Endpoints (registered with init_app):
   POST /api/feedback        body from the UI feedback popup (see feedback())
   GET  /api/metrics         daily and monthly counts (?days=31, max 366)
@@ -24,6 +27,7 @@ import threading
 import time
 from datetime import datetime, timedelta, timezone
 
+import requests
 from flask import Blueprint, g, jsonify, request
 
 logger = logging.getLogger(__name__)
@@ -151,6 +155,44 @@ def save_feedback(data: dict) -> int:
             conn.close()
 
 
+def _slack_escape(text) -> str:
+    return str(text or '').replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+
+
+def slack_message(data: dict) -> str:
+    lines = [":thumbsdown: *Thumbs-down on the Sales Manual Assistant*",
+             f"*Question:* {_slack_escape(_clip(data.get('question'), 500)) or '(not recorded)'}"]
+    categories = ', '.join(str(c) for c in (data.get('categories') or []))
+    if categories:
+        lines.append(f"*Reason:* {_slack_escape(categories)}")
+    if data.get('text'):
+        lines.append(f"*Comment:* {_slack_escape(_clip(data['text'], 1000))}")
+    lines.append(f"*Answer shown:* {_slack_escape(_clip(data.get('answer'), 600)) or '(not recorded)'}")
+    if data.get('method'):
+        lines.append(f"*How it was answered:* {_slack_escape(data['method'])}")
+    base = os.environ.get('SA_PUBLIC_URL', '').rstrip('/')
+    if base:
+        lines.append(f"<{base}/#/feedback|Open the Feedback page>")
+    return '\n'.join(lines)
+
+
+def _post_to_slack(url: str, text: str) -> None:
+    try:
+        r = requests.post(url, json={'text': text}, timeout=10)
+        if r.status_code >= 300:
+            logger.warning(f"Slack webhook answered HTTP {r.status_code}")
+    except Exception as e:
+        logger.warning(f"Slack notification failed: {e}")
+
+
+def notify_slack(data: dict) -> None:
+    """Post a thumbs-down to Slack in the background. Does nothing without SLACK_WEBHOOK_URL."""
+    url = os.environ.get('SLACK_WEBHOOK_URL', '').strip()
+    if not url or data.get('positive'):
+        return
+    threading.Thread(target=_post_to_slack, args=(url, slack_message(data)), daemon=True).start()
+
+
 def _usage_totals(conn, start: str, group: str) -> list:
     rows = conn.execute(
         f"SELECT {group} AS period, "
@@ -244,7 +286,9 @@ def feedback():
     if 'positive' not in data:
         return jsonify({'success': False, 'error': "'positive' is required"}), 400
     try:
-        return jsonify({'success': True, 'id': save_feedback(data)})
+        feedback_id = save_feedback(data)
+        notify_slack(data)
+        return jsonify({'success': True, 'id': feedback_id})
     except Exception as e:
         logger.warning(f"feedback not saved: {e}")
         return jsonify({'success': False, 'error': 'feedback could not be saved'}), 500

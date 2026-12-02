@@ -61,6 +61,14 @@
   color: var(--cds-text-secondary);
 }
 
+.feedback-section {
+  margin-bottom: 2rem;
+
+  h4 {
+    margin-bottom: 0.5rem;
+  }
+}
+
 [hidden] {
   display: none !important;
 }

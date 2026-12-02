@@ -5,6 +5,7 @@ import { Column, Content, Grid, Theme } from '@carbon/react';
 import { buildFeedbackPayload } from '../responseMapper.js';
 import { customSendMessage } from './customSendMessage.jsx';
 import HeaderNav from './HeaderNav.jsx';
+import FeedbackPage from './FeedbackPage.jsx';
 import { renderUserDefinedResponse } from './renderUserDefinedResponse.jsx';
 import SourcesPage from './SourcesPage.jsx';
 
@@ -58,7 +59,8 @@ function onAfterRender(instance) {
   });
 }
 
-const currentView = () => (window.location.hash === '#/sources' ? 'sources' : 'chat');
+const VIEWS = { '#/sources': 'sources', '#/feedback': 'feedback' };
+const currentView = () => VIEWS[window.location.hash] || 'chat';
 
 function onNewChat() {
   window.location.hash = '#/';
@@ -86,6 +88,11 @@ function App() {
           {view === 'sources' && (
             <Column sm={4} md={8} lg={16}>
               <SourcesPage />
+            </Column>
+          )}
+          {view === 'feedback' && (
+            <Column sm={4} md={8} lg={16}>
+              <FeedbackPage />
             </Column>
           )}
           {/* Chat stays mounted while on Sources so the conversation is kept. */}

@@ -118,6 +118,8 @@ up() {
         -e HF_HOME=/hf-cache \
         -v "${V_HF}:/hf-cache" \
         -e SA_DATA_DIR=/data -v "${V_DATA}:/data" \
+        -e SLACK_WEBHOOK_URL="${SLACK_WEBHOOK_URL:-}" \
+        -e SA_PUBLIC_URL="${SA_PUBLIC_URL:-http://$(hostname -f):${UI_PORT}}" \
         "${IMG_BE}" >/dev/null
 
     say "Starting UI on 0.0.0.0:${UI_PORT}"
