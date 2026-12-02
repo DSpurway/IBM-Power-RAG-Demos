@@ -10,7 +10,7 @@ import { renderUserDefinedResponse } from './renderUserDefinedResponse.jsx';
 import SourcesPage from './SourcesPage.jsx';
 
 const WELCOME_MESSAGE =
-  'Hi, I am the IBM Power Sales Manual Assistant. Ask me about IBM Power servers - features, activations, specifications and lifecycle dates. Answers come from the IBM Sales Manuals, with a link to the source page.';
+  'Hi, I am the IBM Power Sales Manual Assistant. Ask me about IBM Power servers - features, activations, specifications and lifecycle dates. Answers come from the IBM Sales Manuals, with a link to the source page. Broader questions (for example "Why is PowerVM different from VMware?") are answered from the IBM Power learning notes and the announcement letters, with a link to the matching lesson in the learning app.';
 
 const EXAMPLE_QUESTIONS = [
   'What are the key features of the IBM Power E1180?',

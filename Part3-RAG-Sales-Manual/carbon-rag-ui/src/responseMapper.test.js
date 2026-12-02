@@ -51,6 +51,28 @@ test('lifecycle answer from table lookup includes the table, no chunks', () => {
   assert.deepEqual(types(items), ['text', 'lifecycle_table', 'sources', 'meta']);
 });
 
+test('broad answer links back to the learning app and the announcement letters', () => {
+  const items = mapResponse(
+    {
+      query_type: 'learning_rag',
+      content: 'PowerVM is built into the firmware.',
+      learning_links: [
+        { title: 'There Is No Layer Beneath', world: 'PowerVM', url: 'https://learn/world/powervm' },
+      ],
+      announcement_links: [{ title: 'AD26-1150 - E1180', url: 'https://ibm/AD26-1150' }],
+      chunks_used: [
+        { text: 'chunk', metadata: { section_title: 'There Is No Layer Beneath - fact', source: 'https://learn/world/powervm' } },
+      ],
+      processing_method: 'learning_rag',
+    },
+    'q',
+  );
+  assert.deepEqual(types(items), ['text', 'learning_links', 'sources', 'meta']);
+  assert.equal(items[1].user_defined.learning[0].url, 'https://learn/world/powervm');
+  assert.equal(items[1].user_defined.announcements[0].title, 'AD26-1150 - E1180');
+  assert.equal(items[2].user_defined.chunks[0].section, 'There Is No Layer Beneath - fact');
+});
+
 test('clarification response carries prompt, parameter name and options', () => {
   const options = [{ value: '9242-21B', label: '9242-21B' }];
   const items = mapResponse(

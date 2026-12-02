@@ -129,11 +129,18 @@ export function mapResponse(data, prompt) {
     generic.push(userDefined('lifecycle_table', { table: data.table_data }));
   }
 
+  // 3b. Broad questions: link back to the gamified lessons and the announcement letters used
+  const learning = data.learning_links || [];
+  const announcements = data.announcement_links || [];
+  if (learning.length > 0 || announcements.length > 0) {
+    generic.push(userDefined('learning_links', { learning, announcements }));
+  }
+
   // 4. Sources: link back to the original IBM Sales Manual + retrieved context
   const chunks = (data.chunks_used || []).map((c) => ({
     text: c.text,
     score: c.score,
-    section: c.metadata?.section,
+    section: c.metadata?.section || c.metadata?.section_title,
     source: c.metadata?.source,
   }));
   if (data.source_url || chunks.length > 0) {

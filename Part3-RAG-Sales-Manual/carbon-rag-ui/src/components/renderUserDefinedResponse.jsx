@@ -1,6 +1,7 @@
 import {
   ClarificationBlock,
   FeaturesBlock,
+  LearningLinksBlock,
   LifecycleTableBlock,
   MetaBlock,
   SourcesBlock,
@@ -15,6 +16,8 @@ function renderUserDefinedResponse(state, instance) {
       return <FeaturesBlock data={data} />;
     case 'lifecycle_table':
       return <LifecycleTableBlock data={data} />;
+    case 'learning_links':
+      return <LearningLinksBlock data={data} />;
     case 'sources':
       return <SourcesBlock data={data} />;
     case 'meta':

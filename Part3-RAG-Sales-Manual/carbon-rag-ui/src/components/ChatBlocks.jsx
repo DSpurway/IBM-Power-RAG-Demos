@@ -28,6 +28,7 @@ const METHOD_LABELS = {
   nlp_intent_detection: 'NLP intent detection',
   hybrid_table_lookup: 'Direct table lookup (no LLM)',
   full_rag_generation: 'Full RAG with LLM generation',
+  learning_rag: 'Learning notes + announcement letters',
 };
 
 /** Link back to the original IBM Sales Manual page. */
@@ -147,6 +148,37 @@ export function LifecycleTableBlock({ data }) {
           ))}
         </TableBody>
       </Table>
+    </div>
+  );
+}
+
+/** Broad answers: links to the gamified lessons (learning app) and to the announcement letters used. */
+export function LearningLinksBlock({ data }) {
+  return (
+    <div className="chat-block">
+      {data.learning.map((l) => (
+        <ClickableTile
+          key={l.url + l.title}
+          href={l.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          renderIcon={Launch}
+        >
+          <p className="chat-muted">Learn more - IBM Power Learning, {l.world}</p>
+          <strong>{l.title}</strong>
+        </ClickableTile>
+      ))}
+      {data.announcements.length > 0 && (
+        <p className="chat-muted">
+          Announcement letters used:{' '}
+          {data.announcements.map((a, i) => (
+            <span key={a.url}>
+              {i > 0 && ', '}
+              <SourceLink url={a.url} label={a.title} />
+            </span>
+          ))}
+        </p>
+      )}
     </div>
   );
 }

@@ -412,6 +412,57 @@ from software_lifecycle_service import (
 )
 from software_licence_service import is_licence_move_query, lookup_move
 from answer_guard import degenerate_reason
+import learning_service
+
+# Best rerank score needed to answer a question that names a software product from the learning notes instead of
+# asking which product (the unscoped default is learning_service.MIN_SCORE).
+LEARNING_PICKER_MIN_SCORE = float(os.environ.get('LEARNING_PICKER_MIN_SCORE', '-3'))
+
+
+def _learning_response(prompt, query_intent, start_time, min_score=None, n_predict=400):
+    """Answer a broad question from the learning gems + announcement letters. Returns a Flask response, or None
+    when nothing relevant enough was found (the caller carries on with its usual clarification)."""
+    learned = learning_service.answer(
+        prompt, query_intent.get('search_query'), get_opensearch_client(), get_embeddings(),
+        get_reranker_service(), lambda p, t: _llm_complete(p, t, n_predict), degenerate_reason,
+        _generate_index_name(learning_service.LEARNING_COLLECTION), min_score=min_score)
+    if not learned:
+        return None
+    return jsonify({
+        'success': True,
+        'content': learned['content'],
+        'query_type': 'learning_rag',
+        'learning_links': learned['learning_links'],
+        'announcement_links': learned['announcement_links'],
+        'chunks_found': len(learned['chunks']),
+        'chunks_used': learned['chunks'],
+        'response_time_ms': int((time.time() - start_time) * 1000),
+        'ai_services_used': ['opensearch', 'llm'],
+        'processing_method': 'learning_rag',
+    })
+
+
+def _llm_complete(prompt_text, temperature, n_predict=400):
+    """One non-streaming completion from the configured LLM (OpenAI-compatible when LLM_BASE_URL is set, else
+    Ollama). Returns the text, or None when the call fails."""
+    try:
+        if LLM_BASE_URL:
+            url = f"{LLM_BASE_URL}/v1/chat/completions"
+            body = {"model": LLM_MODEL, "messages": [{"role": "user", "content": prompt_text}],
+                    "temperature": temperature, "max_tokens": n_predict, "stream": False}
+        else:
+            url = f"http://{OLLAMA_HOST}:{OLLAMA_PORT}/api/chat"
+            body = {"model": os.environ.get('OLLAMA_MODEL', 'granite4:latest'),
+                    "messages": [{"role": "user", "content": prompt_text}], "stream": False,
+                    "options": {"temperature": temperature, "num_predict": n_predict}}
+        resp = requests.post(url, json=body, timeout=180)
+        resp.raise_for_status()
+        data = resp.json()
+        text = data['choices'][0]['message']['content'] if LLM_BASE_URL else data['message']['content']
+        return text.strip() or None
+    except Exception as e:
+        logger.warning(f"LLM call failed: {e}")
+        return None
 
 
 @app.route('/api/sources', methods=['GET'])
@@ -1862,6 +1913,12 @@ def generate():
                 if len(matches) == 1:
                     active_pid = matches[0][0]
                 elif len(matches) > 1:
+                    # A concept question that merely names a product ("what makes AIX secure?") is answered from the
+                    # learning notes when they match strongly; lifecycle and licence questions need the product.
+                    if not (is_software_lifecycle_query(prompt) or is_licence_move_query(prompt)):
+                        learned = _learning_response(prompt, query_intent, start_time, min_score=LEARNING_PICKER_MIN_SCORE)
+                        if learned:
+                            return learned
                     # Too many matches — ask the user to pick
                     # Limit to 10 options to keep the UI tidy
                     options = matches[:10]
@@ -2598,7 +2655,12 @@ def generate():
                 collection_name = f"{OPENSEARCH_DB_PREFIX}_power_{server_model.lower()}"
                 logger.info(f"Using generic collection for {server_model}: {collection_name}")
         else:
-            # No server identified - ask user to specify
+            # No server identified. A broad question ("why is PowerVM different?", "what is new in Power11?") is
+            # answered from the learning gems and the announcement letters; otherwise ask for a server.
+            learned = _learning_response(prompt, query_intent, start_time)
+            if learned:
+                return learned
+            # Nothing relevant to retrieve - ask user to specify
             return jsonify({
                 'success': False,
                 'error': 'Could not identify which server you are asking about',
@@ -3932,6 +3994,23 @@ def root():
             }
         }
     })
+
+def _warm_up_models():
+    """Load the embedding and reranker models and run one tiny pass through each, so the first real question
+    does not pay the roughly 8 s model start-up. Runs in a background thread; failures are only logged."""
+    try:
+        started = time.time()
+        get_embeddings().embed_query("warm up")
+        get_reranker_service().rerank("warm up", [{"text": "warm up"}, {"text": "memory"}], top_k=1)
+        get_query_classifier()
+        logger.info(f"Models warmed up in {time.time() - started:.1f}s")
+    except Exception as e:
+        logger.warning(f"Model warm-up failed (first question will be slower): {e}")
+
+
+if os.environ.get('WARM_UP', '1') != '0':
+    import threading as _warm_threading
+    _warm_threading.Thread(target=_warm_up_models, daemon=True, name='warm-up').start()
 
 if __name__ == '__main__':
     # Create PDF directory if it doesn't exist
