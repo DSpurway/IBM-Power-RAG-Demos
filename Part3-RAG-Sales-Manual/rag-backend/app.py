@@ -2720,8 +2720,13 @@ def generate():
                             llm_answer = llm_json['choices'][0]['message']['content'].strip()
                         else:
                             llm_answer = llm_json['message']['content'].strip()
-                        ai_services.append('llm')
-                        logger.info(f"Feature code LLM answer generated for {feature_code}")
+                        bad = degenerate_reason(llm_answer, f"{raw_chunk}\n{letters}\n{prompt}")
+                        if bad:
+                            logger.warning(f"Feature code LLM answer rejected: {bad} - returning raw chunk only")
+                            llm_answer = None
+                        else:
+                            ai_services.append('llm')
+                            logger.info(f"Feature code LLM answer generated for {feature_code}")
                 except Exception as llm_err:
                     logger.warning(f"LLM call failed for feature code lookup: {llm_err} — returning raw chunk only")
 
@@ -3028,24 +3033,38 @@ Answer:"""
 
             return Response(generate_stream(), mimetype='text/event-stream')
 
-        # Non-streaming response
-        response = requests.post(llm_url, json=payload, timeout=180)
-        response.raise_for_status()
-
-        result = response.json()
-
-        # Extract content from whichever format was used
-        if llm_format == 'ollama':
-            # Ollama /api/chat returns {"message": {"role": "assistant", "content": "..."}}
-            content = result.get('message', {}).get('content', '')
-            timings = {}
-        elif llm_format == 'openai':
-            content = result.get('choices', [{}])[0].get('message', {}).get('content', '')
-            timings = {}
-        else:
+        # Non-streaming response. The model sometimes derails into unrelated tokens mid-answer (see answer_guard.py):
+        # check each answer against the context, retry once at temperature 0, and if that fails too show the best
+        # passage instead of the garbled text.
+        def _ask_llm(temp):
+            body = dict(payload)
+            if llm_format == 'ollama':
+                body['options'] = dict(payload['options'], temperature=temp)
+            else:
+                body['temperature'] = temp
+            llm_response = requests.post(llm_url, json=body, timeout=180)
+            llm_response.raise_for_status()
+            result = llm_response.json()
+            # Extract content from whichever format was used
+            if llm_format == 'ollama':
+                # Ollama /api/chat returns {"message": {"role": "assistant", "content": "..."}}
+                return result.get('message', {}).get('content', ''), {}
+            if llm_format == 'openai':
+                return result.get('choices', [{}])[0].get('message', {}).get('content', ''), {}
             # llama.cpp native
-            content = result.get('content', '')
-            timings = result.get('timings', {})
+            return result.get('content', ''), result.get('timings', {})
+
+        content, timings = _ask_llm(temperature)
+        bad = degenerate_reason(content, rag_prompt)
+        if bad:
+            logger.warning(f"RAG answer rejected (attempt 1): {bad}")
+            content, timings = _ask_llm(0)
+            bad = degenerate_reason(content, rag_prompt)
+            if bad:
+                logger.warning(f"RAG answer rejected (attempt 2): {bad}")
+                if context_parts:
+                    content = ("The language model returned an unreliable answer, so here is the most relevant "
+                               "passage from the manual instead:\n\n" + context_parts[0][:1500])
 
         # Build response with transparency
         return jsonify({

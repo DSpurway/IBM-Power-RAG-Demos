@@ -94,13 +94,20 @@ _SUPPORT_STATUS_WORDS = re.compile(
 )
 
 
+def _contains_term(q_lower: str, term: str) -> bool:
+    """A term must start a word in the query. Short terms (ga, eos, eom, eol) must be the whole word, so 'ga' does
+    not match 'again' and 'eos' does not match 'videos'; longer terms may be a prefix ('discontinue' in 'discontinued')."""
+    end = r'(?![a-z0-9])' if len(term) <= 3 else ''
+    return re.search(r'(?<![a-z0-9])' + re.escape(term) + end, q_lower) is not None
+
+
 def detect_lifecycle_field(query: str) -> Optional[str]:
     """Detect specific lifecycle field requested in query, or None for general."""
     q_lower = query.lower()
     
     # Check for specific fields
     for field, terms in _LIFECYCLE_KEYWORDS.items():
-        if any(term in q_lower for term in terms):
+        if any(_contains_term(q_lower, term) for term in terms):
             return field
             
     if _SUPPORT_STATUS_WORDS.search(query):

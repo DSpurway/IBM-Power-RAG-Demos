@@ -47,6 +47,14 @@ class SoftwareLifecycleServiceTest(unittest.TestCase):
         self.assertEqual(detect_lifecycle_field("Is IBM i 7.4 still supported?"), "discontinued")
         self.assertIsNone(detect_lifecycle_field("What are the hardware requirements for IBM i?"))
 
+    def test_short_terms_match_whole_words_only(self):
+        # 'ga' is inside 'again', 'eos' inside 'videos': not lifecycle questions
+        self.assertIsNone(detect_lifecycle_field("Can you explain the AIX requirements again?"))
+        self.assertIsNone(detect_lifecycle_field("Are there videos about PowerVM?"))
+        self.assertEqual(detect_lifecycle_field("What is the GA date for AIX 7.3?"), "available")
+        self.assertEqual(detect_lifecycle_field("EOS date for AIX 7.2"), "discontinued")
+        self.assertEqual(detect_lifecycle_field("EOM for PowerHA 7.2?"), "withdrawn")
+
     def test_is_software_lifecycle_query(self):
         self.assertTrue(is_software_lifecycle_query("What is the lifecycle of 5770-SS1?"))
         self.assertTrue(is_software_lifecycle_query("When was IBM i 7.4 withdrawn?"))

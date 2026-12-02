@@ -507,9 +507,17 @@ Files (committed):
 - `rag-backend/test_usage_metrics.py`: new `SlackTest` (3 tests, `requests.post` mocked, threads run inline).
 - `podman/deploy-lpar.sh`: passes `SLACK_WEBHOOK_URL` (from `~/sales-assistant/.env`, default empty) and `SA_PUBLIC_URL` (default `http://$(hostname -f):${UI_PORT}`) to the backend container.
 
+### UPDATE 2026-12-02 (later) - answer guard on all LLM answers, lifecycle keyword fix (DEPLOYED)
+- `answer_guard.degenerate_reason` now also checks the hardware RAG answer in `/api/generate` (against the whole prompt; retry once at temperature 0; else the best passage with a note) and the feature-code answer (rejected answer -> raw chunk). The streaming path is NOT guarded (the UI does not use it). Watch the backend log for "RAG answer rejected" to see how often it fires and whether it ever fires wrongly (quoted-text check).
+- `detect_lifecycle_field`: short terms (`ga`, `eos`, `eom`, `eol`) now need to be whole words; longer terms must start a word. `is_software_lifecycle_query` still uses substring matching (e.g. `eos` in "videos", and `supported` also matches "unsupported"); left alone on purpose.
+- Licence gaps checked: all 63 licence texts are downloaded (`laptop-scraper/corpus/software/licences/`). The 20 `no_clause` ones are IBM "License Information" supplements that have no transfer wording of their own (the base IPLA applies; the lookup already falls back to Z126-6556). Only `L-LHIH-9AUQ23` (CBU Amendment #6, `needs_review`) deserves a manual read.
+- Speed, measured on a warm backend (hardware RAG question, 19 s total): intent LLM about 5.5 s (Spyre), retrieval and embedding 0.5 s (CPU), reranking 5.1 s (CPU cross-encoder `ms-marco-MiniLM-L-6-v2`, 58 chunks scored twice, once per wording), final answer about 8 s (Spyre). The first call after a restart adds roughly 8 s of model warm-up. Spyre is confirmed for the LLM only: `llm-1241b938ce-llm` has the `/dev/vfio` cards, `AIU_WORLD_SIZE=4`, `VLLM_PLUGINS=sendnn_inference`, `MAX_BATCH_SIZE=32`; its own log shows about 8 tokens/s for one request. Embeddings and the reranker run in our backend container on the LPAR CPU (not Spyre). Whether PyTorch there uses MMA is not verified.
+- Ideas to cut latency: smaller rerank pool (`RAG_POOL_K`, `RAG_CONTENT_K`), score the pool once instead of once per wording, a warm-up call at backend start, answer streaming for perceived speed, fewer or shorter context chunks (prompt size drives Spyre prefill).
+
 Next steps:
 1. Slack (optional): get an incoming-webhook URL from the user and ask the network team to allow outbound HTTPS to hooks.slack.com from the LPAR (or route via a proxy). Then put `SLACK_WEBHOOK_URL=...` in `~/sales-assistant/.env` on the LPAR (not in git), run `deploy-lpar.sh up`, and re-test with a thumbs-down.
-2. Known: `detect_lifecycle_field` still matches by substring (`ga`, `eos` inside other words).
+2. Speed (see ideas above); first confirm with a check of torch threads/MMA in the backend container.
+3. User is doing a manual search for extra licence documents (e.g. the CBU amendment).
 
 ### Starting a new task
-> Continue the IBM Power Sales Manual Assistant. Read `Part3-RAG-Sales-Manual/CHECKPOINT_OLLAMA_RHEL.md`, section "DEPLOYED 2026-12-02". The Feedback page is live; only the Slack notification is outstanding (the LPAR cannot reach hooks.slack.com). LPAR password is not stored; ask me for it (env var `SPW`, helper `.lpar/lpar.py`). Backend tests: `py -3.10`. PowerShell (no `&&`).
+> Continue the IBM Power Sales Manual Assistant. Read `Part3-RAG-Sales-Manual/CHECKPOINT_OLLAMA_RHEL.md`, sections "DEPLOYED 2026-12-02" and "UPDATE 2026-12-02 (later)". The Feedback page and the answer guard on all LLM answers are live; outstanding: Slack (the LPAR cannot reach hooks.slack.com), reranker/latency work. LPAR password is not stored; ask me for it (env var `SPW`, helper `.lpar/lpar.py`). Backend tests: `py -3.10`. PowerShell (no `&&`).
