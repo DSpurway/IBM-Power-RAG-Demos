@@ -71,6 +71,10 @@ COPY software_licences.json .
 COPY answer_guard.py .
 COPY usage_metrics.py .
 COPY learning_service.py .
+COPY power_performance_service.py .
+COPY power_performance.json .
+COPY power_performance_extra.json .
+COPY answer_stream.py .
 
 
 # Create PDF directory and copy sample PDFs
@@ -126,6 +130,10 @@ COPY --from=builder /app/software_licences.json .
 COPY --from=builder /app/answer_guard.py .
 COPY --from=builder /app/usage_metrics.py .
 COPY --from=builder /app/learning_service.py .
+COPY --from=builder /app/power_performance_service.py .
+COPY --from=builder /app/power_performance.json .
+COPY --from=builder /app/power_performance_extra.json .
+COPY --from=builder /app/answer_stream.py .
 
 COPY --from=builder /app/pdfs /app/pdfs
 

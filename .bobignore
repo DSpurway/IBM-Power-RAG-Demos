@@ -1,0 +1,22 @@
+# Keep Bob file tools (read_file, grep, glob, list_files) away from large data files and archives.
+# These are scrape output / source documents, not code; one read or grep hit can fill the context window.
+# Shell commands (execute_command) are not filtered, so scripts still work with these files.
+
+# Scrape output and raw responses
+Part3-RAG-Sales-Manual/rag-backend/test_scrape_response.txt
+Part3-RAG-Sales-Manual/rag-backend/*scraped_response*.json
+Part3-RAG-Sales-Manual/laptop-scraper/corpus/
+
+# Source PDFs
+Part3-RAG-Sales-Manual/rag-backend/pdfs/
+*.pdf
+
+# Archives (superseded material)
+archive-root-20260528/
+Part3-RAG-Sales-Manual/archive-20260528/
+
+# Dependencies and build output
+node_modules/
+.next/
+__pycache__/
+*.gz

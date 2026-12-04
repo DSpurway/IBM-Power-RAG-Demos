@@ -89,6 +89,30 @@ test('clarification response carries prompt, parameter name and options', () => 
   assert.deepEqual(items[1].user_defined.options, options);
 });
 
+test('performance server and cores clarification send the expected parameters', () => {
+  const serverOptions = [{ value: '8231-E2B', label: '710 (8231-E2B)' }];
+  const serverItems = mapResponse(
+    {
+      query_type: 'perf_server_clarification_needed',
+      content: 'Which server?',
+      clarification_options: serverOptions,
+    },
+    'rperf of 710',
+  );
+  assert.equal(serverItems[1].user_defined.param, 'server_mtm');
+
+  const coresOptions = [{ label: '24 cores', cores: 24, ghz: '3.8' }];
+  const coresItems = mapResponse(
+    {
+      query_type: 'perf_cores_clarification_needed',
+      content: 'Which configuration?',
+      clarification_options: coresOptions,
+    },
+    'compare S924 to S1124',
+  );
+  assert.equal(coresItems[1].user_defined.param, 'cores');
+});
+
 test('feature lookup yields a features block, not the answer text', () => {
   const items = mapResponse(
     {

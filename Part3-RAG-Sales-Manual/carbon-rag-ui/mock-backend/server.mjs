@@ -106,6 +106,62 @@ http
       );
       return send(200, data);
     }
+    if ((req.url === '/api/performance/table' || req.url === '/api/performance') && req.method === 'GET') {
+      const data = JSON.parse(
+        readFileSync(new URL('../../rag-backend/power_performance.json', import.meta.url), 'utf8'),
+      );
+      const configs = (data.configs || []).map((c) => {
+        const rperf = c.rperf;
+        const cores = c.cores || 1;
+        const isPart = c.cpw_scope === 'lpar' && c.cpw_lpar_cores;
+        const cpwTotal = isPart ? c.cpw * Math.floor(cores / c.cpw_lpar_cores) : c.cpw;
+        return {
+          ...c,
+          rperf_per_core: rperf ? +(rperf / cores).toFixed(2) : null,
+          cpw_per_core: cpwTotal ? +(cpwTotal / cores).toFixed(1) : null,
+          cpw_total: cpwTotal,
+          is_partitioned: isPart,
+        };
+      });
+      return send(200, {
+        version: data.version || 'v11.2',
+        source: data.source || 'IBM Power rPerf and CPW consolidated data',
+        author: data.author || 'Stuart Cunliffe',
+        credit: data.author_credit || 'Consolidated performance benchmark data compiled and supplied by Stuart Cunliffe (IBM).',
+        count: configs.length,
+        configs,
+      });
+    }
+    if (req.url === '/api/generate/stream' && req.method === 'POST') {
+      // Same events as the real backend: progress, answer_delta for answers the model writes, then final.
+      let raw = '';
+      req.on('data', (c) => (raw += c));
+      req.on('end', async () => {
+        const body = JSON.parse(raw || '{}');
+        const out = respond(body);
+        const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+        const event = (kind, data) => res.write(`event: ${kind}\ndata: ${JSON.stringify(data)}\n\n`);
+        res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-cache' });
+        event('progress', { text: 'Understanding your question' });
+        if (out.query_type === 'rag') {
+          await sleep(600);
+          event('progress', { text: 'Searching the IBM Power E1180 Sales Manual' });
+          await sleep(600);
+          event('progress', { text: 'Ranking the most relevant passages' });
+          await sleep(600);
+          event('answer_delta', { text: '' });
+          for (const word of out.content.split(/(?<= )/)) {
+            event('answer_delta', { text: word });
+            await sleep(120);
+          }
+        } else {
+          await sleep(300);
+        }
+        event('final', { status: 200, body: out });
+        res.end();
+      });
+      return;
+    }
     if (req.url === '/api/generate' && req.method === 'POST') {
       let raw = '';
       req.on('data', (c) => (raw += c));

@@ -34,6 +34,7 @@ from table_lookup_service import TableLookupService
 from reranker_service import RerankerService
 from activation_feature_service import ActivationFeatureService
 from physical_feature_service import PhysicalFeatureService
+import power_performance_service
 
 app = Flask(__name__)
 
@@ -412,6 +413,7 @@ from software_lifecycle_service import (
 )
 from software_licence_service import is_licence_move_query, lookup_move
 from answer_guard import degenerate_reason
+import answer_stream
 import learning_service
 
 # Best rerank score needed to answer a question that names a software product from the learning notes instead of
@@ -422,6 +424,7 @@ LEARNING_PICKER_MIN_SCORE = float(os.environ.get('LEARNING_PICKER_MIN_SCORE', '-
 def _learning_response(prompt, query_intent, start_time, min_score=None, n_predict=400):
     """Answer a broad question from the learning gems + announcement letters. Returns a Flask response, or None
     when nothing relevant enough was found (the caller carries on with its usual clarification)."""
+    answer_stream.progress('Searching the learning notes and announcement letters')
     learned = learning_service.answer(
         prompt, query_intent.get('search_query'), get_opensearch_client(), get_embeddings(),
         get_reranker_service(), lambda p, t: _llm_complete(p, t, n_predict), degenerate_reason,
@@ -455,7 +458,7 @@ def _llm_complete(prompt_text, temperature, n_predict=400):
             body = {"model": os.environ.get('OLLAMA_MODEL', 'granite4:latest'),
                     "messages": [{"role": "user", "content": prompt_text}], "stream": False,
                     "options": {"temperature": temperature, "num_predict": n_predict}}
-        resp = requests.post(url, json=body, timeout=180)
+        resp = answer_stream.post_llm(url, body, 180)
         resp.raise_for_status()
         data = resp.json()
         text = data['choices'][0]['message']['content'] if LLM_BASE_URL else data['message']['content']
@@ -1862,7 +1865,32 @@ def generate():
         if lifecycle_field_override:
             logger.info(f"User selected lifecycle field: {lifecycle_field_override}")
         
+        # Choices the user has already made. Clarification responses hand them back so the UI
+        # can re-send them with the next choice (it re-sends the original question each time).
+        resolved = {k: v for k, v in (('server_mtm', server_mtm_override),
+                                      ('server_model', server_model_override),
+                                      ('lifecycle_field', lifecycle_field_override),
+                                      ('product_id', product_id_override),
+                                      ('cores', data.get('cores')),
+                                      ('perf_metric', data.get('perf_metric')),
+                                      ('old_server', data.get('old_server')),
+                                      ('new_server', data.get('new_server')),
+                                      ('target_gen', data.get('target_gen')),
+                                      ('headroom_pct', data.get('headroom_pct'))) if v is not None}
+
+        # ------------------------------------------------------------------ Power performance (rPerf / CPW / sizing)
+        # Deterministic performance lookups, comparisons, and sizing from IBM consolidated workbook.
+        # Handled BEFORE Intent LLM and software lookup so performance queries answer in ~1ms without LLM latency.
+        if power_performance_service.is_performance_query(prompt) or data.get('perf_metric') or data.get('cores'):
+            perf_res = power_performance_service.handle_query(prompt, data)
+            if perf_res:
+                logger.info(f"Handled by power_performance_service: query_type={perf_res.get('query_type')}")
+                perf_res['response_time_ms'] = int((time.time() - start_time) * 1000)
+                perf_res['resolved'] = resolved
+                return jsonify(perf_res)
+
         # Step 1: Classify the query to determine if it's a table lookup
+        answer_stream.progress('Understanding your question')
         classifier = get_query_classifier()
         query_intent = classifier.get_query_intent(prompt)
         query_type = query_intent['query_type']
@@ -1888,13 +1916,6 @@ def generate():
             logger.info(f"Overriding with user-selected lifecycle field: {lifecycle_field_override}")
         
         logger.info(f"Query classified as: {query_type}")
-        
-        # Choices the user has already made. Clarification responses hand them back so the UI
-        # can re-send them with the next choice (it re-sends the original question each time).
-        resolved = {k: v for k, v in (('server_mtm', server_mtm_override),
-                                      ('server_model', server_model_override),
-                                      ('lifecycle_field', lifecycle_field_override),
-                                      ('product_id', product_id_override)) if v}
 
         # ------------------------------------------------------------------ Software product lookup
         # When the user (or the auto-detector) identifies a software product, search
@@ -2003,6 +2024,7 @@ def generate():
                 }), 404
 
             # Hybrid search: BM25 + dense kNN, rerank, top-5
+            answer_stream.progress(f'Searching the {active_pid} software manuals')
             query_vector = embeddings.embed_query(prompt)
             hybrid_body = {
                 'size': 20,
@@ -2033,6 +2055,7 @@ def generate():
                 })
 
             # Rerank
+            answer_stream.progress('Ranking the most relevant passages')
             reranker = get_reranker_service()
             docs = [{'text': h['_source']['text'], 'metadata': h['_source'].get('metadata', {})} for h in hits]
             reranked = reranker.rerank(prompt, docs, top_k=5)
@@ -2084,7 +2107,7 @@ def generate():
                             "stream": False,
                             "options": {"temperature": temperature if attempt == 1 else 0, "num_predict": n_predict},
                         }
-                    llm_resp = requests.post(llm_url, json=llm_payload, timeout=120)
+                    llm_resp = answer_stream.post_llm(llm_url, llm_payload, 120)
                     if llm_resp.status_code == 200:
                         llm_json = llm_resp.json()
                         if LLM_BASE_URL:
@@ -2775,7 +2798,7 @@ def generate():
                             "stream": False,
                             "options": {"temperature": 0.1, "num_predict": 300}
                         }
-                    llm_resp = requests.post(llm_url, json=llm_payload, timeout=60)
+                    llm_resp = answer_stream.post_llm(llm_url, llm_payload, 60)
                     if llm_resp.status_code == 200:
                         llm_json = llm_resp.json()
                         if LLM_BASE_URL:
@@ -2857,6 +2880,7 @@ def generate():
         if section_hint:
             search_queries.append(' '.join(['Technical description', section_hint['section']] + section_hint['terms']))
             logger.info(f"RAG section hint: {section_hint}")
+        answer_stream.progress(f'Searching the IBM Power {server_model} Sales Manual')
         scope = query_intent.get('retrieval_scope', 'mixed')
         pool_k, content_k = _scope_pool_sizes(scope, int(os.environ.get('RAG_POOL_K', '30')),
                                               int(os.environ.get('RAG_CONTENT_K', '20')))
@@ -2887,6 +2911,7 @@ def generate():
         # Apply reranking if we have chunks: top-k for the question as asked, plus top-k for the
         # keyword rewrite (when there is one), merged. Each wording finds chunks the other misses.
         if len(hits) > 0:
+            answer_stream.progress('Ranking the most relevant passages')
             reranker = get_reranker_service()
             chunks = [{"text": hit["_source"].get("text", ""), "hit": hit} for hit in hits]
             rerank_queries = [prompt] + ([search_rewrite] if len(search_queries) > 1 else [])
@@ -3104,7 +3129,7 @@ Answer:"""
                 body['options'] = dict(payload['options'], temperature=temp)
             else:
                 body['temperature'] = temp
-            llm_response = requests.post(llm_url, json=body, timeout=180)
+            llm_response = answer_stream.post_llm(llm_url, body, 180)
             llm_response.raise_for_status()
             result = llm_response.json()
             # Extract content from whichever format was used
@@ -3155,6 +3180,34 @@ Answer:"""
     except Exception as e:
         logger.error(f"Error generating response: {e}")
         return jsonify({'error': str(e)}), 500
+
+
+@app.route('/api/generate/stream', methods=['POST'])
+def generate_events():
+    """/api/generate as a server-sent event stream, so the UI can show progress and the answer as it is written.
+
+    The request body is the same as for /api/generate. generate() runs unchanged in a worker thread; what it
+    reports through answer_stream is sent as events, and its JSON answer is sent last:
+        event: progress      data: {"text": "Searching the Sales Manual"}
+        event: answer_reset  data: {}                  (a new LLM attempt starts; drop streamed text)
+        event: answer_delta  data: {"text": "..."}     (next piece of the answer text)
+        event: final         data: {"status": 200, "body": {...the /api/generate JSON...}}
+    The final body always carries the checked answer (answer guard applied); the UI replaces any streamed text
+    with it. Questions answered without the LLM send only the final event.
+    """
+    started = time.time()
+    request_body = request.get_json(silent=True)
+
+    def run():
+        rv = generate()
+        return rv if isinstance(rv, tuple) else (rv, rv.status_code)
+
+    def on_done(status, body):
+        usage_metrics.record_request(status, request_body, body, int((time.time() - started) * 1000))
+
+    return answer_stream.stream_events(run, on_done)
+
+
 # ============================================================================
 # SALES MANUAL BULK INGESTION ENDPOINTS
 # ============================================================================
@@ -3927,6 +3980,32 @@ def ingest_announcements():
 
 
 
+
+
+# ============================================================================
+# POWER PERFORMANCE ENDPOINT
+# ============================================================================
+
+@app.route('/api/performance', methods=['GET', 'POST'])
+def performance_api():
+    """Direct programmatic access to Power performance lookups, comparisons, and sizing."""
+    if request.method == 'POST':
+        data = request.get_json() or {}
+    else:
+        data = request.args.to_dict()
+    prompt = data.get('prompt', '')
+    if not prompt and request.method == 'GET':
+        return jsonify(power_performance_service.get_table_data())
+    res = power_performance_service.handle_query(prompt, data)
+    if res:
+        return jsonify(res)
+    return jsonify({'success': False, 'error': 'Could not parse performance query'}), 400
+
+
+@app.route('/api/performance/table', methods=['GET'])
+def performance_table_api():
+    """Return consolidated rPerf and CPW benchmark data for the performance explorer."""
+    return jsonify(power_performance_service.get_table_data())
 
 
 # ============================================================================

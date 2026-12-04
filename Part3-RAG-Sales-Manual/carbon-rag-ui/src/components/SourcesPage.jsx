@@ -129,7 +129,7 @@ export default function SourcesPage() {
   return (
     <>
       <p className="sources-intro">
-        The assistant answers only from these IBM pages. Each links to the original IBM Sales Manual.
+        The assistant answers from these IBM Sales Manuals and documentation pages. For server sizing and benchmark comparisons, explore the <Link href="#/performance">Performance Benchmarks (rPerf &amp; CPW) Explorer</Link>.
       </p>
       {sets.map((set) => (
         <SourcesTable key={set.id} set={set} />

@@ -20,6 +20,9 @@ const HeaderNav = ({ view, onNewChat }) => (
       <HeaderMenuItem href="#/sources" isCurrentPage={view === 'sources'}>
         Sources
       </HeaderMenuItem>
+      <HeaderMenuItem href="#/performance" isCurrentPage={view === 'performance'}>
+        Performance
+      </HeaderMenuItem>
       <HeaderMenuItem href="#/feedback" isCurrentPage={view === 'feedback'}>
         Feedback
       </HeaderMenuItem>

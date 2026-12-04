@@ -1,0 +1,5 @@
+[
+  {"mtm": "9242-21B", "nickname": "S1112", "arch": "p11", "gen": 11, "sockets": 1, "cores_per_socket": "4", "cores": 4, "ghz": "3.6 - 4.0", "rperf": 148.8, "rperf_smt": 8, "cpw": 117300.0, "cpw_scope": "server", "cpw_lpar_cores": null, "comment": "Power S1112 rack (2U). Source: IBM Power11 Facts and Features."},
+  {"mtm": "9242-21B", "nickname": "S1112", "arch": "p11", "gen": 11, "sockets": 1, "cores_per_socket": "10", "cores": 10, "ghz": "3.05 - 4.0", "rperf": 298.7, "rperf_smt": 8, "cpw": null, "cpw_scope": null, "cpw_lpar_cores": null, "comment": "Power S1112 rack (2U). No CPW published for 10 cores. Source: IBM Power11 Facts and Features."},
+  {"mtm": "9242-21T", "nickname": "S1112", "arch": "p11", "gen": 11, "sockets": 1, "cores_per_socket": "4", "cores": 4, "ghz": "3.6 - 4.0", "rperf": 148.8, "rperf_smt": 8, "cpw": 117300.0, "cpw_scope": "server", "cpw_lpar_cores": null, "comment": "Power S1112 tower. Source: IBM Power11 Facts and Features."}
+]

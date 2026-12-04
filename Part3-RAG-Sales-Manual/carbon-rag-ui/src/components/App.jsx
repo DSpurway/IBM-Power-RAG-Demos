@@ -6,6 +6,7 @@ import { buildFeedbackPayload } from '../responseMapper.js';
 import { customSendMessage } from './customSendMessage.jsx';
 import HeaderNav from './HeaderNav.jsx';
 import FeedbackPage from './FeedbackPage.jsx';
+import PerformancePage from './PerformancePage.jsx';
 import { renderUserDefinedResponse } from './renderUserDefinedResponse.jsx';
 import SourcesPage from './SourcesPage.jsx';
 
@@ -59,7 +60,7 @@ function onAfterRender(instance) {
   });
 }
 
-const VIEWS = { '#/sources': 'sources', '#/feedback': 'feedback' };
+const VIEWS = { '#/sources': 'sources', '#/performance': 'performance', '#/feedback': 'feedback' };
 const currentView = () => VIEWS[window.location.hash] || 'chat';
 
 function onNewChat() {
@@ -88,6 +89,11 @@ function App() {
           {view === 'sources' && (
             <Column sm={4} md={8} lg={16}>
               <SourcesPage />
+            </Column>
+          )}
+          {view === 'performance' && (
+            <Column sm={4} md={8} lg={16}>
+              <PerformancePage />
             </Column>
           )}
           {view === 'feedback' && (

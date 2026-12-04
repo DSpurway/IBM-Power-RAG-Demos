@@ -19,6 +19,7 @@ import { sendClarification } from './customSendMessage.jsx';
 
 const SERVICE_TAGS = {
   opensearch: { label: 'OpenSearch Vector DB', type: 'teal' },
+  power_performance_service: { label: 'rPerf & CPW Data', type: 'magenta' },
 };
 
 // Legacy label the backend still emits; nothing on Spyre uses watsonx, so don't show it.
@@ -29,6 +30,9 @@ const METHOD_LABELS = {
   hybrid_table_lookup: 'Direct table lookup (no LLM)',
   full_rag_generation: 'Full RAG with LLM generation',
   learning_rag: 'Learning notes + announcement letters',
+  power_performance_lookup: 'Direct rPerf/CPW performance lookup (no LLM)',
+  power_performance_comparison: 'Deterministic server comparison (no LLM)',
+  power_performance_sizing: 'Deterministic replacement sizing (no LLM)',
 };
 
 /** Link back to the original IBM Sales Manual page. */
