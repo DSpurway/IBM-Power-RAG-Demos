@@ -9,6 +9,7 @@ const RESPONSE_USER_PROFILE = {
 };
 
 // Id of the streamed answer text, so the final response replaces it instead of adding a second item.
+// A second LLM attempt (after the answer guard rejects the first) streams into 'answer-1', 'answer-2', ...
 const ANSWER_ID = 'answer';
 
 // When the user picks a clarification option we show their choice as a normal chat
@@ -58,14 +59,17 @@ async function streamAnswer(request, body, options, instance, stopLoading) {
   const steps = [];
   let started = false; // a chunk has been sent, so the response must end with a final_response
   let finalEvent = null;
+  let attempt = 0; // which LLM attempt is streaming into the answer item
+  let hasText = false; // the current attempt has streamed some text
   let queue = Promise.resolve(); // chunks must reach the chat in the order they arrived
   const send = (chunk) => {
     queue = queue.then(() => instance.messaging.addMessageChunk(chunk));
   };
+  const answerId = () => (attempt === 0 ? ANSWER_ID : `${ANSWER_ID}-${attempt}`);
   const answerItem = (text) => ({
     response_type: 'text',
     text,
-    streaming_metadata: { id: ANSWER_ID },
+    streaming_metadata: { id: answerId() },
   });
   const begin = () => {
     if (!started) {
@@ -89,9 +93,17 @@ async function streamAnswer(request, body, options, instance, stopLoading) {
         },
       });
     } else if (kind === 'answer_reset') {
-      if (started) send({ streaming_metadata: meta, complete_item: answerItem('') });
+      // Sent before every LLM call. Only a retry that follows streamed text needs a clean item: complete_item ends
+      // an item for good (later partial chunks would stay hidden), so the discarded text is closed off empty and the
+      // next attempt streams into a new item.
+      if (hasText) {
+        send({ streaming_metadata: meta, complete_item: answerItem('') });
+        attempt += 1;
+        hasText = false;
+      }
     } else if (kind === 'answer_delta') {
       begin();
+      hasText = true;
       send({ streaming_metadata: meta, partial_item: answerItem(escapeHtml(data.text)) });
     } else if (kind === 'final') {
       finalEvent = data;
@@ -127,7 +139,7 @@ async function streamAnswer(request, body, options, instance, stopLoading) {
     await instance.messaging.addMessage(botMessage(items));
     return;
   }
-  if (items[0]?.response_type === 'text') items[0] = { ...items[0], streaming_metadata: { id: ANSWER_ID } };
+  if (items[0]?.response_type === 'text') items[0] = { ...items[0], streaming_metadata: { id: answerId() } };
   await instance.messaging.addMessageChunk({
     final_response: {
       id: meta.response_id,

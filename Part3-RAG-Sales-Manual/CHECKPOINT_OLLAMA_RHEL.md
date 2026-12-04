@@ -41,6 +41,9 @@ Current state only. Older sessions are archived in [`checkpoint-history/`](check
   - Backend: 83 tests passing (`test_power_performance_service`, `test_make_power_performance`, `test_answer_stream`).
   - Frontend: 18 tests passing, `npm run lint` clean, `npm run build` passing.
   - Live LPAR verification: tested streaming on ports 8401 and 8400 (nginx) over SSH with live token arrival timings and verified `/api/performance/table` endpoint.
+- **Streaming UI fix (2026-12-04, deployed)**: `customSendMessage.jsx` sent a `complete_item` on every `answer_reset` (before each LLM call). Carbon AI Chat treats `complete_item` as the end of that item, so all later `answer_delta` chunks were hidden until the final response. Now `complete_item` is sent only when a retry follows streamed text, and the retry streams into a new item id (`answer-1`). Backend stream was fine (verified through nginx). LPAR helpers: `.lpar/deploy_ui.py` + `.lpar/ui-rebuild.sh` (UI-only deploy). Needs a browser check of the live answer streaming.
+
+
 
 ## Open items carried forward
 
