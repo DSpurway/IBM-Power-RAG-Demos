@@ -7,7 +7,9 @@ Extracts feature codes and availability status from sales manual chunks
 import re
 import logging
 from typing import List, Dict, Optional, Tuple
-from datetime import datetime
+from datetime import datetime, date
+
+from withdrawal_status import withdrawal_state, parse_withdrawal_date, WITHDRAWN, ANNOUNCED
 
 logger = logging.getLogger(__name__)
 
@@ -18,15 +20,24 @@ class PhysicalFeature:
     def __init__(self, feature_code: str, description: str,
                  feature_type: str = "unknown",
                  discontinued_date: Optional[str] = None,
-                 chunk_text: str = "", metadata: Optional[Dict] = None):
+                 chunk_text: str = "", metadata: Optional[Dict] = None,
+                 today: Optional[date] = None):
         self.feature_code = feature_code
         self.description = description
         self.feature_type = feature_type  # 'processor', 'memory', or 'other'
         self.discontinued_date = discontinued_date
-        self.is_available = discontinued_date is None
+        # A withdrawal date in the future means the feature can still be ordered until then.
+        state = withdrawal_state(discontinued_date, today)
+        self.is_available = state != WITHDRAWN
+        self.withdrawal_announced = state == ANNOUNCED
         self.chunk_text = chunk_text
         self.metadata = metadata or {}
-        self.status = 'Available' if self.is_available else f'Discontinued ({self.discontinued_date})'
+        if self.withdrawal_announced:
+            self.status = f'Available, withdrawal announced ({self.discontinued_date})'
+        elif self.is_available:
+            self.status = 'Available'
+        else:
+            self.status = f'Discontinued ({self.discontinued_date})'
     
     def to_dict(self) -> Dict:
         """Convert to dictionary for JSON serialization"""
@@ -36,6 +47,7 @@ class PhysicalFeature:
             'feature_type': self.feature_type,
             'discontinued_date': self.discontinued_date,
             'is_available': self.is_available,
+            'withdrawal_announced': self.withdrawal_announced,
             'status': self.status,
             'metadata': self.metadata
         }
@@ -91,6 +103,46 @@ class PhysicalFeatureService:
         self.processor_codes = set()
         self.memory_codes = set()
     
+    _PROCESSOR_WORDS = re.compile(r'\b(?:processors?|cores?|cpus?)\b', re.IGNORECASE)
+    _MEMORY_WORDS = re.compile(r'\b(?:memory|c?dimms?)\b', re.IGNORECASE)
+
+    def component_filter(self, query: str) -> Optional[str]:
+        """'processor' or 'memory' when the question names only one of them, else None (both)."""
+        has_processor = bool(self._PROCESSOR_WORDS.search(query))
+        has_memory = bool(self._MEMORY_WORDS.search(query))
+        if has_processor and not has_memory:
+            return 'processor'
+        if has_memory and not has_processor:
+            return 'memory'
+        return None
+
+    def headline(self, features: List[PhysicalFeature], server_model: Optional[str] = None) -> str:
+        """Direct answer to "can we still upgrade this?", one line per processor / memory group."""
+        categories = self.categorize_features(features)
+        lines = []
+        for key, label in (('processor', 'Processors'), ('memory', 'Memory')):
+            group = categories[key]
+            if not group:
+                continue
+            available = [f for f in group if f.is_available]
+            if not available:
+                dates = [d for d in (parse_withdrawal_date(f.discontinued_date) for f in group) if d]
+                latest = f" (latest withdrawal: {max(dates).strftime('%B %d, %Y').replace(' 0', ' ')})" if dates else ""
+                lines.append(f"- <strong>{label}:</strong> can no longer be ordered. "
+                             f"All {len(group)} feature(s) are withdrawn{latest}.")
+            else:
+                text = f"- <strong>{label}:</strong> {len(available)} of {len(group)} feature(s) can still be ordered"
+                announced = [f for f in available if f.withdrawal_announced]
+                if announced:
+                    soonest = min(parse_withdrawal_date(f.discontinued_date) for f in announced)
+                    text += (f", {len(announced)} with a withdrawal announced "
+                             f"(earliest: {soonest.strftime('%B %d, %Y').replace(' 0', ' ')})")
+                lines.append(text + ".")
+        if not lines:
+            return ""
+        title = f"Physical upgrades for the IBM Power {server_model}:" if server_model else "Physical upgrades:"
+        return "\n".join([f"<strong>{title}</strong>"] + lines + [""])
+
     def is_physical_feature_query(self, query: str) -> bool:
         """
         Determine if a query is asking about physical features
@@ -123,6 +175,29 @@ class PhysicalFeatureService:
         
         return (has_processor or has_memory) and has_pattern
     
+    # A real processor feature reads "40-core (4x10) 3.65 to 3.90 GHz (max) Power10 Processor with 5U
+    # system node drawer"; a real memory feature "128 GB (4x32GB) DDR5 Memory DDIMM". Keywords alone
+    # are not enough: "core" is in licence core counters, "GB" in storage, "Power10" in half the manual.
+    _CORE_COUNT = re.compile(r'\b\d+\s*-?\s*cores?\b', re.IGNORECASE)
+    _GHZ = re.compile(r'\bghz\b', re.IGNORECASE)
+    _CAPACITY = re.compile(r'\b\d+\s*(?:GB|TB)\b', re.IGNORECASE)
+    _MEMORY_MODULE = re.compile(r'\b(?:c?dimms?|ddimms?|memory)\b', re.IGNORECASE)
+    # Not new hardware: activations, billing, enablement, conversions, coprocessors, licences...
+    _NOT_HARDWARE = re.compile(
+        r'\bactivations?\b|\bact\b|\bcod\b|billing|\bcbu\b|enablement|conversion|coprocessor|'
+        r'service\s+processor|utility|licen[sc]e|proc-?days?|proc-?mins?', re.IGNORECASE)
+
+    def classify_description(self, description: str) -> str:
+        """'processor', 'memory' or 'other' from the feature's description line."""
+        if self._NOT_HARDWARE.search(description):
+            return 'other'
+        if (self._CORE_COUNT.search(description) and self._GHZ.search(description)
+                and re.search(r'\bprocessor\b', description, re.IGNORECASE)):
+            return 'processor'
+        if self._CAPACITY.search(description) and self._MEMORY_MODULE.search(description):
+            return 'memory'
+        return 'other'
+
     def extract_feature_from_chunk(self, chunk_text: str, metadata: Optional[Dict] = None) -> Optional[PhysicalFeature]:
         """
         Extract physical feature information from a chunk
@@ -168,25 +243,8 @@ class PhysicalFeatureService:
         
         description = description.strip()
         
-        # Determine feature type using lookup sets first, then keyword fallback
-        feature_type = 'other'
-        
-        # First check lookup sets (most accurate)
-        if feature_code in self.processor_codes:
-            feature_type = 'processor'
-            logger.debug(f"Categorized {feature_code} as processor (from lookup set)")
-        elif feature_code in self.memory_codes:
-            feature_type = 'memory'
-            logger.debug(f"Categorized {feature_code} as memory (from lookup set)")
-        # Fallback to keyword matching if not in lookup sets
-        elif has_processor:
-            feature_type = 'processor'
-            logger.debug(f"Categorized {feature_code} as processor (keyword fallback)")
-        elif has_memory:
-            feature_type = 'memory'
-            logger.debug(f"Categorized {feature_code} as memory (keyword fallback)")
-        else:
-            logger.debug(f"Categorized {feature_code} as other (no match)")
+        feature_type = self.classify_description(description)
+        logger.debug(f"Categorized {feature_code} as {feature_type}")
         
         # Check for discontinued date
         discontinued_date = None
@@ -252,8 +310,8 @@ class PhysicalFeatureService:
         
         return categories
     
-    def generate_physical_feature_answer(self, features: List[PhysicalFeature], 
-                                         query: str = "") -> str:
+    def generate_physical_feature_answer(self, features: List[PhysicalFeature],
+                                         query: str = "", server_model: Optional[str] = None) -> str:
         """
         Generate a natural language answer about physical features
         
@@ -274,6 +332,14 @@ class PhysicalFeatureService:
         
         # Build answer
         answer_parts = []
+        head = self.headline(features, server_model)
+        if head:
+            answer_parts.append(head)
+
+        def announced_note(feature) -> str:
+            if not feature.withdrawal_announced:
+                return ""
+            return f" <em>(withdrawal announced: no longer available as of {feature.discontinued_date})</em>"
         
         # Summary
         if available and discontinued:
@@ -289,6 +355,12 @@ class PhysicalFeatureService:
             answer_parts.append(
                 f"I found {len(discontinued)} physical feature(s), but all are discontinued."
             )
+        announced = [f for f in available if f.withdrawal_announced]
+        if announced:
+            answer_parts.append(
+                f"{len(announced)} of the available feature(s) have a withdrawal date announced and can be "
+                f"ordered until that date."
+            )
         
         # Available features by category
         if available:
@@ -299,14 +371,18 @@ class PhysicalFeatureService:
             if available_processors:
                 answer_parts.append("\n<em>Processors:</em>")
                 for feature in available_processors:
-                    answer_parts.append(f"- <strong>{feature.feature_code}</strong>: {feature.description}")
+                    answer_parts.append(
+                        f"- <strong>{feature.feature_code}</strong>: {feature.description}{announced_note(feature)}"
+                    )
             
             # Memory
             available_memory = [f for f in categories['memory'] if f.is_available]
             if available_memory:
                 answer_parts.append("\n<em>Memory:</em>")
                 for feature in available_memory:
-                    answer_parts.append(f"- <strong>{feature.feature_code}</strong>: {feature.description}")
+                    answer_parts.append(
+                        f"- <strong>{feature.feature_code}</strong>: {feature.description}{announced_note(feature)}"
+                    )
         
         # Discontinued features by category
         if discontinued:

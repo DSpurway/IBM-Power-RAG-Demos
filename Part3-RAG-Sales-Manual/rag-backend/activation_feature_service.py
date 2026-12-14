@@ -9,8 +9,10 @@ import re
 import logging
 import requests
 from typing import List, Dict, Optional, Tuple
-from datetime import datetime
+from datetime import datetime, date
 import os
+
+from withdrawal_status import withdrawal_state, WITHDRAWN, ANNOUNCED
 
 logger = logging.getLogger(__name__)
 
@@ -28,14 +30,23 @@ class ActivationFeature:
     
     def __init__(self, feature_code: str, description: str,
                  discontinued_date: Optional[str] = None,
-                 chunk_text: str = "", metadata: Optional[Dict] = None):
+                 chunk_text: str = "", metadata: Optional[Dict] = None,
+                 today: Optional[date] = None):
         self.feature_code = feature_code
         self.description = description
         self.discontinued_date = discontinued_date
-        self.is_available = discontinued_date is None
+        # A withdrawal date in the future means the feature can still be ordered until then.
+        state = withdrawal_state(discontinued_date, today)
+        self.is_available = state != WITHDRAWN
+        self.withdrawal_announced = state == ANNOUNCED
         self.chunk_text = chunk_text
         self.metadata = metadata or {}
-        self.status = 'Available' if self.is_available else f'Discontinued ({self.discontinued_date})'
+        if self.withdrawal_announced:
+            self.status = f'Available, withdrawal announced ({self.discontinued_date})'
+        elif self.is_available:
+            self.status = 'Available'
+        else:
+            self.status = f'Discontinued ({self.discontinued_date})'
     
     def to_dict(self) -> Dict:
         """Convert to dictionary for JSON serialization"""
@@ -44,6 +55,7 @@ class ActivationFeature:
             'description': self.description,
             'discontinued_date': self.discontinued_date,
             'is_available': self.is_available,
+            'withdrawal_announced': self.withdrawal_announced,
             'status': self.status,
             'metadata': self.metadata,
             'chunk_text': self.chunk_text  # Full Sales Manual text for detail view
@@ -567,6 +579,7 @@ Description:"""
             'summary': {
                 'total': len(features),
                 'available': len(available),
+                'withdrawal_announced': len([f for f in available if f.withdrawal_announced]),
                 'discontinued': len(discontinued),
                 'by_category': {
                     'processor': len(categories['processor']),
@@ -612,6 +625,11 @@ Description:"""
         # Build answer
         answer_parts = []
         
+        def announced_note(feature) -> str:
+            if not feature.withdrawal_announced:
+                return ""
+            return f" <em>(withdrawal announced: no longer available as of {feature.discontinued_date})</em>"
+
         # Summary
         if available and discontinued:
             answer_parts.append(
@@ -625,6 +643,12 @@ Description:"""
         else:
             answer_parts.append(
                 f"I found {len(discontinued)} activation feature(s), but all are discontinued."
+            )
+        announced = [f for f in available if f.withdrawal_announced]
+        if announced:
+            answer_parts.append(
+                f"{len(announced)} of the available feature(s) have a withdrawal date announced and can be "
+                f"ordered until that date."
             )
         
         # Add AI disclaimer if using LLM descriptions
@@ -651,7 +675,7 @@ Description:"""
                         desc = feature.description
                         desc = re.sub(rf'^\(#{feature.feature_code}\)\s*[-:]?\s*', '', desc)
                         desc = re.sub(rf'^#{feature.feature_code}\s*[-:]?\s*', '', desc)
-                        answer_parts.append(f"- <strong>#{feature.feature_code}</strong>: {desc}")
+                        answer_parts.append(f"- <strong>#{feature.feature_code}</strong>: {desc}{announced_note(feature)}")
             
             if categories['memory']:
                 answer_parts.append("\n<em>Memory Activations:</em>")
@@ -661,7 +685,7 @@ Description:"""
                         desc = feature.description
                         desc = re.sub(rf'^\(#{feature.feature_code}\)\s*[-:]?\s*', '', desc)
                         desc = re.sub(rf'^#{feature.feature_code}\s*[-:]?\s*', '', desc)
-                        answer_parts.append(f"- <strong>#{feature.feature_code}</strong>: {desc}")
+                        answer_parts.append(f"- <strong>#{feature.feature_code}</strong>: {desc}{announced_note(feature)}")
             
             if categories['other']:
                 answer_parts.append("\n<em>Other Activations:</em>")
@@ -671,7 +695,7 @@ Description:"""
                         desc = feature.description
                         desc = re.sub(rf'^\(#{feature.feature_code}\)\s*[-:]?\s*', '', desc)
                         desc = re.sub(rf'^#{feature.feature_code}\s*[-:]?\s*', '', desc)
-                        answer_parts.append(f"- <strong>#{feature.feature_code}</strong>: {desc}")
+                        answer_parts.append(f"- <strong>#{feature.feature_code}</strong>: {desc}{announced_note(feature)}")
         
         # Discontinued features
         if discontinued:

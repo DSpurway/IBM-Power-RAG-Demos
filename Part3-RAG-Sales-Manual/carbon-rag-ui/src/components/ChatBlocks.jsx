@@ -89,7 +89,11 @@ export function FeaturesBlock({ data }) {
             <span className="feature-title">
               <strong>#{f.feature_code}</strong>{' '}
               {(f.description || 'No description').slice(0, 70)}
-              {f.is_available ? (
+              {f.withdrawal_announced ? (
+                <Tag type="magenta" size="sm" renderIcon={WarningAlt}>
+                  Withdrawal announced
+                </Tag>
+              ) : f.is_available ? (
                 <Tag type="green" size="sm" renderIcon={Checkmark}>
                   Available
                 </Tag>
@@ -103,7 +107,11 @@ export function FeaturesBlock({ data }) {
         >
           <p>{f.description}</p>
           {f.discontinued_date && (
-            <p className="chat-muted">Discontinued: {f.discontinued_date}</p>
+            <p className="chat-muted">
+              {f.withdrawal_announced
+                ? `No longer available as of ${f.discontinued_date}`
+                : `Discontinued: ${f.discontinued_date}`}
+            </p>
           )}
           {f.chunk_text && <pre className="chat-pre">{f.chunk_text}</pre>}
           <SourceLink

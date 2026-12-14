@@ -61,6 +61,34 @@ def _load_sources():
 # model -> first MTM of its family; MTM -> model; MTM -> family
 SERVER_MTM_MAP, MTM_SERVER_MAP, MTM_FAMILY_MAP = _load_sources()
 
+# "S1022" -> digits "1022", "E980" -> "980". Prefix letters are 1-2 (S, E, L, H, LC, IC).
+_MODEL_DIGITS = re.compile(r'^[A-Z]{1,2}(\d{3,4})')
+GENERATIONS = ('POWER9', 'POWER10', 'POWER11')
+
+
+def generation_of(model: str):
+    """
+    Processor generation of a model by its number: 4 digits starting 10 / 11 are POWER10 /
+    POWER11 (S1022, E1180), 3 digits starting 9 are POWER9 (S924, E980, LC922).
+    Returns None for anything else.
+    """
+    m = _MODEL_DIGITS.match(model.upper().strip())
+    if not m:
+        return None
+    digits = m.group(1)
+    if len(digits) == 4 and digits[:2] == '10':
+        return 'POWER10'
+    if len(digits) == 4 and digits[:2] == '11':
+        return 'POWER11'
+    if len(digits) == 3 and digits[0] == '9':
+        return 'POWER9'
+    return None
+
+
+def models_for_generation(generation: str = None):
+    """Models in sources.json for one generation (all models when None), sorted by name."""
+    return sorted(m for m in SERVER_MTM_MAP if generation is None or generation_of(m) == generation)
+
 
 def get_mtm_for_model(server_model: str) -> str:
     """

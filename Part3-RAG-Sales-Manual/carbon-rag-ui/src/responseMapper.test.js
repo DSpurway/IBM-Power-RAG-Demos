@@ -175,6 +175,42 @@ test('earlier clarification choices are re-sent with the next one', () => {
   );
 });
 
+test('server pick, then upgrade kind, re-send the original question with both choices', () => {
+  const serverItems = mapResponse(
+    {
+      query_type: 'server_clarification_needed',
+      content: 'Which Power10 model do you mean?',
+      clarification_options: [{ value: 'E1080', label: 'IBM Power E1080 (9080-HEX)' }],
+      resolved: {},
+    },
+    'Can we still upgrade Power10?',
+  );
+  const first = serverItems[1].user_defined;
+  assert.equal(first.param, 'server_model');
+
+  const kindItems = mapResponse(
+    {
+      query_type: 'upgrade_clarification_needed',
+      content: 'What do you want to upgrade?',
+      clarification_options: [{ value: 'physical', label: 'Add processors or memory' }],
+      resolved: { server_model: 'E1080' },
+    },
+    first.prompt,
+  );
+  const { prompt, param, resolved } = kindItems[1].user_defined;
+  assert.equal(param, 'upgrade_kind');
+  assert.deepEqual(
+    buildRequestBody('Add processors or memory', { prompt, param, value: 'physical', resolved }),
+    {
+      collection_name: 'sales_manuals',
+      prompt: 'Can we still upgrade Power10?',
+      top_k: 3,
+      server_model: 'E1080',
+      upgrade_kind: 'physical',
+    },
+  );
+});
+
 test('software product pick list sends the Program Number as product_id', () => {
   const items = mapResponse(
     {

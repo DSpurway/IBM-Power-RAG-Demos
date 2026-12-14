@@ -22,7 +22,7 @@ from typing import Dict, List, Optional, Tuple
 
 import requests
 
-from server_mtm_mapper import MTM_SERVER_MAP, SERVER_MTM_MAP
+from server_mtm_mapper import GENERATIONS, MTM_SERVER_MAP, SERVER_MTM_MAP
 
 logger = logging.getLogger(__name__)
 
@@ -31,11 +31,21 @@ LLM_MODEL = os.environ.get('LLM_MODEL', 'ibm-granite/granite-4.1-8b-fp8')
 LLM_API_KEY = os.environ.get('LLM_API_KEY', '')  # optional; the Spyre service needs none
 INTENT_LLM_TIMEOUT = float(os.environ.get('INTENT_LLM_TIMEOUT', '20'))
 
-QUERY_TYPES = ('table_lookup', 'activation_lookup', 'rag')
+QUERY_TYPES = ('table_lookup', 'activation_lookup', 'physical_feature_lookup', 'rag')
+# What the user wants to upgrade: new processors / memory, turn on installed capacity, or adapters.
+UPGRADE_KINDS = ('physical', 'activation', 'adapters')
 LIFECYCLE_FIELDS = ('announced', 'available', 'withdrawn', 'end_of_support',
                     'support_level_changed', 'discontinued')
 
 _MTM_RE = re.compile(r'(?<![A-Z0-9])(\d{4}-[A-Z0-9]{3})(?![A-Z0-9])', re.IGNORECASE)
+# "Power10", "POWER 11", "P10": a processor generation rather than one server.
+_GENERATION_RE = re.compile(r'(?<![A-Z0-9])(?:power\s?|p)(9|10|11)(?![A-Z0-9])', re.IGNORECASE)
+
+
+def find_generation(query: str) -> Optional[str]:
+    """'Can we still upgrade Power10?' -> 'POWER10'. None when no generation is named."""
+    m = _GENERATION_RE.search(query)
+    return f'POWER{m.group(1)}' if m else None
 
 
 def _model_pattern(model: str) -> re.Pattern:
@@ -110,10 +120,21 @@ def _build_messages(query: str) -> List[Dict[str, str]]:
         f"Models (MTMs): {_server_list_for_prompt()}.\n"
         '- "candidates": list of models from the list that the question could mean, when '
         "server_model is null; otherwise [].\n"
-        '- "query_type": "table_lookup" for lifecycle dates; "activation_lookup" ONLY when the '
-        'question asks about processor or memory ACTIVATION features (the word activation/activate '
-        'or Capacity on Demand); "rag" for anything else, including memory size, maximum memory, '
+        '- "query_type": "table_lookup" for lifecycle dates of a whole server; "activation_lookup" '
+        'ONLY when the question asks about processor or memory ACTIVATION features (the word '
+        'activation/activate or Capacity on Demand); "physical_feature_lookup" when the question '
+        'is about physically upgrading or expanding a server, or whether processors, cores or '
+        'memory (or a whole processor/memory node or drawer) can still be ordered, added or have '
+        'been withdrawn: words such as MES, CEC, node, drawer, upgrade, add capacity, more cores, '
+        'more memory; "rag" for anything else, including memory size, maximum memory, '
         'cores, dimensions, weight, power, operating systems and other specifications.\n'
+        '- "upgrade_kind": only for physical_feature_lookup: "physical" (new processors or '
+        'memory), "activation" (switch on capacity that is already installed), "adapters" (PCIe '
+        'or I/O adapters, cards, drives), or null when the question only says upgrade or add '
+        'capacity without saying which.\n'
+        '- "generation": "POWER9", "POWER10" or "POWER11" when the question names a processor '
+        'generation (Power10, P11) instead of one server; otherwise null. A generation is NOT a '
+        'server_model.\n'
         '- "lifecycle_field": only for table_lookup, one of: "announced", "available", '
         '"withdrawn" (withdrawn from marketing, stop selling), "end_of_support" (stop supporting, '
         'end of support or service), "support_level_changed", "discontinued"; null if the '
@@ -130,7 +151,13 @@ def _build_messages(query: str) -> List[Dict[str, str]]:
         '"lifecycle_field": "end_of_support"}\n'
         'Example: "What is the maximum memory of the E980?" -> '
         '{"server_model": "E980", "candidates": [], "query_type": "rag", '
-        '"lifecycle_field": null, "search_query": "maximum memory capacity TB"}'
+        '"lifecycle_field": null, "search_query": "maximum memory capacity TB"}\n'
+        'Example: "Can we still add more cores to the E1080?" -> '
+        '{"server_model": "E1080", "candidates": [], "query_type": "physical_feature_lookup", '
+        '"upgrade_kind": "physical", "generation": null}\n'
+        'Example: "Can we still upgrade Power10?" -> '
+        '{"server_model": null, "candidates": [], "query_type": "physical_feature_lookup", '
+        '"upgrade_kind": null, "generation": "POWER10"}'
     )
     return [{"role": "system", "content": system}, {"role": "user", "content": query}]
 
@@ -170,12 +197,17 @@ def validate_llm_result(data: dict) -> Dict[str, object]:
     field = data.get('lifecycle_field')
     search_query = data.get('search_query')
     search_query = ' '.join(search_query.split())[:200] if isinstance(search_query, str) else ''
+    kind = data.get('upgrade_kind')
+    generation = data.get('generation')
+    generation = generation.strip().upper().replace(' ', '') if isinstance(generation, str) else None
     return {
         'server_model': _normalise_model(data.get('server_model')),
         'candidates': candidates,
         'query_type': query_type if query_type in QUERY_TYPES else None,
         'lifecycle_field': field if field in LIFECYCLE_FIELDS else None,
         'search_query': search_query if len(search_query) >= 3 else None,
+        'upgrade_kind': kind if kind in UPGRADE_KINDS else None,
+        'generation': generation if generation in GENERATIONS else None,
     }
 
 
@@ -188,7 +220,7 @@ def llm_extract(query: str) -> Optional[Dict[str, object]]:
         'model': LLM_MODEL,
         'messages': _build_messages(query),
         'temperature': 0,
-        'max_tokens': 200,
+        'max_tokens': 250,
     }
     try:
         resp = requests.post(f'{LLM_BASE_URL}/v1/chat/completions', json=payload,

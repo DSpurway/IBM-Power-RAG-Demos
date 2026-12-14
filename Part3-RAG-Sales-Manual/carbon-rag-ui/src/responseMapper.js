@@ -9,6 +9,7 @@ export const CLARIFICATION_PARAM = {
   mtm_clarification_needed: 'server_mtm',
   server_clarification_needed: 'server_model',
   lifecycle_clarification_needed: 'lifecycle_field',
+  upgrade_clarification_needed: 'upgrade_kind',
   pid_clarification_needed: 'product_id',
   perf_server_clarification_needed: 'server_mtm',
   perf_cores_clarification_needed: 'cores',

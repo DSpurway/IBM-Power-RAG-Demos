@@ -18,6 +18,7 @@ import os
 from datetime import datetime
 from typing import List, Dict
 import traceback
+from urllib.parse import quote
 
 app = Flask(__name__)
 
@@ -533,6 +534,77 @@ def inspect_classes():
 
     except Exception as e:
         return jsonify({'success': False, 'error': str(e), 'traceback': traceback.format_exc()}), 500
+    finally:
+        if driver:
+            driver.quit()
+
+
+def parse_rpq_results(html: str) -> Dict:
+    """
+    Read the result cards of an IBM Docs search page (announcement letters).
+
+    Each card is an accordion item: title link in div#search-result-N, then the URL and
+    "Last Updated" line in .search-results-link, then the snippet in p.search-results-summary.
+    Returns {'total': int or None, 'results': [{'title', 'url', 'last_updated', 'summary'}]}.
+    """
+    soup = BeautifulSoup(html, 'html.parser')
+    results = []
+    for title_div in soup.select('div[id^="search-result-"]'):
+        link = title_div.find('a', href=True)
+        if not link:
+            continue
+        item = title_div.find_parent('li') or title_div.parent
+        href = link['href']
+        if href.startswith('/'):
+            href = 'https://www.ibm.com' + href
+        updated = re.search(r'Last Updated:\s*(\d{4}-\d{2}-\d{2})', item.get_text(' ', strip=True))
+        summary = item.select_one('p.search-results-summary')
+        results.append({
+            'title': link.get('title') or link.get_text(' ', strip=True),
+            'url': href,
+            'last_updated': updated.group(1) if updated else None,
+            'summary': summary.get_text(' ', strip=True) if summary else '',
+        })
+    total = re.search(r'([\d,]+)\s+results?\s+for', soup.get_text(' ', strip=True))
+    return {'total': int(total.group(1).replace(',', '')) if total else None, 'results': results}
+
+
+@app.route('/rpq-search')
+def rpq_search():
+    """
+    Render the IBM Docs announcement-letter search page for a query and return the first page of results.
+    Used for RPQ questions ("RPQ DIMM S1112", "8A2966"). It reads the page a person would see; it does not
+    call the /docs/api endpoints (disallowed by robots.txt).
+    """
+    q = (request.args.get('q') or '').strip()
+    if not q or len(q) > 120:
+        return jsonify({'success': False, 'error': 'q is required (1-120 characters)'}), 400
+    wait_time = request.args.get('wait', default=3, type=int)
+    url = f"https://www.ibm.com/docs/en/search/{quote(q)}?type=announcement"
+
+    driver = None
+    try:
+        driver = create_driver()
+        driver.get(url)
+        try:
+            WebDriverWait(driver, 15).until(
+                EC.element_to_be_clickable((By.ID, "truste-consent-button"))
+            ).click()
+        except Exception:
+            pass  # no cookie banner
+        try:
+            WebDriverWait(driver, 45).until(
+                lambda d: d.find_elements(By.CSS_SELECTOR, 'div[id^="search-result-"]')
+                or re.search(r'\b0 results?\b|no results', d.find_element(By.TAG_NAME, 'body').text, re.IGNORECASE)
+            )
+        except Exception:
+            return jsonify({'success': False, 'error': 'search results did not render', 'url': url}), 504
+        time.sleep(wait_time)  # let the cards finish rendering
+        parsed = parse_rpq_results(driver.page_source)
+        return jsonify({'success': True, 'query': q, 'search_url': url, **parsed,
+                        'timestamp': datetime.now().isoformat()})
+    except Exception as e:
+        return jsonify({'success': False, 'error': str(e), 'url': url}), 500
     finally:
         if driver:
             driver.quit()

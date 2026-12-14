@@ -56,6 +56,7 @@ COPY server_mtm_mapper.py .
 COPY reranker_service.py .
 COPY activation_feature_service.py .
 COPY physical_feature_service.py .
+COPY withdrawal_status.py .
 COPY announcement_service.py .
 COPY sources.json .
 COPY ibm_docs_tree.py .
@@ -75,6 +76,7 @@ COPY power_performance_service.py .
 COPY power_performance.json .
 COPY power_performance_extra.json .
 COPY answer_stream.py .
+COPY rpq_service.py .
 
 
 # Create PDF directory and copy sample PDFs
@@ -115,6 +117,7 @@ COPY --from=builder /app/server_mtm_mapper.py .
 COPY --from=builder /app/reranker_service.py .
 COPY --from=builder /app/activation_feature_service.py .
 COPY --from=builder /app/physical_feature_service.py .
+COPY --from=builder /app/withdrawal_status.py .
 COPY --from=builder /app/announcement_service.py .
 COPY --from=builder /app/sources.json .
 COPY --from=builder /app/ibm_docs_tree.py .
@@ -134,6 +137,7 @@ COPY --from=builder /app/power_performance_service.py .
 COPY --from=builder /app/power_performance.json .
 COPY --from=builder /app/power_performance_extra.json .
 COPY --from=builder /app/answer_stream.py .
+COPY --from=builder /app/rpq_service.py .
 
 COPY --from=builder /app/pdfs /app/pdfs
 

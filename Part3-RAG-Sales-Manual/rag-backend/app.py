@@ -35,6 +35,7 @@ from reranker_service import RerankerService
 from activation_feature_service import ActivationFeatureService
 from physical_feature_service import PhysicalFeatureService
 import power_performance_service
+import rpq_service
 
 app = Flask(__name__)
 
@@ -1853,6 +1854,7 @@ def generate():
         server_model_override = data.get('server_model')  # Server model selected by user (e.g., "S924")
         lifecycle_field_override = data.get('lifecycle_field')  # Lifecycle field selected by user
         product_id_override = data.get('product_id')  # Program Number selected by user (e.g., "5765-H39")
+        upgrade_kind_override = data.get('upgrade_kind')  # 'physical' / 'activation' / 'adapters' selected by user
         
         if not prompt:
             return jsonify({'error': 'prompt is required'}), 400
@@ -1871,12 +1873,24 @@ def generate():
                                       ('server_model', server_model_override),
                                       ('lifecycle_field', lifecycle_field_override),
                                       ('product_id', product_id_override),
+                                      ('upgrade_kind', upgrade_kind_override),
                                       ('cores', data.get('cores')),
                                       ('perf_metric', data.get('perf_metric')),
                                       ('old_server', data.get('old_server')),
                                       ('new_server', data.get('new_server')),
                                       ('target_gen', data.get('target_gen')),
                                       ('headroom_pct', data.get('headroom_pct'))) if v is not None}
+
+        # ------------------------------------------------------------------ RPQ (Request for Price Quotation)
+        # RPQs are IBM announcement letters, not Sales Manual content, and are not ingested: the answer is the top
+        # of IBM Documentation's own announcement search (via the scraper). No LLM. See rpq_service.py.
+        if rpq_service.is_rpq_query(prompt):
+            answer_stream.progress('Searching IBM Documentation for RPQs')
+            rpq_res = rpq_service.handle_query(prompt, data)
+            logger.info(f"Handled by rpq_service: {rpq_res.get('processing_method')} ({rpq_res.get('rpq_count')} RPQs)")
+            rpq_res['response_time_ms'] = int((time.time() - start_time) * 1000)
+            rpq_res['resolved'] = resolved
+            return jsonify(rpq_res)
 
         # ------------------------------------------------------------------ Power performance (rPerf / CPW / sizing)
         # Deterministic performance lookups, comparisons, and sizing from IBM consolidated workbook.
@@ -1914,6 +1928,11 @@ def generate():
         if lifecycle_field_override:
             query_intent['lifecycle_field'] = lifecycle_field_override
             logger.info(f"Overriding with user-selected lifecycle field: {lifecycle_field_override}")
+        
+        if upgrade_kind_override in classifier.UPGRADE_KIND_ROUTES:
+            query_intent['upgrade_kind'] = upgrade_kind_override
+            query_type = query_intent['query_type'] = classifier.UPGRADE_KIND_ROUTES[upgrade_kind_override]
+            logger.info(f"Overriding with user-selected upgrade kind: {upgrade_kind_override} -> {query_type}")
         
         logger.info(f"Query classified as: {query_type}")
 
@@ -2162,6 +2181,52 @@ def generate():
                 'clarification_options': [
                     {'label': opt['label'], 'value': opt['mtm']}
                     for opt in mtm_options
+                ],
+                'resolved': resolved,
+                'ai_services_used': [query_intent.get('source', 'intent')],
+                'processing_method': 'nlp_intent_detection'
+            })
+        
+        # Upgrade and activation questions need one server: the answer differs by model. A seller may
+        # only say a generation ("Power10") or no server at all, so list the models, Hollywood name
+        # first with the MTM in brackets, and let them pick. (A bare "S924" is asked A or G above.)
+        if query_type in ('physical_feature_lookup', 'activation_lookup') and not query_intent.get('server_model'):
+            from server_mtm_mapper import SERVER_MTM_MAP, generation_of, models_for_generation
+            generation = query_intent.get('generation')
+            models = models_for_generation(generation) or models_for_generation()
+            if generation and generation_of(models[0]) == generation:
+                scope = f"Power{generation[5:]}"
+                content = f"Which {scope} model do you mean? The answer is different for each one."
+            else:
+                content = "Which IBM Power server do you mean? The answer is different for each one."
+            logger.info(f"Server clarification for {query_type}: generation={generation}, {len(models)} models")
+            return jsonify({
+                'success': True,
+                'content': content,
+                'query_type': 'server_clarification_needed',
+                'clarification_options': [
+                    {'label': f'IBM Power {m} ({SERVER_MTM_MAP[m]})', 'value': m,
+                     'processor': generation_of(m) or ''}
+                    for m in models
+                ],
+                'resolved': resolved,
+                'ai_services_used': [query_intent.get('source', 'intent')],
+                'processing_method': 'nlp_intent_detection'
+            })
+        
+        # "Upgrade" alone could mean new processors / memory, switching on installed capacity, or adapters.
+        if query_type == 'physical_feature_lookup' and not query_intent.get('upgrade_kind'):
+            server_model = query_intent['server_model']
+            logger.info(f"Upgrade clarification for {server_model}")
+            return jsonify({
+                'success': True,
+                'content': f"What do you want to upgrade on the IBM Power {server_model}?",
+                'query_type': 'upgrade_clarification_needed',
+                'server_model': server_model,
+                'clarification_options': [
+                    {'label': 'Add processors or memory (a physical upgrade)', 'value': 'physical'},
+                    {'label': 'Switch on capacity that is already installed (activations)', 'value': 'activation'},
+                    {'label': 'Add adapters, cards or drives (I/O)', 'value': 'adapters'}
                 ],
                 'resolved': resolved,
                 'ai_services_used': [query_intent.get('source', 'intent')],
@@ -2529,10 +2594,12 @@ def generate():
             # Generate query embedding
             query_vector = embeddings.embed_query(prompt)
             
-            # Search for physical feature chunks from Feature Descriptions
-            # Filter by section_type=feature_code and exclude activation keywords
+            # Search for physical feature chunks from Feature Descriptions (section_type=feature_code).
+            # Activations are NOT excluded here by word: a processor chunk itself says "activations are
+            # applied per core", so that would drop the processors. The service tells them apart by the
+            # description line.
             search_body = {
-                "size": 100,
+                "size": 1000,  # every feature chunk of the server: a cut-off list would misstate what can be ordered
                 "_source": ["chunk_id", "text", "metadata"],
                 "query": {
                     "bool": {
@@ -2546,11 +2613,6 @@ def generate():
                             {"match": {"text": "GB"}},
                             {"match": {"text": "CDIMM"}},
                             {"match": {"text": "GHz"}}
-                        ],
-                        "must_not": [
-                            {"match": {"text": "activation"}},
-                            {"match": {"text": "activations"}},
-                            {"match": {"text": "act "}}
                         ],
                         "minimum_should_match": 1
                     }
@@ -2615,6 +2677,11 @@ def generate():
             
             features = physical_service.extract_features_from_chunks(chunks)
             
+            # Only new processors and memory; a question about one of them should not list the other
+            component = physical_service.component_filter(prompt)
+            wanted = (component,) if component else ('processor', 'memory')
+            features = [f for f in features if f.feature_type in wanted]
+            
             if not features:
                 return jsonify({
                     'success': True,
@@ -2628,7 +2695,7 @@ def generate():
                 })
             
             # Generate answer
-            answer = physical_service.generate_physical_feature_answer(features, prompt)
+            answer = physical_service.generate_physical_feature_answer(features, prompt, server_model)
             
             # Extract source URL
             source_url = None

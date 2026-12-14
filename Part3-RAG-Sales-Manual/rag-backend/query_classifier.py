@@ -9,7 +9,7 @@ import logging
 from typing import Dict, Optional, List
 from enum import Enum
 
-from intent_extractor import find_servers, llm_extract, variant_options
+from intent_extractor import find_generation, find_servers, llm_extract, variant_options
 
 logger = logging.getLogger(__name__)
 
@@ -76,6 +76,22 @@ class QueryClassifier:
         rf"(?:feature\s+)?(?:code\s+)?{_FC}.*?(?:description|details?|info)",
     ]
     
+    # Questions about physically upgrading a server (new processors / memory, MES, new CEC),
+    # as opposed to switching on installed capacity (activations) or adding adapters.
+    # Jargon: nobody says it, but the testers' sellers sometimes do.
+    _UPGRADE_JARGON = re.compile(
+        r"\bMES\b|\bCEC\b|\bphysical(?:ly)?\s+(?:upgrad\w*|add\w*|expan\w*|order\w*)", re.IGNORECASE)
+    _UPGRADE_VERBS = re.compile(
+        r"\b(?:add|adding|added|upgrad\w*|expand\w*|expansion|extra|additional|more)\b", re.IGNORECASE)
+    _PHYSICAL_PARTS = re.compile(
+        r"\b(?:processors?|cores?|cpus?|memory|c?dimms?|nodes?|drawers?)\b", re.IGNORECASE)
+    _GENERIC_UPGRADE = re.compile(r"\bupgrad\w*\b", re.IGNORECASE)
+    # "upgrade" in these questions is about something else (OS level, a migration, an adapter)
+    _NOT_HARDWARE_UPGRADE = re.compile(
+        r"\b(?:AIX|IBM\s*i|Linux|RHEL|SUSE|VIOS|firmware|software|OS|operating\s+systems?|migrat\w*|"
+        r"adapters?|cards?|PCIe|drives?|NVMe|upgrade\s+path)\b|\bfrom\s+\S+\s+to\b", re.IGNORECASE)
+    _ACTIVATION_WORDS = re.compile(r"\bactivat\w*|\bcapacity\s+on\s+demand\b|\bCoD\b", re.IGNORECASE)
+
     # Which part of a family's index a RAG question should draw on. Feature-code chunks are ~90% of
     # an index, so a general question ("maximum memory", "operating systems") must not be left to
     # compete with them; a feature question ("which adapters / feature codes ...") needs them.
@@ -178,6 +194,12 @@ class QueryClassifier:
         # Fallback to regex-based classification
         query_lower = query.lower()
         
+        # Physical upgrade questions come before lifecycle ones: "have physical upgrades for the
+        # E980 been withdrawn" is about processor / memory features, not the server's own dates.
+        if self.physical_upgrade_kind(query):
+            logger.info(f"Regex classified as PHYSICAL_FEATURE_LOOKUP: {query[:50]}...")
+            return QueryType.PHYSICAL_FEATURE_LOOKUP
+        
         # Check for lifecycle/table queries
         if self._is_lifecycle_query(query):
             logger.info(f"Regex classified as TABLE_LOOKUP: {query[:50]}...")
@@ -196,6 +218,29 @@ class QueryClassifier:
         # Default to full RAG
         logger.info(f"Regex classified as RAG: {query[:50]}...")
         return QueryType.RAG
+    
+    def physical_upgrade_kind(self, query: str) -> Optional[str]:
+        """
+        'physical' - clearly about new processors / memory / nodes (MES, "add more cores")
+        'ambiguous' - says "upgrade" about a server or generation without saying what
+        None - not an upgrade question (or it is about activations, adapters, OS levels)
+        """
+        if self._ACTIVATION_WORDS.search(query):
+            return None
+        if self._UPGRADE_JARGON.search(query) or (
+                self._UPGRADE_VERBS.search(query) and self._PHYSICAL_PARTS.search(query)):
+            return 'physical'
+        if (self._GENERIC_UPGRADE.search(query) and not self._NOT_HARDWARE_UPGRADE.search(query)
+                and (find_servers(query) or find_generation(query))):
+            return 'ambiguous'
+        return None
+    
+    # Where each answer to "what do you want to upgrade?" goes
+    UPGRADE_KIND_ROUTES = {
+        'physical': QueryType.PHYSICAL_FEATURE_LOOKUP.value,
+        'activation': QueryType.ACTIVATION_LOOKUP.value,
+        'adapters': QueryType.RAG.value,
+    }
     
     def _is_lifecycle_query(self, query: str) -> bool:
         """Check if query is about product lifecycle dates"""
@@ -328,6 +373,9 @@ class QueryClassifier:
         servers = find_servers(query)
         server_model, mtm = servers[0] if len(servers) == 1 else (None, None)
         source = 'deterministic'
+        # Only a clear "physical" wording settles what is being upgraded; "upgrade" alone is asked
+        upgrade_kind = 'physical' if self.physical_upgrade_kind(query) == 'physical' else None
+        generation = find_generation(query)
         
         # Shortcut: exact server, a lifecycle regex hit and exactly one kind of date
         # mentioned. Anything else (typos, other wording, two dates) goes to the LLM.
@@ -341,6 +389,13 @@ class QueryClassifier:
             if query_type in (QueryType.RAG.value, QueryType.TABLE_LOOKUP.value):
                 query_type = llm['query_type'] or query_type
             lifecycle_field = llm['lifecycle_field'] or lifecycle_field
+            upgrade_kind = upgrade_kind or llm.get('upgrade_kind')
+            generation = generation or llm.get('generation')
+        
+        if query_type == QueryType.PHYSICAL_FEATURE_LOOKUP.value and upgrade_kind:
+            query_type = self.UPGRADE_KIND_ROUTES[upgrade_kind]
+        if query_type not in (QueryType.PHYSICAL_FEATURE_LOOKUP.value, QueryType.ACTIVATION_LOOKUP.value):
+            upgrade_kind = None
         
         intent = {
             'query_type': query_type,
@@ -356,6 +411,9 @@ class QueryClassifier:
             'retrieval_scope': self.retrieval_scope(query),
             'section_hint': self.section_hint(query),
             'lifecycle_field': lifecycle_field if query_type == QueryType.TABLE_LOOKUP.value else None,
+            # "physical" / "activation" / None (asked of the user); generation when no server is named
+            'upgrade_kind': upgrade_kind,
+            'generation': generation if not server_model else None,
             'confidence': 0.9 if server_model else 0.5,
             'source': source,
             'needs_clarification': server_model is None
